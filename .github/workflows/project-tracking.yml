@@ -1,0 +1,28 @@
+name: Project Tracking
+
+# Fails a pull request that does not update LOG.md and STATUS.md (and TASKS.md
+# for non-doc changes), or that leaves the tracking files malformed, so agents
+# cannot finish work without writing down what they did and what comes next.
+
+on:
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  tracking:
+    name: Project Tracking
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check the tracking files
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: bash scripts/check-tracking.sh
