@@ -16,6 +16,18 @@
 **Session notes:** [did it run long or get compacted? anything tried that failed twice?]
 ```
 
+## 2026-11-28 — Import merged, tag blocked
+**By:** claude session   **Tasks:** T-001, T-002   **PR:** this PR   **Tier:** 1 (tracking files only)
+**Skills used:** none applied: bookkeeping only
+**What happened (plain English):** The owner approved PR #1 in conversation ("merge when green") and both checks were green, so it was merged (squash, commit 9f1b8e8). Tried to tag v1.2.0: tag push and release creation both returned 403 from this session, so T-002 is blocked on the owner.
+**Verification:** Checked PR #1 was mergeable with Project Tracking and validate passing before merging. Confirmed no tag exists on the remote. NOT verified: nothing else changed.
+**Rollback target:** not applicable
+**Decisions:** none
+**Follow-ups / needs owner:** Create release v1.2.0 on GitHub (steps in STATUS.md).
+**Session notes:** none
+
+---
+
 ## 2026-11-28 — Import design system v1.2
 **By:** claude session   **Tasks:** T-001   **PR:** this PR   **Tier:** 2 (new dependencies; waiting for owner approval)
 **Skills used:** agent-skills:planning-and-task-breakdown (plan and tasks); no skill applied to the code, which was built and tested earlier in the project thread
