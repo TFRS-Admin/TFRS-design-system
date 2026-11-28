@@ -1,0 +1,5 @@
+node_modules
+dist
+dist-single
+reports/shots
+reports/before

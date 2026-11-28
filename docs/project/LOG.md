@@ -16,6 +16,16 @@
 **Session notes:** [did it run long or get compacted? anything tried that failed twice?]
 ```
 
+## 2026-11-28 — Import design system v1.2
+**By:** claude session   **Tasks:** T-001   **PR:** this PR   **Tier:** 2 (new dependencies; waiting for owner approval)
+**Skills used:** agent-skills:planning-and-task-breakdown (plan and tasks); no skill applied to the code, which was built and tested earlier in the project thread
+**What happened (plain English):** Moved the TFRS design system into `design-system/` so it has a home, history and versions. Added plan P-001 and three tasks, and a note in the design doc pointing to it.
+**Verification:** In a fresh install here: `npm ci`, token build (58/58 contrast pairs pass, lowest 3.60), raw-color check (0), and `vite build` (succeeded). Earlier, in the scratch copy: accessibility scan (0 violations across 12 screens, light and dark, desktop and phone) and 26 behavior tests all passed. NOT re-run here: the browser tests (they need a running preview). NOT checked: use inside a real Base44 app.
+**Rollback target:** not applicable
+**Decisions:** D-001 in 06-DECISIONS.md
+**Follow-ups / needs owner:** Approve the PR; then T-002 tags v1.2.0.
+**Session notes:** The repo template is app-oriented; this repo holds a shared library, so the system sits in one folder and the template docs are left as they are.
+
 ---
 
 ## 2026-11-21 — Enforced orient/plan, run mode, and "what's next" rule
