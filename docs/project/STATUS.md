@@ -6,8 +6,8 @@
 **Phase:** Building (import merged)
 
 ## Resume here
-- **Next step (one sentence):** Owner creates the `v1.2.0` release on GitHub (T-002); then plan and get approval for T-003.
-- **Task:** T-002, then T-003
+- **Next step (one sentence):** Wait for the owner to approve the design-system spec, then plan and run T-003 (Fleet Database branch install).
+- **Task:** T-003 (blocked on spec approval)
 - **Read only these:** `design-system/DESIGN.md`, `design-system/DESIGN-COMPONENTS.md`, `design-system/reports/critique-2026-11-28.md`
 - **Do not forget:** Never copy code from the AGPL/GPL apps on 21st.dev (Immich, Metabase, paperless-ngx); patterns only. Do not restyle the Fleet Database until T-003 is approved. Nothing goes public on 21st.dev without the owner's OK.
 
@@ -22,14 +22,13 @@ The design system (colors, type, 55 component files, a showcase) is imported und
 - none
 
 ## Blocked or waiting
-- T-002 (tag v1.2.0): this session gets 403 on tags and releases; needs the owner
+- T-003 waits on the owner approving the design-system spec
 
 ## Needs the owner
-- [ ] Create release `v1.2.0` on GitHub: Releases, Draft a new release, tag v1.2.0, target main, Publish. Option A: you do it (2 minutes, recommended). Option B: leave untagged for now.
+- [ ] Approve the design-system spec (being written in the project folder). Option A: approve (recommended). Option B: ask for changes.
 
 ## Next up
-1. T-002
-2. T-003
+1. T-003
 
 ## Known problems or risks
 - Never installed in a real Base44 app yet (T-003 will show any clash).
