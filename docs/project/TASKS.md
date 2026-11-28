@@ -5,8 +5,8 @@
 
 | ID | Task | Plan | Tier | Depends on | State | PR | Done when (observable) | Notes |
 |---|---|---|---|---|---|---|---|---|
-| T-001 | Import design system v1.2 into design-system/ | P-001 | 2 | none | review | this PR | Clean `npm ci` and build pass; contrast (58/58) and raw-color checks pass | Browser tests ran in the project thread before the copy, not re-run here |
-| T-002 | Tag release v1.2.0 | P-001 | 1 | T-001 | todo | | `v1.2.0` tag exists on main | Owner approval of T-001 first |
+| T-001 | Import design system v1.2 into design-system/ | P-001 | 2 | none | done | #1 | Clean `npm ci` and build pass; contrast (58/58) and raw-color checks pass | Browser tests ran in the project thread before the copy, not re-run here |
+| T-002 | Tag release v1.2.0 | P-001 | 1 | T-001 | blocked | | `v1.2.0` tag exists on main | Blocked: this session cannot push tags or create releases (HTTP 403). Owner creates release v1.2.0 on GitHub, target main at 9f1b8e8 |
 | T-003 | Install on a Fleet Database branch and rebuild one screen | P-001 | 2 | T-002 | todo | | Screen renders in the Base44 preview with system colors and all four states | Needs its own approved plan |
 
 ## Rules
