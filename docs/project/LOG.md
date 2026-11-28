@@ -16,6 +16,18 @@
 **Session notes:** [did it run long or get compacted? anything tried that failed twice?]
 ```
 
+## 2026-11-28 — Release v1.2.0 verified
+**By:** claude session   **Tasks:** T-002, T-003   **PR:** this PR   **Tier:** 1 (tracking files only)
+**Skills used:** none applied: bookkeeping only
+**What happened (plain English):** The owner created release v1.2.0 on GitHub. Checked it exists, published, targeting main. T-002 is done. T-003 (install on a Fleet Database branch) is on hold until the owner approves the design-system spec.
+**Verification:** Fetched the release from GitHub: tag v1.2.0, published 2026-11-28, not a draft. `scripts/check-tracking.sh` passes. NOT verified: nothing else changed.
+**Rollback target:** not applicable
+**Decisions:** none
+**Follow-ups / needs owner:** Approve the design-system spec.
+**Session notes:** none
+
+---
+
 ## 2026-11-28 — Import merged, tag blocked
 **By:** claude session   **Tasks:** T-001, T-002   **PR:** this PR   **Tier:** 1 (tracking files only)
 **Skills used:** none applied: bookkeeping only
