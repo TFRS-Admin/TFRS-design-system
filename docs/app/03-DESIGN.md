@@ -3,8 +3,8 @@
 > AI TEMPLATE INSTRUCTION: Point to the approved design authority. Do not duplicate a supplied design system.
 
 ## Approved design inputs
-**Design package:** [path/identifier]
-**Approved build brief/design:** [path/prompt/artifact]
+**Design package:** `design-system/` (v1.2). Rules: `design-system/DESIGN.md`. Components and install steps: `design-system/DESIGN-COMPONENTS.md`.
+**Approved build brief/design:** showcase https://claude.ai/artifact/QmwGoEk5wrEtCghcLtdN4x
 
 ## Implementation rule
 The approved design is a specification, not necessarily production code. Preserve its visual language, hierarchy, states, responsive behavior, components, content intent, and interaction patterns while implementing appropriately in Base44.

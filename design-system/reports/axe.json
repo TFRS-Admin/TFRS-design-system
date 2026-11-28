@@ -1,0 +1,142 @@
+[
+ {
+  "label": "desktop/light/system",
+  "violations": []
+ },
+ {
+  "label": "desktop/light/polish",
+  "violations": []
+ },
+ {
+  "label": "desktop/light/hub",
+  "violations": []
+ },
+ {
+  "label": "desktop/light/catalog",
+  "violations": []
+ },
+ {
+  "label": "desktop/light/review",
+  "violations": []
+ },
+ {
+  "label": "desktop/light/record",
+  "violations": []
+ },
+ {
+  "label": "desktop/light/documents",
+  "violations": []
+ },
+ {
+  "label": "desktop/light/reports",
+  "violations": []
+ },
+ {
+  "label": "desktop/light/integrations",
+  "violations": []
+ },
+ {
+  "label": "desktop/light/states",
+  "violations": []
+ },
+ {
+  "label": "desktop/light/configurator",
+  "violations": []
+ },
+ {
+  "label": "desktop/light/website",
+  "violations": []
+ },
+ {
+  "label": "desktop/dark/system",
+  "violations": []
+ },
+ {
+  "label": "desktop/dark/polish",
+  "violations": []
+ },
+ {
+  "label": "desktop/dark/hub",
+  "violations": []
+ },
+ {
+  "label": "desktop/dark/catalog",
+  "violations": []
+ },
+ {
+  "label": "desktop/dark/review",
+  "violations": []
+ },
+ {
+  "label": "desktop/dark/record",
+  "violations": []
+ },
+ {
+  "label": "desktop/dark/documents",
+  "violations": []
+ },
+ {
+  "label": "desktop/dark/reports",
+  "violations": []
+ },
+ {
+  "label": "desktop/dark/integrations",
+  "violations": []
+ },
+ {
+  "label": "desktop/dark/states",
+  "violations": []
+ },
+ {
+  "label": "desktop/dark/configurator",
+  "violations": []
+ },
+ {
+  "label": "desktop/dark/website",
+  "violations": []
+ },
+ {
+  "label": "alert-dialog open",
+  "violations": []
+ },
+ {
+  "label": "reject dialog open",
+  "violations": []
+ },
+ {
+  "label": "catalog with filter",
+  "violations": []
+ },
+ {
+  "label": "documents with selection",
+  "violations": []
+ },
+ {
+  "label": "media lightbox open",
+  "violations": []
+ },
+ {
+  "label": "states loading",
+  "violations": []
+ },
+ {
+  "label": "states error",
+  "violations": []
+ },
+ {
+  "label": "states stress",
+  "violations": []
+ },
+ {
+  "label": "date range open",
+  "violations": []
+ },
+ {
+  "label": "multi-select open",
+  "violations": []
+ },
+ {
+  "label": "website quote errors",
+  "violations": []
+ }
+]
