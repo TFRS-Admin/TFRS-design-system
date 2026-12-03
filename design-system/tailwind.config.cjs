@@ -20,6 +20,7 @@ module.exports = {
           'primary-foreground': c('sidebar-primary-foreground'), accent: c('sidebar-accent'),
           'accent-foreground': c('sidebar-accent-foreground'), border: c('sidebar-border'), ring: c('sidebar-ring'),
         },
+        stage: { ...pair('stage'), border: c('stage-border') },
         chart: { 1: c('chart-1'), 2: c('chart-2'), 3: c('chart-3'), 4: c('chart-4'), 5: c('chart-5') },
       },
       borderRadius: { lg: 'calc(var(--radius) + 2px)', md: 'var(--radius)', sm: 'calc(var(--radius) - 2px)' },

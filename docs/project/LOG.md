@@ -16,6 +16,18 @@
 **Session notes:** [did it run long or get compacted? anything tried that failed twice?]
 ```
 
+## 2026-12-03 — Board, quote lines, sign-in and configurator kit (T-008, T-009)
+**By:** claude session   **Tasks:** T-008, T-009   **PR:** #4   **Tier:** 2 (shared design system)
+**Skills used:** tfrs-core:tfrs-design-workflow, tfrs-core:tfrs-component-intake, agent-skills:frontend-ui-engineering
+**What happened (plain English):** Built the board (colored vendor groups, click to edit, status menus, totals), the quote line editor and summary (prices come from the catalog and freeze; unpriced parts say "Priced by sales"), sign-in, code check and password reset screens, and the configurator kit (steel stage viewer, option cards, compact rows, chip dialog, flash-pattern preview with animation off). Added three stage color tokens. New showcase view "Boards, quotes, sign-in".
+**Verification:** verify-kit.mjs behavior and accessibility checks pass (light, dark, 390 px); full verify, shell checks (34), token lint (0) and contrast (60 of 60) pass. NOT checked: windowing at 7,200 rows (app-side), use inside a real app.
+**Rollback target:** not applicable
+**Decisions:** Board group colors use the chart tokens; stage stays light steel in both modes.
+**Follow-ups / needs owner:** none yet
+**Session notes:** Board group rows needed cell wrappers to pass the table accessibility rule.
+
+---
+
 ## 2026-12-03 — Sidebar: Pinned and Recent on top, menu structure rules
 **By:** claude session   **Tasks:** T-010   **PR:** #4   **Tier:** 2 (shared design system)
 **Skills used:** tfrs-core:tfrs-design-workflow

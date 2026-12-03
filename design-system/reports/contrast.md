@@ -24,6 +24,7 @@
 | light | text | sidebar-foreground | sidebar | 12.11:1 | 4.5:1 | pass |
 | light | text | sidebar-accent-foreground | sidebar-accent | 15.44:1 | 4.5:1 | pass |
 | light | text | sidebar-primary-foreground | sidebar-primary | 8.35:1 | 4.5:1 | pass |
+| light | text | stage-foreground | stage | 13.60:1 | 4.5:1 | pass |
 | light | non-text | ring | background | 5.10:1 | 3:1 | pass |
 | light | non-text | ring | card | 5.42:1 | 3:1 | pass |
 | light | non-text | input | card | 3.83:1 | 3:1 | pass |
@@ -53,6 +54,7 @@
 | dark | text | sidebar-foreground | sidebar | 13.74:1 | 4.5:1 | pass |
 | dark | text | sidebar-accent-foreground | sidebar-accent | 15.44:1 | 4.5:1 | pass |
 | dark | text | sidebar-primary-foreground | sidebar-primary | 8.35:1 | 4.5:1 | pass |
+| dark | text | stage-foreground | stage | 13.60:1 | 4.5:1 | pass |
 | dark | non-text | ring | background | 8.35:1 | 3:1 | pass |
 | dark | non-text | ring | card | 7.51:1 | 3:1 | pass |
 | dark | non-text | input | card | 5.53:1 | 3:1 | pass |

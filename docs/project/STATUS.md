@@ -6,8 +6,8 @@
 **Phase:** Building (import merged)
 
 ## Resume here
-- **Next step (one sentence):** Finish T-005 (board and configurator inputs), then T-006 to T-009 and T-011 to T-014 in order.
-- **Task:** T-005 (doing); T-004 and T-010 done
+- **Next step (one sentence):** Page templates (T-011), standards (T-012), ADR (T-006), trial installs (T-013), review screens (T-014).
+- **Task:** T-011 next; T-004, T-008, T-009, T-010 done
 - **Read only these:** `design-system/DESIGN.md`, `design-system/DESIGN-COMPONENTS.md`, `design-system/reports/critique-2026-11-28.md`
 - **Do not forget:** Never copy code from the AGPL/GPL apps on 21st.dev (Immich, Metabase, paperless-ngx); patterns only. Do not restyle the Fleet Database until T-003 is approved. Nothing goes public on 21st.dev without the owner's OK.
 

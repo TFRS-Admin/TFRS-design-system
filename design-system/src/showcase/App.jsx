@@ -33,6 +33,7 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@
 import { DataTable, SortHeader, selectColumn } from '@/components/ui/data-table';
 import { AppShell } from '@/components/tfrs/app-shell';
 import { ShellDemo } from './shell-demo';
+import { KitDemo } from './kit-demo';
 import { PageHeader } from '@/components/tfrs/page-header';
 import { StatCard } from '@/components/tfrs/stat-card';
 import { StatusBadge } from '@/components/tfrs/status-badge';
@@ -58,7 +59,7 @@ const SHOTS = import.meta.glob('./review/*.jpg', { eager: true, import: 'default
 import tokens from '../../tokens/tokens.json';
 import contrast from '../../reports/contrast.json';
 
-const VIEWS = [['system', 'System'], ['shell', 'Sidebar'], ['portal', 'Portal'], ['polish', 'Before / after'], ['hub', 'Hub dashboard'], ['catalog', 'SKU catalog'], ['review', 'Price review'], ['record', 'SKU record'], ['documents', 'Documents'], ['reports', 'Reports'], ['integrations', 'Integrations'], ['states', 'States & inputs'], ['configurator', 'Configurator'], ['website', 'tx1rs.com']];
+const VIEWS = [['system', 'System'], ['shell', 'Sidebar'], ['portal', 'Portal'], ['kit', 'Boards, quotes, sign-in'], ['polish', 'Before / after'], ['hub', 'Hub dashboard'], ['catalog', 'SKU catalog'], ['review', 'Price review'], ['record', 'SKU record'], ['documents', 'Documents'], ['reports', 'Reports'], ['integrations', 'Integrations'], ['states', 'States & inputs'], ['configurator', 'Configurator'], ['website', 'tx1rs.com']];
 const getView = () => (typeof location !== 'undefined' && location.hash.slice(1)) || 'system';
 
 export default function App() {
@@ -86,7 +87,7 @@ export default function App() {
   return (
     <TooltipProvider delayDuration={200}>
       <Toaster />
-      {view === 'shell' ? <ShellDemo variant="hub" /> : view === 'portal' ? <ShellDemo variant="portal" roles={['buyer']} /> : view === 'configurator' ? <Configurator switcher={switcher} /> : view === 'website' ? <Website switcher={switcher} /> : view === 'system' ? <SystemDocs switcher={switcher} /> : view === 'polish' ? <Polish switcher={switcher} /> : <HubApp view={view} go={go} switcher={switcher} />}
+      {view === 'kit' ? <KitDemo switcher={switcher} /> : view === 'shell' ? <ShellDemo variant="hub" /> : view === 'portal' ? <ShellDemo variant="portal" roles={['buyer']} /> : view === 'configurator' ? <Configurator switcher={switcher} /> : view === 'website' ? <Website switcher={switcher} /> : view === 'system' ? <SystemDocs switcher={switcher} /> : view === 'polish' ? <Polish switcher={switcher} /> : <HubApp view={view} go={go} switcher={switcher} />}
     </TooltipProvider>
   );
 }

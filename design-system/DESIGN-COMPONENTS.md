@@ -120,3 +120,17 @@ Workspaces are sub-accounts of one internal app (Travis, 2026-12-03): `workspace
 Nav shape: `[{ id, items: [{ id, label, icon?, href?, badge?, roles?, children?: [...] }] }]`. The group with id `footer` sits under the divider (Settings). An item with `roles` shows only to those roles (the server still enforces access). Parents with no visible children and no link disappear. `customization` = `{ pins, hidden, renamed, order }`.
 
 Rules: the menu uses the page surface tokens (light panel, white active row), so it follows light and dark. Gold is only the Launchpad progress line. Anything a person can open is reachable by keyboard; menus open with Enter or Space, close with Escape.
+
+
+## v2.0.0 additions: board, quote lines, sign-in, configurator kit (`src/components/tfrs`)
+
+| Component | Props | Notes |
+|---|---|---|
+| `Board` | groups [{id, name, color, rows}], columns [{id, label, type: text/number/money/status, sum?, options?}], onCellChange, onAddRow, readOnly, loading, error | Monday-style board: colored collapsible groups (inventory by vendor, job tracker), click a cell to edit (Enter saves, Escape cancels), status menus, group totals, loading, empty and error states. Group colors use chart tokens. Window long lists in the app (7,200 rows target). Kanban, calendar and Gantt come in v2.1.0 |
+| `LineItemEditor`, `QuoteSummary` | lines [{id, sku, name, qty, price or null}], onChange, catalog | CPQ lines. No typed prices: price comes from the catalog and freezes on the line. Null price shows "Priced by sales" and stays out of the total. Never shows cost or margin. Helpers `roundCents` (half up), `money`, `lineTotal`, `quoteTotals` |
+| `SignInCard`, `MfaCard`, `ResetPasswordCard` | onSubmit, loading, error {title, body}, fieldErrors | One account for the internal app, portals and configurator. Errors say what to do next and never reveal whether an email exists. Code field keeps digits only |
+| `StageViewer` | views [{id, label, src, alt}], view, onViewChange, children | Light steel stage (tokens `stage`, `stage-foreground`, `stage-border`) under the vehicle; one locked square render size; overlays go in children |
+| `OptionCard`, `CompactCheckRow`, `ChipModal` | see source | Selectable option (radio or checkbox) with live price or "Priced by sales"; dense row for small parts; chip picker dialog |
+| `FlashPatternPreview` | pattern {name, phases [{ms, on}]}, lanes [{id, label, color}], animate=false | Shared pattern catalog preview. Animation is off until Travis says on, and it also respects reduced motion; off shows a static phase strip |
+
+Checks: `scripts/verify-kit.mjs` (behavior and axe, light, dark, 390 px).
