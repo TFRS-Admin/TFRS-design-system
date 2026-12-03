@@ -145,5 +145,4 @@
 - Gates re-run green: contrast 60/60, 0 raw colors, verify, verify-shell, verify-kit (plus 2 new QuickBooks handoff checks). T-014 re-opened by this redo; T-015 still waits for Travis and has not been asked for.
 
 ## 2026-12-03 Configurator gets its own identity (not a copy of FountFleet)
-- Existing configurator layout was the baseline, but its tabs-on-the-right plus bottom total bar is also FountFleet's layout. Direction chosen for the showcase: same tokens, type and soft cards, different structure. Left vertical step rail with progress, center stage with option rows (rows, not cards), right Build sheet with line items and total, dark brand layer with gold action. Hub and portal stay on the sidebar shell.
-- Proposed distance: shared tokens and components (so it is still one family), but structure, step model and surface treatment of the configurator differ from FountFleet and from the Hub. Open: Travis to confirm the direction.
+- Travis: do not rebuild the configurator, only update styling and the design system. Reverted to the existing layout (stage, tabs right, total bar) and added top tabs for the 3 verticals (Law enforcement, Fire and EMS, Municipal and commercial; to confirm).
