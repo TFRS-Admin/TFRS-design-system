@@ -195,9 +195,11 @@ function Breadcrumbs({ nav, path, onNavigate }) {
 }
 
 export function AppShell({
-  workspaces, agency, workspaceId, onWorkspaceChange, nav, activeId, onNavigate, product, roles = [], launchpad, quickActions, initialRecents = [],
+  workspaces: allWorkspaces, agency, workspaceId, onWorkspaceChange, nav, activeId, onNavigate, product, roles = [], launchpad, quickActions, initialRecents = [],
   customization, onCustomizationChange, onCustomizationReset, user, onSignOut, actions, defaultCollapsed = false, children,
 }) {
+  // Sub-account style: a person sees only the workspaces their role allows; leadership sees all.
+  const workspaces = React.useMemo(() => allWorkspaces?.filter((w) => !w.roles || w.roles.some((r) => roles.includes(r))), [allWorkspaces, roles]);
   const [collapsed, setCollapsed] = React.useState(defaultCollapsed);
   const [mobileOpen, setMobileOpen] = React.useState(false);
   const [searchOpen, setSearchOpen] = React.useState(false);

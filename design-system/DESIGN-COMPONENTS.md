@@ -115,7 +115,7 @@ What it does, as in the recording:
 | `NavCustomizer` | open, onOpenChange, nav, value, onChange, onReset | Rename, pin, show or hide, move up or down. No drag and drop, so keyboard and screen reader work. Admin defaults use the same value shape |
 | helpers | `filterNav`, `applyNavCustomization`, `flattenNav`, `ancestorIds`, `findPath`, `firstLeaf`, `itemById`, `moveInCustomization`, `toggleHidden`, `togglePin`, `renameItem` | Pure functions in `nav-utils.js` |
 
-Menu content rules: see MENUS.md.
+Workspaces are sub-accounts of one internal app (Travis, 2026-12-03): `workspaces: [{ id, name, short, roles? }]`; a workspace with `roles` shows only to those roles, and leadership (the agency view) has every role. Menu content rules: see MENUS.md.
 
 Nav shape: `[{ id, items: [{ id, label, icon?, href?, badge?, roles?, children?: [...] }] }]`. The group with id `footer` sits under the divider (Settings). An item with `roles` shows only to those roles (the server still enforces access). Parents with no visible children and no link disappear. `customization` = `{ pins, hidden, renamed, order }`.
 

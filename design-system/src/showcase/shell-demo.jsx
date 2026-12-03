@@ -64,7 +64,7 @@ export function ShellDemo({ variant = 'hub', roles = ['admin'] }) {
   const [active, setActive] = React.useState(variant === 'portal' ? 'open' : 'skus');
   const [custom, setCustom] = React.useState({ pins: variant === 'portal' ? [] : ['price-review', 'by-vendor'] });
   const nav = variant === 'portal' ? PORTAL_NAV : ws === 'hub' ? HUB_NAV : ws === 'client' ? CLIENT_NAV : SUPPLY_NAV;
-  const workspaces = variant === 'portal' ? null : [{ id: 'hub', name: 'Vendor and Catalog Hub', short: 'VC' }, { id: 'client', name: 'Client Hub', short: 'CH' }, { id: 'supply', name: 'TFRSupply', short: 'TS' }];
+  const workspaces = variant === 'portal' ? null : [{ id: 'hub', name: 'Vendor and Catalog Hub', short: 'VC' }, { id: 'client', name: 'Client Hub', short: 'CH', roles: ['admin', 'leadership'] }, { id: 'supply', name: 'TFRSupply', short: 'TS' }];
   const first = { hub: 'skus', client: 'municipalities', supply: 'listings' };
   return (
     <AppShell workspaces={workspaces} agency={{ short: 'TF', name: 'Texas First Response' }} workspaceId={ws} onWorkspaceChange={(id) => { setWs(id); setActive(first[id]); }}
