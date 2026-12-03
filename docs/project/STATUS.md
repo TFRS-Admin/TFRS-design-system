@@ -1,6 +1,6 @@
 # Status
 
-**Last updated:** 2026-12-03 by claude session (T-010 shell done)
+**Last updated:** 2026-12-03 by claude session (design system approved by Travis)
 **Project:** TFRS design system
 **Active plan:** P-002 (Stage 0: design system V2; P-001 still has T-003 open)
 **Phase:** Building (import merged)
@@ -25,7 +25,7 @@ The design system (colors, type, 55 component files, a showcase) is imported und
 - T-003 waits on the owner approving the design-system spec
 
 ## Needs the owner
-- [ ] Approve the design-system spec (being written in the project folder). Option A: approve (recommended). Option B: ask for changes.
+- [ ] Merge PR #4 (Tier 2, needs Travis's word for this PR) and create the v2.0.0 release in the GitHub UI (sessions get 403 on releases). Notes are in design-system/CHANGELOG.md.
 
 ## Next up
 1. T-003
