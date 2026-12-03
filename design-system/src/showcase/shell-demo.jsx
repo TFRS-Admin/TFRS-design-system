@@ -2,7 +2,7 @@ import * as React from 'react';
 import { BarChart3, Boxes, Building2, ClipboardList, FileText, FolderKanban, Gauge, Landmark, List, Package, Plus, Rocket, Settings, ShoppingCart, Store, Truck, Users, Calendar, MessageSquare, Tags, Upload, Layers, Contact, MapPin, Factory, Car, Plug } from 'lucide-react';
 import { AppShell } from '@/components/tfrs/shell';
 import { Button } from '@/components/ui/button';
-import { PageHeader } from '@/components/tfrs/page-header';
+import { ListPage } from '@/components/tfrs/templates';
 
 // Demo navs. Labels follow the module specs; no customer data. Same layout as the GHL sub-account menu Travis picked:
 // sections on the left, each opening a panel of items, items may expand again, settings sits under a divider.
@@ -74,11 +74,12 @@ export function ShellDemo({ variant = 'hub', roles = ['admin'] }) {
       initialRecents={variant === 'portal' ? [] : ['vendor-list', 'pos']}
       customization={custom} onCustomizationChange={setCustom} onCustomizationReset={() => setCustom({})}
       user={{ name: 'Sample User', initials: 'SU', role: variant === 'portal' ? 'Agency buyer' : 'Admin' }}>
-      <PageHeader title="Nested sidebar" description="Click a section to open its panel. Pin items to Recents, collapse to icons, rename or reorder with Customize menu. Every crumb at the top is a menu. Press Ctrl K to search." />
+      <ListPage title="Nested sidebar" description="Click a section to open its panel. Pin items to Pinned, collapse to icons, rename or reorder with Customize menu. Every crumb at the top is a menu. Press Ctrl K to search.">
       <ul className="mt-6 max-w-2xl divide-y rounded-md border bg-card text-sm">
         {['Sections open a panel beside the menu; items with a chevron open in place.', 'Cost and markup, and Settings, only show for the admin role.', 'The far-left rail switches between the hubs.', 'At 390 px the menu opens as a drawer.'].map((t) => <li key={t} className="px-4 py-3">{t}</li>)}
       </ul>
       <div className="mt-6"><Button variant="outline" size="sm" onClick={() => setCustom({})}>Reset menu</Button></div>
+      </ListPage>
     </AppShell>
   );
 }

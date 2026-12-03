@@ -131,3 +131,7 @@
 **Decisions:** Merge rule is risk-based (Tier 1 agent merges; Tier 2 needs owner approval). Tracking lives in markdown files in the repo.
 **Follow-ups / needs owner:** Apply the GitHub settings in `docs/REPO_SETTINGS.md` once; approve this PR.
 **Session notes:** Added `docs/SESSIONS.md` (short sessions, resume note, narrow reading, no-loop rule, model and connector choice) plus a CI check that keeps `CLAUDE.md` under 80 lines and `AGENTS.md` under 160.
+
+## 2026-12-03 Page templates, standards, ADR, trial installs
+- Added page templates (ListPage, RecordPage, BoardPage), STANDARDS.md (render standard, flash-pattern catalog shape, perf budget), ADR D-002 (one internal app), scripts/install-into-app.sh.
+- Trial install on local branch `agent/ds-v2-trial` in tfrs-ops-hub, tfrs-vehicle-configurator-1, tx1rs-website-new: `vite build` passes in all three. Not pushed, not merged. Not checked: how existing app screens look after the swap (no visual check yet).

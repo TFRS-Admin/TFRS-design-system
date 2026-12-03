@@ -134,3 +134,6 @@ Rules: the menu uses the page surface tokens (light panel, white active row), so
 | `FlashPatternPreview` | pattern {name, phases [{ms, on}]}, lanes [{id, label, color}], animate=false | Shared pattern catalog preview. Animation is off until Travis says on, and it also respects reduced motion; off shows a static phase strip |
 
 Checks: `scripts/verify-kit.mjs` (behavior and axe, light, dark, 390 px).
+
+## Page templates (`templates.jsx`)
+`ListPage` (header, optional filter bar, full-width table), `RecordPage` (header, content, optional side column), `BoardPage` (header, toolbar, board). Layout only. Marketing pages use Hero, FeatureGrid, LogoCloud and QuoteRequest; the configurator uses the kit above. Standards: STANDARDS.md.
