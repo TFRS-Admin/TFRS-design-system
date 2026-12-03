@@ -33,6 +33,7 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@
 import { DataTable, SortHeader, selectColumn } from '@/components/ui/data-table';
 import { AppShell } from '@/components/tfrs/shell';
 import { ShellDemo, FamilyShell } from './shell-demo';
+import { ConfiguratorView } from './configurator-view';
 import { KitDemo } from './kit-demo';
 import { PageHeader } from '@/components/tfrs/page-header';
 import { StatCard, StatCardGroup } from '@/components/tfrs/stat-card';
@@ -93,7 +94,7 @@ export default function App() {
   return (
     <TooltipProvider delayDuration={200}>
       <Toaster />
-      {view === 'kit' ? <KitDemo switcher={switcher} /> : view === 'shell' ? <ShellDemo variant="hub" actions={viewControls} /> : view === 'portal' ? <PortalQuotes actions={viewControls} /> : view === 'configurator' ? <Configurator actions={viewControls} /> : view === 'website' ? <Website switcher={switcher} /> : view === 'system' ? <SystemDocs switcher={switcher} /> : view === 'polish' ? <Polish switcher={switcher} /> : <HubApp view={view} go={go} actions={viewControls} />}
+      {view === 'kit' ? <KitDemo switcher={switcher} /> : view === 'shell' ? <ShellDemo variant="hub" actions={viewControls} /> : view === 'portal' ? <PortalQuotes actions={viewControls} /> : view === 'configurator' ? <ConfiguratorView actions={viewControls} /> : view === 'website' ? <Website switcher={switcher} /> : view === 'system' ? <SystemDocs switcher={switcher} /> : view === 'polish' ? <Polish switcher={switcher} /> : <HubApp view={view} go={go} actions={viewControls} />}
     </TooltipProvider>
   );
 }
