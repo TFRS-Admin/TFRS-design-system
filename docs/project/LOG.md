@@ -135,3 +135,4 @@
 ## 2026-12-03 Page templates, standards, ADR, trial installs
 - Added page templates (ListPage, RecordPage, BoardPage), STANDARDS.md (render standard, flash-pattern catalog shape, perf budget), ADR D-002 (one internal app), scripts/install-into-app.sh.
 - Trial install on local branch `agent/ds-v2-trial` in tfrs-ops-hub, tfrs-vehicle-configurator-1, tx1rs-website-new: `vite build` passes in all three. Not pushed, not merged. Not checked: how existing app screens look after the swap (no visual check yet).
+- T-014: all gates re-run and green (contrast 60/60, lint 0, verify, verify-shell, verify-kit). Review page published privately: https://claude.ai/artifact/UddqsCQyWnqjMutunpaWB1. Now waiting for Travis (T-015).
