@@ -525,8 +525,8 @@ function Configurator({ actions }) {
             <tfoot><tr className="border-t"><th scope="row" className="px-4 py-3 text-left font-semibold">Equipment</th><td className="num px-4 py-3 text-right font-mono text-lg font-semibold">{money(total)}</td></tr></tfoot>
           </table>
           <div className="grid gap-2 border-t p-4">
-            <Button variant="brand" className="w-full">Send this build to sales</Button>
-            <p className="text-2xs text-muted-foreground">Sales turns it into a quote in QuickBooks and sends it from there. Co-op and contract pricing applied by sales where it fits.</p>
+            <Button variant="brand" className="w-full">Get an instant quote</Button>
+            <p className="text-2xs text-muted-foreground">Hardware and mounting are included automatically. Co-op and contract pricing applied by sales where it fits.</p>
           </div>
         </aside>
       </div>
@@ -823,14 +823,14 @@ function StatesView() {
 
 /* ---------------- Portal: logged-in website, same shell as the configurator ---------------- */
 const PORTAL_QUOTES = [
-  ['Sample estimate 1', 'Patrol upfit, 4 Tahoe PPV', 'Sent from QuickBooks', 'sent'],
+  ['Sample estimate 1', 'Patrol upfit, 4 Tahoe PPV', 'Quote sent', 'sent'],
   ['Sample estimate 2', 'Command vehicle console', 'In review at TFRS', 'pending'],
   ['Saved build', '2025 Tahoe PPV, Liberty II', 'Not sent yet', 'draft'],
 ];
 function PortalQuotes({ actions }) {
   return (
     <FamilyShell active="open" actions={actions}>
-      <PageHeader crumbs="Quotes" title="Open quotes" meta="Estimates are sent from QuickBooks. Placeholders below, not real customers." actions={<Button variant="brand">Start a new build</Button>} />
+      <PageHeader crumbs="Quotes" title="Open quotes" meta="Placeholders below, not real customers." actions={<Button variant="brand">Start a new build</Button>} />
       <div className="max-w-4xl overflow-hidden rounded-xl bg-card shadow-card">
         <ul className="divide-y">
           {PORTAL_QUOTES.map(([k, title, note, st]) => (

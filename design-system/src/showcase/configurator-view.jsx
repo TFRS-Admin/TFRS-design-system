@@ -21,6 +21,7 @@ const GROUPS = {
     { id: 'rgp', name: 'FedSig rear glass perimeter lights', from: 1077.99 }, { id: 'spl', name: 'FedSig spoiler lights', from: 1413.99 }] }],
 };
 const VERTICALS = ['Law enforcement', 'Fire and EMS', 'Municipal and commercial'];
+const AUTO = [['Hardware kit', 38.5], ['Mounting brackets', 128]];
 const swatches = [['white', 'Summit white', 'bg-white'], ['black', 'Black', 'bg-black'], ['gray', 'Gray', 'bg-neutral-500']];
 
 export function ConfiguratorView({ actions }) {
@@ -30,7 +31,8 @@ export function ConfiguratorView({ actions }) {
   const [open, setOpen] = React.useState(false);
   const [vertical, setVertical] = React.useState('Law enforcement');
   const view = ['Rear lighting', 'Bumper'].includes(tab) ? 'rear' : 'front';
-  const total = Object.values(picked).reduce((t, v) => t + v, 0);
+  const autoTotal = Object.keys(picked).length ? AUTO.reduce((t, [, v]) => t + v, 0) : 0;
+  const total = Object.values(picked).reduce((t, v) => t + v, 0) + autoTotal;
   const toggle = (it, one) => setPicked((p) => { const n = { ...p }; if (n[it.id] != null) delete n[it.id]; else { if (one) Object.keys(n).forEach((k) => (GROUPS.Lightbar.concat(GROUPS['Siren / Controller']).flatMap((g) => g.items).find((x) => x.id === k)?.one === one) && delete n[k]); n[it.id] = it.from ?? 0; } return n; });
   const groups = GROUPS[tab] || [];
   return (
@@ -88,9 +90,9 @@ export function ConfiguratorView({ actions }) {
         </button>
         <span className="hidden text-sm text-muted-foreground md:inline">{total ? 'Equipment only. Install is quoted separately.' : 'Add equipment to build your quote'}</span>
         <Button variant="ghost" className="ml-auto" onClick={() => setPicked({})} aria-label="Reset build"><RotateCcw /><span className="hidden sm:inline">Reset build</span></Button>
-        <Button variant="brand" disabled={!total}>Send build to sales</Button>
+        <Button variant="brand" disabled={!total}>Get an instant quote</Button>
       </footer>
-      {open && <div role="region" aria-label="Build breakdown" className="absolute inset-x-0 bottom-16 border-t bg-card px-6 py-3 text-sm shadow-raised"><ul>{Object.entries(picked).map(([k, v]) => <li key={k} className="flex justify-between py-1"><span>{Object.values(GROUPS).flatMap((g) => g.flatMap((x) => x.items)).find((i) => i.id === k)?.name}</span><span className="num">{money(v)}</span></li>)}</ul></div>}
+      {open && <div role="region" aria-label="Build breakdown" className="absolute inset-x-0 bottom-16 border-t bg-card px-6 py-3 text-sm shadow-raised"><ul>{Object.keys(picked).length > 0 && AUTO.map(([n, v]) => <li key={n} className="flex justify-between py-1 text-muted-foreground"><span>{n} (included)</span><span className="num">{money(v)}</span></li>)}{Object.entries(picked).map(([k, v]) => <li key={k} className="flex justify-between py-1"><span>{Object.values(GROUPS).flatMap((g) => g.flatMap((x) => x.items)).find((i) => i.id === k)?.name}</span><span className="num">{money(v)}</span></li>)}</ul></div>}
     </div>
   );
 }

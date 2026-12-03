@@ -146,3 +146,8 @@
 
 ## 2026-12-03 Configurator gets its own identity (not a copy of FountFleet)
 - Travis: do not rebuild the configurator, only update styling and the design system. Reverted to the existing layout (stage, tabs right, total bar) and added top tabs for the 3 verticals (Law enforcement, Fire and EMS, Municipal and commercial; to confirm).
+
+## 2026-12-03 Quote wording and automatic hardware lines (Travis)
+- Customer-facing action is "Get an instant quote" (was "Create estimate in QuickBooks" / "Send build to sales"). `InstantQuote` replaces `QuickBooksHandoff` (old name kept as an alias). QuickBooks stays behind the scenes; no app-sent quote email and no QuickBooks wording on customer screens.
+- Hardware and mounting brackets are added to the quote automatically: `QuoteSummary` takes `autoLines`, shown as "Included hardware and mounting (added automatically)" and counted in the total. They are not options in the configurator; the configurator build breakdown lists them as "(included)". Real part numbers and quantities come from the Hub per vehicle and option (to specify).
+- verify-kit has checks for both. All gates green.

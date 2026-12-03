@@ -1,7 +1,7 @@
 import * as React from 'react';
 import { Board } from '@/components/tfrs/board';
 import { SignInCard, MfaCard, ResetPasswordCard } from '@/components/tfrs/sign-in';
-import { LineItemEditor, QuoteSummary, QuickBooksHandoff } from '@/components/tfrs/line-items';
+import { LineItemEditor, QuoteSummary, InstantQuote } from '@/components/tfrs/line-items';
 import { StageViewer, OptionCard, CompactCheckRow, ChipModal, FlashPatternPreview } from '@/components/tfrs/configurator-kit';
 import { PageHeader } from '@/components/tfrs/page-header';
 import { Button } from '@/components/ui/button';
@@ -21,6 +21,7 @@ const CATALOG = [
   { sku: 'WHE-LIBERTY2-48', name: 'Liberty II 48" LED lightbar, red/blue', price: 2730 }, { sku: 'FSG-PATHFINDER', name: 'PathFinder siren / light controller', price: 1365.63 },
   { sku: 'SET-PK0400', name: 'PK0400 push bumper, Explorer PIU', price: 581.25 }, { sku: 'CGX-CARGORAXX', name: 'CargoRaxx cargo system', price: null },
 ];
+const AUTO = [{ id: 'a1', name: 'Hardware kit, lightbar install', sku: 'HW-LB-KIT', qty: 1, price: 38.5 }, { id: 'a2', name: 'Mounting brackets, Tahoe PPV roof', sku: 'MB-TAH-ROOF', qty: 2, price: 64 }];
 const LANES = [{ id: 'l', label: 'Left', color: 'bg-destructive' }, { id: 'r', label: 'Right', color: 'bg-info' }];
 const PATTERN = { id: 'alt', name: 'Alternating', phases: [{ ms: 150, on: [0] }, { ms: 150, on: [] }, { ms: 150, on: [1] }, { ms: 150, on: [] }, { ms: 150, on: [0] }, { ms: 150, on: [1] }] };
 
@@ -39,8 +40,8 @@ export function KitDemo({ switcher }) {
       <main id="main" className="mx-auto max-w-5xl px-4 py-8">
         <PageHeader title="Boards, quotes and sign-in" description="The pieces for the internal app, the portals and the configurator. Everything here uses tokens only." />
         <Block title="Board" lead="Colored groups by vendor, click a cell to edit, status menus, group totals. The job tracker uses the same board."><Board groups={groups} columns={COLUMNS} onCellChange={change} onAddRow={add} caption="Inventory by vendor" /></Block>
-        <Block title="Quote lines" lead="Prices come from the catalog and freeze onto the line. A part with no price says Priced by sales. Quotes are created and sent from QuickBooks, so this editor ends in a handoff.">
-          <div className="grid gap-4 lg:grid-cols-[1fr_20rem]"><LineItemEditor lines={lines} onChange={setLines} catalog={CATALOG} /><div className="grid content-start gap-4"><QuoteSummary lines={lines} /><QuickBooksHandoff status={qbo} estimateNo="1042" href="https://qbo.intuit.com" loading={qboBusy} onCreate={() => { setQboBusy(true); setTimeout(() => { setQboBusy(false); setQbo('created'); }, 700); }} /></div></div>
+        <Block title="Quote lines" lead="Prices come from the catalog and freeze onto the line. A part with no price says Priced by sales. Hardware and mounting brackets are added to the quote automatically. The editor ends in Get an instant quote.">
+          <div className="grid gap-4 lg:grid-cols-[1fr_20rem]"><LineItemEditor lines={lines} onChange={setLines} catalog={CATALOG} /><div className="grid content-start gap-4"><QuoteSummary lines={lines} autoLines={AUTO} /><InstantQuote status={qbo} quoteNo="1042" href="https://qbo.intuit.com" loading={qboBusy} onCreate={() => { setQboBusy(true); setTimeout(() => { setQboBusy(false); setQbo('created'); }, 700); }} /></div></div>
         </Block>
         <Block title="Sign-in, code check and reset" lead="One account for the internal app, the client portal and the configurator.">
           <div className="grid gap-6 md:grid-cols-3">

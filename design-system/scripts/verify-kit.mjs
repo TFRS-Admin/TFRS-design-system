@@ -34,11 +34,12 @@ for (const theme of ['light','dark']) {
     await page.getByRole('combobox',{name:'Add a part'}).click(); await page.getByRole('option',{name:/SET-PK0400/}).click(); await page.waitForTimeout(150);
     ok(await sum.getByText('$6,041.25').first().isVisible(),'adding a part from the catalog');
     await lines.getByRole('button',{name:'Remove SET-PK0400'}).click(); await page.waitForTimeout(100); ok(await lines.getByText('SET-PK0400').count()===0,'remove a line');
+    ok(await sum.getByRole('group',{name:'Included hardware'}).isVisible(),'hardware and mounting are added to the quote automatically');
     ok(await sum.getByText(/Install is quoted separately/).isVisible(),'summary says equipment only');
-    const qbo = page.getByRole('region',{name:'QuickBooks estimate'});
-    ok(await qbo.getByRole('button',{name:'Create estimate in QuickBooks'}).isVisible(),'quote hands off to QuickBooks (no send-from-app)');
-    await qbo.getByRole('button',{name:'Create estimate in QuickBooks'}).click(); await page.waitForTimeout(1000);
-    ok(await qbo.getByText('Review it in QuickBooks, then send it from there.').isVisible() && await qbo.getByRole('link',{name:/Open in QuickBooks/}).isVisible(),'estimate created state links to QuickBooks');
+    const qbo = page.getByRole('region',{name:'Instant quote'});
+    ok(await qbo.getByRole('button',{name:'Get an instant quote'}).isVisible(),'quote action says Get an instant quote');
+    await qbo.getByRole('button',{name:'Get an instant quote'}).click(); await page.waitForTimeout(1000);
+    ok(await qbo.getByText('Your quote is ready. Review it and reply to accept.').isVisible() && await qbo.getByRole('link',{name:/View your quote/}).isVisible(),'quote ready state links to the quote');
     // sign-in
     ok(await page.getByRole('alert').filter({hasText:'could not sign you in'}).isVisible(),'sign-in error explains next step');
     const verify = page.getByRole('button',{name:'Verify and continue'}); ok(await verify.isDisabled(),'MFA button waits for 6 digits');
