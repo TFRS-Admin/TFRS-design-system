@@ -16,6 +16,18 @@
 **Session notes:** [did it run long or get compacted? anything tried that failed twice?]
 ```
 
+## 2026-12-03 — T-010 nested sidebar (App shell v2) built and verified
+**By:** claude session   **Tasks:** T-004, T-010 (T-005 started)   **PR:** #4   **Tier:** 2 (shared design system, new dependencies none)
+**Skills used:** tfrs-core:tfrs-design-workflow, tfrs-core:tfrs-component-intake, agent-skills:frontend-ui-engineering
+**What happened (plain English):** Built the classic nested sidebar Travis asked for: several menu groups, submenus that open and close at the bottom level, collapse to icons (submenus become a pop-out), a far-left workspace switcher, a "customize menu" dialog, Ctrl K search and a phone drawer. Added Sidebar and Portal views to the showcase. Fixed two older problems found on the way: date-range contrast and the token check skipping subfolders.
+**Verification:** verify.mjs: all checks pass. lint-tokens: 0 raw colors. verify-shell.mjs: 18 of 18 (inline submenu, role filter, keyboard, collapsed pop-out, workspace switch, customize, search, axe in every state, phone drawer). NOT checked: use inside a real app (T-013); reviewer agents not run yet.
+**Rollback target:** not applicable
+**Decisions:** Up to 3 menu levels; roles filter the menu; per-person hide and reorder.
+**Follow-ups / needs owner:** Look at the shell screenshots.
+**Session notes:** Horizontal overflow on phone came from two new header buttons; fixed with a scrolling nav.
+
+---
+
 ## 2026-12-03 — Design system V2 spec and plan (Stage 0 for all four apps)
 **By:** claude session   **Tasks:** T-004 to T-017 (added, none started)   **PR:** this PR   **Tier:** 2 (process docs)
 **Skills used:** agent-skills:spec-driven-development, agent-skills:planning-and-task-breakdown

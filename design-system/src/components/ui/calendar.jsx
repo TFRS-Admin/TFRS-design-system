@@ -26,7 +26,7 @@ function Calendar({ className, classNames, showOutsideDays = true, ...props }) {
         day_button: 'num size-9 rounded-md hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring aria-selected:hover:bg-primary',
         selected: 'bg-primary text-primary-foreground rounded-md',
         today: 'font-bold underline decoration-brand decoration-2 underline-offset-4',
-        outside: 'text-muted-foreground opacity-50',
+        outside: 'text-muted-foreground',
         disabled: 'text-muted-foreground opacity-40',
         range_start: 'range-start rounded-l-md bg-accent',
         range_end: 'range-end rounded-r-md bg-accent',

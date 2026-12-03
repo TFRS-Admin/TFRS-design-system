@@ -97,3 +97,19 @@ Kanban and Gantt (job tracker), portal sign-in screen, CPQ line-item editor, glo
 | `stat-card` (Sparkline, StatCard) | values, className | Adapted from 21st.dev "Stat Card" (aadixc0de / chatcn): its private --chatcn-* palette and injected <style> were removed and replaced with TFRS semantic tokens. Delta tone follows which direction is good news. |
 | `status-badge` (STATUS, StatusBadge) | cva variants / passthrough | One map for every app, so "Pending review" looks the same in the Hub, CPQ and job tracker. |
 | `stepper` (Stepper) | steps, current, onStepClick, className | Configurator progress. Adapted from 21st.dev "Configuration Stepper" (shadcnspace): replaced its hard-coded teal completed color with tokens, made it an ordered list with aria-current, and dropped motion/react. steps: [{ id, title, description? }]. Completed s |
+
+## App shell v2: nested sidebar (v2.0.0, `src/components/tfrs/shell`)
+
+The classic nested sidebar (GHL style) for every TFRS app except the configurator: the ops hub, Client Hub and the logged-in website (client and employee portals). Layout: workspace rail | sidebar | top bar | content. At 390 px the sidebar opens as a drawer.
+
+| Component | Props | Notes |
+|---|---|---|
+| `AppShellV2` | workspaces, workspaceId, onWorkspaceChange, nav, activeId, onNavigate, product, roles, customization, onCustomizationChange, onCustomizationReset, user, onSignOut, topbar, actions, defaultCollapsed | The frame. Ctrl K opens page search over the visible menu. Passing `onCustomizationChange` turns on Customize menu |
+| `SideNav` | nav, activeId, onNavigate, collapsed | Groups, then menus, then collapsible sub menus (three levels). Collapsed to icons, a menu with children opens a flyout. Arrow keys move, Right opens, Left closes, Home and End jump |
+| `WorkspaceRail` | workspaces: [{id, name, short}], activeId, onChange | Far-left rail (TFRS, TFRSupply). Switching changes the menu and the data scope |
+| `NavCustomizer` | open, onOpenChange, nav, value, onChange, onReset | Show or hide and move up or down per person. No drag and drop, so keyboard and screen reader work. Admin defaults use the same value shape |
+| helpers | `filterNav`, `applyNavCustomization`, `flattenNav`, `ancestorIds`, `moveInCustomization`, `toggleHidden` | Pure functions in `nav-utils.js` |
+
+Nav shape: `[{ id, section?, items: [{ id, label, icon?, href?, badge?, roles?, children?: [...] }] }]`. An item with `roles` shows only to those roles (the server still enforces access). Parents with no visible children and no link disappear.
+
+Rules: sidebar is navy in both modes; active item has the gold rule; gold is never text on white. Anything a person can open must be reachable by keyboard. Store customization per user in the app, never in the design repo.

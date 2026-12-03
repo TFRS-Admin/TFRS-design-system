@@ -32,6 +32,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
 import { DataTable, SortHeader, selectColumn } from '@/components/ui/data-table';
 import { AppShell } from '@/components/tfrs/app-shell';
+import { ShellDemo } from './shell-demo';
 import { PageHeader } from '@/components/tfrs/page-header';
 import { StatCard } from '@/components/tfrs/stat-card';
 import { StatusBadge } from '@/components/tfrs/status-badge';
@@ -57,7 +58,7 @@ const SHOTS = import.meta.glob('./review/*.jpg', { eager: true, import: 'default
 import tokens from '../../tokens/tokens.json';
 import contrast from '../../reports/contrast.json';
 
-const VIEWS = [['system', 'System'], ['polish', 'Before / after'], ['hub', 'Hub dashboard'], ['catalog', 'SKU catalog'], ['review', 'Price review'], ['record', 'SKU record'], ['documents', 'Documents'], ['reports', 'Reports'], ['integrations', 'Integrations'], ['states', 'States & inputs'], ['configurator', 'Configurator'], ['website', 'tx1rs.com']];
+const VIEWS = [['system', 'System'], ['shell', 'Sidebar'], ['portal', 'Portal'], ['polish', 'Before / after'], ['hub', 'Hub dashboard'], ['catalog', 'SKU catalog'], ['review', 'Price review'], ['record', 'SKU record'], ['documents', 'Documents'], ['reports', 'Reports'], ['integrations', 'Integrations'], ['states', 'States & inputs'], ['configurator', 'Configurator'], ['website', 'tx1rs.com']];
 const getView = () => (typeof location !== 'undefined' && location.hash.slice(1)) || 'system';
 
 export default function App() {
@@ -72,12 +73,12 @@ export default function App() {
   React.useEffect(() => { document.documentElement.classList.toggle('dark', isDark); }, [isDark]);
   const go = (v) => { location.hash = v; setView(v); window.scrollTo(0, 0); };
   const switcher = (
-    <div className="flex flex-1 items-center gap-2">
-      <nav aria-label="Showcase views" className="hidden gap-1 lg:flex">
+    <div className="flex min-w-0 flex-1 items-center gap-2">
+      <nav aria-label="Showcase views" className="hidden min-w-0 gap-1 overflow-x-auto lg:flex">
         {VIEWS.map(([v, l]) => <Button key={v} size="sm" variant={view === v ? 'secondary' : 'ghost'} aria-current={view === v ? 'page' : undefined} onClick={() => go(v)}>{l}</Button>)}
       </nav>
       <div className="lg:hidden">
-        <Select value={view} onValueChange={go}><SelectTrigger aria-label="Showcase view" className="h-control-sm w-44"><SelectValue /></SelectTrigger><SelectContent>{VIEWS.map(([v, l]) => <SelectItem key={v} value={v}>{l}</SelectItem>)}</SelectContent></Select>
+        <Select value={view} onValueChange={go}><SelectTrigger aria-label="Showcase view" className="h-control-sm w-32 sm:w-44"><SelectValue /></SelectTrigger><SelectContent>{VIEWS.map(([v, l]) => <SelectItem key={v} value={v}>{l}</SelectItem>)}</SelectContent></Select>
       </div>
       {!['configurator', 'website'].includes(view) && <Button variant="ghost" size="icon" className="ml-auto" onClick={() => setDark((d) => !d)} aria-label={dark ? 'Switch to light mode' : 'Switch to dark mode'}>{dark ? <Sun /> : <Moon />}</Button>}
     </div>
@@ -85,7 +86,7 @@ export default function App() {
   return (
     <TooltipProvider delayDuration={200}>
       <Toaster />
-      {view === 'configurator' ? <Configurator switcher={switcher} /> : view === 'website' ? <Website switcher={switcher} /> : view === 'system' ? <SystemDocs switcher={switcher} /> : view === 'polish' ? <Polish switcher={switcher} /> : <HubApp view={view} go={go} switcher={switcher} />}
+      {view === 'shell' ? <ShellDemo variant="hub" /> : view === 'portal' ? <ShellDemo variant="portal" roles={['buyer']} /> : view === 'configurator' ? <Configurator switcher={switcher} /> : view === 'website' ? <Website switcher={switcher} /> : view === 'system' ? <SystemDocs switcher={switcher} /> : view === 'polish' ? <Polish switcher={switcher} /> : <HubApp view={view} go={go} switcher={switcher} />}
     </TooltipProvider>
   );
 }
@@ -125,7 +126,7 @@ function SystemDocs({ switcher }) {
     <div className="min-h-screen bg-background">
       <header className="sticky top-0 z-30 flex h-14 items-center gap-3 border-b bg-card/95 px-4 backdrop-blur md:px-8">
         <span aria-hidden className="grid size-8 place-items-center rounded-md bg-destructive font-display text-sm font-bold text-destructive-foreground">TF</span>
-        <span className="mr-4 font-display text-sm font-bold uppercase tracking-[0.04em]">TFRS Design System <span className="font-sans font-normal normal-case tracking-normal text-muted-foreground">v1.0</span></span>
+        <span className="mr-4 hidden font-display text-sm font-bold uppercase tracking-[0.04em] sm:inline">TFRS Design System <span className="font-sans font-normal normal-case tracking-normal text-muted-foreground">v1.0</span></span>
         {switcher}
       </header>
       <main className="mx-auto max-w-6xl px-4 pb-24 md:px-8">

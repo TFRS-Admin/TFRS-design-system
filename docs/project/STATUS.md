@@ -1,13 +1,13 @@
 # Status
 
-**Last updated:** 2026-12-03 by claude session
+**Last updated:** 2026-12-03 by claude session (T-010 shell done)
 **Project:** TFRS design system
 **Active plan:** P-002 (Stage 0: design system V2; P-001 still has T-003 open)
 **Phase:** Building (import merged)
 
 ## Resume here
-- **Next step (one sentence):** Wait for the owner to approve SPEC-design-system-v2.md and plan P-002, then run T-004 onward with `/agent-skills:build auto`.
-- **Task:** T-004 (first task of P-002, after approval)
+- **Next step (one sentence):** Finish T-005 (board and configurator inputs), then T-006 to T-009 and T-011 to T-014 in order.
+- **Task:** T-005 (doing); T-004 and T-010 done
 - **Read only these:** `design-system/DESIGN.md`, `design-system/DESIGN-COMPONENTS.md`, `design-system/reports/critique-2026-11-28.md`
 - **Do not forget:** Never copy code from the AGPL/GPL apps on 21st.dev (Immich, Metabase, paperless-ngx); patterns only. Do not restyle the Fleet Database until T-003 is approved. Nothing goes public on 21st.dev without the owner's OK.
 
@@ -32,4 +32,4 @@ The design system (colors, type, 55 component files, a showcase) is imported und
 
 ## Known problems or risks
 - Never installed in a real Base44 app yet (T-003 will show any clash).
-- Kanban, Gantt, sign-in screen and the quote line-item editor are not built.
+- Kanban, Gantt, sign-in screen and the quote line-item editor are not built. Nested sidebar (App shell v2) is built and verified in the showcase only.
