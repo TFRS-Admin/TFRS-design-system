@@ -50,6 +50,7 @@ const PORTAL_NAV = [
     { id: 'home', label: 'Home', icon: Gauge, href: '#home' }, { id: 'builds', label: 'Saved builds', icon: FolderKanban, href: '#builds' },
     { id: 'quotes', label: 'Quotes', icon: FileText, children: [{ id: 'open', label: 'Open', icon: FileText, href: '#open' }, { id: 'past', label: 'Past', icon: FileText, href: '#past' }] },
     { id: 'agency', label: 'My agency', icon: Building2, children: [{ id: 'my-contacts', label: 'Contacts', icon: Users, href: '#contacts' }, { id: 'my-fleet', label: 'Fleet', icon: Truck, href: '#fleet' }, { id: 'my-equipment', label: 'Equipment', icon: Package, href: '#equipment' }] },
+    { id: 'configurator', label: 'Configurator', icon: Car, href: '#configurator' },
     { id: 'my-requests', label: 'Requests', icon: MessageSquare, href: '#requests' },
     { id: 'team', label: 'Team', icon: Users, roles: ['buyer'], href: '#team' },
   ] },
@@ -59,7 +60,17 @@ const SUPPLY_NAV = [{ id: 'main', items: [
   { id: 'orders', label: 'Orders', icon: ShoppingCart, href: '#orders' },
 ] }];
 
-export function ShellDemo({ variant = 'hub', roles = ['admin'] }) {
+/** The shell the logged-in website portal and the configurator both use: same chrome, nav and brand layer. */
+export function FamilyShell({ active, actions, children, collapsed = false }) {
+  const [custom, setCustom] = React.useState({ pins: ['configurator'] });
+  return (
+    <AppShell nav={PORTAL_NAV} activeId={active} roles={['buyer']} product="Agency portal" defaultCollapsed={collapsed} initialRecents={['open']}
+      customization={custom} onCustomizationChange={setCustom} onCustomizationReset={() => setCustom({})}
+      user={{ name: 'Sample Buyer', initials: 'SB', role: 'Agency buyer' }} actions={actions}>{children}</AppShell>
+  );
+}
+
+export function ShellDemo({ variant = 'hub', roles = ['admin'], actions }) {
   const [ws, setWs] = React.useState('hub');
   const [active, setActive] = React.useState(variant === 'portal' ? 'open' : 'skus');
   const [custom, setCustom] = React.useState({ pins: variant === 'portal' ? [] : ['price-review', 'by-vendor'] });
@@ -73,9 +84,9 @@ export function ShellDemo({ variant = 'hub', roles = ['admin'] }) {
       quickActions={variant === 'portal' ? undefined : [{ id: 'new-sku', label: 'New SKU', icon: Plus }, { id: 'new-po', label: 'New purchase order', icon: Plus }]}
       initialRecents={variant === 'portal' ? [] : ['vendor-list', 'pos']}
       customization={custom} onCustomizationChange={setCustom} onCustomizationReset={() => setCustom({})}
-      user={{ name: 'Sample User', initials: 'SU', role: variant === 'portal' ? 'Agency buyer' : 'Admin' }}>
+      user={{ name: 'Sample User', initials: 'SU', role: variant === 'portal' ? 'Agency buyer' : 'Admin' }} actions={actions}>
       <ListPage title="Nested sidebar" description="Click a section to open its panel. Pin items to Pinned, collapse to icons, rename or reorder with Customize menu. Every crumb at the top is a menu. Press Ctrl K to search.">
-      <ul className="mt-6 max-w-2xl divide-y rounded-md border bg-card text-sm">
+      <ul className="mt-6 max-w-2xl divide-y rounded-xl bg-card text-sm shadow-card">
         {['Sections open a panel beside the menu; items with a chevron open in place.', 'Cost and markup, and Settings, only show for the admin role.', 'The far-left rail switches between the hubs.', 'At 390 px the menu opens as a drawer.'].map((t) => <li key={t} className="px-4 py-3">{t}</li>)}
       </ul>
       <div className="mt-6"><Button variant="outline" size="sm" onClick={() => setCustom({})}>Reset menu</Button></div>

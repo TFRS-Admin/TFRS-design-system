@@ -3,7 +3,7 @@ import { cva } from 'class-variance-authority';
 import { AlertTriangle, CheckCircle2, Info, OctagonAlert } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
-const alertVariants = cva('relative flex gap-3 rounded-md border p-3 text-sm [&>svg]:mt-0.5 [&>svg]:size-4 [&>svg]:shrink-0', {
+const alertVariants = cva('relative flex gap-3 rounded-lg border p-3 text-sm [&>svg]:mt-0.5 [&>svg]:size-4 [&>svg]:shrink-0', {
   variants: {
     variant: {
       info: 'border-info/30 bg-info-subtle text-foreground [&>svg]:text-info-text',

@@ -31,11 +31,11 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
 import { DataTable, SortHeader, selectColumn } from '@/components/ui/data-table';
-import { AppShell } from '@/components/tfrs/app-shell';
-import { ShellDemo } from './shell-demo';
+import { AppShell } from '@/components/tfrs/shell';
+import { ShellDemo, FamilyShell } from './shell-demo';
 import { KitDemo } from './kit-demo';
 import { PageHeader } from '@/components/tfrs/page-header';
-import { StatCard } from '@/components/tfrs/stat-card';
+import { StatCard, StatCardGroup } from '@/components/tfrs/stat-card';
 import { StatusBadge } from '@/components/tfrs/status-badge';
 import { EmptyState } from '@/components/tfrs/empty-state';
 import { ErrorState } from '@/components/tfrs/error-state';
@@ -70,7 +70,7 @@ export default function App() {
     return !!window.matchMedia?.('(prefers-color-scheme: dark)').matches;
   });
   React.useEffect(() => { const f = () => setView(getView()); addEventListener('hashchange', f); return () => removeEventListener('hashchange', f); }, []);
-  const isDark = ['configurator', 'website'].includes(view) ? !new URLSearchParams(location.search).has('light') : dark;
+  const isDark = ['configurator', 'website', 'portal'].includes(view) ? !new URLSearchParams(location.search).has('light') : dark;
   React.useEffect(() => { document.documentElement.classList.toggle('dark', isDark); }, [isDark]);
   const go = (v) => { location.hash = v; setView(v); window.scrollTo(0, 0); };
   const switcher = (
@@ -84,10 +84,16 @@ export default function App() {
       {!['configurator', 'website'].includes(view) && <Button variant="ghost" size="icon" className="ml-auto" onClick={() => setDark((d) => !d)} aria-label={dark ? 'Switch to light mode' : 'Switch to dark mode'}>{dark ? <Sun /> : <Moon />}</Button>}
     </div>
   );
+  const viewControls = (
+    <>
+      <Select value={view} onValueChange={go}><SelectTrigger aria-label="Showcase view" className="h-9 w-36 rounded-lg border-0 bg-card shadow-card sm:w-44"><SelectValue /></SelectTrigger><SelectContent>{VIEWS.map(([v, l]) => <SelectItem key={v} value={v}>{l}</SelectItem>)}</SelectContent></Select>
+      {!['configurator', 'website', 'portal'].includes(view) && <Button variant="ghost" size="icon" onClick={() => setDark((d) => !d)} aria-label={dark ? 'Switch to light mode' : 'Switch to dark mode'}>{dark ? <Sun /> : <Moon />}</Button>}
+    </>
+  );
   return (
     <TooltipProvider delayDuration={200}>
       <Toaster />
-      {view === 'kit' ? <KitDemo switcher={switcher} /> : view === 'shell' ? <ShellDemo variant="hub" /> : view === 'portal' ? <ShellDemo variant="portal" roles={['buyer']} /> : view === 'configurator' ? <Configurator switcher={switcher} /> : view === 'website' ? <Website switcher={switcher} /> : view === 'system' ? <SystemDocs switcher={switcher} /> : view === 'polish' ? <Polish switcher={switcher} /> : <HubApp view={view} go={go} switcher={switcher} />}
+      {view === 'kit' ? <KitDemo switcher={switcher} /> : view === 'shell' ? <ShellDemo variant="hub" actions={viewControls} /> : view === 'portal' ? <PortalQuotes actions={viewControls} /> : view === 'configurator' ? <Configurator actions={viewControls} /> : view === 'website' ? <Website switcher={switcher} /> : view === 'system' ? <SystemDocs switcher={switcher} /> : view === 'polish' ? <Polish switcher={switcher} /> : <HubApp view={view} go={go} actions={viewControls} />}
     </TooltipProvider>
   );
 }
@@ -283,15 +289,25 @@ function SystemDocs({ switcher }) {
 
 /* ---------------- Operations app (Hub) ---------------- */
 const NAV = [
-  { section: 'Catalog', items: [{ id: 'hub', label: 'Dashboard', icon: LayoutDashboard }, { id: 'catalog', label: 'SKUs', icon: Package }, { id: 'review', label: 'Vendor intake', icon: Inbox, badge: 5 }, { id: 'documents', label: 'Documents', icon: FolderOpen }, { id: 'vendors', label: 'Vendors', icon: Truck }] },
-  { section: 'Sales', items: [{ id: 'agencies', label: 'Agencies', icon: Building2 }, { id: 'quotes', label: 'Quotes', icon: FileText }, { id: 'jobs', label: 'Jobs', icon: Wrench }, { id: 'reports', label: 'Reports', icon: BarChart3 }] },
-  { section: 'Admin', items: [{ id: 'integrations', label: 'Integrations', icon: PlugZap }, { id: 'settings', label: 'Settings', icon: Settings }] },
+  { id: 'main', items: [
+    { id: 'hub', label: 'Today', icon: LayoutDashboard },
+    { id: 'catalog', label: 'SKUs', icon: Package },
+    { id: 'review', label: 'Vendor intake', icon: Inbox, badge: 5 },
+    { id: 'documents', label: 'Documents', icon: FolderOpen },
+    { id: 'reports', label: 'Reports', icon: BarChart3 },
+    { id: 'integrations', label: 'Integrations', icon: PlugZap, roles: ['admin'] },
+  ] },
+  { id: 'footer', items: [{ id: 'states', label: 'States and inputs', icon: Settings, roles: ['admin'] }] },
 ];
-function HubApp({ view, go, switcher }) {
+const HUB_WORKSPACES = [{ id: 'hub', name: 'Vendor and Catalog Hub', short: 'VC' }, { id: 'client', name: 'Client Hub', short: 'CH' }, { id: 'ops', name: 'Operations Hub', short: 'OP' }];
+const HUB_VIEWS = ['hub', 'catalog', 'review', 'documents', 'reports', 'integrations', 'states'];
+function HubApp({ view, go, actions }) {
+  const [custom, setCustom] = React.useState({ pins: ['review'] });
   return (
-    <AppShell nav={NAV} activeId={view === 'record' ? 'catalog' : view} onNavigate={(id) => ['hub', 'catalog', 'review', 'documents', 'reports', 'integrations', 'states'].includes(id) && go(id)} product="Fleet Database"
-      header={switcher}
-      footer={(c) => <div className="flex items-center gap-2 px-1 py-1 text-sidebar-foreground"><Avatar className="size-7"><AvatarFallback className="bg-sidebar-accent text-sidebar-accent-foreground">TD</AvatarFallback></Avatar>{!c && <span className="text-2xs">Travis · Admin</span>}</div>}>
+    <AppShell workspaces={HUB_WORKSPACES} agency={{ short: 'TF', name: 'Texas First Response' }} workspaceId="hub" nav={NAV} roles={['admin']} product="Fleet Database"
+      activeId={view === 'record' ? 'catalog' : view} onNavigate={(id) => HUB_VIEWS.includes(id) && go(id)} initialRecents={['catalog', 'documents']}
+      customization={custom} onCustomizationChange={setCustom} onCustomizationReset={() => setCustom({})}
+      user={{ name: 'Travis D.', initials: 'TD', role: 'Admin' }} actions={actions}>
       {view === 'hub' && <HubDashboard go={go} />}
       {view === 'catalog' && <Catalog go={go} />}
       {view === 'review' && <Review />}
@@ -320,17 +336,17 @@ function HubDashboard({ go }) {
   const today = new Date(2026, 10, 27).toLocaleDateString('en-US', { weekday: 'long', month: 'short', day: 'numeric' });
   return (<>
     <PageHeader crumbs="Fleet Database" title="Today" meta={`${today} · 5 items in the queue, 3 of them block Shopify`} actions={<><Button variant="outline"><Download />Export catalog</Button><Button onClick={() => go('review')}>Review Whelen file</Button></>} />
-    <MetricsBar className="mb-5" metrics={[
-      { label: 'Active SKUs', value: 8412, previous: 8239 },
-      { label: 'Price changes waiting', value: 148, previous: 110, goodDirection: 'down' },
-      { label: 'Blended margin', value: 0.2012, previous: 0.2052, format: 'percent' },
-      { label: 'Below MAP', value: 4, previous: 1, goodDirection: 'down' },
-      { label: 'Sync failures', value: 3, previous: 6, goodDirection: 'down' },
-    ]} />
+    <StatCardGroup className="mb-6">
+      <StatCard label="Active SKUs" value={8412} delta={0.021} deltaLabel=" this month" trend={[8120, 8150, 8190, 8205, 8239, 8300, 8412]} />
+      <StatCard label="Price changes waiting" value={148} delta={0.345} deltaLabel=" since Monday" goodDirection="down" trend={[60, 72, 85, 110, 96, 130, 148]} />
+      <StatCard label="Blended margin" value={0.2012} format="percent" delta={-0.004} deltaLabel=" vs last file" trend={[20.9, 20.7, 20.5, 20.5, 20.3, 20.2, 20.1]} />
+      <StatCard label="Below MAP" value={4} hint="Was 1 on Tuesday" />
+      <StatCard label="Sync failures" value={3} delta={-0.5} deltaLabel=" vs last week" goodDirection="down" trend={[7, 6, 6, 5, 4, 4, 3]} />
+    </StatCardGroup>
     <div className="grid grid-cols-1 gap-5 xl:grid-cols-[1fr_24rem]">
       <section aria-labelledby="queue-h" className="min-w-0">
         <div className="mb-2 flex items-baseline justify-between"><h2 id="queue-h" className="type-h3">Work queue</h2><span className="text-2xs text-muted-foreground">Oldest blocker first</span></div>
-        <div className="overflow-x-auto rounded-md border bg-card">
+        <div className="overflow-x-auto rounded-xl bg-card shadow-card">
           <Table>
             <TableHeader><TableRow><TableHead className="w-28">Type</TableHead><TableHead>Item</TableHead><TableHead className="w-16 text-right">Age</TableHead><TableHead className="w-28"><span className="sr-only">Action</span></TableHead></TableRow></TableHeader>
             <TableBody>
@@ -348,14 +364,14 @@ function HubDashboard({ go }) {
       </section>
       <section aria-labelledby="margin-h" className="min-w-0">
         <div className="mb-2 flex items-baseline justify-between"><h2 id="margin-h" className="type-h3">Margin watch</h2><span className="text-2xs text-muted-foreground">Cost moved in the Whelen file</span></div>
-        <div className="rounded-md border bg-card">
+        <div className="rounded-xl bg-card shadow-card">
           <ul className="divide-y">
             {MARGIN_WATCH.map(([sku, name, cost, sell, old]) => {
               const m = (sell - cost) / sell;
               return (
                 <li key={sku} className="grid grid-cols-[1fr_auto] gap-x-3 px-3 py-2.5">
                   <span className="type-sku font-medium">{sku}</span>
-                  <span className={cn('num text-right font-mono text-cell font-semibold', m < 0.2 ? 'text-destructive-text' : 'text-foreground')}>{(m * 100).toFixed(1)}%</span>
+                  <span className={cn('num text-right text-sm font-semibold', m < 0.2 ? 'text-destructive-text' : 'text-foreground')}>{(m * 100).toFixed(1)}%</span>
                   <span className="truncate text-2xs text-muted-foreground">{name}</span>
                   <span className="num text-right text-2xs text-muted-foreground">cost {money(old)} → {money(cost)}</span>
                 </li>
@@ -454,7 +470,7 @@ function BrandBar({ switcher, children }) {
     </header>
   );
 }
-function Configurator({ switcher }) {
+function Configurator({ actions }) {
   const [step, setStep] = React.useState(1);
   const [bar, setBar] = React.useState('liberty');
   const [addons, setAddons] = React.useState(['takedown']);
@@ -474,10 +490,9 @@ function Configurator({ switcher }) {
   const lines = [chosenBar, ...adds.filter((a) => addons.includes(a.value))].filter((l) => l && l.price != null);
   const total = lines.reduce((t, l) => t + l.price, 0);
   return (
-    <div className="min-h-screen bg-background text-base">
-      <BrandBar switcher={switcher} />
-      <div className="border-b">
-        <div className="mx-auto grid max-w-6xl gap-4 px-4 py-6 md:px-8 lg:grid-cols-[1fr_auto] lg:items-end">
+    <FamilyShell active="configurator" actions={actions}>
+      <div className="mb-6 border-b pb-6">
+        <div className="grid gap-4 lg:grid-cols-[1fr_auto] lg:items-end">
           <div>
             <p className="type-crumb">Configurator · Patrol</p>
             <h1 className="type-h1 mt-1">2025 Chevrolet Tahoe PPV</h1>
@@ -490,14 +505,14 @@ function Configurator({ switcher }) {
           </dl>
         </div>
       </div>
-      <main className="mx-auto grid max-w-6xl gap-8 px-4 py-8 md:px-8 lg:grid-cols-[1fr_21rem]">
+      <div className="grid max-w-6xl gap-8 lg:grid-cols-[1fr_21rem]">
         <div className="grid gap-8">
           <Stepper current={step} onStepClick={setStep} steps={[{ id: 'v', title: 'Vehicle', description: 'Tahoe PPV' }, { id: 'l', title: 'Lightbar' }, { id: 's', title: 'Siren' }, { id: 'i', title: 'Interior' }, { id: 'q', title: 'Quote' }]} />
           <div><h2 className="type-h2 mb-3">Lightbar</h2><ChoiceCardGroup type="single" options={bars} value={bar} onValueChange={setBar} aria-label="Lightbar" /></div>
           <div><h2 className="type-h2 mb-3">Lightbar add-ons</h2><ChoiceCardGroup type="multiple" options={adds} value={addons} onValueChange={setAddons} aria-label="Lightbar add-ons" /></div>
           <div className="flex justify-between border-t pt-5"><Button variant="outline" onClick={() => setStep((s) => Math.max(0, s - 1))}>Back</Button><Button variant="brand" onClick={() => setStep((s) => Math.min(4, s + 1))}>Next: siren</Button></div>
         </div>
-        <aside aria-labelledby="build-h" className="h-fit rounded-md border bg-card lg:sticky lg:top-20">
+        <aside aria-labelledby="build-h" className="h-fit rounded-xl bg-card shadow-card lg:sticky lg:top-20">
           <h2 id="build-h" className="border-b px-4 py-3 text-sm font-semibold">Build sheet</h2>
           <table className="w-full text-sm">
             <caption className="sr-only">Selected equipment</caption>
@@ -509,12 +524,12 @@ function Configurator({ switcher }) {
             <tfoot><tr className="border-t"><th scope="row" className="px-4 py-3 text-left font-semibold">Equipment</th><td className="num px-4 py-3 text-right font-mono text-lg font-semibold">{money(total)}</td></tr></tfoot>
           </table>
           <div className="grid gap-2 border-t p-4">
-            <Button variant="brand" className="w-full">Email me this build</Button>
-            <p className="text-2xs text-muted-foreground">Goes to you and sales@tx1rs.com as a PDF. Co-op and contract pricing applied by sales where it fits.</p>
+            <Button variant="brand" className="w-full">Send this build to sales</Button>
+            <p className="text-2xs text-muted-foreground">Sales turns it into a quote in QuickBooks and sends it from there. Co-op and contract pricing applied by sales where it fits.</p>
           </div>
         </aside>
-      </main>
-    </div>
+      </div>
+    </FamilyShell>
   );
 }
 
@@ -803,4 +818,29 @@ function StatesView() {
         <div aria-hidden className="grid grid-cols-2 gap-px overflow-hidden rounded-lg border bg-border sm:grid-cols-4">{[0, 1, 2, 3].map((i) => <div key={i} className="grid gap-2 bg-card p-4"><Skeleton className="h-3 w-16" /><Skeleton className="h-7 w-24" /></div>)}</div>
       </CardContent></Card>
   </>);
+}
+
+/* ---------------- Portal: logged-in website, same shell as the configurator ---------------- */
+const PORTAL_QUOTES = [
+  ['Sample estimate 1', 'Patrol upfit, 4 Tahoe PPV', 'Sent from QuickBooks', 'sent'],
+  ['Sample estimate 2', 'Command vehicle console', 'In review at TFRS', 'pending'],
+  ['Saved build', '2025 Tahoe PPV, Liberty II', 'Not sent yet', 'draft'],
+];
+function PortalQuotes({ actions }) {
+  return (
+    <FamilyShell active="open" actions={actions}>
+      <PageHeader crumbs="Quotes" title="Open quotes" meta="Estimates are sent from QuickBooks. Placeholders below, not real customers." actions={<Button variant="brand">Start a new build</Button>} />
+      <div className="max-w-4xl overflow-hidden rounded-xl bg-card shadow-card">
+        <ul className="divide-y">
+          {PORTAL_QUOTES.map(([k, title, note, st]) => (
+            <li key={title} className="flex items-center gap-3 px-4 py-3.5">
+              <div className="min-w-0 flex-1"><div className="text-sm font-medium">{title}</div><div className="text-2xs text-muted-foreground">{k} · {note}</div></div>
+              <StatusBadge status={st} label={st === 'sent' ? 'Sent' : st === 'pending' ? 'In review' : 'Draft'} />
+              <Button size="sm" variant="outline">Open</Button>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </FamilyShell>
+  );
 }

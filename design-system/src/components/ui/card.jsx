@@ -1,9 +1,9 @@
 import * as React from 'react';
 import { cn } from '@/lib/utils';
 
-// Cards on the canvas use a border, no shadow. Elevation is reserved for popovers and dialogs.
+// Cards sit on the warm canvas as white surfaces with a hairline ring and a soft shadow (shadow-card). Popovers and dialogs use shadow-pop.
 const Card = React.forwardRef(({ className, ...props }, ref) => (
-  <div ref={ref} className={cn('rounded-md border bg-card text-card-foreground', className)} {...props} />
+  <div ref={ref} className={cn('rounded-xl bg-card text-card-foreground shadow-card', className)} {...props} />
 ));
 Card.displayName = 'Card';
 const CardHeader = React.forwardRef(({ className, ...props }, ref) => (

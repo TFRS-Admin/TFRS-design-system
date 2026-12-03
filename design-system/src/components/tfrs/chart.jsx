@@ -14,7 +14,7 @@ const fmtFor = (format) => (v) => typeof v !== 'number' ? v : new Intl.NumberFor
 function Tip({ active, payload, label, config, fmt }) {
   if (!active || !payload?.length) return null;
   return (
-    <div className="rounded-md border bg-popover px-2 py-1.5 text-2xs shadow-pop">
+    <div className="rounded-xl border bg-popover px-2 py-1.5 text-2xs shadow-pop">
       <p className="mb-1 font-semibold">{label}</p>
       {payload.map((p) => (
         <p key={p.dataKey} className="flex items-center gap-1.5"><span className="size-2 rounded-sm" style={{ background: p.color }} />{config[p.dataKey]?.label ?? p.dataKey}<span className="num ml-auto pl-3 font-medium">{fmt(p.value)}</span></p>

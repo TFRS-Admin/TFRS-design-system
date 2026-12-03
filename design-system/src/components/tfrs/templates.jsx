@@ -1,7 +1,7 @@
 import { cn } from '@/lib/utils';
 import { PageHeader } from '@/components/tfrs/page-header';
 
-// Page templates for the internal app and portals (layout only; no data). Inside AppShell the breadcrumb bar already shows the path,
+// Page templates for the internal app and portals (layout only; no data). Inside page shell the breadcrumb bar already shows the path,
 // so do not pass `crumbs` here. Every page has one h1 and one <main> (the shell provides it).
 /** List page: header, optional filter bar, then a table or board that uses the full width. */
 export function ListPage({ title, description, status, actions, filters, children, className }) {

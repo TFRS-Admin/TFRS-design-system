@@ -136,3 +136,10 @@
 - Added page templates (ListPage, RecordPage, BoardPage), STANDARDS.md (render standard, flash-pattern catalog shape, perf budget), ADR D-002 (one internal app), scripts/install-into-app.sh.
 - Trial install on local branch `agent/ds-v2-trial` in tfrs-ops-hub, tfrs-vehicle-configurator-1, tx1rs-website-new: `vite build` passes in all three. Not pushed, not merged. Not checked: how existing app screens look after the swap (no visual check yet).
 - T-014: all gates re-run and green (contrast 60/60, lint 0, verify, verify-shell, verify-kit). Review page published privately: https://claude.ai/artifact/UddqsCQyWnqjMutunpaWB1. Now waiting for Travis (T-015).
+
+## 2026-12-03 Premium redo after "does not look like the workflow I built" (Travis)
+- Cause: earlier ports stripped the premium traits and the system's own rules forced a flat, uppercase, bordered look; Hub screens still ran on the old navy shell.
+- Foundation: radius 0.625rem, `shadow-card` and `shadow-raised`, white raised cards, soft pill badges, sentence-case labels, softer inputs/menus/dialogs, no uppercase eyebrows. `StatCardGroup` (figures with sparklines in one raised card) replaces tiles.
+- One sidebar: Hub screens, the portal and the configurator all use `shell/app-shell.jsx`. Old `tfrs/app-shell.jsx` is no longer used by the showcase. Portal and configurator share `FamilyShell` (same nav and brand layer; configurator opens collapsed to icons).
+- Decision (Travis): quotes are created and sent from QuickBooks, not from our apps. Quote editor ends in `QuickBooksHandoff` (Create estimate in QuickBooks, then review and send there). Configurator CTA is now "Send this build to sales". No app-sent quote email.
+- Gates re-run green: contrast 60/60, 0 raw colors, verify, verify-shell, verify-kit (plus 2 new QuickBooks handoff checks). T-014 re-opened by this redo; T-015 still waits for Travis and has not been asked for.

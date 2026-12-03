@@ -40,7 +40,7 @@ for (const theme of ['light','dark']) {
     await panel.getByRole('button',{name:'Terms and portals',exact:true}).click(); await page.waitForTimeout(200);
     ok(!(await panel.isVisible().catch(()=>false)),'choosing a page closes the panel');
     ok(await page.getByRole('navigation',{name:'Breadcrumb'}).getByText('Terms and portals').isVisible(),'breadcrumb follows the page');
-    ok(await main.getByRole('list',{name:'Recent'}).getByRole('button',{name:'Terms and portals',exact:true}).count()===1,'visited page appears in Recent');
+    ok(await main.getByRole('list',{name:'Recent'}).getByRole('button',{name:'Parts (SKUs)',exact:true}).count()===1 && await main.getByRole('list',{name:'Recent'}).getByRole('button',{name:'Terms and portals',exact:true}).count()===0,'previous page appears in Recent, the current page does not repeat there');
     // Esc closes
     await main.getByRole('button',{name:/^Inventory/}).click(); await page.keyboard.press('Escape'); await page.waitForTimeout(150);
     ok(!(await page.getByRole('navigation',{name:'Inventory menu'}).isVisible().catch(()=>false)),'Escape closes the panel');

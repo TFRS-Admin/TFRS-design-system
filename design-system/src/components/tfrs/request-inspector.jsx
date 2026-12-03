@@ -24,13 +24,13 @@ function Code({ value, label }) {
     <div className="relative">
       <Button variant="ghost" size="icon-sm" className="absolute right-2 top-2 z-10" aria-label={`Copy ${label}`}
         onClick={() => { navigator.clipboard?.writeText(text); toast.success(`Copied ${label}`); }}><Copy /></Button>
-      <pre tabIndex={0} aria-label={label} className="h-64 overflow-auto whitespace-pre-wrap break-words rounded-md border bg-muted/50 p-3 font-mono text-cell leading-5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring"><code>{text}</code></pre>
+      <pre tabIndex={0} aria-label={label} className="h-64 overflow-auto whitespace-pre-wrap break-words rounded-lg border bg-muted/50 p-3 font-mono text-cell leading-5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring"><code>{text}</code></pre>
     </div>
   );
 }
 function Headers({ headers = {} }) {
   return (
-    <dl className="grid grid-cols-[minmax(8rem,auto)_1fr] gap-x-4 gap-y-1 rounded-md border p-3 font-mono text-cell">
+    <dl className="grid grid-cols-[minmax(8rem,auto)_1fr] gap-x-4 gap-y-1 rounded-lg border p-3 font-mono text-cell">
       {Object.entries(headers).map(([k, v]) => <React.Fragment key={k}><dt className="text-muted-foreground">{k}</dt><dd className="break-all">{v}</dd></React.Fragment>)}
     </dl>
   );
@@ -51,7 +51,7 @@ function Pane({ title, part, id }) {
 export function RequestInspector({ call, onRetry, className }) {
   return (
     <div className={cn('grid min-w-0 grid-cols-1 gap-4', className)}>
-      <div className="flex flex-wrap items-center gap-2 rounded-md border bg-card p-2">
+      <div className="flex flex-wrap items-center gap-2 rounded-lg border bg-card p-2">
         <Badge variant={METHOD[call.method] ?? 'neutral'} dot={false} className="font-mono">{call.method}</Badge>
         <code className="min-w-0 flex-1 truncate font-mono text-cell" title={call.url}>{call.url}</code>
         {onRetry && <Button size="sm" variant="outline" onClick={onRetry}><RotateCw />Retry</Button>}

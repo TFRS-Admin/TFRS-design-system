@@ -15,7 +15,7 @@ function Rows({ items, parentKey, nav, value, onChange, depth = 0 }) {
         const hidden = (value.hidden || []).includes(it.id);
         return (
           <li key={it.id}>
-            <div className="flex items-center gap-2 rounded-md border bg-card px-2 py-1.5" style={{ marginLeft: depth * 20 }}>
+            <div className="flex items-center gap-2 rounded-lg border bg-card px-2 py-1.5" style={{ marginLeft: depth * 20 }}>
               <Input aria-label={`Name of ${it.label}`} className="h-7 min-w-0 flex-1 text-sm" defaultValue={it.label} key={it.id + it.label} onBlur={(e) => e.target.value !== it.label && onChange(renameItem(value, it.id, e.target.value))} onKeyDown={(e) => e.key === 'Enter' && e.currentTarget.blur()} />
               <Button type="button" variant="ghost" size="icon-sm" aria-label={`${(value.pins || []).includes(it.id) ? 'Unpin' : 'Pin'} ${it.label}`} aria-pressed={(value.pins || []).includes(it.id)} onClick={() => onChange(togglePin(value, it.id))}><Pin className={'size-3.5' + ((value.pins || []).includes(it.id) ? ' fill-current' : '')} /></Button>
               <Button type="button" variant="ghost" size="icon-sm" aria-label={`Move ${it.label} up`} disabled={i === 0} onClick={() => onChange(moveInCustomization(nav, value, parentKey, it.id, -1))}><ArrowUp className="size-3.5" /></Button>

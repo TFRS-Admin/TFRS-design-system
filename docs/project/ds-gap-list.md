@@ -1,6 +1,6 @@
 # Design system v1.2: gap list (T-004, read only, 2026-12-03)
 
-**Exists:** tokens with a contrast gate (58 pairs), 34 UI atoms, 20 TFRS components, showcase with 12 screens, verify script, anti-slop rules, a flat sidebar `AppShell`.
+**Exists:** tokens with a contrast gate (58 pairs), 34 UI atoms, 20 TFRS components, showcase with 12 screens, verify script, anti-slop rules, the nested-sidebar `AppShell` (the old flat one was retired 2026-12-03).
 **Never done:** installed in a Base44 app. The Hub is a Vite app; the Website and Configurator are TanStack Start (React 19). The system is on React 18 and Tailwind 3.4, so the trial in T-013 must check both stacks.
 
 **Missing for v2.0.0**

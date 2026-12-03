@@ -85,7 +85,7 @@ Button (default, brand, secondary, outline, ghost, destructive, destructive-outl
 ### TFRS patterns (`src/components/tfrs`), adapted from the curated 21st.dev list
 | Component | 21st.dev source | What changed |
 |---|---|---|
-| AppShell (+ Brand) | Sidebar (wensity), Dashboard Shell (isaiahbjork) | Navy frame in both modes, gold active rule, icon rail with tooltips, phone drawer (Sheet), skip link |
+| AppShell (nested sidebar) | GoHighLevel layout from Travis's video, 21st Sidebar and Dashboard Shell for details | Workspace rail, Pinned and Recent, sections with panels, customize, icon collapse, breadcrumb menus, phone drawer, skip link. The old navy AppShell is retired |
 | ApprovalQueue | Approval Queue (my / karaui) | Retargeted to SKU price changes. Kept tabs with counts, bulk bar, reject-reason dialog, undo toast and j/k/x/a/r keys. Dropped motion/react and the private toast stack |
 | StatCard + Sparkline | Stat Card (aadixc0de / chatcn) | Removed its injected `--chatcn-*` palette. Delta tone follows `goodDirection` |
 | Stepper | Configuration Stepper (shadcnspace) | Replaced the hard-coded teal. Now an `<ol>` with `aria-current="step"`; only completed steps can be clicked |

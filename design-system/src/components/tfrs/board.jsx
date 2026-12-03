@@ -45,12 +45,12 @@ const columnsFirst = () => 'name';
 export function Board({ groups, columns, onCellChange, onAddRow, readOnly, loading, error, className, caption = 'Board' }) {
   const [collapsed, setCollapsed] = React.useState({});
   if (loading) return <div role="status" aria-label="Loading board" className="grid gap-2">{[0, 1, 2, 3, 4].map((i) => <Skeleton key={i} className="h-9 w-full" />)}</div>;
-  if (error) return <p role="alert" className="rounded-md border border-destructive bg-destructive-subtle p-4 text-sm text-destructive-text">{error}</p>;
+  if (error) return <p role="alert" className="rounded-xl border border-destructive bg-destructive-subtle p-4 text-sm text-destructive-text">{error}</p>;
   const grid = { gridTemplateColumns: columns.map((c, i) => (i === 0 ? 'minmax(14rem,2fr)' : c.width || 'minmax(8rem,1fr)')).join(' ') };
   return (
-    <div className={cn('overflow-x-auto rounded-md border bg-card', className)}>
+    <div className={cn('overflow-x-auto rounded-xl border bg-card', className)}>
       <div role="table" aria-label={caption} className="min-w-[44rem]">
-        <div role="rowgroup"><div role="row" style={grid} className="grid border-b bg-muted text-2xs font-semibold uppercase tracking-wide text-muted-foreground">
+        <div role="rowgroup"><div role="row" style={grid} className="grid border-b bg-muted/60 text-xs font-medium text-muted-foreground">
           {columns.map((c, i) => <div key={c.id} role="columnheader" className={cn('px-3 py-2', i > 0 && (c.type === 'number' || c.type === 'money') && 'text-right')}>{c.label}</div>)}
         </div></div>
         {groups.length === 0 && <p role="status" className="p-6 text-center text-sm text-muted-foreground">No items yet. Add the first item to start this board.</p>}

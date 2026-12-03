@@ -18,7 +18,7 @@ const focusRing = 'outline-none focus-visible:ring-2 focus-visible:ring-ring';
 
 function Rail({ workspaces, agency, activeId, onChange }) {
   return (
-    <nav aria-label="Workspaces" className="flex w-11 shrink-0 flex-col items-center gap-2 border-r bg-card py-2">
+    <nav aria-label="Workspaces" className="flex w-12 shrink-0 flex-col items-center gap-2 border-r bg-background py-3">
       {agency && <WsButton ws={agency} onClick={agency.onSelect} />}
       {agency && <span aria-hidden className="h-px w-5 bg-border" />}
       {workspaces.map((w) => <WsButton key={w.id} ws={w} active={w.id === activeId} onClick={() => onChange?.(w.id)} />)}
@@ -29,7 +29,7 @@ function WsButton({ ws, active, onClick }) {
   return (
     <Tooltip><TooltipTrigger asChild>
       <button type="button" aria-label={ws.name} aria-current={active ? 'true' : undefined} onClick={onClick}
-        className={cn('grid size-7 place-items-center rounded-full border font-display text-[10px] font-bold uppercase', focusRing, active ? 'border-primary bg-primary text-primary-foreground' : 'bg-muted text-muted-foreground hover:text-foreground')}>{ws.short}</button>
+        className={cn('grid size-8 place-items-center rounded-lg font-display text-[11px] font-bold uppercase', focusRing, active ? 'bg-primary text-primary-foreground shadow-card' : 'bg-muted text-muted-foreground hover:text-foreground')}>{ws.short}</button>
     </TooltipTrigger><TooltipContent side="right">{ws.name}</TooltipContent></Tooltip>
   );
 }
@@ -51,13 +51,13 @@ function Rows({ items, depth = 0, activeId, pins, onTogglePin, onNavigate, open,
         const Icon = it.icon; const kids = it.children?.length > 0; const isOpen = open.has(it.id); const active = it.id === activeId;
         return (
           <li key={it.id}>
-            <div className={cn('group/row flex items-center rounded-md', active && 'border bg-card shadow-sm')} style={{ marginLeft: depth * 12 }}>
+            <div className={cn('group/row flex items-center rounded-lg', active && 'bg-card shadow-card')} style={{ marginLeft: depth * 12 }}>
               <button type="button" aria-expanded={kids ? isOpen : undefined} aria-current={active ? 'page' : undefined}
                 onClick={() => (kids ? toggle(it.id) : onNavigate(it.id, it))}
-                className={cn('flex h-8 min-w-0 flex-1 items-center gap-2.5 rounded-md px-2 text-left text-sm', focusRing, active ? 'font-medium text-foreground' : 'text-muted-foreground hover:bg-card hover:text-foreground')}>
+                className={cn('flex h-9 min-w-0 flex-1 items-center gap-2.5 rounded-lg px-2.5 text-left text-sm', focusRing, active ? 'font-medium text-foreground' : 'text-muted-foreground hover:bg-card hover:text-foreground')}>
                 {Icon ? <Icon className="size-4 shrink-0" aria-hidden /> : <span className="size-4 shrink-0" aria-hidden />}
                 <span className="truncate">{it.label}</span>
-                {it.badge != null && <span className="ml-auto rounded-full bg-primary px-1.5 text-[10px] font-semibold leading-4 text-primary-foreground">{it.badge}</span>}
+                {it.badge != null && <span className="ml-auto rounded-full bg-primary/10 px-2 text-[11px] font-semibold leading-5 text-primary tabular-nums">{it.badge}</span>}
               </button>
               <PinButton item={it} pinned={pins.includes(it.id)} onTogglePin={onTogglePin} />
               {kids && <button type="button" tabIndex={-1} aria-hidden onClick={() => toggle(it.id)} className="grid size-6 shrink-0 place-items-center text-muted-foreground">{isOpen ? <ChevronUp className="size-3.5" /> : <ChevronDown className="size-3.5" />}</button>}
@@ -79,8 +79,8 @@ function useOpenSet(nav, activeId) {
 function SectionPanel({ section, nav, activeId, pins, onTogglePin, onNavigate, onClose }) {
   const [open, toggle] = useOpenSet(nav, activeId);
   return (
-    <nav aria-label={`${section.label} menu`} className="absolute left-full top-0 z-40 flex h-full w-[13.5rem] flex-col border-r bg-muted shadow-pop">
-      <div className="flex h-11 items-center justify-between px-3"><h2 className="text-sm font-semibold">{section.label}</h2>
+    <nav aria-label={`${section.label} menu`} className="absolute left-full top-0 z-40 flex h-full w-[13.5rem] flex-col border-r bg-background shadow-pop">
+      <div className="flex h-12 items-center justify-between px-3"><h2 className="text-sm font-semibold">{section.label}</h2>
         <button type="button" aria-label={`Close ${section.label} menu`} onClick={onClose} className={cn('grid size-6 place-items-center rounded text-muted-foreground hover:text-foreground', focusRing)}><X className="size-4" /></button></div>
       <div className="min-h-0 flex-1 overflow-y-auto px-2 pb-3"><Rows items={section.children} activeId={activeId} pins={pins} onTogglePin={onTogglePin} onNavigate={onNavigate} open={open} toggle={toggle} /></div>
     </nav>
@@ -91,16 +91,16 @@ function MainRow({ item, active, compact, onClick, trailing, pinned, onTogglePin
   const Icon = item.icon;
   const btn = (
     <button type="button" onClick={onClick} aria-current={active ? 'page' : undefined} aria-expanded={current === 'open' ? true : undefined} aria-label={compact ? item.label : undefined}
-      className={cn('flex min-w-0 flex-1 items-center gap-2.5 rounded-md text-sm', focusRing, compact ? 'size-8 flex-none justify-center' : 'h-8 px-2 text-left',
+      className={cn('flex min-w-0 flex-1 items-center gap-2.5 rounded-lg text-sm', focusRing, compact ? 'size-9 flex-none justify-center' : 'h-9 px-2.5 text-left',
         active ? 'font-medium text-foreground' : 'text-muted-foreground hover:text-foreground')}>
       {Icon ? <Icon className="size-4 shrink-0" aria-hidden /> : <span className="size-4 shrink-0" aria-hidden />}
       {!compact && <span className="truncate">{item.label}</span>}
-      {!compact && item.badge != null && <span className="ml-auto rounded-full bg-primary px-1.5 text-[10px] font-semibold leading-4 text-primary-foreground">{item.badge}</span>}
+      {!compact && item.badge != null && <span className="ml-auto rounded-full bg-primary/10 px-2 text-[11px] font-semibold leading-5 text-primary tabular-nums">{item.badge}</span>}
     </button>
   );
-  if (compact) return <Tooltip><TooltipTrigger asChild><div className={cn('rounded-md', active && 'border bg-card shadow-sm')}>{btn}</div></TooltipTrigger><TooltipContent side="right">{item.label}</TooltipContent></Tooltip>;
+  if (compact) return <Tooltip><TooltipTrigger asChild><div className={cn('rounded-lg', active && 'bg-card shadow-card')}>{btn}</div></TooltipTrigger><TooltipContent side="right">{item.label}</TooltipContent></Tooltip>;
   return (
-    <div className={cn('group/row flex items-center rounded-md', active && 'border bg-card shadow-sm', !active && 'hover:bg-card', !active && current === 'open' && 'bg-card')}>
+    <div className={cn('group/row flex items-center rounded-lg', active && 'border bg-card shadow-sm', !active && 'hover:bg-card', !active && current === 'open' && 'bg-card')}>
       {btn}{onTogglePin && <PinButton item={item} pinned={pinned} onTogglePin={onTogglePin} />}{trailing}
     </div>
   );
@@ -120,12 +120,12 @@ function MainPanel({ title, ws, nav, activeId, pathIds, launchpad, quickActions,
       {!inline && <button type="button" aria-label="Collapse sidebar" aria-expanded onClick={onToggleCollapsed} className={cn('grid size-7 place-items-center rounded text-muted-foreground hover:text-foreground', focusRing)}><PanelLeftClose className="size-4" /></button>}</div>
   );
   return (
-    <nav aria-label="Main menu" className={cn('flex h-full flex-col bg-muted', collapsed ? 'w-11 items-stretch' : 'w-[13.5rem]')}>
-      <div className={cn('flex h-11 shrink-0 items-center', collapsed ? 'justify-center' : 'px-3')}>{header}</div>
+    <nav aria-label="Main menu" className={cn('flex h-full flex-col bg-background', collapsed ? 'w-11 items-stretch' : 'w-[13.5rem]')}>
+      <div className={cn('flex h-12 shrink-0 items-center', collapsed ? 'justify-center' : 'px-3')}>{header}</div>
       <div className={cn('min-h-0 flex-1 overflow-y-auto pb-3', collapsed ? 'flex flex-col items-center gap-1 px-1' : 'px-2')}>
         {collapsed && <button type="button" aria-label="Expand sidebar" aria-expanded={false} onClick={onToggleCollapsed} className={cn('grid size-8 place-items-center rounded-md text-muted-foreground hover:text-foreground', focusRing)}><PanelLeftOpen className="size-4" /></button>}
         {launchpad && (
-          <div className={cn(!collapsed && 'mb-3 rounded-md border bg-card')}>
+          <div className={cn(!collapsed && 'mb-3 rounded-xl bg-card shadow-card')}>
             <MainRow item={{ ...launchpad, icon: LaunchIcon }} compact={collapsed} active={activeId === launchpad.id} onClick={() => onNavigate(launchpad.id, launchpad)} />
             {!collapsed && launchpad.progress != null && <div className="mx-2 h-0.5 bg-border"><div className="h-full bg-sidebar-primary" style={{ width: `${launchpad.progress}%` }} /><span className="sr-only">{launchpad.progress}% complete</span></div>}
             {quickActions && (
@@ -138,7 +138,7 @@ function MainPanel({ title, ws, nav, activeId, pathIds, launchpad, quickActions,
         {[['Pinned', pinnedItems], ['Recent', recentItems]].map(([label, list]) => list.length > 0 && (
           <div key={label} className={cn(!collapsed && 'mb-2')}>
             {collapsed ? <span aria-hidden className="my-1 block h-px w-5 bg-border" /> : <div className="flex items-center justify-between px-2 pb-1 pt-1"><h2 className="text-[11px] font-semibold text-muted-foreground">{label}</h2>{label === 'Recent' && <button type="button" onClick={onSearch} className={cn('rounded text-[11px] text-muted-foreground hover:text-foreground', focusRing)}>View all</button>}</div>}
-            <ul aria-label={label} className={cn('grid gap-0.5', collapsed && 'justify-items-center')}>{list.map((it) => <li key={it.id}><MainRow item={it} compact={collapsed} active={it.id === activeId} onClick={() => onNavigate(it.id, firstLeaf(it) || it)} pinned={pins.includes(it.id)} onTogglePin={collapsed ? undefined : onTogglePin} /></li>)}</ul>
+            <ul aria-label={label} className={cn('grid gap-0.5', collapsed && 'justify-items-center')}>{list.map((it) => <li key={it.id}><MainRow item={it} compact={collapsed} active={false} onClick={() => onNavigate(it.id, firstLeaf(it) || it)} pinned={pins.includes(it.id)} onTogglePin={collapsed ? undefined : onTogglePin} /></li>)}</ul>
           </div>
         ))}
         {groups.map((items, gi) => (
@@ -234,7 +234,7 @@ export function AppShell({
   // Pinned and Recent sit on top. Every item also stays in its own section below.
   const withIcon = (id) => { const it = itemById(visible, id); if (!it) return null; if (it.icon) return it; const anc = findPath(visible, id).reverse().find((p) => p.icon); return anc ? { ...it, icon: anc.icon } : it; };
   const pinnedItems = React.useMemo(() => pins.map(withIcon).filter(Boolean), [pins, visible]);
-  const recentItems = React.useMemo(() => recents.filter((r) => !pins.includes(r)).map(withIcon).filter(Boolean).slice(0, 4), [pins, recents, visible]);
+  const recentItems = React.useMemo(() => recents.filter((r) => !pins.includes(r) && r !== activeId).map(withIcon).filter(Boolean).slice(0, 4), [pins, recents, visible, activeId]);
   const go = (id, item) => { setSearchOpen(false); setMobileOpen(false); setOpenSectionId(null); onNavigate?.(id, item); };
   const onTogglePin = (id) => onCustomizationChange?.(togglePin(custom, id));
   const mainProps = { nav: visible, activeId, pathIds, launchpad, quickActions, pinnedItems, recentItems, pins, onTogglePin: onCustomizationChange ? onTogglePin : undefined, onNavigate: go, onSearch: () => setSearchOpen(true), onEdit: onCustomizationChange ? () => setEditOpen(true) : undefined, ws, title: product, workspaces, onWorkspaceChange };
@@ -249,22 +249,22 @@ export function AppShell({
           {openSection && <SectionPanel section={openSection} nav={visible} activeId={activeId} pins={pins} onTogglePin={onTogglePin} onNavigate={go} onClose={() => setOpenSectionId(null)} />}
         </div>
         <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
-          <SheetContent side="left" className="w-[17rem] gap-0 bg-muted p-0">
+          <SheetContent side="left" className="w-[17rem] gap-0 bg-background p-0">
             <SheetTitle className="sr-only">Navigation</SheetTitle>
             <div className="flex h-full">{workspaces?.length > 1 && <Rail workspaces={workspaces} agency={agency} activeId={workspaceId} onChange={onWorkspaceChange} />}<div className="min-w-0 flex-1"><MainPanel {...mainProps} inline collapsed={false} /></div></div>
           </SheetContent>
         </Sheet>
         <div className="flex min-w-0 flex-1 flex-col">
-          <header className="sticky top-0 z-30 flex h-11 items-center gap-2 border-b bg-card px-3 md:px-4">
+          <header className="sticky top-0 z-30 flex h-12 items-center gap-2 border-b bg-background/95 px-3 backdrop-blur-none md:px-6">
             <button type="button" onClick={() => setMobileOpen(true)} className={cn('grid size-8 place-items-center rounded-md hover:bg-muted md:hidden', focusRing)} aria-label="Open navigation"><Menu className="size-4" /></button>
             <div className="min-w-0 flex-1"><Breadcrumbs nav={visible} path={path} onNavigate={go} /></div>
-            <button type="button" onClick={() => setSearchOpen(true)} className={cn('flex h-8 items-center gap-2 rounded-md border bg-background px-2.5 text-sm text-muted-foreground hover:bg-muted', focusRing)} aria-label="Search">
+            <button type="button" onClick={() => setSearchOpen(true)} className={cn('flex h-9 items-center gap-2 rounded-lg bg-card px-3 text-sm text-muted-foreground shadow-card hover:text-foreground', focusRing)} aria-label="Search">
               <Search className="size-4" aria-hidden /><span className="hidden sm:inline">Search</span><Kbd className="hidden sm:inline-flex">Ctrl K</Kbd>
             </button>
             {actions}
             {user && (
               <DropdownMenu modal={false}>
-                <DropdownMenuTrigger className={cn('flex h-8 items-center gap-2 rounded-md px-1.5 text-sm hover:bg-muted', focusRing)} aria-label="Account menu">
+                <DropdownMenuTrigger className={cn('flex h-9 items-center gap-2 rounded-lg px-1.5 text-sm hover:bg-muted', focusRing)} aria-label="Account menu">
                   <span aria-hidden className="grid size-6 place-items-center rounded-full bg-primary text-[10px] font-semibold text-primary-foreground">{user.initials}</span><span className="hidden max-w-28 truncate md:inline">{user.name}</span>
                 </DropdownMenuTrigger>
                 <DropdownMenuContent align="end" className="w-56">
@@ -276,7 +276,7 @@ export function AppShell({
               </DropdownMenu>
             )}
           </header>
-          <main id="main" className="flex-1 px-4 py-6 md:px-6">{children}</main>
+          <main id="main" className="flex-1 px-4 py-6 md:px-8">{children}</main>
         </div>
       </div>
       <Dialog open={searchOpen} onOpenChange={setSearchOpen}>

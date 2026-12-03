@@ -77,7 +77,7 @@ Kanban and Gantt (job tracker), portal sign-in screen, CPQ line-item editor, glo
 
 | Component | Props | Notes |
 |---|---|---|
-| `app-shell` (Brand, AppShell) | product, collapsed | Operations app frame. Adapted from 21st.dev "Sidebar" (wensity) and "Dashboard Shell" (isaiahbjork). The sidebar is navy in both modes so every TFRS internal app has the same frame. Active item: gold 3px rule. nav: [{ section, items: [{ id, label, icon: Icon,  |
+| `app-shell` (retired) | | Replaced by the nested sidebar `shell/app-shell` (see AppShell below). The old navy frame was removed in the 2026-12-03 redo. |
 | `approval-queue` (ApprovalQueue) | items, onChange, onSelectItem, activeId: activeProp, className, listHeight | Vendor price-file review queue. Adapted from 21st.dev "Approval Queue" (my / karaui): kept the row + bulk selection, status tabs with counts, reject-with-reason dialog, undo toast and j/k/x/a/r keys. Dropped motion/react and the private toast stack (uses sonne |
 | `chart` (Chart) | data, config, xKey, kind, format, height, title, className | Recharts wrapped on TFRS tokens (the shadcn/21st "Chart" pattern: one config object, no hex in call sites). Use TrendChart (insights.jsx) for a single bar series with a ghost previous period; use this for lines, areas and multi-series comparisons (margin by ve |
 | `choice-card` (ChoiceCardGroup) | type, options, value, onValueChange, className, ...props | Configurator options with a price add-on. Adapted from 21st.dev "Choice Cards" (felipemenezes098). Single choice: <ChoiceCardGroup type="single">; add-ons: type="multiple". The whole card is the control. |

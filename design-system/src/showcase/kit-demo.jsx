@@ -1,7 +1,7 @@
 import * as React from 'react';
 import { Board } from '@/components/tfrs/board';
 import { SignInCard, MfaCard, ResetPasswordCard } from '@/components/tfrs/sign-in';
-import { LineItemEditor, QuoteSummary } from '@/components/tfrs/line-items';
+import { LineItemEditor, QuoteSummary, QuickBooksHandoff } from '@/components/tfrs/line-items';
 import { StageViewer, OptionCard, CompactCheckRow, ChipModal, FlashPatternPreview } from '@/components/tfrs/configurator-kit';
 import { PageHeader } from '@/components/tfrs/page-header';
 import { Button } from '@/components/ui/button';
@@ -30,7 +30,7 @@ export function KitDemo({ switcher }) {
   const [groups, setGroups] = React.useState(GROUPS);
   const [lines, setLines] = React.useState([{ id: '1', sku: 'WHE-LIBERTY2-48', name: 'Liberty II 48" LED lightbar, red/blue', qty: 1, price: 2730 }, { id: '2', sku: 'CGX-CARGORAXX', name: 'CargoRaxx cargo system', qty: 1, price: null }]);
   const [sel, setSel] = React.useState('bar'); const [checked, setChecked] = React.useState(false); const [view, setView] = React.useState('front'); const [chip, setChip] = React.useState(false); const [pat, setPat] = React.useState('alt');
-  const [sent, setSent] = React.useState(false); const [signErr, setSignErr] = React.useState(true);
+  const [qbo, setQbo] = React.useState('draft'); const [qboBusy, setQboBusy] = React.useState(false); const [sent, setSent] = React.useState(false); const [signErr, setSignErr] = React.useState(true);
   const change = (gid, id, col, val) => setGroups((gs) => gs.map((g) => (g.id !== gid ? g : { ...g, rows: g.rows.map((r) => (r.id === id ? { ...r, [col]: val } : r)) })));
   const add = (gid) => setGroups((gs) => gs.map((g) => (g.id !== gid ? g : { ...g, rows: [...g.rows, { id: String(Math.random()), name: 'New item', sku: '', qty: 0, sell: null, stock: 'in_stock' }] })));
   return (
@@ -39,8 +39,8 @@ export function KitDemo({ switcher }) {
       <main id="main" className="mx-auto max-w-5xl px-4 py-8">
         <PageHeader title="Boards, quotes and sign-in" description="The pieces for the internal app, the portals and the configurator. Everything here uses tokens only." />
         <Block title="Board" lead="Colored groups by vendor, click a cell to edit, status menus, group totals. The job tracker uses the same board."><Board groups={groups} columns={COLUMNS} onCellChange={change} onAddRow={add} caption="Inventory by vendor" /></Block>
-        <Block title="Quote lines" lead="Prices come from the catalog and freeze onto the line. A part with no price says Priced by sales.">
-          <div className="grid gap-4 lg:grid-cols-[1fr_20rem]"><LineItemEditor lines={lines} onChange={setLines} catalog={CATALOG} /><QuoteSummary lines={lines} /></div>
+        <Block title="Quote lines" lead="Prices come from the catalog and freeze onto the line. A part with no price says Priced by sales. Quotes are created and sent from QuickBooks, so this editor ends in a handoff.">
+          <div className="grid gap-4 lg:grid-cols-[1fr_20rem]"><LineItemEditor lines={lines} onChange={setLines} catalog={CATALOG} /><div className="grid content-start gap-4"><QuoteSummary lines={lines} /><QuickBooksHandoff status={qbo} estimateNo="1042" href="https://qbo.intuit.com" loading={qboBusy} onCreate={() => { setQboBusy(true); setTimeout(() => { setQboBusy(false); setQbo('created'); }, 700); }} /></div></div>
         </Block>
         <Block title="Sign-in, code check and reset" lead="One account for the internal app, the client portal and the configurator.">
           <div className="grid gap-6 md:grid-cols-3">

@@ -23,7 +23,7 @@ export function DocumentGrid({ docs, selected = new Set(), onSelectedChange, onO
         const [Icon, kindLabel] = KIND[d.kind] ?? [FileIcon, 'File'];
         const on = selected.has(d.id);
         return (
-          <li key={d.id} className={cn('group relative flex flex-col overflow-hidden rounded-md border bg-card transition-colors hover:border-foreground/30', on && 'border-brand ring-1 ring-brand')}>
+          <li key={d.id} className={cn('group relative flex flex-col overflow-hidden rounded-xl border bg-card transition-colors hover:border-foreground/30', on && 'border-brand ring-1 ring-brand')}>
             {/* v1.1: no fake thumbnail. A file strip says what the file is (type, size in rows or pages). */}
             <div className="relative flex h-9 items-center gap-2 border-b bg-muted/60 pl-9 pr-3 text-2xs text-muted-foreground">
               <Icon aria-hidden className="size-3.5" />

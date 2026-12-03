@@ -12,7 +12,7 @@ const nf = (format) => (v) => typeof v !== 'number' ? v : new Intl.NumberFormat(
 /** Umami-style metric strip: one row, dividers, value + change vs previous period. */
 export function MetricsBar({ metrics, className }) {
   return (
-    <dl className={cn('grid grid-cols-2 divide-border overflow-hidden rounded-lg border bg-card sm:flex sm:divide-x', className)}>
+    <dl className={cn('grid grid-cols-2 divide-border overflow-hidden rounded-xl bg-card shadow-card sm:flex sm:divide-x', className)}>
       {metrics.map(({ label, value, previous, format, goodDirection = 'up' }) => {
         const delta = previous ? (value - previous) / previous : 0;
         const good = delta === 0 ? null : (delta > 0) === (goodDirection === 'up');
@@ -21,7 +21,7 @@ export function MetricsBar({ metrics, className }) {
           <div key={label} className="flex-1 border-b p-4 sm:border-b-0">
             <dt className="type-eyebrow">{label}</dt>
             <dd className="mt-1 flex flex-wrap items-baseline gap-x-2">
-              <span className="num font-display text-2xl font-bold">{nf(format)(value)}</span>
+              <span className="num text-2xl font-semibold tracking-[-0.025em]">{nf(format)(value)}</span>
               {previous != null && (
                 <span className={cn('num inline-flex items-center text-2xs font-medium', good == null ? 'text-muted-foreground' : good ? 'text-success-text' : 'text-destructive-text')}>
                   <Icon aria-hidden className="size-3.5" />
@@ -65,7 +65,7 @@ export function TrendChart({ data, label, format, height = 200, showPrevious = t
                 {showPrevious && d.previous != null && <div className="absolute bottom-0 w-full rounded-t-sm bg-muted-foreground/20" style={{ height: `${(d.previous / max) * 100}%` }} />}
                 <div className={cn('relative w-3/5 rounded-t-sm bg-chart-1 transition-opacity', hover != null && hover !== i && 'opacity-50')} style={{ height: `${(d.value / max) * 100}%` }} />
                 {hover === i && (
-                  <div className="pointer-events-none absolute bottom-full z-10 mb-1 whitespace-nowrap rounded-md border bg-popover px-2 py-1 text-2xs shadow-pop">
+                  <div className="pointer-events-none absolute bottom-full z-10 mb-1 whitespace-nowrap rounded-xl border bg-popover px-2 py-1 text-2xs shadow-pop">
                     <span className="font-medium">{d.label}</span> · <span className="num">{fmt(d.value)}</span>{d.previous != null && <span className="num text-muted-foreground"> (was {fmt(d.previous)})</span>}
                   </div>
                 )}
@@ -93,7 +93,7 @@ export function BarList({ title, columnLabel = 'Value', items, format, limit = 6
   const total = items.reduce((s, r) => s + r.value, 0) || 1;
   return (
     <section className={cn('grid content-start gap-2', className)} aria-label={title}>
-      <div className="flex items-center justify-between text-2xs font-semibold uppercase tracking-[0.08em] text-muted-foreground"><span>{title}</span><span>{columnLabel}</span></div>
+      <div className="flex items-center justify-between text-xs font-medium text-muted-foreground"><span>{title}</span><span>{columnLabel}</span></div>
       <ol className="grid gap-1">
         {rows.map((r) => {
           const Tag = onSelect ? 'button' : 'div';

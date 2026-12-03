@@ -13,14 +13,15 @@
   /* Display (uppercase Archivo Narrow) is for the brand layer only: one per page, hero or section opener. */
   .type-display { @apply font-display font-bold uppercase tracking-[0.01em]; font-size: clamp(2rem, 4vw, 3.25rem); line-height: 1.02; }
   /* Page titles in the apps are sentence case. Shouting every title is the fastest way to look generated. */
-  .type-h1 { @apply text-2xl font-semibold tracking-tight leading-tight; }
+  .type-h1 { @apply text-[1.75rem] font-semibold leading-[1.15]; letter-spacing: -0.022em; }
   .type-h2 { @apply text-xl font-semibold tracking-tight; }
   .type-h3 { @apply text-base font-semibold; }
   /* Column and group labels. Not a decoration above every heading. */
-  .type-eyebrow { @apply text-2xs font-semibold uppercase tracking-[0.06em] text-muted-foreground; }
+  .type-eyebrow { @apply text-xs font-medium text-muted-foreground; }
   .type-crumb { @apply text-2xs text-muted-foreground; }
   .type-body { @apply text-sm; }
   .type-caption { @apply text-2xs text-muted-foreground; }
   .type-sku { @apply font-mono text-cell tracking-tight; }
   .num { font-variant-numeric: tabular-nums; }
+  .font-mono { font-feature-settings: 'zero' 0, 'calt' 0; }
 }

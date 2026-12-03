@@ -48,6 +48,18 @@
   "violations": []
  },
  {
+  "label": "desktop/light/shell",
+  "violations": []
+ },
+ {
+  "label": "desktop/light/portal",
+  "violations": []
+ },
+ {
+  "label": "desktop/light/kit",
+  "violations": []
+ },
+ {
   "label": "desktop/dark/system",
   "violations": []
  },
@@ -93,6 +105,18 @@
  },
  {
   "label": "desktop/dark/website",
+  "violations": []
+ },
+ {
+  "label": "desktop/dark/shell",
+  "violations": []
+ },
+ {
+  "label": "desktop/dark/portal",
+  "violations": []
+ },
+ {
+  "label": "desktop/dark/kit",
   "violations": []
  },
  {

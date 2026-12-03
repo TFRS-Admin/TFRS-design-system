@@ -6,18 +6,18 @@ const Table = React.forwardRef(({ className, ...props }, ref) => (
   <div className="relative w-full overflow-x-auto"><table ref={ref} className={cn('w-full caption-bottom text-cell', className)} {...props} /></div>
 ));
 Table.displayName = 'Table';
-const TableHeader = React.forwardRef(({ className, ...props }, ref) => <thead ref={ref} className={cn('bg-muted/60 [&_tr]:border-b', className)} {...props} />);
+const TableHeader = React.forwardRef(({ className, ...props }, ref) => <thead ref={ref} className={cn('[&_tr]:border-b', className)} {...props} />);
 TableHeader.displayName = 'TableHeader';
 const TableBody = React.forwardRef(({ className, ...props }, ref) => <tbody ref={ref} className={cn('[&_tr:last-child]:border-0', className)} {...props} />);
 TableBody.displayName = 'TableBody';
 const TableFooter = React.forwardRef(({ className, ...props }, ref) => <tfoot ref={ref} className={cn('border-t bg-muted/50 font-medium', className)} {...props} />);
 TableFooter.displayName = 'TableFooter';
 const TableRow = React.forwardRef(({ className, ...props }, ref) => (
-  <tr ref={ref} className={cn('h-row border-b transition-colors hover:bg-muted/50 data-[state=selected]:bg-accent/60', className)} {...props} />
+  <tr ref={ref} className={cn('h-row border-b border-border/70 transition-colors hover:bg-muted/60 data-[state=selected]:bg-accent/60', className)} {...props} />
 ));
 TableRow.displayName = 'TableRow';
 const TableHead = React.forwardRef(({ className, ...props }, ref) => (
-  <th ref={ref} className={cn('h-9 px-3 text-left align-middle text-2xs font-semibold uppercase tracking-wider text-muted-foreground [&:has([role=checkbox])]:w-10', className)} {...props} />
+  <th ref={ref} className={cn('h-9 px-3 text-left align-middle text-xs font-medium text-muted-foreground [&:has([role=checkbox])]:w-10', className)} {...props} />
 ));
 TableHead.displayName = 'TableHead';
 const TableCell = React.forwardRef(({ className, ...props }, ref) => <td ref={ref} className={cn('px-3 py-2 align-middle [&:has([role=checkbox])]:w-10', className)} {...props} />);

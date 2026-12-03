@@ -31,7 +31,7 @@ export function FileDropzone({ accept = '.xlsx,.csv', maxSizeMB = 10, onFiles, f
       {files.length > 0 && (
         <ul className="grid gap-2">
           {files.map((f) => (
-            <li key={f.name} className="flex items-center gap-3 rounded-md border bg-card px-3 py-2">
+            <li key={f.name} className="flex items-center gap-3 rounded-lg border bg-card px-3 py-2">
               <FileSpreadsheet className="size-4 shrink-0 text-success-text" aria-hidden />
               <span className="grid min-w-0 flex-1 gap-1"><span className="truncate text-sm">{f.name}</span>{f.progress != null && f.progress < 100 && <Progress value={f.progress} tone="brand" aria-label={`Uploading ${f.name}`} />}</span>
               <span className="num text-2xs text-muted-foreground">{f.status ?? (f.progress >= 100 ? 'Ready' : `${f.progress ?? 0}%`)}</span>
