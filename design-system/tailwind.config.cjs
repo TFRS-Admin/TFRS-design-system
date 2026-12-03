@@ -20,6 +20,7 @@ module.exports = {
           'primary-foreground': c('sidebar-primary-foreground'), accent: c('sidebar-accent'),
           'accent-foreground': c('sidebar-accent-foreground'), border: c('sidebar-border'), ring: c('sidebar-ring'),
         },
+        stage: { ...pair('stage'), border: c('stage-border') },
         chart: { 1: c('chart-1'), 2: c('chart-2'), 3: c('chart-3'), 4: c('chart-4'), 5: c('chart-5') },
       },
       borderRadius: { lg: 'calc(var(--radius) + 2px)', md: 'var(--radius)', sm: 'calc(var(--radius) - 2px)' },
@@ -31,7 +32,10 @@ module.exports = {
         mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
       },
       fontSize: { '2xs': ['0.75rem', '1rem'], cell: ['0.8125rem', '1.25rem'] },
-      boxShadow: { pop: '0 2px 6px -1px hsl(var(--tfrs-navy-950) / 0.08), 0 8px 24px -6px hsl(var(--tfrs-navy-950) / 0.14)' },
+      boxShadow: {
+        card: '0 0 0 1px hsl(var(--tfrs-navy-950) / 0.06), 0 1px 2px hsl(var(--tfrs-navy-950) / 0.06), 0 8px 22px -10px hsl(var(--tfrs-navy-950) / 0.16)',
+        raised: '0 0 0 1px hsl(var(--tfrs-navy-950) / 0.07), 0 2px 4px hsl(var(--tfrs-navy-950) / 0.06), 0 16px 32px -16px hsl(var(--tfrs-navy-950) / 0.18)',
+        pop: '0 2px 6px -1px hsl(var(--tfrs-navy-950) / 0.08), 0 8px 24px -6px hsl(var(--tfrs-navy-950) / 0.14)' },
       keyframes: {
         'accordion-down': { from: { height: '0' }, to: { height: 'var(--radix-accordion-content-height)' } },
         'accordion-up': { from: { height: 'var(--radix-accordion-content-height)' }, to: { height: '0' } },

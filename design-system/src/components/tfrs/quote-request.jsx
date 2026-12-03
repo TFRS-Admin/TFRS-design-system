@@ -50,7 +50,7 @@ export function QuoteRequest({ onSubmit, className, phone, promises = [
       <aside className="relative grid content-start gap-6 border-b bg-secondary p-6 md:p-8 lg:border-b-0 lg:border-r">
         <div>
           <h2 className="type-h1">Request a quote</h2>
-          <p className="mt-2 text-muted-foreground">Tell us the unit and the job. We will send a written quote and hold an install window.</p>
+          <p className="mt-2 text-muted-foreground">Tell us the unit and the job. Sales will follow up with a written quote and hold an install window.</p>
         </div>
         <dl className="grid gap-3 border-t pt-4 text-sm">
           {promises.map(({ title, text }) => (<div key={title}><dt className="font-semibold">{title}</dt><dd className="text-muted-foreground">{text}</dd></div>))}

@@ -23,7 +23,7 @@ export function DiffField({ label, from, to, format = (v) => v, mono }) {
   const changed = from !== to;
   return (
     <div className="grid grid-cols-[8rem_1fr] items-baseline gap-3 border-b py-2 last:border-0">
-      <dt className="text-2xs font-medium uppercase tracking-wider text-muted-foreground">{label}</dt>
+      <dt className="text-xs font-medium text-muted-foreground">{label}</dt>
       <dd className={cn('flex flex-wrap items-baseline gap-2 text-sm', mono && 'type-sku')}>
         {changed && from != null && <del className="text-muted-foreground decoration-muted-foreground/60"><span className="sr-only">was </span>{format(from)}</del>}
         <ins className={cn('no-underline', changed ? 'font-semibold text-foreground' : 'text-foreground')}>{changed && <span className="sr-only">now </span>}{format(to)}</ins>

@@ -19,7 +19,7 @@ function MultiSelect(allProps) {
       <PopoverTrigger asChild>
         <button id={id} type="button" role="combobox" aria-expanded={open} aria-invalid={invalid || undefined} disabled={disabled} {...aria}
           onKeyDown={(e) => { if (e.key === 'Backspace' && value.length && !open) { e.preventDefault(); onValueChange?.(value.slice(0, -1)); } }}
-          className={cn('flex min-h-control w-full items-center justify-between gap-2 rounded-md border border-input bg-card px-2 py-1 text-left text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background disabled:cursor-not-allowed disabled:opacity-50 aria-[invalid=true]:border-destructive', className)}>
+          className={cn('flex min-h-control w-full items-center justify-between gap-2 rounded-lg border border-input bg-card px-2 py-1 text-left text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background disabled:cursor-not-allowed disabled:opacity-50 aria-[invalid=true]:border-destructive', className)}>
           <span className="flex flex-wrap items-center gap-1">
             {value.length === 0 && <span className="px-1 text-muted-foreground">{placeholder}</span>}
             {shown.map((v) => (

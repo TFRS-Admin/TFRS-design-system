@@ -10,7 +10,7 @@ const Input = React.forwardRef((allProps, ref) => {
       ref={ref}
       aria-invalid={invalid || undefined}
       className={cn(
-        'flex h-control w-full rounded-md border border-input bg-card px-3 text-sm text-foreground transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background disabled:cursor-not-allowed disabled:opacity-50 aria-[invalid=true]:border-destructive aria-[invalid=true]:focus-visible:ring-destructive',
+        'flex h-control w-full rounded-lg border border-input bg-card px-3 text-sm text-foreground transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background disabled:cursor-not-allowed disabled:opacity-50 aria-[invalid=true]:border-destructive aria-[invalid=true]:focus-visible:ring-destructive',
         startIcon && 'pl-9', endIcon && 'pr-9', className,
       )}
       {...props}

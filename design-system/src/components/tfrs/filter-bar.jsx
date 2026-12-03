@@ -79,7 +79,7 @@ export function FilterBar({ fields, value, onChange, className, label = 'Filters
         const names = f.values.map((v) => field.options.find((o) => o.value === v)?.label ?? v);
         const Icon = field.icon;
         return (
-          <div key={f.id} role="group" aria-label={`${field.label} ${op.label} ${names.join(', ') || 'any'}`} className="inline-flex items-stretch divide-x overflow-hidden rounded-md border bg-card shadow-sm">
+          <div key={f.id} role="group" aria-label={`${field.label} ${op.label} ${names.join(', ') || 'any'}`} className="inline-flex items-stretch divide-x overflow-hidden rounded-lg border bg-card shadow-sm">
             <span className={cn(tokenCls, 'pointer-events-none text-muted-foreground')}>{Icon && <Icon aria-hidden className="size-3.5" />}{field.label}</span>
             <DropdownMenu>
               <DropdownMenuTrigger asChild><button type="button" data-rove className={tokenCls} aria-label={`Operator: ${op.label}`}>{op.label}</button></DropdownMenuTrigger>

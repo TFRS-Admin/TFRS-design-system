@@ -31,11 +31,11 @@ export function StatCard({ label, value, format, unit, delta, deltaLabel, goodDi
     if (goodDirection !== 'neutral') tone = (goodDirection === 'up') === up ? 'text-success-text' : 'text-destructive-text';
   }
   return (
-    <div className={cn('flex min-w-0 flex-col gap-1 rounded-lg border bg-card p-4', className)} aria-busy={loading || undefined}>
-      <span className="type-eyebrow truncate">{label}</span>
+    <div data-slot="stat-card" className={cn('flex min-w-0 flex-col gap-1.5 rounded-xl bg-card p-5 shadow-card', className)} aria-busy={loading || undefined}>
+      <span className="truncate text-sm text-muted-foreground">{label}</span>
       <div className="flex items-end justify-between gap-3">
         {loading ? <span className="my-1 block h-7 w-24 animate-pulse rounded bg-muted" /> : (
-          <span className="num whitespace-nowrap font-display text-3xl font-bold leading-none tracking-tight">
+          <span className="num whitespace-nowrap text-[1.75rem] font-semibold leading-none tracking-[-0.025em]">
             {fmt(value, format)}{unit && <span className="ml-1 font-sans text-sm font-normal text-muted-foreground">{unit}</span>}
           </span>
         )}
@@ -49,5 +49,14 @@ export function StatCard({ label, value, format, unit, delta, deltaLabel, goodDi
       )}
       {hint && <p className="text-2xs text-muted-foreground">{hint}</p>}
     </div>
+  );
+}
+
+/** A row of figures in one raised card, split by hairlines (one surface, not N nested cards). Children are <StatCard variant="cell"> or any element. */
+export function StatCardGroup({ className, children, ...props }) {
+  return (
+    <div role="group" data-slot="stat-card-group" className={cn('flex min-w-0 flex-wrap overflow-hidden rounded-xl bg-card shadow-card',
+      '[&>[data-slot=stat-card]]:-ms-px [&>[data-slot=stat-card]]:-mt-px [&>[data-slot=stat-card]]:flex-[1_1_12rem] [&>[data-slot=stat-card]]:rounded-none [&>[data-slot=stat-card]]:shadow-none',
+      '[&>[data-slot=stat-card]]:border-s [&>[data-slot=stat-card]]:border-t [&>[data-slot=stat-card]]:border-border/80', className)} {...props}>{children}</div>
   );
 }

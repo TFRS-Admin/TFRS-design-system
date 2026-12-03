@@ -1,13 +1,13 @@
 # Status
 
-**Last updated:** 2026-11-28 by claude session
+**Last updated:** 2026-12-03 by claude session (design system approved by Travis)
 **Project:** TFRS design system
-**Active plan:** P-001
+**Active plan:** P-002 (Stage 0: design system V2; P-001 still has T-003 open)
 **Phase:** Building (import merged)
 
 ## Resume here
-- **Next step (one sentence):** Wait for the owner to approve the design-system spec, then plan and run T-003 (Fleet Database branch install).
-- **Task:** T-003 (blocked on spec approval)
+- **Next step (one sentence):** Page templates (T-011), standards (T-012), ADR (T-006), trial installs (T-013), review screens (T-014).
+- **Task:** T-011 next; T-004, T-008, T-009, T-010 done
 - **Read only these:** `design-system/DESIGN.md`, `design-system/DESIGN-COMPONENTS.md`, `design-system/reports/critique-2026-11-28.md`
 - **Do not forget:** Never copy code from the AGPL/GPL apps on 21st.dev (Immich, Metabase, paperless-ngx); patterns only. Do not restyle the Fleet Database until T-003 is approved. Nothing goes public on 21st.dev without the owner's OK.
 
@@ -25,11 +25,11 @@ The design system (colors, type, 55 component files, a showcase) is imported und
 - T-003 waits on the owner approving the design-system spec
 
 ## Needs the owner
-- [ ] Approve the design-system spec (being written in the project folder). Option A: approve (recommended). Option B: ask for changes.
+- [ ] Merge PR #4 (Tier 2, needs Travis's word for this PR) and create the v2.0.0 release in the GitHub UI (sessions get 403 on releases). Notes are in design-system/CHANGELOG.md.
 
 ## Next up
 1. T-003
 
 ## Known problems or risks
 - Never installed in a real Base44 app yet (T-003 will show any clash).
-- Kanban, Gantt, sign-in screen and the quote line-item editor are not built.
+- Kanban, Gantt, sign-in screen and the quote line-item editor are not built. Nested sidebar (App shell v2) is built and verified in the showcase only.

@@ -8,7 +8,7 @@ import { Calendar } from '@/components/ui/calendar';
 
 // Date and date-range pickers for install windows, job dates and report ranges. Values are Date objects (or { from, to }).
 // Presets on the range picker are for the reports the Hub actually runs: last 7 / 30 days, this month.
-const trigger = 'flex h-control w-full items-center justify-between gap-2 rounded-md border border-input bg-card px-3 text-left text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background disabled:cursor-not-allowed disabled:opacity-50 aria-[invalid=true]:border-destructive';
+const trigger = 'flex h-control w-full items-center justify-between gap-2 rounded-lg border border-input bg-card px-3 text-left text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background disabled:cursor-not-allowed disabled:opacity-50 aria-[invalid=true]:border-destructive';
 
 function DatePicker(allProps) {
   const { value, onValueChange, placeholder = 'Pick a date', invalid, disabled, className, id, disabledDays, ...aria } = useFieldControl(allProps);

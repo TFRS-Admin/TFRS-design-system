@@ -85,7 +85,7 @@ Button (default, brand, secondary, outline, ghost, destructive, destructive-outl
 ### TFRS patterns (`src/components/tfrs`), adapted from the curated 21st.dev list
 | Component | 21st.dev source | What changed |
 |---|---|---|
-| AppShell (+ Brand) | Sidebar (wensity), Dashboard Shell (isaiahbjork) | Navy frame in both modes, gold active rule, icon rail with tooltips, phone drawer (Sheet), skip link |
+| AppShell (nested sidebar) | GoHighLevel layout from Travis's video, 21st Sidebar and Dashboard Shell for details | Workspace rail, Pinned and Recent, sections with panels, customize, icon collapse, breadcrumb menus, phone drawer, skip link. The old navy AppShell is retired |
 | ApprovalQueue | Approval Queue (my / karaui) | Retargeted to SKU price changes. Kept tabs with counts, bulk bar, reject-reason dialog, undo toast and j/k/x/a/r keys. Dropped motion/react and the private toast stack |
 | StatCard + Sparkline | Stat Card (aadixc0de / chatcn) | Removed its injected `--chatcn-*` palette. Delta tone follows `goodDirection` |
 | Stepper | Configuration Stepper (shadcnspace) | Replaced the hard-coded teal. Now an `<ol>` with `aria-current="step"`; only completed steps can be clicked |
@@ -102,6 +102,9 @@ Button (default, brand, secondary, outline, ghost, destructive, destructive-outl
 | MediaGrid | Immich app (AGPL-3.0) | Pattern only, clean-room: date-grouped tiles, select check on hover, shift-click range, lightbox with arrow keys |
 | RequestInspector | Hoppscotch app (MIT, Vue) | Rebuilt in React: method + URL bar, status/time/size, Body/Headers tabs for request and response, copy, retry |
 | PageHeader, StatusBadge, PriceDelta, DiffField | none (new) | Review-screen diff: old value struck through, new value bold, ▲/▼ delta with a screen-reader word |
+
+### App shell v2 (2026-12-03, v2.0.0 in progress)
+The nested sidebar copies the GoHighLevel layout Travis recorded: workspace rail, main menu with Launchpad, Recents and pinned items, a section panel that opens beside it, breadcrumb crumbs that are menus, and collapse to icons. Editable per person (pin, rename, hide, reorder). Rebuilt clean on the kit's primitives; no outside code copied. Replaces `AppShell` for all apps except the configurator. See DESIGN-COMPONENTS.md.
 
 ## 7. Patterns
 - **Review and approve:** ApprovalQueue on the left and a DiffField detail card on the right. Approve uses the primary button. Reject uses destructive-outline and always asks for a reason.

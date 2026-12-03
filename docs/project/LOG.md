@@ -16,6 +16,64 @@
 **Session notes:** [did it run long or get compacted? anything tried that failed twice?]
 ```
 
+## 2026-12-03 — Board, quote lines, sign-in and configurator kit (T-008, T-009)
+**By:** claude session   **Tasks:** T-008, T-009   **PR:** #4   **Tier:** 2 (shared design system)
+**Skills used:** tfrs-core:tfrs-design-workflow, tfrs-core:tfrs-component-intake, agent-skills:frontend-ui-engineering
+**What happened (plain English):** Built the board (colored vendor groups, click to edit, status menus, totals), the quote line editor and summary (prices come from the catalog and freeze; unpriced parts say "Priced by sales"), sign-in, code check and password reset screens, and the configurator kit (steel stage viewer, option cards, compact rows, chip dialog, flash-pattern preview with animation off). Added three stage color tokens. New showcase view "Boards, quotes, sign-in".
+**Verification:** verify-kit.mjs behavior and accessibility checks pass (light, dark, 390 px); full verify, shell checks (34), token lint (0) and contrast (60 of 60) pass. NOT checked: windowing at 7,200 rows (app-side), use inside a real app.
+**Rollback target:** not applicable
+**Decisions:** Board group colors use the chart tokens; stage stays light steel in both modes.
+**Follow-ups / needs owner:** none yet
+**Session notes:** Board group rows needed cell wrappers to pass the table accessibility rule.
+
+---
+
+## 2026-12-03 — Sidebar: Pinned and Recent on top, menu structure rules
+**By:** claude session   **Tasks:** T-010   **PR:** #4   **Tier:** 2 (shared design system)
+**Skills used:** tfrs-core:tfrs-design-workflow
+**What happened (plain English):** Travis asked for Pinned and Recent at the top of the menu, with those items still in the normal menu below, and for logical, intuitive menus. The top block is now two lists: Pinned (his own shortcuts) and Recent (last 4 pages). Every item also stays in its section. Rewrote the showcase menus for the Vendor and Catalog Hub, Client Hub and client portal, and wrote `design-system/MENUS.md` (rules: one job per section, max 7 sections and 3 levels, same words everywhere, admin-only hidden, badges only for waiting work).
+**Verification:** verify-shell.mjs 34 checks pass; full verify, token lint (0) pass. NOT checked: Travis's reaction to the menu names.
+**Rollback target:** not applicable
+**Decisions:** Pinned up to 6, Recent 4. Menu names follow the module specs.
+**Follow-ups / needs owner:** Review the menu lists in MENUS.md; rename anything that is not how you say it.
+**Session notes:** none
+
+---
+
+## 2026-12-03 — Sidebar rebuilt to match Travis's GHL recording (T-010 revised)
+**By:** claude session   **Tasks:** T-010   **PR:** #4   **Tier:** 2 (shared design system)
+**Skills used:** tfrs-core:tfrs-design-workflow, agent-skills:frontend-ui-engineering
+**What happened (plain English):** Travis sent a screen recording of the exact sidebar he wants and said "editable and all". Replaced my first sidebar with that layout: far-left workspace rail, main menu (Launchpad, Quick actions, Recents with pins, sections, Settings), a section panel that opens beside it, breadcrumb crumbs that are menus with fly-outs, and collapse to icons. Editable per person: pin, rename, hide, reorder. Added submenu parts to the dropdown menu component.
+**Verification:** verify-shell.mjs 30 checks pass (panel, in-place submenu, pin and unpin, breadcrumb follows page and fly-outs, Escape, collapse, workspace switch, rename and hide, Ctrl K, accessibility scan in every state, phone drawer); full verify, token lint (0) and contrast pass. NOT checked: inside a real app; reviewer agents.
+**Rollback target:** not applicable
+**Decisions:** Menu follows the light page tokens (as in the recording) instead of navy; menus are non-modal so the page scan stays clean. Arrow-key walking of the menu was dropped in favor of normal Tab order.
+**Follow-ups / needs owner:** Compare screenshots with the recording.
+**Session notes:** Panel was hidden behind the top bar until the sidebar got its own layer.
+
+---
+
+## 2026-12-03 — T-010 nested sidebar (App shell v2) built and verified
+**By:** claude session   **Tasks:** T-004, T-010 (T-005 started)   **PR:** #4   **Tier:** 2 (shared design system, new dependencies none)
+**Skills used:** tfrs-core:tfrs-design-workflow, tfrs-core:tfrs-component-intake, agent-skills:frontend-ui-engineering
+**What happened (plain English):** Built the classic nested sidebar Travis asked for: several menu groups, submenus that open and close at the bottom level, collapse to icons (submenus become a pop-out), a far-left workspace switcher, a "customize menu" dialog, Ctrl K search and a phone drawer. Added Sidebar and Portal views to the showcase. Fixed two older problems found on the way: date-range contrast and the token check skipping subfolders.
+**Verification:** verify.mjs: all checks pass. lint-tokens: 0 raw colors. verify-shell.mjs: 18 of 18 (inline submenu, role filter, keyboard, collapsed pop-out, workspace switch, customize, search, axe in every state, phone drawer). NOT checked: use inside a real app (T-013); reviewer agents not run yet.
+**Rollback target:** not applicable
+**Decisions:** Up to 3 menu levels; roles filter the menu; per-person hide and reorder.
+**Follow-ups / needs owner:** Look at the shell screenshots.
+**Session notes:** Horizontal overflow on phone came from two new header buttons; fixed with a scrolling nav.
+
+---
+
+## 2026-12-03 — Design system V2 spec and plan (Stage 0 for all four apps)
+**By:** claude session   **Tasks:** T-004 to T-017 (added, none started)   **PR:** this PR   **Tier:** 2 (process docs)
+**Skills used:** agent-skills:spec-driven-development, agent-skills:planning-and-task-breakdown
+**What happened (plain English):** The owner said no design system has been touched yet. Added `SPEC-design-system-v2.md` and plan P-002: build one approved design system first, then every app installs it. Nothing was built or changed in any app.
+**Verification:** Docs only. Read the existing STATUS, TASKS and PLAN first. Not checked: any component or screen (nothing built).
+**Rollback target:** not applicable
+**Decisions:** defaults D1 to D5 proposed in the spec, not yet approved
+**Follow-ups / needs owner:** say "design system approved" after reviewing the screens (T-015); confirm T-003 can be replaced by T-013
+**Session notes:** none
+
 ## 2026-11-28 — Release v1.2.0 verified
 **By:** claude session   **Tasks:** T-002, T-003   **PR:** this PR   **Tier:** 1 (tracking files only)
 **Skills used:** none applied: bookkeeping only
@@ -73,3 +131,23 @@
 **Decisions:** Merge rule is risk-based (Tier 1 agent merges; Tier 2 needs owner approval). Tracking lives in markdown files in the repo.
 **Follow-ups / needs owner:** Apply the GitHub settings in `docs/REPO_SETTINGS.md` once; approve this PR.
 **Session notes:** Added `docs/SESSIONS.md` (short sessions, resume note, narrow reading, no-loop rule, model and connector choice) plus a CI check that keeps `CLAUDE.md` under 80 lines and `AGENTS.md` under 160.
+
+## 2026-12-03 Page templates, standards, ADR, trial installs
+- Added page templates (ListPage, RecordPage, BoardPage), STANDARDS.md (render standard, flash-pattern catalog shape, perf budget), ADR D-002 (one internal app), scripts/install-into-app.sh.
+- Trial install on local branch `agent/ds-v2-trial` in tfrs-ops-hub, tfrs-vehicle-configurator-1, tx1rs-website-new: `vite build` passes in all three. Not pushed, not merged. Not checked: how existing app screens look after the swap (no visual check yet).
+- T-014: all gates re-run and green (contrast 60/60, lint 0, verify, verify-shell, verify-kit). Review page published privately: https://claude.ai/artifact/UddqsCQyWnqjMutunpaWB1. Now waiting for Travis (T-015).
+
+## 2026-12-03 Premium redo after "does not look like the workflow I built" (Travis)
+- Cause: earlier ports stripped the premium traits and the system's own rules forced a flat, uppercase, bordered look; Hub screens still ran on the old navy shell.
+- Foundation: radius 0.625rem, `shadow-card` and `shadow-raised`, white raised cards, soft pill badges, sentence-case labels, softer inputs/menus/dialogs, no uppercase eyebrows. `StatCardGroup` (figures with sparklines in one raised card) replaces tiles.
+- One sidebar: Hub screens, the portal and the configurator all use `shell/app-shell.jsx`. Old `tfrs/app-shell.jsx` is no longer used by the showcase. Portal and configurator share `FamilyShell` (same nav and brand layer; configurator opens collapsed to icons).
+- Decision (Travis): quotes are created and sent from QuickBooks, not from our apps. Quote editor ends in `QuickBooksHandoff` (Create estimate in QuickBooks, then review and send there). Configurator CTA is now "Send this build to sales". No app-sent quote email.
+- Gates re-run green: contrast 60/60, 0 raw colors, verify, verify-shell, verify-kit (plus 2 new QuickBooks handoff checks). T-014 re-opened by this redo; T-015 still waits for Travis and has not been asked for.
+
+## 2026-12-03 Configurator gets its own identity (not a copy of FountFleet)
+- Travis: do not rebuild the configurator, only update styling and the design system. Reverted to the existing layout (stage, tabs right, total bar) and added top tabs for the 3 verticals (Law enforcement, Fire and EMS, Municipal and commercial; to confirm).
+
+## 2026-12-03 Quote wording and automatic hardware lines (Travis)
+- Customer-facing action is "Get an instant quote" (was "Create estimate in QuickBooks" / "Send build to sales"). `InstantQuote` replaces `QuickBooksHandoff` (old name kept as an alias). QuickBooks stays behind the scenes; no app-sent quote email and no QuickBooks wording on customer screens.
+- Hardware and mounting brackets are added to the quote automatically: `QuoteSummary` takes `autoLines`, shown as "Included hardware and mounting (added automatically)" and counted in the total. They are not options in the configurator; the configurator build breakdown lists them as "(included)". Real part numbers and quantities come from the Hub per vehicle and option (to specify).
+- verify-kit has checks for both. All gates green.

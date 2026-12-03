@@ -15,7 +15,7 @@ function Combobox(allProps) {
     <Popover open={open} onOpenChange={setOpen}>
       <PopoverTrigger asChild>
         <button id={id} type="button" role="combobox" aria-expanded={open} aria-invalid={invalid || undefined} disabled={disabled} {...aria}
-          className={cn('flex h-control w-full items-center justify-between gap-2 rounded-md border border-input bg-card px-3 text-left text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background disabled:cursor-not-allowed disabled:opacity-50 aria-[invalid=true]:border-destructive', !selected && 'text-muted-foreground', className)}>
+          className={cn('flex h-control w-full items-center justify-between gap-2 rounded-lg border border-input bg-card px-3 text-left text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background disabled:cursor-not-allowed disabled:opacity-50 aria-[invalid=true]:border-destructive', !selected && 'text-muted-foreground', className)}>
           <span className="truncate">{selected ? selected.label : placeholder}</span>
           <ChevronsUpDown className="size-4 shrink-0 opacity-60" aria-hidden />
         </button>

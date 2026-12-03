@@ -77,7 +77,7 @@ Kanban and Gantt (job tracker), portal sign-in screen, CPQ line-item editor, glo
 
 | Component | Props | Notes |
 |---|---|---|
-| `app-shell` (Brand, AppShell) | product, collapsed | Operations app frame. Adapted from 21st.dev "Sidebar" (wensity) and "Dashboard Shell" (isaiahbjork). The sidebar is navy in both modes so every TFRS internal app has the same frame. Active item: gold 3px rule. nav: [{ section, items: [{ id, label, icon: Icon,  |
+| `app-shell` (retired) | | Replaced by the nested sidebar `shell/app-shell` (see AppShell below). The old navy frame was removed in the 2026-12-03 redo. |
 | `approval-queue` (ApprovalQueue) | items, onChange, onSelectItem, activeId: activeProp, className, listHeight | Vendor price-file review queue. Adapted from 21st.dev "Approval Queue" (my / karaui): kept the row + bulk selection, status tabs with counts, reject-with-reason dialog, undo toast and j/k/x/a/r keys. Dropped motion/react and the private toast stack (uses sonne |
 | `chart` (Chart) | data, config, xKey, kind, format, height, title, className | Recharts wrapped on TFRS tokens (the shadcn/21st "Chart" pattern: one config object, no hex in call sites). Use TrendChart (insights.jsx) for a single bar series with a ghost previous period; use this for lines, areas and multi-series comparisons (margin by ve |
 | `choice-card` (ChoiceCardGroup) | type, options, value, onValueChange, className, ...props | Configurator options with a price add-on. Adapted from 21st.dev "Choice Cards" (felipemenezes098). Single choice: <ChoiceCardGroup type="single">; add-ons: type="multiple". The whole card is the control. |
@@ -97,3 +97,43 @@ Kanban and Gantt (job tracker), portal sign-in screen, CPQ line-item editor, glo
 | `stat-card` (Sparkline, StatCard) | values, className | Adapted from 21st.dev "Stat Card" (aadixc0de / chatcn): its private --chatcn-* palette and injected <style> were removed and replaced with TFRS semantic tokens. Delta tone follows which direction is good news. |
 | `status-badge` (STATUS, StatusBadge) | cva variants / passthrough | One map for every app, so "Pending review" looks the same in the Hub, CPQ and job tracker. |
 | `stepper` (Stepper) | steps, current, onStepClick, className | Configurator progress. Adapted from 21st.dev "Configuration Stepper" (shadcnspace): replaced its hard-coded teal completed color with tokens, made it an ordered list with aria-current, and dropped motion/react. steps: [{ id, title, description? }]. Completed s |
+
+## App shell v2: nested sidebar (v2.0.0, `src/components/tfrs/shell`)
+
+The sidebar Travis chose (GoHighLevel sub-account layout, screen recording 2026-12-03) for every TFRS app except the configurator: the ops hub, Client Hub and the logged-in website (client and employee portals). Layout, left to right: workspace rail | main menu | section panel (opens beside the menu) | content, with a breadcrumb top bar. At 390 px the main menu opens as a drawer and sections expand in place.
+
+What it does, as in the recording:
+- Main menu: workspace name with Customize and Collapse buttons; Launchpad card with a progress line and Quick actions; **Pinned** (the person's shortcuts) and **Recent** (last 4 pages visited; "View all" opens search), both also kept in their normal section below; sections with icons and a chevron; Settings under a divider.
+- Clicking a section opens a **panel** beside the menu with its title and a close button. Items have icons, a pin that fills when pinned (appears on hover or focus), and a chevron when they hold more items, which open in place. The current page is a boxed row.
+- **Breadcrumb top bar**: every crumb is a menu. The first lists every section with fly-out submenus (a check marks where you are); the others list their siblings.
+- **Collapse to icons**: the rail hides, the logo becomes a workspace menu, every section is an icon with a tooltip, and the icon opens the same panel.
+- **Editable per person**: pin and unpin, and Customize menu to rename, pin, show or hide, and reorder. Stored by the app per user.
+
+| Component | Props | Notes |
+|---|---|---|
+| `AppShell` (alias `AppShellV2`) | workspaces, agency, workspaceId, onWorkspaceChange, nav, activeId, onNavigate, product, roles, launchpad, quickActions, initialRecents, customization, onCustomizationChange, onCustomizationReset, user, onSignOut, actions, defaultCollapsed | The frame. Ctrl K opens page search over the visible menu. Passing `onCustomizationChange` turns on pinning and Customize menu |
+| `NavCustomizer` | open, onOpenChange, nav, value, onChange, onReset | Rename, pin, show or hide, move up or down. No drag and drop, so keyboard and screen reader work. Admin defaults use the same value shape |
+| helpers | `filterNav`, `applyNavCustomization`, `flattenNav`, `ancestorIds`, `findPath`, `firstLeaf`, `itemById`, `moveInCustomization`, `toggleHidden`, `togglePin`, `renameItem` | Pure functions in `nav-utils.js` |
+
+Workspaces are sub-accounts of one internal app (Travis, 2026-12-03): `workspaces: [{ id, name, short, roles? }]`; a workspace with `roles` shows only to those roles, and leadership (the agency view) has every role. Menu content rules: see MENUS.md.
+
+Nav shape: `[{ id, items: [{ id, label, icon?, href?, badge?, roles?, children?: [...] }] }]`. The group with id `footer` sits under the divider (Settings). An item with `roles` shows only to those roles (the server still enforces access). Parents with no visible children and no link disappear. `customization` = `{ pins, hidden, renamed, order }`.
+
+Rules: the menu uses the page surface tokens (light panel, white active row), so it follows light and dark. Gold is only the Launchpad progress line. Anything a person can open is reachable by keyboard; menus open with Enter or Space, close with Escape.
+
+
+## v2.0.0 additions: board, quote lines, sign-in, configurator kit (`src/components/tfrs`)
+
+| Component | Props | Notes |
+|---|---|---|
+| `Board` | groups [{id, name, color, rows}], columns [{id, label, type: text/number/money/status, sum?, options?}], onCellChange, onAddRow, readOnly, loading, error | Monday-style board: colored collapsible groups (inventory by vendor, job tracker), click a cell to edit (Enter saves, Escape cancels), status menus, group totals, loading, empty and error states. Group colors use chart tokens. Window long lists in the app (7,200 rows target). Kanban, calendar and Gantt come in v2.1.0 |
+| `LineItemEditor`, `QuoteSummary` | lines [{id, sku, name, qty, price or null}], onChange, catalog | CPQ lines. No typed prices: price comes from the catalog and freezes on the line. Null price shows "Priced by sales" and stays out of the total. Never shows cost or margin. Helpers `roundCents` (half up), `money`, `lineTotal`, `quoteTotals` |
+| `SignInCard`, `MfaCard`, `ResetPasswordCard` | onSubmit, loading, error {title, body}, fieldErrors | One account for the internal app, portals and configurator. Errors say what to do next and never reveal whether an email exists. Code field keeps digits only |
+| `StageViewer` | views [{id, label, src, alt}], view, onViewChange, children | Light steel stage (tokens `stage`, `stage-foreground`, `stage-border`) under the vehicle; one locked square render size; overlays go in children |
+| `OptionCard`, `CompactCheckRow`, `ChipModal` | see source | Selectable option (radio or checkbox) with live price or "Priced by sales"; dense row for small parts; chip picker dialog |
+| `FlashPatternPreview` | pattern {name, phases [{ms, on}]}, lanes [{id, label, color}], animate=false | Shared pattern catalog preview. Animation is off until Travis says on, and it also respects reduced motion; off shows a static phase strip |
+
+Checks: `scripts/verify-kit.mjs` (behavior and axe, light, dark, 390 px).
+
+## Page templates (`templates.jsx`)
+`ListPage` (header, optional filter bar, full-width table), `RecordPage` (header, content, optional side column), `BoardPage` (header, toolbar, board). Layout only. Marketing pages use Hero, FeatureGrid, LogoCloud and QuoteRequest; the configurator uses the kit above. Standards: STANDARDS.md.

@@ -23,7 +23,7 @@ export function SortHeader({ column, children }) {
   const s = column.getIsSorted();
   const Icon = s === 'asc' ? ArrowUp : s === 'desc' ? ArrowDown : ArrowUpDown;
   return (
-    <button type="button" onClick={() => column.toggleSorting(s === 'asc')} className="-mx-1 inline-flex items-center gap-1 rounded px-1 uppercase hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
+    <button type="button" onClick={() => column.toggleSorting(s === 'asc')} className="-mx-1 inline-flex items-center gap-1 rounded px-1 hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
       {children}<Icon className={cn('size-3', !s && 'opacity-40')} aria-hidden />
       <span className="sr-only">{s ? `sorted ${s === 'asc' ? 'ascending' : 'descending'}` : 'sortable'}</span>
     </button>
@@ -49,7 +49,7 @@ export function DataTable({ columns, data, searchPlaceholder = 'Search…', tool
   const to = Math.min(total, (pageIndex + 1) * pageSize);
 
   return (
-    <div className={cn('overflow-hidden rounded-lg border bg-card', className)}>
+    <div className={cn('overflow-hidden rounded-xl bg-card shadow-card', className)}>
       <div className="flex flex-wrap items-center gap-2 border-b p-2">
         <div className="w-full max-w-xs">
           <Input aria-label="Search table" placeholder={searchPlaceholder} value={globalFilter} onChange={(e) => setGlobalFilter(e.target.value)} startIcon={<Search />} className="h-control-sm" />

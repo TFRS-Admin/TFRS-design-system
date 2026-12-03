@@ -9,7 +9,7 @@ import { cn } from '@/lib/utils';
 
 export function FeatureGrid({ items, className, columns = 3 }) {
   return (
-    <ul className={cn('grid grid-cols-1 gap-px overflow-hidden rounded-md border bg-border sm:grid-cols-2', columns === 3 && 'lg:grid-cols-3', columns === 4 && 'lg:grid-cols-4', className)}>
+    <ul className={cn('grid grid-cols-1 gap-px overflow-hidden rounded-xl border bg-border sm:grid-cols-2', columns === 3 && 'lg:grid-cols-3', columns === 4 && 'lg:grid-cols-4', className)}>
       {items.map(({ title, description, includes, href }) => {
         const Tag = href ? 'a' : 'div';
         return (
