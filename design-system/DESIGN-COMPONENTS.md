@@ -100,16 +100,21 @@ Kanban and Gantt (job tracker), portal sign-in screen, CPQ line-item editor, glo
 
 ## App shell v2: nested sidebar (v2.0.0, `src/components/tfrs/shell`)
 
-The classic nested sidebar (GHL style) for every TFRS app except the configurator: the ops hub, Client Hub and the logged-in website (client and employee portals). Layout: workspace rail | sidebar | top bar | content. At 390 px the sidebar opens as a drawer.
+The sidebar Travis chose (GoHighLevel sub-account layout, screen recording 2026-12-03) for every TFRS app except the configurator: the ops hub, Client Hub and the logged-in website (client and employee portals). Layout, left to right: workspace rail | main menu | section panel (opens beside the menu) | content, with a breadcrumb top bar. At 390 px the main menu opens as a drawer and sections expand in place.
+
+What it does, as in the recording:
+- Main menu: workspace name with Customize and Collapse buttons; Launchpad card with a progress line and Quick actions; **Recents** (pinned items first, then the last pages visited, "View all" opens search); sections with icons and a chevron; Settings under a divider.
+- Clicking a section opens a **panel** beside the menu with its title and a close button. Items have icons, a pin that fills when pinned (appears on hover or focus), and a chevron when they hold more items, which open in place. The current page is a boxed row.
+- **Breadcrumb top bar**: every crumb is a menu. The first lists every section with fly-out submenus (a check marks where you are); the others list their siblings.
+- **Collapse to icons**: the rail hides, the logo becomes a workspace menu, every section is an icon with a tooltip, and the icon opens the same panel.
+- **Editable per person**: pin and unpin, and Customize menu to rename, pin, show or hide, and reorder. Stored by the app per user.
 
 | Component | Props | Notes |
 |---|---|---|
-| `AppShellV2` | workspaces, workspaceId, onWorkspaceChange, nav, activeId, onNavigate, product, roles, customization, onCustomizationChange, onCustomizationReset, user, onSignOut, topbar, actions, defaultCollapsed | The frame. Ctrl K opens page search over the visible menu. Passing `onCustomizationChange` turns on Customize menu |
-| `SideNav` | nav, activeId, onNavigate, collapsed | Groups, then menus, then collapsible sub menus (three levels). Collapsed to icons, a menu with children opens a flyout. Arrow keys move, Right opens, Left closes, Home and End jump |
-| `WorkspaceRail` | workspaces: [{id, name, short}], activeId, onChange | Far-left rail (TFRS, TFRSupply). Switching changes the menu and the data scope |
-| `NavCustomizer` | open, onOpenChange, nav, value, onChange, onReset | Show or hide and move up or down per person. No drag and drop, so keyboard and screen reader work. Admin defaults use the same value shape |
-| helpers | `filterNav`, `applyNavCustomization`, `flattenNav`, `ancestorIds`, `moveInCustomization`, `toggleHidden` | Pure functions in `nav-utils.js` |
+| `AppShell` (alias `AppShellV2`) | workspaces, agency, workspaceId, onWorkspaceChange, nav, activeId, onNavigate, product, roles, launchpad, quickActions, initialRecents, customization, onCustomizationChange, onCustomizationReset, user, onSignOut, actions, defaultCollapsed | The frame. Ctrl K opens page search over the visible menu. Passing `onCustomizationChange` turns on pinning and Customize menu |
+| `NavCustomizer` | open, onOpenChange, nav, value, onChange, onReset | Rename, pin, show or hide, move up or down. No drag and drop, so keyboard and screen reader work. Admin defaults use the same value shape |
+| helpers | `filterNav`, `applyNavCustomization`, `flattenNav`, `ancestorIds`, `findPath`, `firstLeaf`, `itemById`, `moveInCustomization`, `toggleHidden`, `togglePin`, `renameItem` | Pure functions in `nav-utils.js` |
 
-Nav shape: `[{ id, section?, items: [{ id, label, icon?, href?, badge?, roles?, children?: [...] }] }]`. An item with `roles` shows only to those roles (the server still enforces access). Parents with no visible children and no link disappear.
+Nav shape: `[{ id, items: [{ id, label, icon?, href?, badge?, roles?, children?: [...] }] }]`. The group with id `footer` sits under the divider (Settings). An item with `roles` shows only to those roles (the server still enforces access). Parents with no visible children and no link disappear. `customization` = `{ pins, hidden, renamed, order }`.
 
-Rules: sidebar is navy in both modes; active item has the gold rule; gold is never text on white. Anything a person can open must be reachable by keyboard. Store customization per user in the app, never in the design repo.
+Rules: the menu uses the page surface tokens (light panel, white active row), so it follows light and dark. Gold is only the Launchpad progress line. Anything a person can open is reachable by keyboard; menus open with Enter or Space, close with Escape.

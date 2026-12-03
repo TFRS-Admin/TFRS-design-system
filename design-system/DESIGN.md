@@ -104,7 +104,7 @@ Button (default, brand, secondary, outline, ghost, destructive, destructive-outl
 | PageHeader, StatusBadge, PriceDelta, DiffField | none (new) | Review-screen diff: old value struck through, new value bold, ▲/▼ delta with a screen-reader word |
 
 ### App shell v2 (2026-12-03, v2.0.0 in progress)
-Nested sidebar with workspace rail, flyouts when collapsed, per-person customization and Ctrl K search, in `src/components/tfrs/shell`. Rebuilt clean on the kit's primitives. Idea source: 21st.dev "Rail Panel Sidebar" (dhxwhy, rail plus context panel, arrow-key rail); no code copied (licence not stated). Replaces `AppShell` for all apps except the configurator; the old `AppShell` stays until every app has moved. See DESIGN-COMPONENTS.md.
+The nested sidebar copies the GoHighLevel layout Travis recorded: workspace rail, main menu with Launchpad, Recents and pinned items, a section panel that opens beside it, breadcrumb crumbs that are menus, and collapse to icons. Editable per person (pin, rename, hide, reorder). Rebuilt clean on the kit's primitives; no outside code copied. Replaces `AppShell` for all apps except the configurator. See DESIGN-COMPONENTS.md.
 
 ## 7. Patterns
 - **Review and approve:** ApprovalQueue on the left and a DiffField detail card on the right. Approve uses the primary button. Reject uses destructive-outline and always asks for a reason.

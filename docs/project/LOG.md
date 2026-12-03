@@ -16,6 +16,18 @@
 **Session notes:** [did it run long or get compacted? anything tried that failed twice?]
 ```
 
+## 2026-12-03 — Sidebar rebuilt to match Travis's GHL recording (T-010 revised)
+**By:** claude session   **Tasks:** T-010   **PR:** #4   **Tier:** 2 (shared design system)
+**Skills used:** tfrs-core:tfrs-design-workflow, agent-skills:frontend-ui-engineering
+**What happened (plain English):** Travis sent a screen recording of the exact sidebar he wants and said "editable and all". Replaced my first sidebar with that layout: far-left workspace rail, main menu (Launchpad, Quick actions, Recents with pins, sections, Settings), a section panel that opens beside it, breadcrumb crumbs that are menus with fly-outs, and collapse to icons. Editable per person: pin, rename, hide, reorder. Added submenu parts to the dropdown menu component.
+**Verification:** verify-shell.mjs 30 checks pass (panel, in-place submenu, pin and unpin, breadcrumb follows page and fly-outs, Escape, collapse, workspace switch, rename and hide, Ctrl K, accessibility scan in every state, phone drawer); full verify, token lint (0) and contrast pass. NOT checked: inside a real app; reviewer agents.
+**Rollback target:** not applicable
+**Decisions:** Menu follows the light page tokens (as in the recording) instead of navy; menus are non-modal so the page scan stays clean. Arrow-key walking of the menu was dropped in favor of normal Tab order.
+**Follow-ups / needs owner:** Compare screenshots with the recording.
+**Session notes:** Panel was hidden behind the top bar until the sidebar got its own layer.
+
+---
+
 ## 2026-12-03 — T-010 nested sidebar (App shell v2) built and verified
 **By:** claude session   **Tasks:** T-004, T-010 (T-005 started)   **PR:** #4   **Tier:** 2 (shared design system, new dependencies none)
 **Skills used:** tfrs-core:tfrs-design-workflow, tfrs-core:tfrs-component-intake, agent-skills:frontend-ui-engineering

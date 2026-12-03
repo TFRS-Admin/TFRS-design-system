@@ -1,5 +1,3 @@
-export { AppShellV2 } from './app-shell-v2';
-export { SideNav } from './side-nav';
-export { WorkspaceRail } from './workspace-rail';
+export { AppShell, AppShellV2 } from './app-shell';
 export { NavCustomizer } from './nav-customizer';
 export * from './nav-utils';

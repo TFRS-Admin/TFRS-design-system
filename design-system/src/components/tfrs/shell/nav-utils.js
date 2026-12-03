@@ -72,3 +72,31 @@ export function toggleHidden(custom = {}, id) {
   hidden.has(id) ? hidden.delete(id) : hidden.add(id);
   return { ...custom, hidden: [...hidden] };
 }
+
+/** Path from the section down to the item with `id`: [section, child, leaf]. Empty if not found. */
+export function findPath(nav, id) {
+  let path = [];
+  for (const g of nav) walk(g.items, (it, parents) => { if (it.id === id) path = [...parents, it]; });
+  return path;
+}
+
+/** First item with a link under `item` (or the item itself). */
+export function firstLeaf(item) {
+  if (!item.children?.length) return item;
+  for (const c of item.children) { const l = firstLeaf(c); if (l) return l; }
+  return item.href ? item : null;
+}
+
+export function itemById(nav, id) { let r = null; for (const g of nav) walk(g.items, (it) => { if (it.id === id) r = it; }); return r; }
+
+export function togglePin(custom = {}, id) {
+  const pins = new Set(custom.pins || []);
+  pins.has(id) ? pins.delete(id) : pins.add(id);
+  return { ...custom, pins: [...pins] };
+}
+
+export function renameItem(custom = {}, id, label) {
+  const renamed = { ...(custom.renamed || {}) };
+  if (label.trim()) renamed[id] = label; else delete renamed[id];
+  return { ...custom, renamed };
+}
