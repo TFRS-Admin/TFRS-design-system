@@ -16,6 +16,18 @@
 **Session notes:** [did it run long or get compacted? anything tried that failed twice?]
 ```
 
+## 2026-12-03 — Sidebar: Pinned and Recent on top, menu structure rules
+**By:** claude session   **Tasks:** T-010   **PR:** #4   **Tier:** 2 (shared design system)
+**Skills used:** tfrs-core:tfrs-design-workflow
+**What happened (plain English):** Travis asked for Pinned and Recent at the top of the menu, with those items still in the normal menu below, and for logical, intuitive menus. The top block is now two lists: Pinned (his own shortcuts) and Recent (last 4 pages). Every item also stays in its section. Rewrote the showcase menus for the Vendor and Catalog Hub, Client Hub and client portal, and wrote `design-system/MENUS.md` (rules: one job per section, max 7 sections and 3 levels, same words everywhere, admin-only hidden, badges only for waiting work).
+**Verification:** verify-shell.mjs 34 checks pass; full verify, token lint (0) pass. NOT checked: Travis's reaction to the menu names.
+**Rollback target:** not applicable
+**Decisions:** Pinned up to 6, Recent 4. Menu names follow the module specs.
+**Follow-ups / needs owner:** Review the menu lists in MENUS.md; rename anything that is not how you say it.
+**Session notes:** none
+
+---
+
 ## 2026-12-03 — Sidebar rebuilt to match Travis's GHL recording (T-010 revised)
 **By:** claude session   **Tasks:** T-010   **PR:** #4   **Tier:** 2 (shared design system)
 **Skills used:** tfrs-core:tfrs-design-workflow, agent-skills:frontend-ui-engineering

@@ -103,7 +103,7 @@ Kanban and Gantt (job tracker), portal sign-in screen, CPQ line-item editor, glo
 The sidebar Travis chose (GoHighLevel sub-account layout, screen recording 2026-12-03) for every TFRS app except the configurator: the ops hub, Client Hub and the logged-in website (client and employee portals). Layout, left to right: workspace rail | main menu | section panel (opens beside the menu) | content, with a breadcrumb top bar. At 390 px the main menu opens as a drawer and sections expand in place.
 
 What it does, as in the recording:
-- Main menu: workspace name with Customize and Collapse buttons; Launchpad card with a progress line and Quick actions; **Recents** (pinned items first, then the last pages visited, "View all" opens search); sections with icons and a chevron; Settings under a divider.
+- Main menu: workspace name with Customize and Collapse buttons; Launchpad card with a progress line and Quick actions; **Pinned** (the person's shortcuts) and **Recent** (last 4 pages visited; "View all" opens search), both also kept in their normal section below; sections with icons and a chevron; Settings under a divider.
 - Clicking a section opens a **panel** beside the menu with its title and a close button. Items have icons, a pin that fills when pinned (appears on hover or focus), and a chevron when they hold more items, which open in place. The current page is a boxed row.
 - **Breadcrumb top bar**: every crumb is a menu. The first lists every section with fly-out submenus (a check marks where you are); the others list their siblings.
 - **Collapse to icons**: the rail hides, the logo becomes a workspace menu, every section is an icon with a tooltip, and the icon opens the same panel.
@@ -114,6 +114,8 @@ What it does, as in the recording:
 | `AppShell` (alias `AppShellV2`) | workspaces, agency, workspaceId, onWorkspaceChange, nav, activeId, onNavigate, product, roles, launchpad, quickActions, initialRecents, customization, onCustomizationChange, onCustomizationReset, user, onSignOut, actions, defaultCollapsed | The frame. Ctrl K opens page search over the visible menu. Passing `onCustomizationChange` turns on pinning and Customize menu |
 | `NavCustomizer` | open, onOpenChange, nav, value, onChange, onReset | Rename, pin, show or hide, move up or down. No drag and drop, so keyboard and screen reader work. Admin defaults use the same value shape |
 | helpers | `filterNav`, `applyNavCustomization`, `flattenNav`, `ancestorIds`, `findPath`, `firstLeaf`, `itemById`, `moveInCustomization`, `toggleHidden`, `togglePin`, `renameItem` | Pure functions in `nav-utils.js` |
+
+Menu content rules: see MENUS.md.
 
 Nav shape: `[{ id, items: [{ id, label, icon?, href?, badge?, roles?, children?: [...] }] }]`. The group with id `footer` sits under the divider (Settings). An item with `roles` shows only to those roles (the server still enforces access). Parents with no visible children and no link disappear. `customization` = `{ pins, hidden, renamed, order }`.
 

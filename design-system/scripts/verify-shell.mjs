@@ -16,23 +16,31 @@ for (const theme of ['light','dark']) {
   if (theme==='light') {
     const main = page.getByRole('navigation',{name:'Main menu'});
     ok(await page.getByRole('navigation',{name:'Workspaces'}).isVisible(),'workspace rail shows');
-    ok(await main.getByRole('heading',{name:'Recents'}).isVisible(),'recents block shows');
+    // top block: pinned, then recent; items also stay in their sections
+    ok(await main.getByRole('heading',{name:'Pinned'}).isVisible()&&await main.getByRole('heading',{name:'Recent'}).isVisible(),'top shows Pinned and Recent');
+    const order = await main.evaluate((el)=>[...el.querySelectorAll('h2')].map(h=>h.textContent)); ok(order.join()==='Pinned,Recent,Recent'||order.slice(0,2).join()==='Pinned,Recent','Pinned sits above Recent');
+    ok(await main.getByRole('list',{name:'Pinned'}).getByRole('button',{name:/^Price review/}).count()===1,'pinned item shows on top');
     // section panel
-    await main.getByRole('button',{name:/^Catalog/}).click(); await page.waitForTimeout(200);
-    const panel = page.getByRole('navigation',{name:'Catalog menu'}); ok(await panel.isVisible(),'clicking a section opens its panel');
-    await panel.getByRole('button',{name:/^Vendors/}).click(); await page.waitForTimeout(150);
-    ok(await panel.getByRole('button',{name:'Terms and portals',exact:true}).isVisible(),'bottom-level submenu opens in place');
-    ok(await panel.getByRole('button',{name:'Cost and markup',exact:true}).count()===1,'admin sees Cost and markup');
+    await main.getByRole('button',{name:'Vendors',exact:true}).click(); await page.waitForTimeout(200);
+    const panel = page.getByRole('navigation',{name:'Vendors menu'}); ok(await panel.isVisible(),'clicking a section opens its panel');
+    ok(await panel.getByRole('button',{name:/^Price review/}).count()===1,'a pinned item is still in its own section');
+    await panel.getByRole('button',{name:/^Price lists/}).click(); await page.waitForTimeout(150);
+    ok(await panel.getByRole('button',{name:'Upload a list',exact:true}).isVisible(),'bottom-level submenu opens in place');
     await page.screenshot({path:`${OUT}/desktop-light-shell-open.png`}); await axe(page,'section panel open');
-    // pin
-    await panel.getByRole('button',{name:'Pin Products and families'}).click(); await page.waitForTimeout(150);
-    ok(await main.getByRole('button',{name:'Products and families',exact:true}).count()===1,'pin adds the item to Recents');
-    await panel.getByRole('button',{name:'Unpin Products and families'}).click(); await page.waitForTimeout(150);
-    ok(await main.getByRole('button',{name:'Products and families',exact:true}).count()===0,'unpin removes it');
+    // pin from the panel moves it to the top; unpin removes it
+    await panel.getByRole('button',{name:'Pin Distributors'}).click(); await page.waitForTimeout(150);
+    ok(await main.getByRole('list',{name:'Pinned'}).getByRole('button',{name:'Distributors',exact:true}).count()===1,'pin adds the item to Pinned');
+    await panel.getByRole('button',{name:'Unpin Distributors'}).click(); await page.waitForTimeout(150);
+    ok(await main.getByRole('list',{name:'Pinned'}).getByRole('button',{name:'Distributors',exact:true}).count()===0,'unpin removes it from the top');
+    // admin-only items
+    await page.keyboard.press('Escape'); await main.getByRole('button',{name:'Settings',exact:true}).click(); await page.waitForTimeout(150);
+    ok(await page.getByRole('navigation',{name:'Settings menu'}).getByRole('button',{name:'Cost and markup',exact:true}).count()===1,'admin sees Cost and markup');
+    await page.keyboard.press('Escape'); await main.getByRole('button',{name:'Vendors',exact:true}).click(); await page.waitForTimeout(150);
     // navigate closes panel and updates breadcrumb
     await panel.getByRole('button',{name:'Terms and portals',exact:true}).click(); await page.waitForTimeout(200);
     ok(!(await panel.isVisible().catch(()=>false)),'choosing a page closes the panel');
     ok(await page.getByRole('navigation',{name:'Breadcrumb'}).getByText('Terms and portals').isVisible(),'breadcrumb follows the page');
+    ok(await main.getByRole('list',{name:'Recent'}).getByRole('button',{name:'Terms and portals',exact:true}).count()===1,'visited page appears in Recent');
     // Esc closes
     await main.getByRole('button',{name:/^Inventory/}).click(); await page.keyboard.press('Escape'); await page.waitForTimeout(150);
     ok(!(await page.getByRole('navigation',{name:'Inventory menu'}).isVisible().catch(()=>false)),'Escape closes the panel');
@@ -40,7 +48,7 @@ for (const theme of ['light','dark']) {
     await page.getByRole('navigation',{name:'Breadcrumb'}).getByRole('button').first().click(); await page.waitForTimeout(200);
     await axe(page,'breadcrumb menu (open)');
     await page.getByRole('menuitem',{name:/^Inventory/}).hover(); await page.waitForTimeout(300);
-    ok(await page.getByRole('menuitem',{name:/By vendor/}).isVisible(),'first crumb lists every section with fly-outs');
+    ok(await page.getByRole('menuitem',{name:/Stock by vendor/}).isVisible(),'first crumb lists every section with fly-outs');
     await page.screenshot({path:`${OUT}/desktop-light-shell-crumb.png`}); await page.keyboard.press('Escape'); await page.keyboard.press('Escape');
     // collapse to icons
     await main.getByRole('button',{name:'Collapse sidebar'}).click(); await page.waitForTimeout(300);
@@ -51,19 +59,19 @@ for (const theme of ['light','dark']) {
     await page.keyboard.press('Escape'); await main.getByRole('button',{name:'Expand sidebar'}).click(); await page.waitForTimeout(250);
     // workspace switch
     await page.getByRole('button',{name:'Client Hub'}).click(); await page.waitForTimeout(250);
-    await main.getByRole('button',{name:/^Clients/}).click(); await page.waitForTimeout(200);
+    await main.getByRole('button',{name:'Clients',exact:true}).click(); await page.waitForTimeout(200);
     ok(await page.getByRole('navigation',{name:'Clients menu'}).getByRole('button',{name:'Municipalities',exact:true}).isVisible(),'workspace switch changes the menu');
     await page.keyboard.press('Escape'); await page.getByRole('button',{name:'Vendor and Catalog Hub'}).click(); await page.waitForTimeout(250);
     // customize: rename, hide, pin, reorder
     await main.getByRole('button',{name:'Customize menu'}).click(); await page.waitForTimeout(250);
     await axe(page,'customize dialog'); await page.screenshot({path:`${OUT}/desktop-light-shell-customize.png`});
     const dlg = page.getByRole('dialog');
-    await dlg.getByRole('textbox',{name:'Name of Imports'}).fill('Uploads'); await dlg.getByRole('textbox',{name:'Name of Imports'}).press('Enter');
-    await dlg.getByRole('switch',{name:'Show Reporting'}).click();
-    await dlg.getByRole('button',{name:'Move Imports down'}).click().catch(()=>{});
+    await dlg.getByRole('textbox',{name:'Name of Purchasing'}).fill('Buying'); await dlg.getByRole('textbox',{name:'Name of Purchasing'}).press('Enter');
+    await dlg.getByRole('switch',{name:'Show Connections'}).click();
+    await dlg.getByRole('button',{name:'Move Purchasing down'}).click().catch(()=>{});
     await dlg.getByRole('button',{name:'Done'}).click(); await page.waitForTimeout(250);
-    ok(await main.getByRole('button',{name:'Uploads',exact:true}).count()===1,'rename in customize shows in the menu');
-    ok(await main.getByRole('button',{name:/^Reporting/}).count()===0,'hide in customize removes the section');
+    ok(await main.getByRole('button',{name:'Buying',exact:true}).count()===1,'rename in customize shows in the menu');
+    ok(await main.getByRole('button',{name:'Connections',exact:true}).count()===0,'hide in customize removes the section');
     await page.screenshot({path:`${OUT}/desktop-light-shell-edited.png`});
     // search
     await page.keyboard.press('Control+k'); await page.waitForTimeout(250); await page.keyboard.type('receiv');

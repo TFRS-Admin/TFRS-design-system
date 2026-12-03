@@ -100,13 +100,13 @@ function MainRow({ item, active, compact, onClick, trailing, pinned, onTogglePin
   );
   if (compact) return <Tooltip><TooltipTrigger asChild><div className={cn('rounded-md', active && 'border bg-card shadow-sm')}>{btn}</div></TooltipTrigger><TooltipContent side="right">{item.label}</TooltipContent></Tooltip>;
   return (
-    <div className={cn('group/row flex items-center rounded-md', active && 'border bg-card shadow-sm', !active && 'hover:bg-card')}>
+    <div className={cn('group/row flex items-center rounded-md', active && 'border bg-card shadow-sm', !active && 'hover:bg-card', !active && current === 'open' && 'bg-card')}>
       {btn}{onTogglePin && <PinButton item={item} pinned={pinned} onTogglePin={onTogglePin} />}{trailing}
     </div>
   );
 }
 
-function MainPanel({ title, ws, nav, activeId, pathIds, launchpad, quickActions, recentItems, pins, onTogglePin, onNavigate, onSections, openSectionId, collapsed, onToggleCollapsed, onEdit, onSearch, inline, workspaces, onWorkspaceChange }) {
+function MainPanel({ title, ws, nav, activeId, pathIds, launchpad, quickActions, pinnedItems, recentItems, pins, onTogglePin, onNavigate, onSections, openSectionId, collapsed, onToggleCollapsed, onEdit, onSearch, inline, workspaces, onWorkspaceChange }) {
   const [open, toggle] = useOpenSet(nav, activeId);
   const sectionClick = (s) => { if (!s.children?.length) onNavigate(s.id, s); else if (inline) toggle(s.id); else onSections(s.id); };
   const LaunchIcon = launchpad?.icon || Rocket;
@@ -135,12 +135,12 @@ function MainPanel({ title, ws, nav, activeId, pathIds, launchpad, quickActions,
             )}
           </div>
         )}
-        {recentItems.length > 0 && (
-          <div className={cn(!collapsed && 'mb-2')}>
-            {collapsed ? <span aria-hidden className="my-1 block h-px w-5 bg-border" /> : <div className="flex items-center justify-between px-2 pb-1 pt-1"><h2 className="text-[11px] font-semibold text-muted-foreground">Recents</h2><button type="button" onClick={onSearch} className={cn('rounded text-[11px] text-muted-foreground hover:text-foreground', focusRing)}>View all</button></div>}
-            <ul className={cn('grid gap-0.5', collapsed && 'justify-items-center')}>{recentItems.map((it) => <li key={it.id}><MainRow item={it} compact={collapsed} active={it.id === activeId} onClick={() => onNavigate(it.id, firstLeaf(it) || it)} pinned={pins.includes(it.id)} onTogglePin={collapsed ? undefined : onTogglePin} /></li>)}</ul>
+        {[['Pinned', pinnedItems], ['Recent', recentItems]].map(([label, list]) => list.length > 0 && (
+          <div key={label} className={cn(!collapsed && 'mb-2')}>
+            {collapsed ? <span aria-hidden className="my-1 block h-px w-5 bg-border" /> : <div className="flex items-center justify-between px-2 pb-1 pt-1"><h2 className="text-[11px] font-semibold text-muted-foreground">{label}</h2>{label === 'Recent' && <button type="button" onClick={onSearch} className={cn('rounded text-[11px] text-muted-foreground hover:text-foreground', focusRing)}>View all</button>}</div>}
+            <ul aria-label={label} className={cn('grid gap-0.5', collapsed && 'justify-items-center')}>{list.map((it) => <li key={it.id}><MainRow item={it} compact={collapsed} active={it.id === activeId} onClick={() => onNavigate(it.id, firstLeaf(it) || it)} pinned={pins.includes(it.id)} onTogglePin={collapsed ? undefined : onTogglePin} /></li>)}</ul>
           </div>
-        )}
+        ))}
         {groups.map((items, gi) => (
           <div key={gi} className={cn('border-t pt-2', gi > 0 && 'mt-2', collapsed && 'flex flex-col items-center gap-0.5')}>
             <ul className={cn('grid gap-0.5', collapsed && 'justify-items-center')}>
@@ -229,14 +229,13 @@ export function AppShell({
     return () => { removeEventListener('keydown', k); removeEventListener('mousedown', down); };
   }, []);
 
-  const recentItems = React.useMemo(() => {
-    const ids = [...pins, ...recents.filter((r) => !pins.includes(r))];
-    return ids.map((id) => { const it = itemById(visible, id); if (!it) return null;
-      if (it.icon) return it; const anc = findPath(visible, id).reverse().find((p) => p.icon); return anc ? { ...it, icon: anc.icon } : it; }).filter(Boolean).slice(0, 6);
-  }, [pins, recents, visible]);
+  // Pinned and Recent sit on top. Every item also stays in its own section below.
+  const withIcon = (id) => { const it = itemById(visible, id); if (!it) return null; if (it.icon) return it; const anc = findPath(visible, id).reverse().find((p) => p.icon); return anc ? { ...it, icon: anc.icon } : it; };
+  const pinnedItems = React.useMemo(() => pins.map(withIcon).filter(Boolean), [pins, visible]);
+  const recentItems = React.useMemo(() => recents.filter((r) => !pins.includes(r)).map(withIcon).filter(Boolean).slice(0, 4), [pins, recents, visible]);
   const go = (id, item) => { setSearchOpen(false); setMobileOpen(false); setOpenSectionId(null); onNavigate?.(id, item); };
   const onTogglePin = (id) => onCustomizationChange?.(togglePin(custom, id));
-  const mainProps = { nav: visible, activeId, pathIds, launchpad, quickActions, recentItems, pins, onTogglePin: onCustomizationChange ? onTogglePin : undefined, onNavigate: go, onSearch: () => setSearchOpen(true), onEdit: onCustomizationChange ? () => setEditOpen(true) : undefined, ws, title: product, workspaces, onWorkspaceChange };
+  const mainProps = { nav: visible, activeId, pathIds, launchpad, quickActions, pinnedItems, recentItems, pins, onTogglePin: onCustomizationChange ? onTogglePin : undefined, onNavigate: go, onSearch: () => setSearchOpen(true), onEdit: onCustomizationChange ? () => setEditOpen(true) : undefined, ws, title: product, workspaces, onWorkspaceChange };
 
   return (
     <TooltipProvider delayDuration={200}>
