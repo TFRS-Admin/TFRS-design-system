@@ -1,13 +1,13 @@
 # Status
 
-**Last updated:** 2026-11-28 by claude session
+**Last updated:** 2026-12-03 by claude session
 **Project:** TFRS design system
-**Active plan:** P-001
+**Active plan:** P-002 (Stage 0: design system V2; P-001 still has T-003 open)
 **Phase:** Building (import merged)
 
 ## Resume here
-- **Next step (one sentence):** Wait for the owner to approve the design-system spec, then plan and run T-003 (Fleet Database branch install).
-- **Task:** T-003 (blocked on spec approval)
+- **Next step (one sentence):** Wait for the owner to approve SPEC-design-system-v2.md and plan P-002, then run T-004 onward with `/agent-skills:build auto`.
+- **Task:** T-004 (first task of P-002, after approval)
 - **Read only these:** `design-system/DESIGN.md`, `design-system/DESIGN-COMPONENTS.md`, `design-system/reports/critique-2026-11-28.md`
 - **Do not forget:** Never copy code from the AGPL/GPL apps on 21st.dev (Immich, Metabase, paperless-ngx); patterns only. Do not restyle the Fleet Database until T-003 is approved. Nothing goes public on 21st.dev without the owner's OK.
 

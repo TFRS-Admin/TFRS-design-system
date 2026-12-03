@@ -39,3 +39,44 @@ agent-skills:planning-and-task-breakdown, agent-skills:documentation-and-adrs (n
 
 ## Questions for the owner
 - [ ] Approve the import PR (Option A, recommended) or ask for changes (Option B).
+
+
+---
+
+# Plan
+
+**Plan ID:** P-002
+**Status:** Draft 2026-12-03, waiting for Travis's "design system approved" (Stage 0 for all four apps)
+**Risk tier:** Tier 2: adds components and standards used by every app; touches no live app.
+
+## Goal
+One design system Travis has approved, that the Vendor and Catalog Hub, Client Hub, Website and Configurator all install by version tag. No app build task runs until it is approved.
+
+## Done looks like
+- [ ] A review artifact shows one real-looking screen per app (plus the app shell) in light, dark and phone, and Travis says "design system approved".
+- [ ] Trial install builds in each app repo branch; Base44 setup clashes are written down.
+- [ ] Gates green: axe 0, 390 px, contrast, raw-color lint, keyboard tests.
+- [ ] ADR-004 saved; v2.0.0 tagged by Travis.
+
+## Out of scope
+Any app feature; restyling a live app; publishing a public 21st.dev library. Kanban, calendar and Gantt ship in v2.1.0 (T-017), only the Employee Portal needs them.
+
+## Approach
+Full spec: `SPEC-design-system-v2.md` (build with `/agent-skills:build auto` after approval). Start from v1.2, bring in the named inputs (21st.dev saved list, vibe-monday, monday-ui-style, funday.com, the configurator style, GHL recordings, board prototype), add what is missing, prove it on screens for all four apps, then tag.
+
+## Tasks
+T-004 to T-017 in `TASKS.md`. Checkpoint after T-014: Travis reviews the artifact; T-015 is his approval.
+
+## Risks
+| Risk | Impact | What we do about it |
+|---|---|---|
+| Base44's own Tailwind or font setup clashes | Med | Trial install on a branch in each repo (T-013) |
+| Looks generic again | High | Anti-slop rules, design-review pass, Travis reviews real screens not tokens |
+| Board look drifts from monday | Med | Vibe inside boards (D1), compare against the prototype |
+| Scope grows | Med | Kanban, calendar and Gantt are v2.1.0 |
+
+## Skills used
+design-superpowers:ds-consumer, ds-manage, design-review; design-skills:design-systems; agent-skills:frontend-ui-engineering, accessibility-engineering, documentation-and-adrs, planning-and-task-breakdown; 21st:21st-ui.
+
+## Questions for the owner
+See the end of `SPEC-design-system-v2.md`. Defaults apply unless Travis answers.

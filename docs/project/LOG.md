@@ -16,6 +16,16 @@
 **Session notes:** [did it run long or get compacted? anything tried that failed twice?]
 ```
 
+## 2026-12-03 — Design system V2 spec and plan (Stage 0 for all four apps)
+**By:** claude session   **Tasks:** T-004 to T-017 (added, none started)   **PR:** this PR   **Tier:** 2 (process docs)
+**Skills used:** agent-skills:spec-driven-development, agent-skills:planning-and-task-breakdown
+**What happened (plain English):** The owner said no design system has been touched yet. Added `SPEC-design-system-v2.md` and plan P-002: build one approved design system first, then every app installs it. Nothing was built or changed in any app.
+**Verification:** Docs only. Read the existing STATUS, TASKS and PLAN first. Not checked: any component or screen (nothing built).
+**Rollback target:** not applicable
+**Decisions:** defaults D1 to D5 proposed in the spec, not yet approved
+**Follow-ups / needs owner:** say "design system approved" after reviewing the screens (T-015); confirm T-003 can be replaced by T-013
+**Session notes:** none
+
 ## 2026-11-28 — Release v1.2.0 verified
 **By:** claude session   **Tasks:** T-002, T-003   **PR:** this PR   **Tier:** 1 (tracking files only)
 **Skills used:** none applied: bookkeeping only
