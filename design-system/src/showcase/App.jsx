@@ -1,5 +1,5 @@
 import * as React from 'react';
-import { FolderOpen, BarChart3, PlugZap, Tag, Boxes, RefreshCw, Radio, Cable, LayoutDashboard, Package, Inbox, Truck, Building2, FileText, Wrench, Settings, ShieldCheck, Moon, Sun, Search, Plus, Download, MoreHorizontal, Archive, Pencil, Upload, ChevronRight } from 'lucide-react';
+import { FolderOpen, BarChart3, PlugZap, Tag, Boxes, RefreshCw, Radio, Cable, LayoutDashboard, Package, Inbox, Truck, Building2, FileText, Wrench, Settings, ShieldCheck, Moon, Sun, Search, Plus, Download, MoreHorizontal, Archive, Pencil, Upload, ChevronRight, Check } from 'lucide-react';
 import { Toaster, toast } from '@/components/ui/sonner';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -42,6 +42,10 @@ import { EmptyState } from '@/components/tfrs/empty-state';
 import { ErrorState } from '@/components/tfrs/error-state';
 import { Chart } from '@/components/tfrs/chart';
 import { ApprovalQueue } from '@/components/tfrs/approval-queue';
+import { NotificationInbox } from '@/components/tfrs/notification-inbox';
+import { ActivityTimeline } from '@/components/tfrs/activity-timeline';
+import { TagInput } from '@/components/tfrs/tag-input';
+import { TreeBrowser } from '@/components/tfrs/tree-browser';
 import { DiffField, PriceDelta, money } from '@/components/tfrs/price-delta';
 import { Stepper } from '@/components/tfrs/stepper';
 import { ChoiceCardGroup } from '@/components/tfrs/choice-card';
@@ -54,13 +58,14 @@ import { MetricsBar, TrendChart, BarList } from '@/components/tfrs/insights';
 import { DocumentGrid } from '@/components/tfrs/document-grid';
 import { MediaGrid } from '@/components/tfrs/media-grid';
 import { RequestInspector } from '@/components/tfrs/request-inspector';
+import { VendorProfileView } from './vendor-profile-view';
 import { SKUS, QUEUE } from './data';
 import { cn } from '@/lib/utils';
 const SHOTS = import.meta.glob('./review/*.jpg', { eager: true, import: 'default' });
 import tokens from '../../tokens/tokens.json';
 import contrast from '../../reports/contrast.json';
 
-const VIEWS = [['system', 'System'], ['shell', 'Sidebar'], ['portal', 'Portal'], ['kit', 'Boards, quotes, sign-in'], ['polish', 'Before / after'], ['hub', 'Hub dashboard'], ['catalog', 'SKU catalog'], ['review', 'Price review'], ['record', 'SKU record'], ['documents', 'Documents'], ['reports', 'Reports'], ['integrations', 'Integrations'], ['states', 'States & inputs'], ['configurator', 'Configurator'], ['website', 'tx1rs.com']];
+const VIEWS = [['system', 'System'], ['shell', 'Sidebar'], ['portal', 'Portal'], ['kit', 'Boards, quotes, sign-in'], ['polish', 'Before / after'], ['hub', 'Hub dashboard'], ['catalog', 'SKU catalog'], ['review', 'Price review'], ['record', 'SKU record'], ['documents', 'Documents'], ['reports', 'Reports'], ['integrations', 'Integrations'], ['states', 'States & inputs'], ['batch1', 'Inbox, timeline, tags, tree'], ['vendor', 'Vendor profile'], ['configurator', 'Configurator'], ['website', 'tx1rs.com']];
 const getView = () => (typeof location !== 'undefined' && location.hash.slice(1)) || 'system';
 
 export default function App() {
@@ -301,12 +306,12 @@ const NAV = [
   { id: 'footer', items: [{ id: 'states', label: 'States and inputs', icon: Settings, roles: ['admin'] }] },
 ];
 const HUB_WORKSPACES = [{ id: 'hub', name: 'Vendor and Catalog Hub', short: 'VC' }, { id: 'client', name: 'Client Hub', short: 'CH' }, { id: 'ops', name: 'Operations Hub', short: 'OP' }];
-const HUB_VIEWS = ['hub', 'catalog', 'review', 'documents', 'reports', 'integrations', 'states'];
+const HUB_VIEWS = ['vendor', 'hub', 'catalog', 'review', 'documents', 'reports', 'integrations', 'states'];
 function HubApp({ view, go, actions }) {
   const [custom, setCustom] = React.useState({ pins: ['review'] });
   return (
     <AppShell workspaces={HUB_WORKSPACES} agency={{ short: 'TF', name: 'Texas First Response' }} workspaceId="hub" nav={NAV} roles={['admin']} product="Fleet Database"
-      activeId={view === 'record' ? 'catalog' : view} onNavigate={(id) => HUB_VIEWS.includes(id) && go(id)} initialRecents={['catalog', 'documents']}
+      activeId={view === 'record' || view === 'vendor' ? 'catalog' : view} onNavigate={(id) => HUB_VIEWS.includes(id) && go(id)} initialRecents={['catalog', 'documents']}
       customization={custom} onCustomizationChange={setCustom} onCustomizationReset={() => setCustom({})}
       user={{ name: 'Travis D.', initials: 'TD', role: 'Admin' }} actions={actions}>
       {view === 'hub' && <HubDashboard go={go} />}
@@ -317,6 +322,8 @@ function HubApp({ view, go, actions }) {
       {view === 'reports' && <Reports />}
       {view === 'integrations' && <Integrations />}
       {view === 'states' && <StatesView />}
+      {view === 'batch1' && <Batch1View />}
+      {view === 'vendor' && <VendorProfileView />}
     </AppShell>
   );
 }
@@ -844,4 +851,30 @@ function PortalQuotes({ actions }) {
       </div>
     </FamilyShell>
   );
+}
+
+function Batch1View() {
+  const [mode, setMode] = React.useState('full');
+  const [items, setItems] = React.useState([
+    { id: 1, title: 'Backorder: Whelen 9PDCDC', detail: 'Ship date moved to Dec 18', time: '10 min ago', unread: true, icon: Truck },
+    { id: 2, title: 'Shipment from Havis', detail: 'Tracking added to PO 1042', time: '2 h ago', unread: true, icon: Truck },
+    { id: 3, title: 'Price file approved', detail: 'Setina, 214 lines', time: 'Yesterday', unread: false, icon: Upload },
+  ]);
+  const [tags, setTags] = React.useState(['Law enforcement', 'Light bars']);
+  const [sel, setSel] = React.useState('tx');
+  const tree = [{ id: 'tx', label: 'Texas', count: 254, children: [{ id: 'tx-harris', label: 'Harris County', count: 41, children: [{ id: 'houston', label: 'Houston', count: 12, children: [{ id: 'hpd', label: 'Police department', count: 1 }, { id: 'hfd', label: 'Fire department', count: 1 }] }, { id: 'pasadena', label: 'Pasadena', count: 6 }] }, { id: 'tx-travis', label: 'Travis County', count: 23 }] }, { id: 'ok', label: 'Oklahoma', count: 18 }];
+  const groups = [{ label: 'Today', events: [{ id: 'a', actor: 'Sample User', action: 'approved the price file for', target: 'Setina', time: '9:12 AM', icon: Check }, { id: 'b', actor: 'System', action: 'matched shipment to', target: 'PO 1042', time: '8:40 AM', icon: Truck }] }, { label: 'Yesterday', events: [{ id: 'c', actor: 'Sample User', action: 'changed vendor markup on', target: 'Havis', time: '4:05 PM', icon: Pencil }] }];
+  return (<>
+    <PageHeader eyebrow="System" title="Inbox, timeline, tags and tree" description="Four components sourced from 21st.dev picks and rebuilt on our parts. Each shows loading, empty, error and full." actions={<div role="group" aria-label="State to preview" className="flex gap-1">{['full', 'loading', 'empty', 'error'].map((m) => <Button key={m} size="sm" variant={mode === m ? 'default' : 'outline'} aria-pressed={mode === m} onClick={() => setMode(m)}>{m}</Button>)}</div>} />
+    <div className="grid gap-4 lg:grid-cols-2">
+      <Card><CardHeader><CardTitle>Notification inbox</CardTitle><CardDescription>Open the bell. Unread count, tabs, mark all read.</CardDescription></CardHeader>
+        <CardContent className="flex justify-end"><NotificationInbox items={mode === 'empty' ? [] : items} state={mode === 'empty' ? 'full' : mode} onMarkAllRead={() => setItems(items.map((i) => ({ ...i, unread: false })))} onItemClick={(i) => setItems(items.map((x) => (x.id === i.id ? { ...x, unread: false } : x)))} onViewAll={() => {}} /></CardContent></Card>
+      <Card><CardHeader><CardTitle>Activity timeline</CardTitle><CardDescription>Grouped by day, on a rail.</CardDescription></CardHeader>
+        <CardContent><ActivityTimeline groups={mode === 'empty' ? [] : groups} state={mode === 'empty' ? 'full' : mode} /></CardContent></Card>
+      <Card><CardHeader><CardTitle>Tag input</CardTitle><CardDescription>Enter or comma adds, Backspace removes, click a tag to edit.</CardDescription></CardHeader>
+        <CardContent><TagInput value={mode === 'empty' ? [] : tags} onChange={setTags} max={6} label="Product tags" invalid={mode === 'error'} /></CardContent></Card>
+      <Card><CardHeader><CardTitle>Tree browser</CardTitle><CardDescription>State, county, municipality, agency. Arrow keys, Home, End and typing a letter all work.</CardDescription></CardHeader>
+        <CardContent><TreeBrowser nodes={mode === 'empty' ? [] : tree} state={mode === 'empty' ? 'full' : mode} selectedId={sel} onSelect={(n) => setSel(n.id)} defaultExpanded={['tx', 'tx-harris']} label="Clients by place" /></CardContent></Card>
+    </div>
+  </>);
 }

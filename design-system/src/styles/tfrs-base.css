@@ -25,3 +25,25 @@
   .num { font-variant-numeric: tabular-nums; }
   .font-mono { font-feature-settings: 'zero' 0, 'calt' 0; }
 }
+
+/* Dark navy sidebar for internal apps (the Hub keeps its dark sidebar). Remaps the semantic colors inside the sidebar only. */
+.tone-sidebar {
+  --background: var(--sidebar);
+  --foreground: 0 0% 100%;
+  --muted: var(--sidebar-accent);
+  --muted-foreground: var(--sidebar-foreground);
+  --card: var(--sidebar-accent);
+  --card-foreground: 0 0% 100%;
+  --border: var(--sidebar-border);
+  --primary: var(--sidebar-primary);
+  --primary-foreground: var(--sidebar-primary-foreground);
+  --ring: var(--sidebar-primary);
+  color-scheme: dark;
+  background-color: hsl(var(--sidebar));
+  color: hsl(var(--sidebar-foreground));
+}
+
+/* Workspace tiles on the far-left rail: light gray rounded squares with blue letters. */
+.ws-tile { background-color: hsl(var(--tfrs-navy-100)); color: hsl(var(--tfrs-navy-900)); }
+.ws-tile:hover { background-color: hsl(var(--tfrs-navy-50)); }
+.ws-tile[aria-current='true'] { box-shadow: 0 0 0 2px hsl(var(--sidebar-primary)); }

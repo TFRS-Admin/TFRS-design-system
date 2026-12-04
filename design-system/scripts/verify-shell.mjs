@@ -16,31 +16,37 @@ for (const theme of ['light','dark']) {
   if (theme==='light') {
     const main = page.getByRole('navigation',{name:'Main menu'});
     ok(await page.getByRole('navigation',{name:'Workspaces'}).isVisible(),'workspace rail shows');
-    // top block: pinned, then recent; items also stay in their sections
-    ok(await main.getByRole('heading',{name:'Pinned'}).isVisible()&&await main.getByRole('heading',{name:'Recent'}).isVisible(),'top shows Pinned and Recent');
-    const order = await main.evaluate((el)=>[...el.querySelectorAll('h2')].map(h=>h.textContent)); ok(order.join()==='Pinned,Recent,Recent'||order.slice(0,2).join()==='Pinned,Recent','Pinned sits above Recent');
-    ok(await main.getByRole('list',{name:'Pinned'}).getByRole('button',{name:/^Price review/}).count()===1,'pinned item shows on top');
+    // one Recents list: pinned pages on top with a filled pin, then the latest pages; the current page is in it
+    ok(await main.getByRole('heading',{name:'Recents'}).isVisible(),'top shows one Recents list');
+    const rec = main.getByRole('list',{name:'Recents'});
+    ok(await rec.getByRole('button',{name:/^Parts by vendor/}).count()===1,'pinned item shows on top of Recents');
+    ok(await rec.getByRole('button',{name:'Parts (SKUs)',exact:true}).getAttribute('aria-current')==='page','the current page is in Recents and highlighted');
+    ok(await rec.getByRole('button',{name:'Unpin Parts by vendor'}).getAttribute('aria-pressed')==='true','pinned rows show a filled pin');
     // section panel
     await main.getByRole('button',{name:'Vendors',exact:true}).click(); await page.waitForTimeout(200);
     const panel = page.getByRole('navigation',{name:'Vendors menu'}); ok(await panel.isVisible(),'clicking a section opens its panel');
-    ok(await panel.getByRole('button',{name:/^Price review/}).count()===1,'a pinned item is still in its own section');
+    await panel.getByRole('button',{name:/^Directory/}).click(); await page.waitForTimeout(100);
+    ok(await panel.getByRole('button',{name:'Distributors',exact:true}).isVisible(),'a group opens in place (three levels: section, group, page)');
     await panel.getByRole('button',{name:/^Price lists/}).click(); await page.waitForTimeout(150);
     ok(await panel.getByRole('button',{name:'Upload a list',exact:true}).isVisible(),'bottom-level submenu opens in place');
+    ok(await panel.getByRole('button',{name:/^Price review/}).count()===1,'pages stay listed in their own section');
+
     await page.screenshot({path:`${OUT}/desktop-light-shell-open.png`}); await axe(page,'section panel open');
     // pin from the panel moves it to the top; unpin removes it
     await panel.getByRole('button',{name:'Pin Distributors'}).click(); await page.waitForTimeout(150);
-    ok(await main.getByRole('list',{name:'Pinned'}).getByRole('button',{name:'Distributors',exact:true}).count()===1,'pin adds the item to Pinned');
+    ok(await rec.getByRole('button',{name:'Distributors',exact:true}).count()===1,'pin adds the item to the top of Recents');
     await panel.getByRole('button',{name:'Unpin Distributors'}).click(); await page.waitForTimeout(150);
-    ok(await main.getByRole('list',{name:'Pinned'}).getByRole('button',{name:'Distributors',exact:true}).count()===0,'unpin removes it from the top');
+    ok(await rec.getByRole('button',{name:'Distributors',exact:true}).count()===0,'unpin removes it from the top');
     // admin-only items
     await page.keyboard.press('Escape'); await main.getByRole('button',{name:'Settings',exact:true}).click(); await page.waitForTimeout(150);
     ok(await page.getByRole('navigation',{name:'Settings menu'}).getByRole('button',{name:'Cost and markup',exact:true}).count()===1,'admin sees Cost and markup');
     await page.keyboard.press('Escape'); await main.getByRole('button',{name:'Vendors',exact:true}).click(); await page.waitForTimeout(150);
+    await panel.getByRole('button',{name:/^Directory/}).click(); await page.waitForTimeout(100);
     // navigate closes panel and updates breadcrumb
     await panel.getByRole('button',{name:'Terms and portals',exact:true}).click(); await page.waitForTimeout(200);
     ok(!(await panel.isVisible().catch(()=>false)),'choosing a page closes the panel');
     ok(await page.getByRole('navigation',{name:'Breadcrumb'}).getByText('Terms and portals').isVisible(),'breadcrumb follows the page');
-    ok(await main.getByRole('list',{name:'Recent'}).getByRole('button',{name:'Parts (SKUs)',exact:true}).count()===1 && await main.getByRole('list',{name:'Recent'}).getByRole('button',{name:'Terms and portals',exact:true}).count()===0,'previous page appears in Recent, the current page does not repeat there');
+    ok(await rec.getByRole('button',{name:'Parts (SKUs)',exact:true}).count()===1 && await rec.getByRole('button',{name:'Terms and portals',exact:true}).getAttribute('aria-current')==='page','previous page stays in Recents and the new current page is added, highlighted');
     // Esc closes
     await main.getByRole('button',{name:/^Inventory/}).click(); await page.keyboard.press('Escape'); await page.waitForTimeout(150);
     ok(!(await page.getByRole('navigation',{name:'Inventory menu'}).isVisible().catch(()=>false)),'Escape closes the panel');
@@ -48,7 +54,8 @@ for (const theme of ['light','dark']) {
     await page.getByRole('navigation',{name:'Breadcrumb'}).getByRole('button').first().click(); await page.waitForTimeout(200);
     await axe(page,'breadcrumb menu (open)');
     await page.getByRole('menuitem',{name:/^Inventory/}).hover(); await page.waitForTimeout(300);
-    ok(await page.getByRole('menuitem',{name:/Stock by vendor/}).isVisible(),'first crumb lists every section with fly-outs');
+    await page.getByRole('menuitem',{name:/^Stock$/}).hover(); await page.waitForTimeout(300);
+    ok(await page.getByRole('menuitem',{name:/Parts by vendor/}).isVisible(),'first crumb lists every section with fly-outs');
     await page.screenshot({path:`${OUT}/desktop-light-shell-crumb.png`}); await page.keyboard.press('Escape'); await page.keyboard.press('Escape');
     // collapse to icons
     await main.getByRole('button',{name:'Collapse sidebar'}).click(); await page.waitForTimeout(300);
@@ -78,6 +85,15 @@ for (const theme of ['light','dark']) {
     ok(await page.getByRole('option',{name:/Receiving/}).isVisible(),'Ctrl K search finds Receiving'); await axe(page,'search open'); await page.keyboard.press('Escape');
   }
   ok(errs.length===0,`no console errors (${theme}) ${errs.slice(0,2)}`); await ctx.close();
+}
+{ // dark navy sidebar tone (the Hub keeps its dark sidebar)
+  const ctx = await b.newContext({viewport:{width:1484,height:722},reducedMotion:'reduce'}); const page = await ctx.newPage();
+  await page.goto(`${BASE}?tone=dark#shell`); await page.waitForTimeout(400);
+  const main = page.getByRole('navigation',{name:'Main menu'});
+  await main.getByRole('button',{name:'Vendors',exact:true}).click(); await page.waitForTimeout(200);
+  await page.getByRole('navigation',{name:'Vendors menu'}).getByRole('button',{name:/^Directory/}).click(); await page.waitForTimeout(150);
+  ok(await page.locator('.tone-sidebar').count()===1,'dark sidebar tone applies to the sidebar only');
+  await page.screenshot({path:`${OUT}/desktop-light-shell-dark-sidebar.png`}); await axe(page,'dark sidebar tone'); await ctx.close();
 }
 const ph = await b.newContext({viewport:{width:390,height:844},deviceScaleFactor:2,reducedMotion:'reduce'}); const pg=await ph.newPage();
 await pg.goto(`${BASE}#portal`); await pg.waitForTimeout(400);

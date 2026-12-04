@@ -1,0 +1,35 @@
+name: Release
+
+# Creates the GitHub release and tag by itself when a merge to main changes the version in design-system/package.json.
+# Nobody has to click "create release". The notes are the matching section of design-system/CHANGELOG.md.
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - design-system/package.json
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Create release
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Create the release if this version has none
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          VERSION=$(node -p "require('./design-system/package.json').version")
+          TAG="v${VERSION}"
+          if gh release view "$TAG" >/dev/null 2>&1; then echo "Release $TAG already exists."; exit 0; fi
+          # Notes: the CHANGELOG section that starts with this version, up to the next section.
+          awk -v v="$VERSION" '$0 ~ "^## v?"v"( |$)" {on=1; next} on && /^## / {exit} on {print}' design-system/CHANGELOG.md > /tmp/notes.md
+          [ -s /tmp/notes.md ] || echo "Release $TAG. See design-system/CHANGELOG.md." > /tmp/notes.md
+          gh release create "$TAG" --target "${GITHUB_SHA}" --title "$TAG" --notes-file /tmp/notes.md

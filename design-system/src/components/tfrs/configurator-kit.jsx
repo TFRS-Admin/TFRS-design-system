@@ -45,7 +45,8 @@ export function OptionCard({ title, description, price, image, selected, onSelec
 
 /** Dense yes/no line for small parts (gun locks, cameras, labels). */
 export function CompactCheckRow({ label, detail, price, checked, onCheckedChange, id }) {
-  const rid = id || React.useId();
+  const autoId = React.useId();
+  const rid = id || autoId;
   return (
     <div className="flex items-center gap-3 border-b py-2 last:border-b-0">
       <Checkbox id={rid} checked={checked} onCheckedChange={(v) => onCheckedChange?.(!!v)} />
