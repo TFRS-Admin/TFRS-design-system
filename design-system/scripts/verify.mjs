@@ -5,7 +5,7 @@ const { chromium } = createRequire(import.meta.url)('playwright');
 import AxeBuilder from '@axe-core/playwright';
 import fs from 'node:fs';
 const BASE = process.env.BASE || 'http://localhost:4173/';
-const views = ['system', 'polish', 'hub', 'catalog', 'review', 'record', 'documents', 'reports', 'integrations', 'states', 'batch1', 'configurator', 'website', 'shell', 'portal', 'kit'];
+const views = ['system', 'polish', 'hub', 'catalog', 'review', 'record', 'documents', 'reports', 'integrations', 'states', 'batch1', 'vendor', 'configurator', 'website', 'shell', 'portal', 'kit'];
 fs.mkdirSync('reports/shots', { recursive: true });
 const browser = await chromium.launch();
 const results = []; let blocking = 0;

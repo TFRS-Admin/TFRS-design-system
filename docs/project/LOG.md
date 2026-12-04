@@ -168,3 +168,7 @@
 - Replaced Launchpad with a role-aware Needs attention queue and per-workspace quick actions; Hub menu is Option A (by object) with a Vendor alerts group aligned to SPEC-hub-vendor-catalog. Stock-level queue removed at Travis's request.
 - Sourced batch 1 from 21st.dev (NotificationInbox, ActivityTimeline, TagInput, TreeBrowser), rebuilt clean on our parts, four states each. Picks list: COMPONENT-SOURCING-BATCH-1.md in project files; private 21st list "TFRS Component Picks (to review)".
 - Gates green: contrast 60/60, 0 raw colors, verify (axe, 390 px, keyboard), verify-shell.
+
+## 2026-12-04 Vendor profile redesign (Travis: "feels sloppily put together")
+- Designed the vendor profile in the showcase (`Vendor profile` view): header with status and Verified, one facts strip (markup admin-only), tabs Overview, Catalog, Price files, Contacts (admin), Alerts, Activity. Overview leads with Needs attention, then Terms and pricing, with contact, portals and notes beside it.
+- Gates green: contrast 60/60, 0 raw colors, verify (axe, 390 px, keyboard), verify-shell. Hub page not changed yet; waiting on Travis's approval of the layout.

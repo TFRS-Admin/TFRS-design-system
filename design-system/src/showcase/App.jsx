@@ -58,13 +58,14 @@ import { MetricsBar, TrendChart, BarList } from '@/components/tfrs/insights';
 import { DocumentGrid } from '@/components/tfrs/document-grid';
 import { MediaGrid } from '@/components/tfrs/media-grid';
 import { RequestInspector } from '@/components/tfrs/request-inspector';
+import { VendorProfileView } from './vendor-profile-view';
 import { SKUS, QUEUE } from './data';
 import { cn } from '@/lib/utils';
 const SHOTS = import.meta.glob('./review/*.jpg', { eager: true, import: 'default' });
 import tokens from '../../tokens/tokens.json';
 import contrast from '../../reports/contrast.json';
 
-const VIEWS = [['system', 'System'], ['shell', 'Sidebar'], ['portal', 'Portal'], ['kit', 'Boards, quotes, sign-in'], ['polish', 'Before / after'], ['hub', 'Hub dashboard'], ['catalog', 'SKU catalog'], ['review', 'Price review'], ['record', 'SKU record'], ['documents', 'Documents'], ['reports', 'Reports'], ['integrations', 'Integrations'], ['states', 'States & inputs'], ['batch1', 'Inbox, timeline, tags, tree'], ['configurator', 'Configurator'], ['website', 'tx1rs.com']];
+const VIEWS = [['system', 'System'], ['shell', 'Sidebar'], ['portal', 'Portal'], ['kit', 'Boards, quotes, sign-in'], ['polish', 'Before / after'], ['hub', 'Hub dashboard'], ['catalog', 'SKU catalog'], ['review', 'Price review'], ['record', 'SKU record'], ['documents', 'Documents'], ['reports', 'Reports'], ['integrations', 'Integrations'], ['states', 'States & inputs'], ['batch1', 'Inbox, timeline, tags, tree'], ['vendor', 'Vendor profile'], ['configurator', 'Configurator'], ['website', 'tx1rs.com']];
 const getView = () => (typeof location !== 'undefined' && location.hash.slice(1)) || 'system';
 
 export default function App() {
@@ -305,12 +306,12 @@ const NAV = [
   { id: 'footer', items: [{ id: 'states', label: 'States and inputs', icon: Settings, roles: ['admin'] }] },
 ];
 const HUB_WORKSPACES = [{ id: 'hub', name: 'Vendor and Catalog Hub', short: 'VC' }, { id: 'client', name: 'Client Hub', short: 'CH' }, { id: 'ops', name: 'Operations Hub', short: 'OP' }];
-const HUB_VIEWS = ['hub', 'catalog', 'review', 'documents', 'reports', 'integrations', 'states'];
+const HUB_VIEWS = ['vendor', 'hub', 'catalog', 'review', 'documents', 'reports', 'integrations', 'states'];
 function HubApp({ view, go, actions }) {
   const [custom, setCustom] = React.useState({ pins: ['review'] });
   return (
     <AppShell workspaces={HUB_WORKSPACES} agency={{ short: 'TF', name: 'Texas First Response' }} workspaceId="hub" nav={NAV} roles={['admin']} product="Fleet Database"
-      activeId={view === 'record' ? 'catalog' : view} onNavigate={(id) => HUB_VIEWS.includes(id) && go(id)} initialRecents={['catalog', 'documents']}
+      activeId={view === 'record' || view === 'vendor' ? 'catalog' : view} onNavigate={(id) => HUB_VIEWS.includes(id) && go(id)} initialRecents={['catalog', 'documents']}
       customization={custom} onCustomizationChange={setCustom} onCustomizationReset={() => setCustom({})}
       user={{ name: 'Travis D.', initials: 'TD', role: 'Admin' }} actions={actions}>
       {view === 'hub' && <HubDashboard go={go} />}
@@ -322,6 +323,7 @@ function HubApp({ view, go, actions }) {
       {view === 'integrations' && <Integrations />}
       {view === 'states' && <StatesView />}
       {view === 'batch1' && <Batch1View />}
+      {view === 'vendor' && <VendorProfileView />}
     </AppShell>
   );
 }
