@@ -172,3 +172,4 @@
 ## 2026-12-04 Vendor profile redesign (Travis: "feels sloppily put together")
 - Designed the vendor profile in the showcase (`Vendor profile` view): header with status and Verified, one facts strip (markup admin-only), tabs Overview, Catalog, Price files, Contacts (admin), Alerts, Activity. Overview leads with Needs attention, then Terms and pricing, with contact, portals and notes beside it.
 - Gates green: contrast 60/60, 0 raw colors, verify (axe, 390 px, keyboard), verify-shell. Hub page not changed yet; waiting on Travis's approval of the layout.
+- Reworked the vendor profile around the supplier we deal with (Travis: Whelen comes through GT Distributors, call for every price). Profile is GT Distributors with "How to order", "Waiting on GT", who to call, a Price requests log and Whelen under Brands and parts. Gates green.
