@@ -1,5 +1,5 @@
 import * as React from 'react';
-import { Check, ChevronDown, ChevronRight, ChevronUp, Menu, PanelLeftClose, PanelLeftOpen, Pin, Rocket, Search, SlidersHorizontal, X, Zap } from 'lucide-react';
+import { Check, ChevronDown, ChevronRight, ChevronUp, Menu, PanelLeftClose, PanelLeftOpen, Pin, Search, SlidersHorizontal, X, Zap } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { Sheet, SheetContent, SheetTitle } from '@/components/ui/sheet';
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip';
@@ -11,7 +11,7 @@ import { NavCustomizer } from './nav-customizer';
 import { ancestorIds, applyNavCustomization, filterNav, findPath, firstLeaf, flattenNav, itemById, togglePin } from './nav-utils';
 
 // App shell for every TFRS app except the configurator. Modeled on the GoHighLevel sub-account layout Travis chose (2026-12-03 video):
-//   workspace rail | main menu (launchpad, pinned and recent pages, sections, settings) | section panel that opens beside it |
+//   workspace rail | main menu (needs-attention queue, quick actions, recent pages, sections, settings) | section panel that opens beside it |
 //   breadcrumb top bar where every crumb is a menu | collapses to one icon column.
 // nav = [{ id, items: [Item] }] with Item = { id, label, icon?, href?, badge?, roles?, children? }. The "footer" group sits under a divider.
 const focusRing = 'outline-none focus-visible:ring-2 focus-visible:ring-ring';
@@ -104,10 +104,9 @@ function MainRow({ item, active, compact, onClick, trailing, pinned, onTogglePin
   return hint ? <Tooltip><TooltipTrigger asChild>{row}</TooltipTrigger><TooltipContent side="right">{item.label}<Kbd className="ml-2">{hint}</Kbd></TooltipContent></Tooltip> : row;
 }
 
-function MainPanel({ title, ws, nav, activeId, pathIds, launchpad, quickActions, recentItems, pins, onTogglePin, onNavigate, onSections, openSectionId, collapsed, onToggleCollapsed, onSearch, onEdit, inline, workspaces, onWorkspaceChange, agency }) {
+function MainPanel({ title, ws, nav, activeId, pathIds, attention, quickActions, recentItems, pins, onTogglePin, onNavigate, onSections, openSectionId, collapsed, onToggleCollapsed, onSearch, onEdit, inline, workspaces, onWorkspaceChange, agency }) {
   const [open, toggle] = useOpenSet(nav, activeId);
   const sectionClick = (s) => { if (!s.children?.length) onNavigate(s.id, s); else if (inline) toggle(s.id); else onSections(s.id); };
-  const LaunchIcon = launchpad?.icon || Rocket;
   const groups = nav.map((g) => g.items);
   const mark = (agency?.short || ws?.short || 'TF');
   const header = collapsed ? (
@@ -123,14 +122,18 @@ function MainPanel({ title, ws, nav, activeId, pathIds, launchpad, quickActions,
       <div className={cn('flex h-12 shrink-0 items-center', collapsed ? 'justify-center' : 'px-3')}>{header}</div>
       <div className={cn('min-h-0 flex-1 overflow-y-auto pb-3', collapsed ? 'flex flex-col items-center gap-1 px-1' : 'px-2')}>
         {collapsed && <button type="button" aria-label="Expand sidebar" aria-expanded={false} onClick={onToggleCollapsed} className={cn('grid size-8 place-items-center rounded-md text-muted-foreground hover:text-foreground', focusRing)}><PanelLeftOpen className="size-4" /></button>}
-        {launchpad && (
-          <div className={cn(!collapsed && 'mb-3 rounded-lg border bg-background')}>
-            <MainRow item={{ ...launchpad, icon: LaunchIcon }} compact={collapsed} active={activeId === launchpad.id} onClick={() => onNavigate(launchpad.id, launchpad)} />
-            {!collapsed && launchpad.progress != null && <div className="mx-2 h-0.5 rounded-full bg-border"><div className="h-full rounded-full bg-primary" style={{ width: `${launchpad.progress}%` }} /><span className="sr-only">{launchpad.progress}% complete</span></div>}
-            {quickActions && (
+        {(attention?.length > 0 || quickActions?.length > 0) && (
+          <div className={cn(!collapsed && 'mb-3 rounded-lg border bg-background py-1')}>
+            {attention?.length > 0 && !collapsed && <div className="px-2 pb-0.5 pt-1"><h2 className="text-[10.5px] font-semibold uppercase tracking-wide text-muted-foreground">Needs attention</h2></div>}
+            {attention?.length > 0 && (
+              <ul aria-label="Needs attention" className={cn('grid gap-px', collapsed && 'justify-items-center')}>
+                {attention.map((it) => <li key={it.id}><MainRow item={it} compact={collapsed} active={it.id === activeId} onClick={() => onNavigate(it.id, it)} /></li>)}
+              </ul>
+            )}
+            {quickActions?.length > 0 && (
               <DropdownMenu modal={false}><DropdownMenuTrigger className={cn(collapsed ? 'grid size-8 place-items-center rounded-md text-muted-foreground hover:text-foreground' : 'flex h-8 w-full items-center gap-2.5 px-2 text-[13px] text-muted-foreground hover:text-foreground', focusRing)} aria-label="Quick actions">
                 <Zap className="size-[15px] shrink-0" aria-hidden />{!collapsed && <><span className="truncate">Quick actions</span><ChevronRight className="ml-auto size-3.5" aria-hidden /></>}</DropdownMenuTrigger>
-                <DropdownMenuContent side="right" align="start">{quickActions.map((a) => <DropdownMenuItem key={a.id} onSelect={() => onNavigate(a.id, a)}>{a.icon && <a.icon />}{a.label}</DropdownMenuItem>)}</DropdownMenuContent></DropdownMenu>
+                <DropdownMenuContent side="right" align="start"><DropdownMenuLabel>Quick actions</DropdownMenuLabel>{quickActions.map((a) => <DropdownMenuItem key={a.id} onSelect={() => onNavigate(a.id, a)}>{a.icon && <a.icon />}{a.label}</DropdownMenuItem>)}</DropdownMenuContent></DropdownMenu>
             )}
           </div>
         )}
@@ -195,7 +198,7 @@ function Breadcrumbs({ nav, path, onNavigate }) {
 }
 
 export function AppShell({
-  workspaces: allWorkspaces, agency, workspaceId, onWorkspaceChange, nav, activeId, onNavigate, product, roles = [], launchpad, quickActions, initialRecents = [],
+  workspaces: allWorkspaces, agency, workspaceId, onWorkspaceChange, nav, activeId, onNavigate, product, roles = [], attention, quickActions, initialRecents = [],
   customization, onCustomizationChange, onCustomizationReset, user, onSignOut, actions, defaultCollapsed = false, sidebarTone = 'light', children,
 }) {
   // Sub-account style: a person sees only the workspaces their role allows; leadership sees all.
@@ -240,7 +243,7 @@ export function AppShell({
   const go = (id, item) => { setSearchOpen(false); setMobileOpen(false); setOpenSectionId(null); onNavigate?.(id, item); };
   recentRef.current = recentItems; goRef.current = go;
   const onTogglePin = (id) => onCustomizationChange?.(togglePin(custom, id));
-  const mainProps = { nav: visible, activeId, pathIds, launchpad, quickActions, recentItems, pins, onTogglePin: onCustomizationChange ? onTogglePin : undefined, onNavigate: go, onSearch: () => setSearchOpen(true), onEdit: onCustomizationChange ? () => setEditOpen(true) : undefined, agency, ws, title: product, workspaces, onWorkspaceChange };
+  const mainProps = { nav: visible, activeId, pathIds, attention, quickActions, recentItems, pins, onTogglePin: onCustomizationChange ? onTogglePin : undefined, onNavigate: go, onSearch: () => setSearchOpen(true), onEdit: onCustomizationChange ? () => setEditOpen(true) : undefined, agency, ws, title: product, workspaces, onWorkspaceChange };
 
   return (
     <TooltipProvider delayDuration={200}>

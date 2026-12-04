@@ -65,6 +65,16 @@ const SUPPLY_NAV = [{ id: 'main', items: [
   { id: 'orders', label: 'Orders', icon: ShoppingCart, href: '#orders' },
 ] }];
 
+// What needs a person today, and the actions staff reach for most, per workspace. Counts are placeholders in the demo.
+const EXTRAS = {
+  hub: { attention: [{ id: 'price-review', label: 'Price review', icon: Upload, badge: 5, href: '#review' }, { id: 'low-stock', label: 'Low stock', icon: Tags, badge: 3, href: '#low-stock' }],
+    quick: [{ id: 'new-sku', label: 'New SKU', icon: Plus }, { id: 'upload-list', label: 'Upload a price list', icon: Upload }, { id: 'new-po', label: 'New purchase order', icon: Plus }, { id: 'new-bundle', label: 'New bundle', icon: Boxes }] },
+  client: { attention: [{ id: 'intel-review', label: 'Review queue', icon: Rocket, badge: 8, href: '#intel-review' }, { id: 'requests', label: 'Client requests', icon: MessageSquare, badge: 2, href: '#requests' }],
+    quick: [{ id: 'new-agency', label: 'New agency', icon: Building2 }, { id: 'new-contact', label: 'New contact', icon: Users }, { id: 'invite', label: 'Invite to portal', icon: Plus }] },
+  supply: { attention: [{ id: 'orders', label: 'Orders to ship', icon: ShoppingCart, badge: 4, href: '#orders' }],
+    quick: [{ id: 'new-listing', label: 'New listing', icon: Plus }] },
+};
+
 /** The shell the logged-in website portal and the configurator both use: same chrome, nav and brand layer. */
 export function FamilyShell({ active, actions, children, collapsed = false }) {
   const [custom, setCustom] = React.useState({ pins: ['configurator'] });
@@ -78,15 +88,15 @@ export function FamilyShell({ active, actions, children, collapsed = false }) {
 export function ShellDemo({ variant = 'hub', roles = ['admin'], actions, sidebarTone = typeof location !== 'undefined' && location.search.includes('tone=dark') ? 'dark' : 'light' }) {
   const [ws, setWs] = React.useState('hub');
   const [active, setActive] = React.useState(variant === 'portal' ? 'open' : 'skus');
-  const [custom, setCustom] = React.useState({ pins: variant === 'portal' ? [] : ['price-review', 'by-vendor', 'pos'] });
+  const [custom, setCustom] = React.useState({ pins: variant === 'portal' ? [] : ['by-vendor', 'pos', 'skus'] });
   const nav = variant === 'portal' ? PORTAL_NAV : ws === 'hub' ? HUB_NAV : ws === 'client' ? CLIENT_NAV : SUPPLY_NAV;
   const workspaces = variant === 'portal' ? null : [{ id: 'hub', name: 'Vendor and Catalog Hub', short: 'VC' }, { id: 'client', name: 'Client Hub', short: 'CH', roles: ['admin', 'leadership'] }, { id: 'supply', name: 'TFRSupply', short: 'TS' }];
   const first = { hub: 'skus', client: 'municipalities', supply: 'listings' };
   return (
     <AppShell workspaces={workspaces} agency={{ short: 'TF', name: 'Texas First Response' }} workspaceId={ws} onWorkspaceChange={(id) => { setWs(id); setActive(first[id]); }}
       sidebarTone={sidebarTone} nav={nav} activeId={active} onNavigate={(id) => setActive(id)} product={variant === 'portal' ? 'Agency portal' : 'Hub'} roles={roles}
-      launchpad={variant === 'portal' ? undefined : { id: 'launchpad', label: 'Launchpad', icon: Rocket, progress: 40 }}
-      quickActions={variant === 'portal' ? undefined : [{ id: 'new-sku', label: 'New SKU', icon: Plus }, { id: 'new-po', label: 'New purchase order', icon: Plus }]}
+      attention={variant === 'portal' ? undefined : EXTRAS[ws].attention}
+      quickActions={variant === 'portal' ? [{ id: 'new-build', label: 'Start a new build', icon: Plus }, { id: 'ask', label: 'Ask for a quote', icon: MessageSquare }] : EXTRAS[ws].quick}
       initialRecents={variant === 'portal' ? [] : ['vendor-list', 'categories']}
       customization={custom} onCustomizationChange={setCustom} onCustomizationReset={() => setCustom({})}
       user={{ name: 'Sample User', initials: 'SU', role: variant === 'portal' ? 'Agency buyer' : 'Admin' }} actions={actions}>
