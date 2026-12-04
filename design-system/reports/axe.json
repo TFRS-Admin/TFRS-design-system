@@ -40,6 +40,10 @@
   "violations": []
  },
  {
+  "label": "desktop/light/batch1",
+  "violations": []
+ },
+ {
   "label": "desktop/light/configurator",
   "violations": []
  },
@@ -97,6 +101,10 @@
  },
  {
   "label": "desktop/dark/states",
+  "violations": []
+ },
+ {
+  "label": "desktop/dark/batch1",
   "violations": []
  },
  {

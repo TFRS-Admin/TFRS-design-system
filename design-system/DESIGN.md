@@ -87,6 +87,7 @@ Button (default, brand, secondary, outline, ghost, destructive, destructive-outl
 |---|---|---|
 | AppShell (nested sidebar) | GoHighLevel layout from Travis's video, 21st Sidebar and Dashboard Shell for details | Workspace rail, Pinned and Recent, sections with panels, customize, icon collapse, breadcrumb menus, phone drawer, skip link. The old navy AppShell is retired |
 | ApprovalQueue | Approval Queue (my / karaui) | Retargeted to SKU price changes. Kept tabs with counts, bulk bar, reject-reason dialog, undo toast and j/k/x/a/r keys. Dropped motion/react and the private toast stack |
+| NotificationInbox, ActivityTimeline, TagInput, TreeBrowser | 21st.dev picks 8245, 28340, 18100, 27939 (see COMPONENT-SOURCING-BATCH-1) | Patterns only, rebuilt clean on our parts; licences not stated on 21st, so no source code was copied. No animation libraries, no new dependencies. |
 | StatCard + Sparkline | Stat Card (aadixc0de / chatcn) | Removed its injected `--chatcn-*` palette. Delta tone follows `goodDirection` |
 | Stepper | Configuration Stepper (shadcnspace) | Replaced the hard-coded teal. Now an `<ol>` with `aria-current="step"`; only completed steps can be clicked |
 | ChoiceCardGroup | Choice Cards (felipemenezes098) | Whole card is the Radix radio or checkbox. Price add-on in mono |

@@ -7,6 +7,8 @@
 - verify-shell updated for the one Recents list and three levels.
 - New `sidebarTone="dark"` option on the shell keeps a dark navy sidebar (Hub). Default stays light.
 - Rail workspace icons are light gray rounded squares with blue letters (were circles).
+- New components from 21st.dev picks (rebuilt clean, no new dependencies): NotificationInbox, ActivityTimeline, TagInput, TreeBrowser, each with loading, empty, error and full. Showcase view "Inbox, timeline, tags, tree".
+- Launchpad replaced by a "Needs attention" queue (`attention` prop, role-aware) with per-workspace quick actions.
 - Releases now create themselves: merging a change to `design-system/package.json` version publishes the tag and release (.github/workflows/release.yml). Nobody creates releases by hand.
 
 ## v2.0.0 (2026-12-03, approved by Travis)

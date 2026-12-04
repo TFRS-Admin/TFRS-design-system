@@ -163,3 +163,8 @@
 ## 2026-12-04 Rail tiles and automatic releases (Travis)
 - Rail workspace icons: light gray rounded squares with blue letters (`.ws-tile`, tokens only).
 - Travis does not want to create releases by hand. Added `.github/workflows/release.yml`: a merge that changes the version in design-system/package.json creates the tag and release with the CHANGELOG notes. Tier 2 (CI change): needs his approval on PR #5. Version set to 2.0.1.
+
+## 2026-12-04 Needs attention box, vendor alerts menu, component batch 1
+- Replaced Launchpad with a role-aware Needs attention queue and per-workspace quick actions; Hub menu is Option A (by object) with a Vendor alerts group aligned to SPEC-hub-vendor-catalog. Stock-level queue removed at Travis's request.
+- Sourced batch 1 from 21st.dev (NotificationInbox, ActivityTimeline, TagInput, TreeBrowser), rebuilt clean on our parts, four states each. Picks list: COMPONENT-SOURCING-BATCH-1.md in project files; private 21st list "TFRS Component Picks (to review)".
+- Gates green: contrast 60/60, 0 raw colors, verify (axe, 390 px, keyboard), verify-shell.
