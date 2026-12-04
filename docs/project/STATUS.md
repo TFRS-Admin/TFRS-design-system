@@ -25,7 +25,7 @@ The design system (colors, type, 55 component files, a showcase) is imported und
 - T-003 waits on the owner approving the design-system spec
 
 ## Needs the owner
-- [ ] Review the sidebar menu fix PR (side-by-side pictures in the thread), then create the v2.0.1 release in GitHub (sessions get 403 on releases). Notes are in design-system/CHANGELOG.md.
+- [ ] Review the sidebar menu fix PR (side-by-side pictures in the thread), then merge. The v2.0.1 release is created automatically on merge (new release workflow, Tier 2 so it needs his approval).
 
 ## Next up
 1. T-003

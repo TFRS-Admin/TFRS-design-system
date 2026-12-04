@@ -29,7 +29,7 @@ function WsButton({ ws, active, onClick }) {
   return (
     <Tooltip><TooltipTrigger asChild>
       <button type="button" aria-label={ws.name} aria-current={active ? 'true' : undefined} onClick={onClick}
-        className={cn('grid size-7 place-items-center rounded-full font-display text-[10px] font-bold uppercase', focusRing, active ? 'bg-primary text-primary-foreground ring-2 ring-ring ring-offset-2 ring-offset-background' : 'bg-muted text-muted-foreground hover:text-foreground')}>{ws.short}</button>
+        className={cn('ws-tile grid size-8 place-items-center rounded-lg font-display text-[11px] font-bold uppercase', focusRing)}>{ws.short}</button>
     </TooltipTrigger><TooltipContent side="right">{ws.name}</TooltipContent></Tooltip>
   );
 }
@@ -111,7 +111,7 @@ function MainPanel({ title, ws, nav, activeId, pathIds, launchpad, quickActions,
   const groups = nav.map((g) => g.items);
   const mark = (agency?.short || ws?.short || 'TF');
   const header = collapsed ? (
-    <DropdownMenu modal={false}><DropdownMenuTrigger className={cn('mx-auto grid size-7 place-items-center rounded-full bg-primary font-display text-[10px] font-bold text-primary-foreground', focusRing)} aria-label={`Workspace: ${ws?.name || title}`}>{mark}</DropdownMenuTrigger>
+    <DropdownMenu modal={false}><DropdownMenuTrigger className={cn('ws-tile mx-auto grid size-8 place-items-center rounded-lg font-display text-[11px] font-bold', focusRing)} aria-label={`Workspace: ${ws?.name || title}`}>{mark}</DropdownMenuTrigger>
       <DropdownMenuContent side="right" align="start"><DropdownMenuLabel>Workspaces</DropdownMenuLabel>{workspaces?.map((w) => <DropdownMenuItem key={w.id} onSelect={() => onWorkspaceChange?.(w.id)}>{w.name}{w.id === ws?.id && <Check className="ml-auto" />}</DropdownMenuItem>)}</DropdownMenuContent></DropdownMenu>
   ) : (
     <div className="flex min-w-0 items-center gap-2"><span aria-hidden className="grid size-6 shrink-0 place-items-center rounded-md bg-primary font-display text-[9px] font-bold text-primary-foreground">{mark}</span>

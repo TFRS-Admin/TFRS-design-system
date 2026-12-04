@@ -22,7 +22,7 @@
 | T-015 | Travis approval: design system approved | P-002 | 2 | T-014 | done | | Travis says "design system approved" | Travis said "Approved" twice on 2026-12-03 after the premium redo. App plans are unblocked |
 | T-016 | Tag v2.0.0 and publish the changelog | P-002 | 1 | T-015 | done | | Release v2.0.0 exists | Travis published it 2026-12-03 23:23 UTC; tag points at 8658d8e (verified) |
 | T-017 | v2.1.0: kanban, calendar, Gantt for the Employee Portal | P-002 | 2 | T-016 | todo | | Each passes the gates; jobs board performance check | Needed only by the website Employee Portal |
-| T-018 | Sidebar menu fix to match Travis's GHL recording (v2.0.1) | P-002 | 1 | T-016 | doing | | Three levels, one Recents list, flat rows; verify-shell green; Travis confirms the look | PR #5. Travis creates the v2.0.1 release; apps on v2.0.0 re-run install-into-app.sh |
+| T-018 | Sidebar menu fix to match Travis's GHL recording (v2.0.1) | P-002 | 1 | T-016 | doing | | Three levels, one Recents list, flat rows; verify-shell green; Travis confirms the look | PR #5. Release v2.0.1 is created automatically on merge (release workflow); apps on v2.0.0 re-run install-into-app.sh |
 
 ## Rules
 - Rows are in the order to work on them. `Depends on` is `none` or a comma-separated list of task IDs.

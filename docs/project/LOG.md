@@ -159,3 +159,7 @@
 
 ## 2026-12-04 Dark sidebar option (Travis: "I don't want to change color scheme")
 - Added `sidebarTone="dark"` to the shell (navy sidebar tokens, sidebar only; default light). Hub uses it on its trial branch. verify-shell has a new axe check for it (green).
+
+## 2026-12-04 Rail tiles and automatic releases (Travis)
+- Rail workspace icons: light gray rounded squares with blue letters (`.ws-tile`, tokens only).
+- Travis does not want to create releases by hand. Added `.github/workflows/release.yml`: a merge that changes the version in design-system/package.json creates the tag and release with the CHANGELOG notes. Tier 2 (CI change): needs his approval on PR #5. Version set to 2.0.1.
