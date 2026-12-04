@@ -20,8 +20,9 @@
 | T-013 | Install recipe per stack and trial install on a branch in each app repo (no merge) | P-002 | 2 | T-011 | done | | Builds and shows one system-built screen in tfrs-ops-hub, tx1rs-website-new and tfrs-vehicle-configurator-1 branches; Base44 setup clashes written down | Local branches `agent/ds-v2-trial` only, not pushed or merged. Result: all three build clean (install-into-app.sh). Clash: the install overwrites each app's 50ish shadcn ui files, index.css and tailwind config (originals kept as .pre-ds); app screens not yet restyled or visually checked |
 | T-014 | Review artifact: one screen per app, light, dark, phone, plus shell; run verify.mjs | P-002 | 2 | T-012, T-013 | done | | All gates green; artifact published privately for Travis | Review page: https://claude.ai/artifact/UddqsCQyWnqjMutunpaWB1 . Before and after for the Hub not done (app screens not restyled yet) |
 | T-015 | Travis approval: design system approved | P-002 | 2 | T-014 | done | | Travis says "design system approved" | Travis said "Approved" twice on 2026-12-03 after the premium redo. App plans are unblocked |
-| T-016 | Tag v2.0.0 and publish the changelog | P-002 | 1 | T-015 | blocked | | Release v2.0.0 exists | Travis creates the release in the GitHub UI (sessions get 403) |
+| T-016 | Tag v2.0.0 and publish the changelog | P-002 | 1 | T-015 | done | | Release v2.0.0 exists | Travis published it 2026-12-03 23:23 UTC; tag points at 8658d8e (verified) |
 | T-017 | v2.1.0: kanban, calendar, Gantt for the Employee Portal | P-002 | 2 | T-016 | todo | | Each passes the gates; jobs board performance check | Needed only by the website Employee Portal |
+| T-018 | Sidebar menu fix to match Travis's GHL recording (v2.0.1) | P-002 | 1 | T-016 | doing | | Three levels, one Recents list, flat rows; verify-shell green; Travis confirms the look | PR #5. Travis creates the v2.0.1 release; apps on v2.0.0 re-run install-into-app.sh |
 
 ## Rules
 - Rows are in the order to work on them. `Depends on` is `none` or a comma-separated list of task IDs.
