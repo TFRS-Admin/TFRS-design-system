@@ -243,7 +243,8 @@ export function AppShell({
   const go = (id, item) => { setSearchOpen(false); setMobileOpen(false); setOpenSectionId(null); onNavigate?.(id, item); };
   recentRef.current = recentItems; goRef.current = go;
   const onTogglePin = (id) => onCustomizationChange?.(togglePin(custom, id));
-  const mainProps = { nav: visible, activeId, pathIds, attention, quickActions, recentItems, pins, onTogglePin: onCustomizationChange ? onTogglePin : undefined, onNavigate: go, onSearch: () => setSearchOpen(true), onEdit: onCustomizationChange ? () => setEditOpen(true) : undefined, agency, ws, title: product, workspaces, onWorkspaceChange };
+  const attentionVisible = attention?.filter((a) => !a.roles || a.roles.some((r) => roles.includes(r)));
+  const mainProps = { nav: visible, activeId, pathIds, attention: attentionVisible, quickActions, recentItems, pins, onTogglePin: onCustomizationChange ? onTogglePin : undefined, onNavigate: go, onSearch: () => setSearchOpen(true), onEdit: onCustomizationChange ? () => setEditOpen(true) : undefined, agency, ws, title: product, workspaces, onWorkspaceChange };
 
   return (
     <TooltipProvider delayDuration={200}>
