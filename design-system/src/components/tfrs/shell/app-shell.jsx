@@ -196,7 +196,7 @@ function Breadcrumbs({ nav, path, onNavigate }) {
 
 export function AppShell({
   workspaces: allWorkspaces, agency, workspaceId, onWorkspaceChange, nav, activeId, onNavigate, product, roles = [], launchpad, quickActions, initialRecents = [],
-  customization, onCustomizationChange, onCustomizationReset, user, onSignOut, actions, defaultCollapsed = false, children,
+  customization, onCustomizationChange, onCustomizationReset, user, onSignOut, actions, defaultCollapsed = false, sidebarTone = 'light', children,
 }) {
   // Sub-account style: a person sees only the workspaces their role allows; leadership sees all.
   const workspaces = React.useMemo(() => allWorkspaces?.filter((w) => !w.roles || w.roles.some((r) => roles.includes(r))), [allWorkspaces, roles]);
@@ -246,13 +246,13 @@ export function AppShell({
     <TooltipProvider delayDuration={200}>
       <div className="flex min-h-screen bg-background">
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-2 focus:z-[60] focus:rounded-md focus:bg-card focus:px-3 focus:py-2">Skip to content</a>
-        <div ref={asideRef} className="sticky top-0 z-40 hidden h-screen shrink-0 border-r md:flex">
+        <div ref={asideRef} className={cn('sticky top-0 z-40 hidden h-screen shrink-0 border-r md:flex', sidebarTone === 'dark' && 'tone-sidebar')}>
           {!collapsed && workspaces?.length > 1 && <Rail workspaces={workspaces} agency={agency} activeId={workspaceId} onChange={(id) => { setOpenSectionId(null); onWorkspaceChange?.(id); }} />}
           <MainPanel {...mainProps} collapsed={collapsed} onToggleCollapsed={() => { setCollapsed((c) => !c); setOpenSectionId(null); }} onSections={(id) => setOpenSectionId((c) => (c === id ? null : id))} openSectionId={openSectionId} />
           {openSection && <SectionPanel section={openSection} nav={visible} activeId={activeId} pins={pins} onTogglePin={onTogglePin} onNavigate={go} onClose={() => setOpenSectionId(null)} />}
         </div>
         <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
-          <SheetContent side="left" className="w-[17rem] gap-0 bg-background p-0">
+          <SheetContent side="left" className={cn('w-[17rem] gap-0 bg-background p-0', sidebarTone === 'dark' && 'tone-sidebar')}>
             <SheetTitle className="sr-only">Navigation</SheetTitle>
             <div className="flex h-full">{workspaces?.length > 1 && <Rail workspaces={workspaces} agency={agency} activeId={workspaceId} onChange={onWorkspaceChange} />}<div className="min-w-0 flex-1"><MainPanel {...mainProps} inline collapsed={false} /></div></div>
           </SheetContent>

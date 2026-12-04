@@ -25,3 +25,20 @@
   .num { font-variant-numeric: tabular-nums; }
   .font-mono { font-feature-settings: 'zero' 0, 'calt' 0; }
 }
+
+/* Dark navy sidebar for internal apps (the Hub keeps its dark sidebar). Remaps the semantic colors inside the sidebar only. */
+.tone-sidebar {
+  --background: var(--sidebar);
+  --foreground: 0 0% 100%;
+  --muted: var(--sidebar-accent);
+  --muted-foreground: var(--sidebar-foreground);
+  --card: var(--sidebar-accent);
+  --card-foreground: 0 0% 100%;
+  --border: var(--sidebar-border);
+  --primary: var(--sidebar-primary);
+  --primary-foreground: var(--sidebar-primary-foreground);
+  --ring: var(--sidebar-primary);
+  color-scheme: dark;
+  background-color: hsl(var(--sidebar));
+  color: hsl(var(--sidebar-foreground));
+}

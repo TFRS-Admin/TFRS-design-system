@@ -86,6 +86,15 @@ for (const theme of ['light','dark']) {
   }
   ok(errs.length===0,`no console errors (${theme}) ${errs.slice(0,2)}`); await ctx.close();
 }
+{ // dark navy sidebar tone (the Hub keeps its dark sidebar)
+  const ctx = await b.newContext({viewport:{width:1484,height:722},reducedMotion:'reduce'}); const page = await ctx.newPage();
+  await page.goto(`${BASE}?tone=dark#shell`); await page.waitForTimeout(400);
+  const main = page.getByRole('navigation',{name:'Main menu'});
+  await main.getByRole('button',{name:'Vendors',exact:true}).click(); await page.waitForTimeout(200);
+  await page.getByRole('navigation',{name:'Vendors menu'}).getByRole('button',{name:/^Directory/}).click(); await page.waitForTimeout(150);
+  ok(await page.locator('.tone-sidebar').count()===1,'dark sidebar tone applies to the sidebar only');
+  await page.screenshot({path:`${OUT}/desktop-light-shell-dark-sidebar.png`}); await axe(page,'dark sidebar tone'); await ctx.close();
+}
 const ph = await b.newContext({viewport:{width:390,height:844},deviceScaleFactor:2,reducedMotion:'reduce'}); const pg=await ph.newPage();
 await pg.goto(`${BASE}#portal`); await pg.waitForTimeout(400);
 ok(await pg.evaluate(()=>document.documentElement.scrollWidth-innerWidth)<=0,'phone: no horizontal scroll'); await pg.screenshot({path:`${OUT}/phone-light-shell.png`});

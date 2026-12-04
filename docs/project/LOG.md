@@ -156,3 +156,6 @@
 - Cited 10 differences against the recording (posted in the project thread). Fixed: one Recents list, flat dense rows, outlined Launchpad, no dividers, round rail logos, hover-only arrows, Alt+N hints, three-level demo menus, cascading breadcrumb menus with the third crumb.
 - Gates green: contrast 60/60, 0 raw colors, verify, verify-shell (new checks for three levels and the single Recents list), verify-kit. Side-by-side proof in the project files (design-system/menu-fix/).
 - Release needed: v2.0.1 (styling and behavior of the shell only). Travis creates it in GitHub. Hub trial branch ds-v2-trial must re-run install-into-app.sh at v2.0.1.
+
+## 2026-12-04 Dark sidebar option (Travis: "I don't want to change color scheme")
+- Added `sidebarTone="dark"` to the shell (navy sidebar tokens, sidebar only; default light). Hub uses it on its trial branch. verify-shell has a new axe check for it (green).

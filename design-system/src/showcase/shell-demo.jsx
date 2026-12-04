@@ -75,7 +75,7 @@ export function FamilyShell({ active, actions, children, collapsed = false }) {
   );
 }
 
-export function ShellDemo({ variant = 'hub', roles = ['admin'], actions }) {
+export function ShellDemo({ variant = 'hub', roles = ['admin'], actions, sidebarTone = typeof location !== 'undefined' && location.search.includes('tone=dark') ? 'dark' : 'light' }) {
   const [ws, setWs] = React.useState('hub');
   const [active, setActive] = React.useState(variant === 'portal' ? 'open' : 'skus');
   const [custom, setCustom] = React.useState({ pins: variant === 'portal' ? [] : ['price-review', 'by-vendor', 'pos'] });
@@ -84,7 +84,7 @@ export function ShellDemo({ variant = 'hub', roles = ['admin'], actions }) {
   const first = { hub: 'skus', client: 'municipalities', supply: 'listings' };
   return (
     <AppShell workspaces={workspaces} agency={{ short: 'TF', name: 'Texas First Response' }} workspaceId={ws} onWorkspaceChange={(id) => { setWs(id); setActive(first[id]); }}
-      nav={nav} activeId={active} onNavigate={(id) => setActive(id)} product={variant === 'portal' ? 'Agency portal' : 'Hub'} roles={roles}
+      sidebarTone={sidebarTone} nav={nav} activeId={active} onNavigate={(id) => setActive(id)} product={variant === 'portal' ? 'Agency portal' : 'Hub'} roles={roles}
       launchpad={variant === 'portal' ? undefined : { id: 'launchpad', label: 'Launchpad', icon: Rocket, progress: 40 }}
       quickActions={variant === 'portal' ? undefined : [{ id: 'new-sku', label: 'New SKU', icon: Plus }, { id: 'new-po', label: 'New purchase order', icon: Plus }]}
       initialRecents={variant === 'portal' ? [] : ['vendor-list', 'categories']}

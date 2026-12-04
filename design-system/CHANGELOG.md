@@ -5,6 +5,7 @@
 - Three levels everywhere: section, group (opens and closes in place), page. Same tree in the side panel and in the top breadcrumb menus (side menus cascade, third crumb shows).
 - Hub demo menu now has real groups (Catalog > Parts, Products; Vendors > Directory, Price lists; Inventory > Stock; Purchasing > Orders).
 - verify-shell updated for the one Recents list and three levels.
+- New `sidebarTone="dark"` option on the shell keeps a dark navy sidebar (Hub). Default stays light.
 
 ## v2.0.0 (2026-12-03, approved by Travis)
 - Premium pass: warm canvas, white raised cards (hairline ring, soft shadow), soft pill badges, sentence-case labels, rounded radius 0.625rem, no uppercase eyebrows.
