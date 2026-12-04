@@ -44,6 +44,6 @@
 }
 
 /* Workspace tiles on the far-left rail: light gray rounded squares with blue letters. */
-.ws-tile { background-color: hsl(var(--tfrs-navy-100)); color: hsl(var(--tfrs-blue-700)); }
+.ws-tile { background-color: hsl(var(--tfrs-navy-100)); color: hsl(var(--tfrs-navy-900)); }
 .ws-tile:hover { background-color: hsl(var(--tfrs-navy-50)); }
-.ws-tile[aria-current='true'] { box-shadow: 0 0 0 2px hsl(var(--tfrs-blue-500)); }
+.ws-tile[aria-current='true'] { box-shadow: 0 0 0 2px hsl(var(--sidebar-primary)); }
