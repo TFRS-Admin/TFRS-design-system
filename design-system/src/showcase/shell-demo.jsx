@@ -10,23 +10,28 @@ const HUB_NAV = [
   { id: 'main', items: [
     { id: 'dashboard', label: 'Dashboard', icon: Gauge, href: '#dashboard' },
     { id: 'catalog', label: 'Catalog', icon: Package, children: [
-      { id: 'skus', label: 'Parts (SKUs)', icon: List, href: '#skus' },
-      { id: 'products', label: 'Products and families', icon: Layers, href: '#products' },
-      { id: 'categories', label: 'Categories', icon: Tags, href: '#categories' },
-      { id: 'manufacturers', label: 'Manufacturers', icon: Factory, href: '#manufacturers' },
-      { id: 'fitment', label: 'Vehicle fitment', icon: Car, href: '#fitment' },
-      { id: 'bundles', label: 'Bundles', icon: Boxes, href: '#bundles' },
-      { id: 'content', label: 'Product content', icon: FileText, href: '#content' },
+      { id: 'parts', label: 'Parts', icon: List, children: [
+        { id: 'skus', label: 'Parts (SKUs)', icon: List, href: '#skus' },
+        { id: 'bundles', label: 'Bundles', icon: Boxes, href: '#bundles' },
+        { id: 'content', label: 'Product content', icon: FileText, href: '#content' },
+      ] },
+      { id: 'families', label: 'Products', icon: Layers, children: [
+        { id: 'products', label: 'Products and families', href: '#products' },
+        { id: 'categories', label: 'Categories', href: '#categories' },
+        { id: 'manufacturers', label: 'Manufacturers', href: '#manufacturers' },
+        { id: 'fitment', label: 'Vehicle fitment', href: '#fitment' },
+      ] },
     ] },
     { id: 'vendors', label: 'Vendors', icon: Store, children: [
-      { id: 'vendor-list', label: 'All vendors', icon: Store, href: '#vendors' },
-      { id: 'distributors', label: 'Distributors', icon: Truck, href: '#distributors' },
-      { id: 'price-lists', label: 'Price lists', icon: Upload, children: [{ id: 'price-upload', label: 'Upload a list', href: '#upload' }, { id: 'price-history', label: 'Import history', href: '#import-history' }] },
-      { id: 'price-review', label: 'Price review', icon: ClipboardList, badge: 5, href: '#review' },
-      { id: 'vendor-terms', label: 'Terms and portals', icon: Landmark, href: '#terms' },
+      { id: 'directory', label: 'Directory', icon: Store, children: [
+        { id: 'vendor-list', label: 'All vendors', href: '#vendors' },
+        { id: 'distributors', label: 'Distributors', href: '#distributors' },
+        { id: 'vendor-terms', label: 'Terms and portals', href: '#terms' },
+      ] },
+      { id: 'price-lists', label: 'Price lists', icon: Upload, children: [{ id: 'price-upload', label: 'Upload a list', href: '#upload' }, { id: 'price-history', label: 'Import history', href: '#import-history' }, { id: 'price-review', label: 'Price review', badge: 5, href: '#review' }] },
     ] },
-    { id: 'inventory', label: 'Inventory', icon: Boxes, children: [{ id: 'by-vendor', label: 'Stock by vendor', icon: Tags, href: '#by-vendor' }, { id: 'low-stock', label: 'Low stock', icon: Boxes, badge: 3, href: '#low-stock' }, { id: 'adjust', label: 'Adjustments', icon: ClipboardList, href: '#adjustments' }] },
-    { id: 'purchasing', label: 'Purchasing', icon: Truck, children: [{ id: 'pos', label: 'Purchase orders', icon: FileText, href: '#pos' }, { id: 'receiving', label: 'Receiving', icon: Truck, href: '#receiving' }, { id: 'quotes', label: 'Vendor quotes', icon: MessageSquare, href: '#vquotes' }] },
+    { id: 'inventory', label: 'Inventory', icon: Boxes, children: [{ id: 'stock', label: 'Stock', icon: Tags, children: [{ id: 'by-vendor', label: 'Stock by vendor', href: '#by-vendor' }, { id: 'low-stock', label: 'Low stock', badge: 3, href: '#low-stock' }] }, { id: 'adjust', label: 'Adjustments', icon: ClipboardList, href: '#adjustments' }] },
+    { id: 'purchasing', label: 'Purchasing', icon: Truck, children: [{ id: 'orders-g', label: 'Orders', icon: FileText, children: [{ id: 'pos', label: 'Purchase orders', href: '#pos' }, { id: 'receiving', label: 'Receiving', href: '#receiving' }] }, { id: 'quotes', label: 'Vendor quotes', icon: MessageSquare, href: '#vquotes' }] },
     { id: 'sync', label: 'Connections', icon: Plug, roles: ['admin'], children: [{ id: 'feed', label: 'Catalog feed', href: '#feed' }, { id: 'shopify', label: 'Shopify store', href: '#shopify' }, { id: 'qbo', label: 'QuickBooks items', href: '#qbo' }] },
   ] },
   { id: 'footer', items: [{ id: 'settings', label: 'Settings', icon: Settings, roles: ['admin'], children: [{ id: 'users', label: 'Users and roles', icon: Users, href: '#users' }, { id: 'vendor-cost', label: 'Cost and markup', icon: BarChart3, href: '#cost' }, { id: 'audit', label: 'Audit log', icon: ClipboardList, href: '#audit' }] }] },
@@ -73,7 +78,7 @@ export function FamilyShell({ active, actions, children, collapsed = false }) {
 export function ShellDemo({ variant = 'hub', roles = ['admin'], actions }) {
   const [ws, setWs] = React.useState('hub');
   const [active, setActive] = React.useState(variant === 'portal' ? 'open' : 'skus');
-  const [custom, setCustom] = React.useState({ pins: variant === 'portal' ? [] : ['price-review', 'by-vendor'] });
+  const [custom, setCustom] = React.useState({ pins: variant === 'portal' ? [] : ['price-review', 'by-vendor', 'pos'] });
   const nav = variant === 'portal' ? PORTAL_NAV : ws === 'hub' ? HUB_NAV : ws === 'client' ? CLIENT_NAV : SUPPLY_NAV;
   const workspaces = variant === 'portal' ? null : [{ id: 'hub', name: 'Vendor and Catalog Hub', short: 'VC' }, { id: 'client', name: 'Client Hub', short: 'CH', roles: ['admin', 'leadership'] }, { id: 'supply', name: 'TFRSupply', short: 'TS' }];
   const first = { hub: 'skus', client: 'municipalities', supply: 'listings' };
@@ -82,12 +87,12 @@ export function ShellDemo({ variant = 'hub', roles = ['admin'], actions }) {
       nav={nav} activeId={active} onNavigate={(id) => setActive(id)} product={variant === 'portal' ? 'Agency portal' : 'Hub'} roles={roles}
       launchpad={variant === 'portal' ? undefined : { id: 'launchpad', label: 'Launchpad', icon: Rocket, progress: 40 }}
       quickActions={variant === 'portal' ? undefined : [{ id: 'new-sku', label: 'New SKU', icon: Plus }, { id: 'new-po', label: 'New purchase order', icon: Plus }]}
-      initialRecents={variant === 'portal' ? [] : ['vendor-list', 'pos']}
+      initialRecents={variant === 'portal' ? [] : ['vendor-list', 'categories']}
       customization={custom} onCustomizationChange={setCustom} onCustomizationReset={() => setCustom({})}
       user={{ name: 'Sample User', initials: 'SU', role: variant === 'portal' ? 'Agency buyer' : 'Admin' }} actions={actions}>
-      <ListPage title="Nested sidebar" description="Click a section to open its panel. Pin items to Pinned, collapse to icons, rename or reorder with Customize menu. Every crumb at the top is a menu. Press Ctrl K to search.">
+      <ListPage title="Nested sidebar" description="Click a section to open its panel; groups inside it open and close in place. Pin items to Recents, collapse to icons, rename or reorder with Customize menu. Every crumb at the top is a menu. Press Ctrl K to search.">
       <ul className="mt-6 max-w-2xl divide-y rounded-xl bg-card text-sm shadow-card">
-        {['Sections open a panel beside the menu; items with a chevron open in place.', 'Cost and markup, and Settings, only show for the admin role.', 'The far-left rail switches between the hubs.', 'At 390 px the menu opens as a drawer.'].map((t) => <li key={t} className="px-4 py-3">{t}</li>)}
+        {['Three levels: section, group, page. Sections open a panel beside the menu; groups open in place.', 'Cost and markup, and Settings, only show for the admin role.', 'The far-left rail switches between the hubs.', 'At 390 px the menu opens as a drawer.'].map((t) => <li key={t} className="px-4 py-3">{t}</li>)}
       </ul>
       <div className="mt-6"><Button variant="outline" size="sm" onClick={() => setCustom({})}>Reset menu</Button></div>
       </ListPage>

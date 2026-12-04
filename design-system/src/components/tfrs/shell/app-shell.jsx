@@ -18,7 +18,7 @@ const focusRing = 'outline-none focus-visible:ring-2 focus-visible:ring-ring';
 
 function Rail({ workspaces, agency, activeId, onChange }) {
   return (
-    <nav aria-label="Workspaces" className="flex w-12 shrink-0 flex-col items-center gap-2 border-r bg-background py-3">
+    <nav aria-label="Workspaces" className="flex w-12 shrink-0 flex-col items-center gap-2.5 border-r bg-background pb-3 pt-[0.7rem]">
       {agency && <WsButton ws={agency} onClick={agency.onSelect} />}
       {agency && <span aria-hidden className="h-px w-5 bg-border" />}
       {workspaces.map((w) => <WsButton key={w.id} ws={w} active={w.id === activeId} onClick={() => onChange?.(w.id)} />)}
@@ -29,7 +29,7 @@ function WsButton({ ws, active, onClick }) {
   return (
     <Tooltip><TooltipTrigger asChild>
       <button type="button" aria-label={ws.name} aria-current={active ? 'true' : undefined} onClick={onClick}
-        className={cn('grid size-8 place-items-center rounded-lg font-display text-[11px] font-bold uppercase', focusRing, active ? 'bg-primary text-primary-foreground shadow-card' : 'bg-muted text-muted-foreground hover:text-foreground')}>{ws.short}</button>
+        className={cn('grid size-7 place-items-center rounded-full font-display text-[10px] font-bold uppercase', focusRing, active ? 'bg-primary text-primary-foreground ring-2 ring-ring ring-offset-2 ring-offset-background' : 'bg-muted text-muted-foreground hover:text-foreground')}>{ws.short}</button>
     </TooltipTrigger><TooltipContent side="right">{ws.name}</TooltipContent></Tooltip>
   );
 }
@@ -46,16 +46,16 @@ function PinButton({ item, pinned, onTogglePin }) {
 // Rows used inside the section panel and the phone drawer. Items with children expand in place.
 function Rows({ items, depth = 0, activeId, pins, onTogglePin, onNavigate, open, toggle }) {
   return (
-    <ul className="grid gap-0.5">
+    <ul className="grid gap-px">
       {items.map((it) => {
         const Icon = it.icon; const kids = it.children?.length > 0; const isOpen = open.has(it.id); const active = it.id === activeId;
         return (
           <li key={it.id}>
-            <div className={cn('group/row flex items-center rounded-lg', active && 'bg-card shadow-card')} style={{ marginLeft: depth * 12 }}>
+            <div className={cn('group/row flex items-center rounded-md', active ? 'bg-muted' : 'hover:bg-muted/60')} style={{ marginLeft: depth * 14 }}>
               <button type="button" aria-expanded={kids ? isOpen : undefined} aria-current={active ? 'page' : undefined}
                 onClick={() => (kids ? toggle(it.id) : onNavigate(it.id, it))}
-                className={cn('flex h-9 min-w-0 flex-1 items-center gap-2.5 rounded-lg px-2.5 text-left text-sm', focusRing, active ? 'font-medium text-foreground' : 'text-muted-foreground hover:bg-card hover:text-foreground')}>
-                {Icon ? <Icon className="size-4 shrink-0" aria-hidden /> : <span className="size-4 shrink-0" aria-hidden />}
+                className={cn('flex h-8 min-w-0 flex-1 items-center gap-2.5 rounded-md px-2 text-left text-[13px]', focusRing, active ? 'font-medium text-foreground' : 'text-muted-foreground hover:text-foreground')}>
+                {Icon ? <Icon className="size-[15px] shrink-0" aria-hidden /> : <span className="size-[15px] shrink-0" aria-hidden />}
                 <span className="truncate">{it.label}</span>
                 {it.badge != null && <span className="ml-auto rounded-full bg-primary/10 px-2 text-[11px] font-semibold leading-5 text-primary tabular-nums">{it.badge}</span>}
               </button>
@@ -79,44 +79,43 @@ function useOpenSet(nav, activeId) {
 function SectionPanel({ section, nav, activeId, pins, onTogglePin, onNavigate, onClose }) {
   const [open, toggle] = useOpenSet(nav, activeId);
   return (
-    <nav aria-label={`${section.label} menu`} className="absolute left-full top-0 z-40 flex h-full w-[13.5rem] flex-col border-r bg-background shadow-pop">
-      <div className="flex h-12 items-center justify-between px-3"><h2 className="text-sm font-semibold">{section.label}</h2>
+    <nav aria-label={`${section.label} menu`} className="absolute left-full top-0 z-40 flex h-full w-[13.5rem] flex-col border-r bg-background shadow-raised">
+      <div className="flex h-12 items-center justify-between px-3"><h2 className="text-[13px] font-semibold">{section.label}</h2>
         <button type="button" aria-label={`Close ${section.label} menu`} onClick={onClose} className={cn('grid size-6 place-items-center rounded text-muted-foreground hover:text-foreground', focusRing)}><X className="size-4" /></button></div>
       <div className="min-h-0 flex-1 overflow-y-auto px-2 pb-3"><Rows items={section.children} activeId={activeId} pins={pins} onTogglePin={onTogglePin} onNavigate={onNavigate} open={open} toggle={toggle} /></div>
     </nav>
   );
 }
 
-function MainRow({ item, active, compact, onClick, trailing, pinned, onTogglePin, current }) {
+function MainRow({ item, active, compact, onClick, trailing, pinned, onTogglePin, open, hint, label }) {
   const Icon = item.icon;
   const btn = (
-    <button type="button" onClick={onClick} aria-current={active ? 'page' : undefined} aria-expanded={current === 'open' ? true : undefined} aria-label={compact ? item.label : undefined}
-      className={cn('flex min-w-0 flex-1 items-center gap-2.5 rounded-lg text-sm', focusRing, compact ? 'size-9 flex-none justify-center' : 'h-9 px-2.5 text-left',
+    <button type="button" onClick={onClick} aria-current={active ? 'page' : undefined} aria-expanded={open != null ? open : undefined} aria-label={compact ? item.label : undefined}
+      className={cn('flex min-w-0 flex-1 items-center gap-2.5 rounded-md text-[13px]', focusRing, compact ? 'size-8 flex-none justify-center' : 'h-8 px-2 text-left',
         active ? 'font-medium text-foreground' : 'text-muted-foreground hover:text-foreground')}>
-      {Icon ? <Icon className="size-4 shrink-0" aria-hidden /> : <span className="size-4 shrink-0" aria-hidden />}
-      {!compact && <span className="truncate">{item.label}</span>}
-      {!compact && item.badge != null && <span className="ml-auto rounded-full bg-primary/10 px-2 text-[11px] font-semibold leading-5 text-primary tabular-nums">{item.badge}</span>}
+      {Icon ? <Icon className="size-[15px] shrink-0" aria-hidden /> : <span className="size-[15px] shrink-0" aria-hidden />}
+      {!compact && <span className="truncate">{label || item.label}</span>}
+      {!compact && item.badge != null && <span className="ml-auto rounded-full bg-primary/10 px-1.5 text-[11px] font-semibold leading-5 text-primary tabular-nums">{item.badge}</span>}
     </button>
   );
-  if (compact) return <Tooltip><TooltipTrigger asChild><div className={cn('rounded-lg', active && 'bg-card shadow-card')}>{btn}</div></TooltipTrigger><TooltipContent side="right">{item.label}</TooltipContent></Tooltip>;
-  return (
-    <div className={cn('group/row flex items-center rounded-lg', active && 'border bg-card shadow-sm', !active && 'hover:bg-card', !active && current === 'open' && 'bg-card')}>
-      {btn}{onTogglePin && <PinButton item={item} pinned={pinned} onTogglePin={onTogglePin} />}{trailing}
-    </div>
-  );
+  const flat = cn('rounded-md', active || open ? 'bg-muted' : 'hover:bg-muted/60');
+  if (compact) return <Tooltip><TooltipTrigger asChild><div className={flat}>{btn}</div></TooltipTrigger><TooltipContent side="right">{item.label}{hint && <Kbd className="ml-2">{hint}</Kbd>}</TooltipContent></Tooltip>;
+  const row = <div className={cn('group/row flex items-center', flat)}>{btn}{onTogglePin && <PinButton item={item} pinned={pinned} onTogglePin={onTogglePin} />}{trailing}</div>;
+  return hint ? <Tooltip><TooltipTrigger asChild>{row}</TooltipTrigger><TooltipContent side="right">{item.label}<Kbd className="ml-2">{hint}</Kbd></TooltipContent></Tooltip> : row;
 }
 
-function MainPanel({ title, ws, nav, activeId, pathIds, launchpad, quickActions, pinnedItems, recentItems, pins, onTogglePin, onNavigate, onSections, openSectionId, collapsed, onToggleCollapsed, onEdit, onSearch, inline, workspaces, onWorkspaceChange }) {
+function MainPanel({ title, ws, nav, activeId, pathIds, launchpad, quickActions, recentItems, pins, onTogglePin, onNavigate, onSections, openSectionId, collapsed, onToggleCollapsed, onSearch, onEdit, inline, workspaces, onWorkspaceChange, agency }) {
   const [open, toggle] = useOpenSet(nav, activeId);
   const sectionClick = (s) => { if (!s.children?.length) onNavigate(s.id, s); else if (inline) toggle(s.id); else onSections(s.id); };
   const LaunchIcon = launchpad?.icon || Rocket;
   const groups = nav.map((g) => g.items);
+  const mark = (agency?.short || ws?.short || 'TF');
   const header = collapsed ? (
-    <DropdownMenu modal={false}><DropdownMenuTrigger className={cn('mx-auto grid size-8 place-items-center rounded-full bg-primary font-display text-[10px] font-bold text-primary-foreground', focusRing)} aria-label={`Workspace: ${ws?.name || title}`}>{ws?.short || 'TF'}</DropdownMenuTrigger>
+    <DropdownMenu modal={false}><DropdownMenuTrigger className={cn('mx-auto grid size-7 place-items-center rounded-full bg-primary font-display text-[10px] font-bold text-primary-foreground', focusRing)} aria-label={`Workspace: ${ws?.name || title}`}>{mark}</DropdownMenuTrigger>
       <DropdownMenuContent side="right" align="start"><DropdownMenuLabel>Workspaces</DropdownMenuLabel>{workspaces?.map((w) => <DropdownMenuItem key={w.id} onSelect={() => onWorkspaceChange?.(w.id)}>{w.name}{w.id === ws?.id && <Check className="ml-auto" />}</DropdownMenuItem>)}</DropdownMenuContent></DropdownMenu>
   ) : (
-    <div className="flex min-w-0 items-center gap-1"><span className="min-w-0 flex-1 truncate text-sm font-semibold">{ws?.name || title}</span>
-      {onEdit && <button type="button" aria-label="Customize menu" onClick={onEdit} className={cn('grid size-7 place-items-center rounded text-muted-foreground hover:text-foreground', focusRing)}><SlidersHorizontal className="size-4" /></button>}
+    <div className="flex min-w-0 items-center gap-2"><span aria-hidden className="grid size-6 shrink-0 place-items-center rounded-md bg-primary font-display text-[9px] font-bold text-primary-foreground">{mark}</span>
+      <span className="min-w-0 flex-1 truncate text-[13px] font-semibold">{ws?.name || title}</span>
       {!inline && <button type="button" aria-label="Collapse sidebar" aria-expanded onClick={onToggleCollapsed} className={cn('grid size-7 place-items-center rounded text-muted-foreground hover:text-foreground', focusRing)}><PanelLeftClose className="size-4" /></button>}</div>
   );
   return (
@@ -125,31 +124,31 @@ function MainPanel({ title, ws, nav, activeId, pathIds, launchpad, quickActions,
       <div className={cn('min-h-0 flex-1 overflow-y-auto pb-3', collapsed ? 'flex flex-col items-center gap-1 px-1' : 'px-2')}>
         {collapsed && <button type="button" aria-label="Expand sidebar" aria-expanded={false} onClick={onToggleCollapsed} className={cn('grid size-8 place-items-center rounded-md text-muted-foreground hover:text-foreground', focusRing)}><PanelLeftOpen className="size-4" /></button>}
         {launchpad && (
-          <div className={cn(!collapsed && 'mb-3 rounded-xl bg-card shadow-card')}>
+          <div className={cn(!collapsed && 'mb-3 rounded-lg border bg-background')}>
             <MainRow item={{ ...launchpad, icon: LaunchIcon }} compact={collapsed} active={activeId === launchpad.id} onClick={() => onNavigate(launchpad.id, launchpad)} />
-            {!collapsed && launchpad.progress != null && <div className="mx-2 h-0.5 bg-border"><div className="h-full bg-sidebar-primary" style={{ width: `${launchpad.progress}%` }} /><span className="sr-only">{launchpad.progress}% complete</span></div>}
+            {!collapsed && launchpad.progress != null && <div className="mx-2 h-0.5 rounded-full bg-border"><div className="h-full rounded-full bg-primary" style={{ width: `${launchpad.progress}%` }} /><span className="sr-only">{launchpad.progress}% complete</span></div>}
             {quickActions && (
-              <DropdownMenu modal={false}><DropdownMenuTrigger className={cn(collapsed ? 'grid size-8 place-items-center rounded-md text-muted-foreground hover:text-foreground' : 'flex h-8 w-full items-center gap-2.5 px-2 text-sm text-muted-foreground hover:text-foreground', focusRing)} aria-label="Quick actions">
-                <Zap className="size-4 shrink-0" aria-hidden />{!collapsed && <><span className="truncate">Quick actions</span><ChevronRight className="ml-auto size-3.5" aria-hidden /></>}</DropdownMenuTrigger>
+              <DropdownMenu modal={false}><DropdownMenuTrigger className={cn(collapsed ? 'grid size-8 place-items-center rounded-md text-muted-foreground hover:text-foreground' : 'flex h-8 w-full items-center gap-2.5 px-2 text-[13px] text-muted-foreground hover:text-foreground', focusRing)} aria-label="Quick actions">
+                <Zap className="size-[15px] shrink-0" aria-hidden />{!collapsed && <><span className="truncate">Quick actions</span><ChevronRight className="ml-auto size-3.5" aria-hidden /></>}</DropdownMenuTrigger>
                 <DropdownMenuContent side="right" align="start">{quickActions.map((a) => <DropdownMenuItem key={a.id} onSelect={() => onNavigate(a.id, a)}>{a.icon && <a.icon />}{a.label}</DropdownMenuItem>)}</DropdownMenuContent></DropdownMenu>
             )}
           </div>
         )}
-        {[['Pinned', pinnedItems], ['Recent', recentItems]].map(([label, list]) => list.length > 0 && (
-          <div key={label} className={cn(!collapsed && 'mb-2')}>
-            {collapsed ? <span aria-hidden className="my-1 block h-px w-5 bg-border" /> : <div className="flex items-center justify-between px-2 pb-1 pt-1"><h2 className="text-[11px] font-semibold text-muted-foreground">{label}</h2>{label === 'Recent' && <button type="button" onClick={onSearch} className={cn('rounded text-[11px] text-muted-foreground hover:text-foreground', focusRing)}>View all</button>}</div>}
-            <ul aria-label={label} className={cn('grid gap-0.5', collapsed && 'justify-items-center')}>{list.map((it) => <li key={it.id}><MainRow item={it} compact={collapsed} active={false} onClick={() => onNavigate(it.id, firstLeaf(it) || it)} pinned={pins.includes(it.id)} onTogglePin={collapsed ? undefined : onTogglePin} /></li>)}</ul>
+        {recentItems.length > 0 && (
+          <div className={cn(!collapsed && 'mb-3')}>
+            {!collapsed && <div className="flex items-center justify-between px-2 pb-1 pt-0.5"><h2 className="text-[10.5px] font-semibold uppercase tracking-wide text-muted-foreground">Recents</h2><button type="button" onClick={onSearch} className={cn('flex items-center rounded text-[11px] text-muted-foreground hover:text-foreground', focusRing)}>View all<ChevronRight className="size-3" aria-hidden /></button></div>}
+            <ul aria-label="Recents" className={cn('grid gap-px', collapsed && 'justify-items-center')}>{recentItems.map((it, i) => <li key={it.id}><MainRow item={it} compact={collapsed} active={it.id === activeId} hint={`Alt+${i + 1}`} onClick={() => onNavigate(it.id, firstLeaf(it) || it)} pinned={pins.includes(it.id)} onTogglePin={collapsed ? undefined : onTogglePin} /></li>)}</ul>
           </div>
-        ))}
+        )}
         {groups.map((items, gi) => (
-          <div key={gi} className={cn('border-t pt-2', gi > 0 && 'mt-2', collapsed && 'flex flex-col items-center gap-0.5')}>
-            <ul className={cn('grid gap-0.5', collapsed && 'justify-items-center')}>
+          <div key={gi} className={cn(gi > 0 && 'mt-3', collapsed && 'flex flex-col items-center gap-0.5')}>
+            <ul className={cn('grid gap-px', collapsed && 'justify-items-center')}>
               {items.map((s) => {
                 const kids = s.children?.length > 0; const inPath = pathIds.includes(s.id); const isOpen = inline ? open.has(s.id) : openSectionId === s.id;
                 return (
                   <li key={s.id}>
-                    <MainRow item={s} compact={collapsed} active={inPath || s.id === activeId} current={isOpen ? 'open' : undefined} onClick={() => sectionClick(s)}
-                      trailing={kids && !collapsed ? (inline ? (isOpen ? <ChevronUp className="mr-2 size-3.5 text-muted-foreground" aria-hidden /> : <ChevronDown className="mr-2 size-3.5 text-muted-foreground" aria-hidden />) : <ChevronRight className="mr-2 size-3.5 text-muted-foreground" aria-hidden />) : null} />
+                    <MainRow item={s} compact={collapsed} active={inPath || s.id === activeId} open={kids ? isOpen : undefined} onClick={() => sectionClick(s)}
+                      trailing={kids && !collapsed ? (inline ? (isOpen ? <ChevronUp className="mr-2 size-3.5 text-muted-foreground" aria-hidden /> : <ChevronDown className="mr-2 size-3.5 text-muted-foreground" aria-hidden />) : <ChevronRight className={cn('mr-2 size-3.5 text-muted-foreground', isOpen ? 'opacity-100' : 'opacity-0 group-hover/row:opacity-100')} aria-hidden />) : null} />
                     {inline && kids && isOpen && <div className="mb-1 mt-0.5 pl-2"><Rows items={s.children} activeId={activeId} pins={pins} onTogglePin={onTogglePin} onNavigate={onNavigate} open={open} toggle={toggle} /></div>}
                   </li>
                 );
@@ -158,18 +157,19 @@ function MainPanel({ title, ws, nav, activeId, pathIds, launchpad, quickActions,
           </div>
         ))}
       </div>
+      {onEdit && !collapsed && <div className="px-2 pb-2"><button type="button" onClick={onEdit} className={cn('flex h-8 w-full items-center gap-2.5 rounded-md px-2 text-[12px] text-muted-foreground hover:bg-muted/60 hover:text-foreground', focusRing)}><SlidersHorizontal className="size-[14px]" aria-hidden />Customize menu</button></div>}
     </nav>
   );
 }
 
-function MenuTree({ items, pathIds, onNavigate }) {
+function MenuTree({ items, pathIds, onNavigate, depth = 0 }) {
   return items.map((it) => {
-    const Icon = it.icon; const here = pathIds.includes(it.id);
+    const Icon = depth === 0 ? it.icon : null; const here = pathIds.includes(it.id);
     if (it.children?.length) return (
-      <DropdownMenuSub key={it.id}><DropdownMenuSubTrigger>{Icon && <Icon />}<span>{it.label}</span>{here && <Check aria-hidden />}</DropdownMenuSubTrigger>
-        <DropdownMenuSubContent><MenuTree items={it.children} pathIds={pathIds} onNavigate={onNavigate} /></DropdownMenuSubContent></DropdownMenuSub>
+      <DropdownMenuSub key={it.id}><DropdownMenuSubTrigger className="text-[13px]">{Icon && <Icon />}<span>{it.label}</span>{here && <Check aria-hidden />}</DropdownMenuSubTrigger>
+        <DropdownMenuSubContent className="min-w-44"><MenuTree items={it.children} pathIds={pathIds} onNavigate={onNavigate} depth={depth + 1} /></DropdownMenuSubContent></DropdownMenuSub>
     );
-    return <DropdownMenuItem key={it.id} onSelect={() => onNavigate(it.id, it)}>{Icon && <Icon />}<span>{it.label}</span>{here && <Check className="ml-auto" aria-hidden />}</DropdownMenuItem>;
+    return <DropdownMenuItem key={it.id} className={cn('text-[13px]', depth > 0 && 'text-muted-foreground')} onSelect={() => onNavigate(it.id, it)}>{Icon && <Icon />}<span>{it.label}</span>{here && <Check className="ml-auto" aria-hidden />}</DropdownMenuItem>;
   });
 }
 
@@ -207,6 +207,7 @@ export function AppShell({
   const [openSectionId, setOpenSectionId] = React.useState(null);
   const [recents, setRecents] = React.useState(initialRecents);
   const asideRef = React.useRef(null);
+  const recentRef = React.useRef([]); const goRef = React.useRef(() => {});
   const custom = customization || {};
   const visible = React.useMemo(() => filterNav(applyNavCustomization(nav, custom), { roles, hidden: custom.hidden }), [nav, customization, roles]);
   const index = React.useMemo(() => flattenNav(visible), [visible]);
@@ -225,6 +226,7 @@ export function AppShell({
     const k = (e) => {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); setSearchOpen(true); }
       if (e.key === 'Escape') setOpenSectionId(null);
+      if (e.altKey && /^[1-6]$/.test(e.key)) { const it = recentRef.current[Number(e.key) - 1]; if (it) { e.preventDefault(); goRef.current(it.id, firstLeaf(it) || it); } }
     };
     const down = (e) => { if (asideRef.current && !asideRef.current.contains(e.target) && !e.target.closest?.('[role="dialog"],[role="menu"]')) setOpenSectionId(null); };
     addEventListener('keydown', k); addEventListener('mousedown', down);
@@ -233,11 +235,12 @@ export function AppShell({
 
   // Pinned and Recent sit on top. Every item also stays in its own section below.
   const withIcon = (id) => { const it = itemById(visible, id); if (!it) return null; if (it.icon) return it; const anc = findPath(visible, id).reverse().find((p) => p.icon); return anc ? { ...it, icon: anc.icon } : it; };
-  const pinnedItems = React.useMemo(() => pins.map(withIcon).filter(Boolean), [pins, visible]);
-  const recentItems = React.useMemo(() => recents.filter((r) => !pins.includes(r) && r !== activeId).map(withIcon).filter(Boolean).slice(0, 4), [pins, recents, visible, activeId]);
+  // One Recents list like the GHL menu: pinned pages stay on top (filled pin), then the latest pages. The page you are on is in it, highlighted.
+  const recentItems = React.useMemo(() => [...pins, ...recents.filter((r) => !pins.includes(r))].map(withIcon).filter(Boolean).slice(0, 6), [pins, recents, visible]);
   const go = (id, item) => { setSearchOpen(false); setMobileOpen(false); setOpenSectionId(null); onNavigate?.(id, item); };
+  recentRef.current = recentItems; goRef.current = go;
   const onTogglePin = (id) => onCustomizationChange?.(togglePin(custom, id));
-  const mainProps = { nav: visible, activeId, pathIds, launchpad, quickActions, pinnedItems, recentItems, pins, onTogglePin: onCustomizationChange ? onTogglePin : undefined, onNavigate: go, onSearch: () => setSearchOpen(true), onEdit: onCustomizationChange ? () => setEditOpen(true) : undefined, ws, title: product, workspaces, onWorkspaceChange };
+  const mainProps = { nav: visible, activeId, pathIds, launchpad, quickActions, recentItems, pins, onTogglePin: onCustomizationChange ? onTogglePin : undefined, onNavigate: go, onSearch: () => setSearchOpen(true), onEdit: onCustomizationChange ? () => setEditOpen(true) : undefined, agency, ws, title: product, workspaces, onWorkspaceChange };
 
   return (
     <TooltipProvider delayDuration={200}>

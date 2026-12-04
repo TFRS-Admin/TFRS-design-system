@@ -151,3 +151,8 @@
 - Customer-facing action is "Get an instant quote" (was "Create estimate in QuickBooks" / "Send build to sales"). `InstantQuote` replaces `QuickBooksHandoff` (old name kept as an alias). QuickBooks stays behind the scenes; no app-sent quote email and no QuickBooks wording on customer screens.
 - Hardware and mounting brackets are added to the quote automatically: `QuoteSummary` takes `autoLines`, shown as "Included hardware and mounting (added automatically)" and counted in the total. They are not options in the configurator; the configurator build breakdown lists them as "(included)". Real part numbers and quantities come from the Hub per vehicle and option (to specify).
 - verify-kit has checks for both. All gates green.
+
+## 2026-12-04 Sidebar menu fix (Travis: "looks and acts nothing like" his recording)
+- Cited 10 differences against the recording (posted in the project thread). Fixed: one Recents list, flat dense rows, outlined Launchpad, no dividers, round rail logos, hover-only arrows, Alt+N hints, three-level demo menus, cascading breadcrumb menus with the third crumb.
+- Gates green: contrast 60/60, 0 raw colors, verify, verify-shell (new checks for three levels and the single Recents list), verify-kit. Side-by-side proof in the project files (design-system/menu-fix/).
+- Release needed: v2.0.1 (styling and behavior of the shell only). Travis creates it in GitHub. Hub trial branch ds-v2-trial must re-run install-into-app.sh at v2.0.1.
