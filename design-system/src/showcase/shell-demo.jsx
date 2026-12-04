@@ -30,7 +30,7 @@ const HUB_NAV = [
       ] },
       { id: 'price-lists', label: 'Price lists', icon: Upload, children: [{ id: 'price-upload', label: 'Upload a list', href: '#upload' }, { id: 'price-history', label: 'Import history', href: '#import-history' }, { id: 'price-review', label: 'Price review', badge: 5, href: '#review' }] },
     ] },
-    { id: 'inventory', label: 'Inventory', icon: Boxes, children: [{ id: 'stock', label: 'Stock', icon: Tags, children: [{ id: 'by-vendor', label: 'Stock by vendor', href: '#by-vendor' }, { id: 'low-stock', label: 'Low stock', badge: 3, href: '#low-stock' }] }, { id: 'adjust', label: 'Adjustments', icon: ClipboardList, href: '#adjustments' }] },
+    { id: 'inventory', label: 'Inventory', icon: Boxes, children: [{ id: 'stock', label: 'Stock', icon: Tags, children: [{ id: 'by-vendor', label: 'Parts by vendor', href: '#by-vendor' }] }, { id: 'adjust', label: 'Adjustments', icon: ClipboardList, href: '#adjustments' }] },
     { id: 'purchasing', label: 'Purchasing', icon: Truck, children: [{ id: 'orders-g', label: 'Orders', icon: FileText, children: [{ id: 'pos', label: 'Purchase orders', href: '#pos' }, { id: 'receiving', label: 'Receiving', href: '#receiving' }] }, { id: 'quotes', label: 'Vendor quotes', icon: MessageSquare, href: '#vquotes' }] },
     { id: 'sync', label: 'Connections', icon: Plug, roles: ['admin'], children: [{ id: 'feed', label: 'Catalog feed', href: '#feed' }, { id: 'shopify', label: 'Shopify store', href: '#shopify' }, { id: 'qbo', label: 'QuickBooks items', href: '#qbo' }] },
   ] },
@@ -67,7 +67,7 @@ const SUPPLY_NAV = [{ id: 'main', items: [
 
 // What needs a person today, and the actions staff reach for most, per workspace. Counts are placeholders in the demo.
 const EXTRAS = {
-  hub: { attention: [{ id: 'price-review', label: 'Price review', icon: Upload, badge: 5, href: '#review' }, { id: 'low-stock', label: 'Low stock', icon: Tags, badge: 3, href: '#low-stock' }],
+  hub: { attention: [{ id: 'price-review', label: 'Price review', icon: Upload, badge: 5, href: '#review' }, { id: 'no-price', label: 'Parts without a price', icon: Tags, badge: 12, href: '#no-price' }],
     quick: [{ id: 'new-sku', label: 'New SKU', icon: Plus }, { id: 'upload-list', label: 'Upload a price list', icon: Upload }, { id: 'new-po', label: 'New purchase order', icon: Plus }, { id: 'new-bundle', label: 'New bundle', icon: Boxes }] },
   client: { attention: [{ id: 'intel-review', label: 'Review queue', icon: Rocket, badge: 8, href: '#intel-review' }, { id: 'requests', label: 'Client requests', icon: MessageSquare, badge: 2, href: '#requests' }],
     quick: [{ id: 'new-agency', label: 'New agency', icon: Building2 }, { id: 'new-contact', label: 'New contact', icon: Users }, { id: 'invite', label: 'Invite to portal', icon: Plus }] },

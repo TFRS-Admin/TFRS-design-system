@@ -19,9 +19,9 @@ for (const theme of ['light','dark']) {
     // one Recents list: pinned pages on top with a filled pin, then the latest pages; the current page is in it
     ok(await main.getByRole('heading',{name:'Recents'}).isVisible(),'top shows one Recents list');
     const rec = main.getByRole('list',{name:'Recents'});
-    ok(await rec.getByRole('button',{name:/^Price review/}).count()===1,'pinned item shows on top of Recents');
+    ok(await rec.getByRole('button',{name:/^Parts by vendor/}).count()===1,'pinned item shows on top of Recents');
     ok(await rec.getByRole('button',{name:'Parts (SKUs)',exact:true}).getAttribute('aria-current')==='page','the current page is in Recents and highlighted');
-    ok(await rec.getByRole('button',{name:'Unpin Price review'}).getAttribute('aria-pressed')==='true','pinned rows show a filled pin');
+    ok(await rec.getByRole('button',{name:'Unpin Parts by vendor'}).getAttribute('aria-pressed')==='true','pinned rows show a filled pin');
     // section panel
     await main.getByRole('button',{name:'Vendors',exact:true}).click(); await page.waitForTimeout(200);
     const panel = page.getByRole('navigation',{name:'Vendors menu'}); ok(await panel.isVisible(),'clicking a section opens its panel');
@@ -29,7 +29,7 @@ for (const theme of ['light','dark']) {
     ok(await panel.getByRole('button',{name:'Distributors',exact:true}).isVisible(),'a group opens in place (three levels: section, group, page)');
     await panel.getByRole('button',{name:/^Price lists/}).click(); await page.waitForTimeout(150);
     ok(await panel.getByRole('button',{name:'Upload a list',exact:true}).isVisible(),'bottom-level submenu opens in place');
-    ok(await panel.getByRole('button',{name:/^Price review/}).count()===1,'a pinned item is still in its own section');
+    ok(await panel.getByRole('button',{name:/^Price review/}).count()===1,'pages stay listed in their own section');
 
     await page.screenshot({path:`${OUT}/desktop-light-shell-open.png`}); await axe(page,'section panel open');
     // pin from the panel moves it to the top; unpin removes it
@@ -55,7 +55,7 @@ for (const theme of ['light','dark']) {
     await axe(page,'breadcrumb menu (open)');
     await page.getByRole('menuitem',{name:/^Inventory/}).hover(); await page.waitForTimeout(300);
     await page.getByRole('menuitem',{name:/^Stock$/}).hover(); await page.waitForTimeout(300);
-    ok(await page.getByRole('menuitem',{name:/Stock by vendor/}).isVisible(),'first crumb lists every section with fly-outs');
+    ok(await page.getByRole('menuitem',{name:/Parts by vendor/}).isVisible(),'first crumb lists every section with fly-outs');
     await page.screenshot({path:`${OUT}/desktop-light-shell-crumb.png`}); await page.keyboard.press('Escape'); await page.keyboard.press('Escape');
     // collapse to icons
     await main.getByRole('button',{name:'Collapse sidebar'}).click(); await page.waitForTimeout(300);
