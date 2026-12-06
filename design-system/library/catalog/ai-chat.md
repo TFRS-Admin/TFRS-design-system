@@ -38,7 +38,7 @@
 | `oss-kokonutui/ai-order-status` | AI Order Status | react | none | 60 |  | yes |  |  | MIT |
 | `oss-kokonutui/ai-post` | AI Post | react | none | 60 |  | yes |  |  | MIT |
 | `oss-kokonutui/ai-prompt` | AI Prompt Input | react | none | 26 |  | yes |  | stand-ins, tailwind-4 | MIT |
-| `oss-kokonutui/ai-redact` | AI Redact | react | none | 70 |  | yes |  | stand-ins | MIT |
+| `oss-kokonutui/ai-redact` | AI Redact | react | none | 70 |  | yes |  |  | MIT |
 | `oss-kokonutui/ai-schedule` | AI Schedule | react | none | 74 |  | yes |  |  | MIT |
 | `oss-kokonutui/ai-send` | AI Send | react | none | 50 |  | yes |  |  | MIT |
 | `oss-kokonutui/ai-text-loading` | AI Text Loading | react | none | 3 |  | yes |  |  | MIT |

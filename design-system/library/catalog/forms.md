@@ -154,7 +154,7 @@
 | `oss-daisyui/rating-with-rating-hidden` | Rating: with `rating-hidden` | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-diceui/rating` | Rating | react | none | 0 |  |  | Radix | stand-ins | MIT |
 | `oss-flowbite-react/rating` | Flowbite React: Rating | react | none | 10 |  |  |  | stand-ins | MIT |
-| `oss-kibo/rating` | Rating | react | shadcn | 0 | yes |  | Radix | stand-ins | MIT |
+| `oss-kibo/rating` | Rating | react | shadcn | 0 | yes |  | Radix |  | MIT |
 | `oss-kokonutui/helpful-rating` | Helpful Rating | react | none | 49 |  | yes |  |  | MIT |
 | `oss-smoothui/github-stars-animation` | Github Stars Animation | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-smoothui/gravity-stars` | Gravity Stars | react | none | 1 |  | yes |  | stand-ins | MIT |
