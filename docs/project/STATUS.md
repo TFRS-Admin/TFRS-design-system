@@ -20,7 +20,7 @@ The design system (colors, type, 55 component files, a showcase) is imported und
 
 ## In progress
 - T-022 Open-source list: source copies done; parts in the viewer so far: Magic UI 7, Kokonut UI 121, Motion Primitives 33, Cult UI 141, Kibo UI 40. Next: load parts lazily (file is 22 MB), then fancy, uilayouts, tablecn, the rest.
-- Resume here: T-022 part 2 (next kits: the rest of the list such as tremor, hyperui, daisyui, flowbite, heroui; tablecn needs its own newer table package). Done so far: Magic UI, Cult UI, Motion Primitives, Kokonut UI, Kibo, UI Layouts, Fancy, Eldora UI, Easy UI, Smooth UI, Shadcn UI Blocks, Tailark, Launch UI (1242 parts).
+- Resume here: T-022 part 2 (next kits: Intent UI, Tremor, Dice UI, HyperUI, Flowbite, HeroUI and the rest of the list; tablecn needs its own newer table package). Done so far: Magic UI, Cult UI, Motion Primitives, Kokonut UI, Kibo, UI Layouts, Fancy, Eldora UI, Easy UI, Smooth UI, Shadcn UI Blocks, Tailark, Launch UI, Shadcn UI Expansions, Prompt Kit, Syntax UI (1430 parts).
 
 ## Blocked or waiting
 - T-003 waits on the owner approving the design-system spec

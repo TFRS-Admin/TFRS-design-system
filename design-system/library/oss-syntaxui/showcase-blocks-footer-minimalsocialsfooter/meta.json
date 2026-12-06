@@ -1,0 +1,12 @@
+{
+  "name": "Showcase Blocks Footer Minimalsocialsfooter",
+  "source": "Ansub/SyntaxUI (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of Ansub/SyntaxUI (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "syntaxui",
+    "src"
+  ],
+  "notes": "Component.tsx is the repo's own file exactly (src/showcase/blocks/footer/MinimalSocialsFooter.tsx).",
+  "url": "https://github.com/Ansub/SyntaxUI"
+}

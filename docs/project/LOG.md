@@ -334,3 +334,6 @@
 
 ## 2026-12-06: Tailark 140 blocks and landing pages (radix version, three themes) and Launch UI 37 parts, all untouched.
 - Added Tailark (140 blocks and landing pages in its three themes, the radix version) and Launch UI (37 sections, ui parts and logos); 1242 parts in the viewer. Files untouched, helpers in stand-ins/. Three Launch UI ui parts needed props, so they have small examples written for the viewer (marked in notes). All parts open in a real browser except one Cult UI part whose example file is missing.
+
+## 2026-12-06: Expansions 34, Prompt Kit 20, Syntax UI 96; files untouched.
+- Added Shadcn UI Expansions (34), Prompt Kit (20) and Syntax UI (96); 1430 parts in the viewer. Files untouched with the repo's own examples where they exist; helpers in stand-ins/. Left out of the viewer (kept in the private source copy): Expansions' steppers file, which is a server-side docs helper that reads files and cannot run in a browser. Parts that are only building blocks with no example show a plain note listing what they provide.
