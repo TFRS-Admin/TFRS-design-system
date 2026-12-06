@@ -257,3 +257,6 @@
 
 ## 2026-12-06 — Library round 12: Complex Data Table (as downloaded)
 - Added `21st-felipemenezes098/complex-data-table` unchanged. Its download left out six helper files, so stand-ins (base-ui menu and checkbox, plain table, button, badge, input) sit in `table-20-utils/`, wired by another alias in `vite.viewer.config.js`. 29 saved parts. Loads and a sort click ran with no page errors; menus and paging not clicked through.
+
+## 2026-12-06 — Library round 13: Card Deal (as downloaded)
+- Added `21st-reacthive/card-deal` unchanged. 30 saved parts. It is a full-page scroll piece, so its motion may not play right in the small preview box; noted in meta. Loads with no page errors. Note from Travis: this library is for his agency DSG's client work, not TFRS only.
