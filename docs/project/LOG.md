@@ -245,3 +245,6 @@
 
 ## 2026-12-06 — Packages for unchanged imports
 - Installed `@base-ui/react`, `react-aria-components` and `motion` (viewer dependencies, Travis's package OK) so downloaded parts that use them can be saved unchanged instead of rewritten.
+
+## 2026-12-06 — Library round 9: Sidebar (as downloaded)
+- Added `21st-wensity/sidebar` unchanged, using the newly installed `@base-ui/react`. 26 saved parts. Builds and loads with no page errors; not looked at closely in dark mode or on a phone.
