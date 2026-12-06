@@ -1,0 +1,15 @@
+{
+  "name": "Reaction Bar",
+  "source": "DarkInventor/easy-ui (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of DarkInventor/easy-ui (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "easyui",
+    "reaction-bar"
+  ],
+  "notes": "Component.tsx exactly as in the repo (components/easyui/reaction-bar.tsx); it is its own demo. Uses next/image, next/link or next/navigation, so plain stand-ins sit in its stand-ins/ folder (see library/STAND-INS.md). Demo.tsx is a small example written for the viewer because the component needs props and the repo has no example file.",
+  "url": "https://github.com/DarkInventor/easy-ui",
+  "standInImports": [
+    "next"
+  ]
+}

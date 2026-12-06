@@ -1,0 +1,20 @@
+"use client";
+
+import ApertureBlurTransition from './Component';
+import { TransitionDemoFrame } from "./transition-demo-frame";
+
+const ApertureBlurTransitionDemo = () => (
+  <TransitionDemoFrame
+    artwork={["terracotta", "dunes"]}
+    renderTransition={({ children, className, transitionKey }) => (
+      <ApertureBlurTransition
+        className={className}
+        transitionKey={transitionKey}
+      >
+        {children}
+      </ApertureBlurTransition>
+    )}
+  />
+);
+
+export default ApertureBlurTransitionDemo;

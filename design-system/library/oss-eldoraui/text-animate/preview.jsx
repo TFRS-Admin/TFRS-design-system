@@ -1,2 +1,1 @@
-import { TextAnimate as Preview } from './Component';
-export default Preview;
+export { default } from './Demo';

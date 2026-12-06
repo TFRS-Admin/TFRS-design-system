@@ -1,0 +1,20 @@
+{
+  "name": "Animated Stepper",
+  "source": "educlopez/smoothui (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of educlopez/smoothui (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "smoothui",
+    "animated"
+  ],
+  "notes": "Component.tsx is the repo's index.tsx exactly. Demo.tsx is the repo's own docs example with its import pointed at ./Component. Author's own helper files kept in stand-ins/ (shared files from the same repo).",
+  "url": "https://github.com/educlopez/smoothui",
+  "standInImports": [
+    "@repo",
+    "@smoothui/data",
+    "@docs/components",
+    "@docs/examples",
+    "@docs/hooks",
+    "next"
+  ]
+}

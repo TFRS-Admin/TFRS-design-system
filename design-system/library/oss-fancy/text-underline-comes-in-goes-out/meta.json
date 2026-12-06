@@ -7,6 +7,9 @@
     "fancy",
     "text"
   ],
-  "notes": "Component.tsx exactly as in the repo. It is its own demo.",
-  "url": "https://github.com/danielpetho/fancy"
+  "notes": "Component.tsx exactly as in the repo. Demo.tsx is the repo's own example (text/underline-demo.tsx) with its import pointed at ./Component. Uses next/image, next/link or next/navigation, so plain stand-ins sit in its stand-ins/ folder (see library/STAND-INS.md).",
+  "url": "https://github.com/danielpetho/fancy",
+  "standInImports": [
+    "next"
+  ]
 }
