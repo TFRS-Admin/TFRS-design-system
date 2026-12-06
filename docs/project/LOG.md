@@ -260,3 +260,6 @@
 
 ## 2026-12-06 — Library round 13: Card Deal (as downloaded)
 - Added `21st-reacthive/card-deal` unchanged. 30 saved parts. It is a full-page scroll piece, so its motion may not play right in the small preview box; noted in meta. Loads with no page errors. Note from Travis: this library is for his agency DSG's client work, not TFRS only.
+
+## 2026-12-06 — Library round 14: Configuration Stepper (as downloaded)
+- Added `21st-shadcnspace/configuration-stepper` unchanged (uses `motion/react`). 31 saved parts. Loads with no page errors.
