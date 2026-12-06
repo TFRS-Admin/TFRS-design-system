@@ -284,3 +284,8 @@
 
 ## 2026-12-06 — Library round 24: last bookmarks (as downloaded)
 - Added unchanged: Liquid Glass Expandable Sidebar (MIT; installed `@gsap/react` and `@fontsource-variable/manrope`), Animated Bento Features, Feature Section with Hover Effects (Aceternity, check terms before client use), Hero Section. Hero Section's download left out its Glow part and uses `next/image`: small stand-ins sit in `hero-section-utils/` with aliases in the viewer config; the author's mockup and icons files are used as they came. The viewer's Tailwind gained the `appear` animations and `max-w-container` name. 53 saved parts, no page errors on load. Every bookmarked part that is a single component is now in; the full-app templates are not component parts.
+
+## 2026-12-06 — Library licence clean-up, stand-ins rule, picture slots
+- Checked all 53 parts against their 21st.dev pages. Kept 42 shown as MIT or MIT-0. Removed 11: ten show no licence and Complex Data Table is AGPL-3.0. Their names and reasons are in `design-system/library/THIRD-PARTY.md`. The part-checker now refuses any licence that is not MIT, MIT-0, Apache, BSD, ISC or Ours.
+- Missing helper files: one rule in `library/STAND-INS.md`; the viewer build looks in each part's `stand-ins/` folder automatically, so per-part aliases are gone.
+- Picture slots listed in `library/_media/MANIFEST.md`. No photos saved: this session cannot download images.
