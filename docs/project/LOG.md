@@ -213,3 +213,8 @@
 **By:** claude session   **Tasks:** T-021   **PR:** #7   **Tier:** 2 (dependency change; Travis approved in chat)
 **What happened (plain English):** Added framer-motion, @tabler/icons-react, @remixicon/react and gsap so saved components that use them can render in the viewer. The public showcase only bundles what it imports, so its size does not change. Still not installed: base-ui, react-aria, next.
 **Verification:** `npm run check:library` passes. Not yet re-built the public showcase after the install.
+
+## 2026-12-06 Third round of downloaded components
+**By:** claude session   **Tasks:** T-021   **PR:** #7   **Tier:** 1 (library folder only)
+**What happened (plain English):** Downloaded Coverflow Carousel (drag-able 3D photo rack) and Filesystem Item (folder tree, plain and animated, uses the newly installed framer-motion). Reading Morph Card is long and measurement-heavy, so it is queued for its own pass.
+**Verification:** `npm run check:library` passes (9 parts); viewer builds. Not looked at in a browser this round; not checked: photo loading, dark mode.
