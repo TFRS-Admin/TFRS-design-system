@@ -2,6 +2,7 @@
 const c = (v) => `hsl(var(--${v}) / <alpha-value>)`;
 const pair = (n) => ({ DEFAULT: c(n), foreground: c(`${n}-foreground`) });
 const status = (n) => ({ DEFAULT: c(n), subtle: c(`${n}-subtle`), text: c(`${n}-text`) });
+const compat = require('./library-compat.cjs');
 module.exports = {
   darkMode: ['class'],
   content: ['./index.html', './viewer.html', './src/**/*.{js,jsx,ts,tsx}', './library/**/*.{js,jsx,ts,tsx}'],
@@ -9,6 +10,7 @@ module.exports = {
     container: { center: true, padding: '1.5rem', screens: { '2xl': '1400px' } },
     extend: {
       colors: {
+        ...compat.colors,
         border: c('border'), input: c('input'), ring: c('ring'),
         background: c('background'), foreground: c('foreground'),
         primary: pair('primary'), secondary: pair('secondary'), muted: pair('muted'),
@@ -33,10 +35,12 @@ module.exports = {
       },
       fontSize: { '2xs': ['0.75rem', '1rem'], cell: ['0.8125rem', '1.25rem'] },
       boxShadow: {
+        ...compat.boxShadow,
         card: '0 0 0 1px hsl(var(--tfrs-navy-950) / 0.06), 0 1px 2px hsl(var(--tfrs-navy-950) / 0.06), 0 8px 22px -10px hsl(var(--tfrs-navy-950) / 0.16)',
         raised: '0 0 0 1px hsl(var(--tfrs-navy-950) / 0.07), 0 2px 4px hsl(var(--tfrs-navy-950) / 0.06), 0 16px 32px -16px hsl(var(--tfrs-navy-950) / 0.18)',
         pop: '0 2px 6px -1px hsl(var(--tfrs-navy-950) / 0.08), 0 8px 24px -6px hsl(var(--tfrs-navy-950) / 0.14)' },
       keyframes: {
+        ...compat.keyframes,
         'accordion-down': { from: { height: '0' }, to: { height: 'var(--radix-accordion-content-height)' } },
         'accordion-up': { from: { height: 'var(--radix-accordion-content-height)' }, to: { height: '0' } },
         marquee: { from: { transform: 'translateX(0)' }, to: { transform: 'translateX(-50%)' } },

@@ -12,7 +12,7 @@ for (const src of fs.existsSync(lib) ? fs.readdirSync(lib, { withFileTypes: true
     if (!fs.existsSync(path.join(dir, 'meta.json'))) problems.push(`${rel}: no meta.json (name, where it came from, license)`);
     else { try { const m = JSON.parse(fs.readFileSync(path.join(dir, 'meta.json'), 'utf8')); if (!m.license) problems.push(`${rel}: meta.json has no "license" (write "paid, internal use" or the open-source license)`); } catch { problems.push(`${rel}: meta.json is not valid JSON`); } }
     for (const f of walk(dir).filter((f) => /\.(jsx?|tsx?)$/.test(f))) {
-      for (const m of fs.readFileSync(f, 'utf8').matchAll(/(?:from|import)\s*\(?\s*['"]([^'"]+)['"]/g)) {
+      for (const m of fs.readFileSync(f, 'utf8').matchAll(/(?:^\s*(?:import|export)\b[^'"\n;]*?\bfrom\s*|^\s*import\s*|\bimport\s*\(\s*)['"]([^'"]+)['"]/gm)) {
         const spec = m[1]; if (spec.startsWith('.') || spec.startsWith('@/')) continue;
         const name = spec.startsWith('@') ? spec.split('/').slice(0, 2).join('/') : spec.split('/')[0];
         if (!have.has(name)) problems.push(`${rel}: needs the package "${name}", which is not installed (npm install ${name})`);

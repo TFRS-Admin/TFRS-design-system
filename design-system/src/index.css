@@ -4,3 +4,7 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Names used by components downloaded from other libraries (see library-compat.cjs). Extra names only. */
+:root { --danger: hsl(var(--destructive)); --surface: hsl(var(--card)); --ease-hairline: cubic-bezier(0.2, 0.8, 0.2, 1); }
+.bg-dots { background-image: radial-gradient(hsl(var(--foreground) / 0.18) 1px, transparent 1px); background-size: 12px 12px; }
