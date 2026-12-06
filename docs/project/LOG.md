@@ -343,3 +343,6 @@ Added 88 Intent UI parts. The viewer now lets React 19 style code (a context use
 
 ## 2026-12-06: Tremor (39 components)
 Added 39 Tremor components (Apache-2.0), each with the repo's own Storybook examples shown in the preview. Installed react-day-picker 8 beside 9 for Tremor's calendar and the date picker (a one-line stand-in points at it). Smoke test: 1557 parts, only the known Cult UI gradient fails.
+
+## 2026-12-06: Dice UI (83 parts)
+Added 83 Dice UI parts (MIT, Radix version) with the repo's own examples. Dice UI marks its parts with cn-* style hooks that its own build expands; library/_shared/diceui-style.js does the same expansion in the browser (from its style-new-york.css). Installed @base-ui/utils, the @diceui packages and @videojs/react. Smoke test: 1640 parts, only the known Cult UI gradient fails.

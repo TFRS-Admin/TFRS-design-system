@@ -1,0 +1,18 @@
+{
+  "name": "Responsive Dialog",
+  "source": "sadmann7/diceui (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of sadmann7/diceui (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "diceui",
+    "registry"
+  ],
+  "notes": "Component.tsx is the repo's own file exactly (registry/bases/radix/ui/responsive-dialog.tsx). Demo.tsx is the repo's own example (registry/bases/radix/examples/responsive-dialog-demo.tsx) with its import pointed at ./Component. Author's own helper files kept in stand-ins/. Its cn-* style hooks are expanded into Tailwind classes by library/_shared/diceui-style.js (from the repo's style-new-york.css).",
+  "url": "https://github.com/sadmann7/diceui",
+  "standInImports": [
+    "@/components",
+    "@/hooks",
+    "@/registry",
+    "next"
+  ]
+}
