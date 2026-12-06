@@ -191,11 +191,11 @@ if (CHECK) {
   for (const file of saved) if (!out.has(file)) stale.push(path.relative(root, file));
   const unplaced = parts.filter((p) => p.slot === 'unplaced');
   const problems = [];
-  if (unplaced.length) problems.push(`${unplaced.length} part(s) have no category yet. Add "catalog": {"category": "...", "slot": "..."} to their meta.json (see library/TAXONOMY.md), or add a keyword to library/taxonomy.json:\n${unplaced.map((p) => '   - ' + p.id).join('\n')}`);
+  if (unplaced.length) console.log(`${unplaced.length} part(s) have no category yet. Add "catalog": {"category": "...", "slot": "..."} to their meta.json (see library/TAXONOMY.md), or add a keyword to library/taxonomy.json (not an error; they show under "Not yet placed"):\n${unplaced.map((p) => '   - ' + p.id).join('\n')}`);
   if (stale.length) problems.push(`The catalog is out of date (${stale.length} file(s) differ, e.g. ${stale.slice(0, 3).join(', ')}). Run: npm run catalog, then commit the result.`);
   console.log(`Catalog check: ${parts.length} parts.`);
   if (problems.length) { console.log(problems.map((p) => ' - ' + p).join('\n')); process.exit(1); }
-  console.log('All good: every part is placed and the catalog files are current.');
+  console.log('All good: the catalog files are current.');
   process.exit(0);
 }
 fs.mkdirSync(outDir, { recursive: true });

@@ -19,7 +19,7 @@ The design system (colors, type, 55 component files, a showcase) is imported und
 - **Preview link:** https://claude.ai/artifact/QmwGoEk5wrEtCghcLtdN4x (showcase, version 6)
 
 ## In progress
-- P-003 library catalog: catalog built (T-023 to T-025) and agent guide done (T-027). T-028 skill PR open in tfrs-ai-os (#7), T-029 color switch done. Next: T-030 pack format and check, T-031 five packs, T-032 kits. Run `npm run catalog` after adding parts.
+- P-003 library catalog: catalog built (T-023 to T-025), agent guide done (T-027), picker skill merged in tfrs-ai-os (#7), color switch done (T-029). The catalog rebuilds itself on every library PR (update-catalog workflow). Next: packs and kits (T-030 to T-032).
 - T-022 Open-source list: source copies done; parts in the viewer so far: Magic UI 7, Kokonut UI 121, Motion Primitives 33, Cult UI 141, Kibo UI 40. Next: load parts lazily (file is 22 MB), then fancy, uilayouts, tablecn, the rest.
 - Resume here: T-022 part 2 (next kits: HyperUI, Flowbite, HeroUI and the rest of the list; tablecn needs its own newer table package). Done so far: Magic UI, Cult UI, Motion Primitives, Kokonut UI, Kibo, UI Layouts, Fancy, Eldora UI, Easy UI, Smooth UI, Shadcn UI Blocks, Tailark, Launch UI, Shadcn UI Expansions, Prompt Kit, Syntax UI, Intent UI, Tremor, Dice UI, HyperUI, TailGrids, Meraki UI, daisyUI, Flowbite React (3225 parts).
 
