@@ -6,7 +6,7 @@ module.exports = {
     'border-strong': c('input'), 'accent-soft': c('accent'), 'on-accent': c('primary-foreground'), danger: c('destructive'),
     ink: c('foreground'), 'ink-dark': c('foreground'), 'ink-muted': c('muted-foreground'), 'ink-light': c('muted-foreground'), panel: c('card'),
     'border-input': c('input'), 'border-hover': c('muted-foreground'), 'primary-solid': c('primary'), 'primary-bright': c('ring'),
-    'destructive-solid': c('destructive'), 'success-solid': 'hsl(142 55% 38% / <alpha-value>)' },
+    'destructive-solid': c('destructive'), 'background-full': c('background'), 'separator-border': c('border'), 'background-tertiary-default': c('muted'), 'foreground-icon-secondary': c('muted-foreground'), 'notification-error-background': c('destructive'), 'notification-error-foreground': c('destructive-foreground'), 'text-primary': c('foreground'), 'text-secondary': c('muted-foreground'), 'text-white': 'hsl(0 0% 100% / <alpha-value>)', 'button-danger': c('destructive'), 'border-focus-ring': c('ring'), 'success-solid': 'hsl(142 55% 38% / <alpha-value>)' },
   spacing: { 'space-xs': '0.5rem', 'space-lg': '1.5rem', 'space-xl': '2rem' },
   boxShadow: { key: '0 1px 1px hsl(var(--tfrs-navy-950) / 0.08)', ink: '0 4px 10px -4px hsl(var(--tfrs-navy-950) / 0.35)' },
   keyframes: { 'dash-march': { to: { strokeDashoffset: '-22' } }, 'rise-in': { from: { opacity: '0', transform: 'translateY(6px)' } }, 'pop-in': { from: { opacity: '0', transform: 'scale(0.6)' } } },

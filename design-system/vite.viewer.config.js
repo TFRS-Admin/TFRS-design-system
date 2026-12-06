@@ -6,6 +6,10 @@ import { viteSingleFile } from 'vite-plugin-singlefile';
 import path from 'node:path';
 export default defineConfig({
   plugins: [react(), viteSingleFile()],
-  resolve: { alias: { '@': path.resolve(__dirname, 'src') } },
+  resolve: { alias: [
+    // Helper files that came with a downloaded part but live beside it, not in src/.
+    { find: '@/components/ui/modal-utils', replacement: path.resolve(__dirname, 'library/21st-boardui/modal/modal-utils') },
+    { find: '@', replacement: path.resolve(__dirname, 'src') },
+  ] },
   build: { outDir: 'dist-viewer', emptyOutDir: true, rollupOptions: { input: path.resolve(__dirname, 'viewer.html') } },
 });

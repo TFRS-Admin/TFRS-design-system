@@ -251,3 +251,6 @@
 
 ## 2026-12-06 — Library round 10: Form Layout (as downloaded)
 - Added `21st-clevision/form-layout` unchanged (base-ui). 27 saved parts. Loads with no page errors. It was written for Tailwind 4 and the viewer runs Tailwind 3, so some state styles may look plainer; noted in its meta.json.
+
+## 2026-12-06 — Library round 11: Modal Dialog (as downloaded)
+- Added `21st-boardui/modal` unchanged (react-aria). Its download left out six helper files, so plain stand-ins sit in `modal-utils/` beside it, wired by one extra alias in `vite.viewer.config.js`; `library-compat.cjs` gained some color names. 28 saved parts. Opens and closes with no page errors. The Tailwind 4 backdrop height does not apply here (noted in meta).
