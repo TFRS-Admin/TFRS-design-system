@@ -6,727 +6,727 @@
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `21st-kedhareswer/pendulum-wipe-hero` | Pendulum Wipe Hero (swinging cord split hero) | react | none | 15 |  |  |  |  | MIT (check before client use) |
-| `21st-mikolajdobrucki/hero-section` | Hero Section (with app mockup) | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-cult-ui/hero-color-panel` | Hero Color Panel | react | shadcn | 12 |  |  3D/canvas |  |  | MIT (check before client use) |
-| `oss-cult-ui/hero-dithering` | Hero Dithering | react | shadcn | 7 |  |  3D/canvas |  |  | MIT (check before client use) |
-| `oss-cult-ui/hero-heatmap` | Hero Heatmap | react | shadcn | 19 |  |  3D/canvas |  |  | MIT (check before client use) |
-| `oss-cult-ui/hero-liquid-metal` | Hero Liquid Metal | react | shadcn | 6 |  |  3D/canvas |  |  | MIT (check before client use) |
-| `oss-cult-ui/hero-static-radial-gradient` | Hero Static Radial Gradient | react | shadcn | 10 |  |  3D/canvas |  |  | MIT (check before client use) |
-| `oss-cult-ui/marketing-hero-analytics` | Marketing Hero Analytics | react | none | 40 |  |  |  |  | MIT (check before client use) |
-| `oss-daisyui/hero-centered-hero` | Hero: Centered hero | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/hero-hero-with-figure` | Hero: Hero with figure | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/hero-hero-with-form` | Hero: Hero with form | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/hero-hero-with-overlay-image` | Hero: Hero with overlay image | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-easyui/hexagon-hero` | Hexagon Hero | react | none | 3 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-hyperui/application-page-headers-1` | Application Page Headers 1 | html | none | 6 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-page-headers-1-dark` | Application Page Headers 1 Dark | html | none | 13 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-page-headers-2` | Application Page Headers 2 | html | none | 9 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-page-headers-2-dark` | Application Page Headers 2 Dark | html | none | 19 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-page-headers-3` | Application Page Headers 3 | html | none | 14 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-page-headers-3-dark` | Application Page Headers 3 Dark | html | none | 27 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-page-headers-4` | Application Page Headers 4 | html | none | 17 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-page-headers-4-dark` | Application Page Headers 4 Dark | html | none | 31 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-kokonutui/shape-hero` | Shape Hero | react | none | 25 |  |  |  |  | MIT (check before client use) |
-| `oss-launch-ui/sections-hero-default` | Sections Hero Default | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-magicui/orbiting-circles` | Orbiting Circles | react | none | 0 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-meraki/heros-backgroundimage` | Heros Backgroundimage | html | none | 29 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/heros-centercontent` | Heros Centercontent | html | none | 32 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/heros-centercontentwithtrustedby` | Heros Centercontentwithtrustedby | html | none | 54 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/heros-comingsoon` | Heros Comingsoon | html | none | 61 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/heros-e-commerce` | Heros E Commerce | html | none | 37 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/heros-image` | Heros Image | html | none | 43 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/heros-imagewithnewsletter` | Heros Imagewithnewsletter | html | none | 51 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/heros-newsletterform` | Heros Newsletterform | html | none | 21 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/heros-pattern` | Heros Pattern | html | none | 32 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/heros-sideimage` | Heros Sideimage | html | none | 27 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/heros-slide` | Heros Slide | html | none | 34 |  |  |  |  | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/hero-01` | Hero 01 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/hero-02` | Hero 02 | react | shadcn | 5 |  |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/hero-03` | Hero 03 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/hero-04` | Hero 04 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/hero-05` | Hero 05 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/hero-06` | Hero 06 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/dusk-hero-section-eight` | Dusk hero section eight | react | shadcn | 2 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-hero-section-five` | Mist hero section five | react | shadcn | 2 |  |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-tailark/mist-hero-section-six` | Mist hero section six | react | shadcn | 2 |  |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-tailark/veil-hero-section-five` | Veil hero section five | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-uilayouts/scroll-animation-sticky-hero-scroll` | Scroll Animation Sticky Hero Scroll | react | none | 7 |  | yes |  |  | MIT (check before client use) |
+| `21st-kedhareswer/pendulum-wipe-hero` | Pendulum Wipe Hero (swinging cord split hero) | react | none | 15 |  |  |  |  | MIT |
+| `21st-mikolajdobrucki/hero-section` | Hero Section (with app mockup) | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-cult-ui/hero-color-panel` | Hero Color Panel | react | shadcn | 12 |  |  3D/canvas |  |  | MIT |
+| `oss-cult-ui/hero-dithering` | Hero Dithering | react | shadcn | 7 |  |  3D/canvas |  |  | MIT |
+| `oss-cult-ui/hero-heatmap` | Hero Heatmap | react | shadcn | 19 |  |  3D/canvas |  |  | MIT |
+| `oss-cult-ui/hero-liquid-metal` | Hero Liquid Metal | react | shadcn | 6 |  |  3D/canvas |  |  | MIT |
+| `oss-cult-ui/hero-static-radial-gradient` | Hero Static Radial Gradient | react | shadcn | 10 |  |  3D/canvas |  |  | MIT |
+| `oss-cult-ui/marketing-hero-analytics` | Marketing Hero Analytics | react | none | 40 |  |  |  |  | MIT |
+| `oss-daisyui/hero-centered-hero` | Hero: Centered hero | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/hero-hero-with-figure` | Hero: Hero with figure | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/hero-hero-with-form` | Hero: Hero with form | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/hero-hero-with-overlay-image` | Hero: Hero with overlay image | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-easyui/hexagon-hero` | Hexagon Hero | react | none | 3 |  |  |  | stand-ins | MIT |
+| `oss-hyperui/application-page-headers-1` | Application Page Headers 1 | html | none | 6 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-page-headers-1-dark` | Application Page Headers 1 Dark | html | none | 13 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-page-headers-2` | Application Page Headers 2 | html | none | 9 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-page-headers-2-dark` | Application Page Headers 2 Dark | html | none | 19 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-page-headers-3` | Application Page Headers 3 | html | none | 14 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-page-headers-3-dark` | Application Page Headers 3 Dark | html | none | 27 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-page-headers-4` | Application Page Headers 4 | html | none | 17 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-page-headers-4-dark` | Application Page Headers 4 Dark | html | none | 31 |  |  |  | tailwind-4 | MIT |
+| `oss-kokonutui/shape-hero` | Shape Hero | react | none | 25 |  |  |  |  | MIT |
+| `oss-launch-ui/sections-hero-default` | Sections Hero Default | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-magicui/orbiting-circles` | Orbiting Circles | react | none | 0 |  |  |  | tailwind-4 | MIT |
+| `oss-meraki/heros-backgroundimage` | Heros Backgroundimage | html | none | 29 |  |  |  |  | MIT |
+| `oss-meraki/heros-centercontent` | Heros Centercontent | html | none | 32 |  |  |  |  | MIT |
+| `oss-meraki/heros-centercontentwithtrustedby` | Heros Centercontentwithtrustedby | html | none | 54 |  |  |  |  | MIT |
+| `oss-meraki/heros-comingsoon` | Heros Comingsoon | html | none | 61 |  |  |  |  | MIT |
+| `oss-meraki/heros-e-commerce` | Heros E Commerce | html | none | 37 |  |  |  |  | MIT |
+| `oss-meraki/heros-image` | Heros Image | html | none | 43 |  |  |  |  | MIT |
+| `oss-meraki/heros-imagewithnewsletter` | Heros Imagewithnewsletter | html | none | 51 |  |  |  |  | MIT |
+| `oss-meraki/heros-newsletterform` | Heros Newsletterform | html | none | 21 |  |  |  |  | MIT |
+| `oss-meraki/heros-pattern` | Heros Pattern | html | none | 32 |  |  |  |  | MIT |
+| `oss-meraki/heros-sideimage` | Heros Sideimage | html | none | 27 |  |  |  |  | MIT |
+| `oss-meraki/heros-slide` | Heros Slide | html | none | 34 |  |  |  |  | MIT |
+| `oss-shadcn-ui-blocks/hero-01` | Hero 01 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/hero-02` | Hero 02 | react | shadcn | 5 |  |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/hero-03` | Hero 03 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/hero-04` | Hero 04 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-shadcn-ui-blocks/hero-05` | Hero 05 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-shadcn-ui-blocks/hero-06` | Hero 06 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailark/dusk-hero-section-eight` | Dusk hero section eight | react | shadcn | 2 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/mist-hero-section-five` | Mist hero section five | react | shadcn | 2 |  |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-tailark/mist-hero-section-six` | Mist hero section six | react | shadcn | 2 |  |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-tailark/veil-hero-section-five` | Veil hero section five | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-uilayouts/scroll-animation-sticky-hero-scroll` | Scroll Animation Sticky Hero Scroll | react | none | 7 |  | yes |  |  | MIT |
 
 ## Features and bento grids (`features`, 65)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
 | `21st-aceternity/feature-section-hover-effects` | Feature Section with Hover Effects | react | none | 16 |  |  |  |  | MIT (check before client use) |
-| `21st-emiralbayrak038/animated-bento-features` | Animated Bento Features | react | shadcn | 61 |  |  |  |  | MIT (check before client use) |
-| `oss-cult-ui/feature-carousel` | Feature Carousel | react | shadcn | 22 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-cult-ui/feature-poll` | Feature Poll | react | shadcn | 0 | yes |  | Radix |  | MIT (check before client use) |
-| `oss-cult-ui/feature-sticky-section` | Feature Sticky Section | react | shadcn | 13 |  |  | Radix | nextjs, stand-ins | MIT (check before client use) |
-| `oss-cult-ui/feature-voting` | Feature Voting | react | none | 0 |  |  | Radix |  | MIT (check before client use) |
-| `oss-cult-ui/marketing-feature-code` | Marketing Feature Code | react | shadcn | 7 |  |  |  |  | MIT (check before client use) |
-| `oss-easyui/feature-card` | Feature Card | react | none | 32 |  |  |  |  | MIT (check before client use) |
-| `oss-hyperui/marketing-feature-grids-1` | Marketing Feature Grids 1 | html | none | 17 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-feature-grids-1-dark` | Marketing Feature Grids 1 Dark | html | none | 31 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-feature-grids-2` | Marketing Feature Grids 2 | html | none | 14 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-feature-grids-2-dark` | Marketing Feature Grids 2 Dark | html | none | 25 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-feature-grids-3` | Marketing Feature Grids 3 | html | none | 16 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-feature-grids-3-dark` | Marketing Feature Grids 3 Dark | html | none | 29 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-feature-grids-4` | Marketing Feature Grids 4 | html | none | 20 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-feature-grids-4-dark` | Marketing Feature Grids 4 Dark | html | none | 37 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-feature-grids-5` | Marketing Feature Grids 5 | html | none | 14 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-feature-grids-5-dark` | Marketing Feature Grids 5 Dark | html | none | 28 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-kokonutui/bento-grid` | Widget Grid | react | none | 67 |  | yes |  | tailwind-4 | MIT (check before client use) |
-| `oss-meraki/features-cards` | Features Cards | html | none | 41 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/features-centered` | Features Centered | html | none | 39 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/features-grdilist` | Features Grdilist | html | none | 65 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/features-gridlistwithimage` | Features Gridlistwithimage | html | none | 29 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/features-media` | Features Media | html | none | 31 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/features-simple` | Features Simple | html | none | 22 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/features-trustedby` | Features Trustedby | html | none | 35 |  |  |  |  | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/features-01` | Features 01 | react | shadcn | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/features-02` | Features 02 | react | shadcn | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/features-03` | Features 03 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/features-04` | Features 04 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/features-05` | Features 05 | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/features-06` | Features 06 | react | shadcn | 18 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/features-07` | Features 07 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/features-08` | Features 08 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/features-09` | Features 09 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/features-10` | Features 10 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/features-11` | Features 11 | react | shadcn | 2 |  |  |  |  | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/features-12` | Features 12 | react | shadcn | 2 |  |  |  | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/features-13` | Features 13 | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/features-14` | Features 14 | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/features-15` | Features 15 | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-syntaxui/showcase-blocks-features-featuresgrid` | Showcase Blocks Features Featuresgrid | react | none | 6 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-syntaxui/showcase-blocks-features-featureswithheading` | Showcase Blocks Features Featureswithheading | react | none | 9 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-blocks-features-featureswithimage` | Showcase Blocks Features Featureswithimage | react | none | 10 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-blocks-features-hoverspringfeatures` | Showcase Blocks Features Hoverspringfeatures | react | none | 5 |  | yes |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/dusk-features-five` | Dusk features five | react | shadcn | 5 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/dusk-features-four` | Dusk features four | react | shadcn | 4 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/dusk-features-one` | Dusk features one | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/dusk-features-seven` | Dusk features seven | react | shadcn | 3 |  |  |  | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-tailark/dusk-features-six` | Dusk features six | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/dusk-features-three` | Dusk features three | react | shadcn | 1 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/dusk-features-two` | Dusk features two | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-features-eight` | Mist features eight | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-tailark/mist-features-eleven` | Mist features eleven | react | shadcn | 2 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-features-five` | Mist features five | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-tailark/mist-features-four` | Mist features four | react | shadcn | 1 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-features-nine` | Mist features nine | react | shadcn | 9 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-features-seven` | Mist features seven | react | shadcn | 9 |  |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-tailark/mist-features-six` | Mist features six | react | shadcn | 9 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-features-ten` | Mist features ten | react | shadcn | 9 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-features-three` | Mist features three | react | shadcn | 1 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-features-two` | Mist features two | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-features-one` | Veil features one | react | shadcn | 1 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-features-three` | Veil features three | react | shadcn | 1 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-features-two` | Veil features two | react | shadcn | 1 |  |  |  | stand-ins | MIT (check before client use) |
+| `21st-emiralbayrak038/animated-bento-features` | Animated Bento Features | react | shadcn | 61 |  |  |  |  | MIT |
+| `oss-cult-ui/feature-carousel` | Feature Carousel | react | shadcn | 22 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-cult-ui/feature-poll` | Feature Poll | react | shadcn | 0 | yes |  | Radix |  | MIT |
+| `oss-cult-ui/feature-sticky-section` | Feature Sticky Section | react | shadcn | 13 |  |  | Radix | nextjs, stand-ins | MIT |
+| `oss-cult-ui/feature-voting` | Feature Voting | react | none | 0 |  |  | Radix |  | MIT |
+| `oss-cult-ui/marketing-feature-code` | Marketing Feature Code | react | shadcn | 7 |  |  |  |  | MIT |
+| `oss-easyui/feature-card` | Feature Card | react | none | 32 |  |  |  |  | MIT |
+| `oss-hyperui/marketing-feature-grids-1` | Marketing Feature Grids 1 | html | none | 17 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-feature-grids-1-dark` | Marketing Feature Grids 1 Dark | html | none | 31 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-feature-grids-2` | Marketing Feature Grids 2 | html | none | 14 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-feature-grids-2-dark` | Marketing Feature Grids 2 Dark | html | none | 25 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-feature-grids-3` | Marketing Feature Grids 3 | html | none | 16 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-feature-grids-3-dark` | Marketing Feature Grids 3 Dark | html | none | 29 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-feature-grids-4` | Marketing Feature Grids 4 | html | none | 20 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-feature-grids-4-dark` | Marketing Feature Grids 4 Dark | html | none | 37 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-feature-grids-5` | Marketing Feature Grids 5 | html | none | 14 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-feature-grids-5-dark` | Marketing Feature Grids 5 Dark | html | none | 28 |  |  |  | tailwind-4 | MIT |
+| `oss-kokonutui/bento-grid` | Widget Grid | react | none | 67 |  | yes |  | tailwind-4 | MIT |
+| `oss-meraki/features-cards` | Features Cards | html | none | 41 |  |  |  |  | MIT |
+| `oss-meraki/features-centered` | Features Centered | html | none | 39 |  |  |  |  | MIT |
+| `oss-meraki/features-grdilist` | Features Grdilist | html | none | 65 |  |  |  |  | MIT |
+| `oss-meraki/features-gridlistwithimage` | Features Gridlistwithimage | html | none | 29 |  |  |  |  | MIT |
+| `oss-meraki/features-media` | Features Media | html | none | 31 |  |  |  |  | MIT |
+| `oss-meraki/features-simple` | Features Simple | html | none | 22 |  |  |  |  | MIT |
+| `oss-meraki/features-trustedby` | Features Trustedby | html | none | 35 |  |  |  |  | MIT |
+| `oss-shadcn-ui-blocks/features-01` | Features 01 | react | shadcn | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/features-02` | Features 02 | react | shadcn | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/features-03` | Features 03 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/features-04` | Features 04 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/features-05` | Features 05 | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/features-06` | Features 06 | react | shadcn | 18 |  |  |  | tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/features-07` | Features 07 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/features-08` | Features 08 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/features-09` | Features 09 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-shadcn-ui-blocks/features-10` | Features 10 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-shadcn-ui-blocks/features-11` | Features 11 | react | shadcn | 2 |  |  |  |  | MIT |
+| `oss-shadcn-ui-blocks/features-12` | Features 12 | react | shadcn | 2 |  |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/features-13` | Features 13 | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-shadcn-ui-blocks/features-14` | Features 14 | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/features-15` | Features 15 | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-syntaxui/showcase-blocks-features-featuresgrid` | Showcase Blocks Features Featuresgrid | react | none | 6 |  |  |  | stand-ins | MIT |
+| `oss-syntaxui/showcase-blocks-features-featureswithheading` | Showcase Blocks Features Featureswithheading | react | none | 9 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-blocks-features-featureswithimage` | Showcase Blocks Features Featureswithimage | react | none | 10 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-blocks-features-hoverspringfeatures` | Showcase Blocks Features Hoverspringfeatures | react | none | 5 |  | yes |  | nextjs, stand-ins | MIT |
+| `oss-tailark/dusk-features-five` | Dusk features five | react | shadcn | 5 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/dusk-features-four` | Dusk features four | react | shadcn | 4 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/dusk-features-one` | Dusk features one | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailark/dusk-features-seven` | Dusk features seven | react | shadcn | 3 |  |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-tailark/dusk-features-six` | Dusk features six | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/dusk-features-three` | Dusk features three | react | shadcn | 1 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/dusk-features-two` | Dusk features two | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailark/mist-features-eight` | Mist features eight | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-tailark/mist-features-eleven` | Mist features eleven | react | shadcn | 2 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/mist-features-five` | Mist features five | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-tailark/mist-features-four` | Mist features four | react | shadcn | 1 |  |  |  | stand-ins | MIT |
+| `oss-tailark/mist-features-nine` | Mist features nine | react | shadcn | 9 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/mist-features-seven` | Mist features seven | react | shadcn | 9 |  |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-tailark/mist-features-six` | Mist features six | react | shadcn | 9 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/mist-features-ten` | Mist features ten | react | shadcn | 9 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/mist-features-three` | Mist features three | react | shadcn | 1 |  |  |  | stand-ins | MIT |
+| `oss-tailark/mist-features-two` | Mist features two | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailark/veil-features-one` | Veil features one | react | shadcn | 1 |  |  |  | stand-ins | MIT |
+| `oss-tailark/veil-features-three` | Veil features three | react | shadcn | 1 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-features-two` | Veil features two | react | shadcn | 1 |  |  |  | stand-ins | MIT |
 
 ## Pricing (`pricing`, 34)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-daisyui/aura-aura-rainbow-around-a-pricing-card` | Aura: Aura rainbow around a pricing card | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/card-pricing-card` | Card: Pricing Card | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-pricing-1` | Marketing Pricing 1 | html | none | 36 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-pricing-1-dark` | Marketing Pricing 1 Dark | html | none | 71 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-pricing-2` | Marketing Pricing 2 | html | none | 66 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-pricing-2-dark` | Marketing Pricing 2 Dark | html | none | 127 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-pricing-3` | Marketing Pricing 3 | html | none | 60 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-pricing-3-dark` | Marketing Pricing 3 Dark | html | none | 118 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-pricing-4` | Marketing Pricing 4 | html | none | 74 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-pricing-4-dark` | Marketing Pricing 4 Dark | html | none | 127 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-launch-ui/sections-pricing-default` | Sections Pricing Default | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-launch-ui/ui-pricing-column` | Ui Pricing Column | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-meraki/pricing-centered` | Pricing Centered | html | none | 59 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/pricing-checkbox` | Pricing Checkbox | html | none | 34 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/pricing-checkboxwithdetails` | Pricing Checkboxwithdetails | html | none | 55 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/pricing-navigation` | Pricing Navigation | html | none | 82 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/pricing-popular` | Pricing Popular | html | none | 114 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/pricing-sidebyside` | Pricing Sidebyside | html | none | 77 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/pricing-simple` | Pricing Simple | html | none | 36 |  |  |  |  | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/pricing-01` | Pricing 01 | react | shadcn | 1 |  |  |  | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/pricing-02` | Pricing 02 | react | shadcn | 3 |  |  |  | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/pricing-03` | Pricing 03 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/pricing-04` | Pricing 04 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/pricing-05` | Pricing 05 | react | shadcn | 10 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/pricing-06` | Pricing 06 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/price-flow` | Price Flow | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-syntaxui/showcase-blocks-pricing-pricing` | Showcase Blocks Pricing Pricing | react | none | 26 |  | yes |  |  | MIT (check before client use) |
-| `oss-tailark/dusk-pricing-one` | Dusk pricing one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/dusk-pricing-two` | Dusk pricing two | react | shadcn | 2 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-pricing-one` | Mist pricing one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-pricing-two` | Mist pricing two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-tailark/veil-pricing-one` | Veil pricing one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-pricing-three` | Veil pricing three | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-pricing-two` | Veil pricing two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
+| `oss-daisyui/aura-aura-rainbow-around-a-pricing-card` | Aura: Aura rainbow around a pricing card | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/card-pricing-card` | Card: Pricing Card | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-pricing-1` | Marketing Pricing 1 | html | none | 36 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-pricing-1-dark` | Marketing Pricing 1 Dark | html | none | 71 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-pricing-2` | Marketing Pricing 2 | html | none | 66 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-pricing-2-dark` | Marketing Pricing 2 Dark | html | none | 127 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-pricing-3` | Marketing Pricing 3 | html | none | 60 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-pricing-3-dark` | Marketing Pricing 3 Dark | html | none | 118 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-pricing-4` | Marketing Pricing 4 | html | none | 74 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-pricing-4-dark` | Marketing Pricing 4 Dark | html | none | 127 |  |  |  | tailwind-4 | MIT |
+| `oss-launch-ui/sections-pricing-default` | Sections Pricing Default | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-launch-ui/ui-pricing-column` | Ui Pricing Column | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-meraki/pricing-centered` | Pricing Centered | html | none | 59 |  |  |  |  | MIT |
+| `oss-meraki/pricing-checkbox` | Pricing Checkbox | html | none | 34 |  |  |  |  | MIT |
+| `oss-meraki/pricing-checkboxwithdetails` | Pricing Checkboxwithdetails | html | none | 55 |  |  |  |  | MIT |
+| `oss-meraki/pricing-navigation` | Pricing Navigation | html | none | 82 |  |  |  |  | MIT |
+| `oss-meraki/pricing-popular` | Pricing Popular | html | none | 114 |  |  |  |  | MIT |
+| `oss-meraki/pricing-sidebyside` | Pricing Sidebyside | html | none | 77 |  |  |  |  | MIT |
+| `oss-meraki/pricing-simple` | Pricing Simple | html | none | 36 |  |  |  |  | MIT |
+| `oss-shadcn-ui-blocks/pricing-01` | Pricing 01 | react | shadcn | 1 |  |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/pricing-02` | Pricing 02 | react | shadcn | 3 |  |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/pricing-03` | Pricing 03 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/pricing-04` | Pricing 04 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/pricing-05` | Pricing 05 | react | shadcn | 10 |  |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/pricing-06` | Pricing 06 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-smoothui/price-flow` | Price Flow | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-syntaxui/showcase-blocks-pricing-pricing` | Showcase Blocks Pricing Pricing | react | none | 26 |  | yes |  |  | MIT |
+| `oss-tailark/dusk-pricing-one` | Dusk pricing one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/dusk-pricing-two` | Dusk pricing two | react | shadcn | 2 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/mist-pricing-one` | Mist pricing one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/mist-pricing-two` | Mist pricing two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-tailark/veil-pricing-one` | Veil pricing one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-pricing-three` | Veil pricing three | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-pricing-two` | Veil pricing two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
 
 ## Testimonials and reviews (`testimonials`, 39)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-hyperui/marketing-testimonials-1` | Marketing Testimonials 1 | html | none | 4 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-testimonials-1-dark` | Marketing Testimonials 1 Dark | html | none | 7 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-testimonials-2` | Marketing Testimonials 2 | html | none | 12 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-testimonials-2-dark` | Marketing Testimonials 2 Dark | html | none | 22 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-testimonials-3` | Marketing Testimonials 3 | html | none | 14 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-testimonials-3-dark` | Marketing Testimonials 3 Dark | html | none | 27 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-meraki/cards-testimonial` | Cards Testimonial | html | none | 8 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/testimonials-card` | Testimonials Card | html | none | 35 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/testimonials-centered` | Testimonials Centered | html | none | 26 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/testimonials-centered2` | Testimonials Centered2 | html | none | 19 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/testimonials-fullpage` | Testimonials Fullpage | html | none | 21 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/testimonials-fullpagecards` | Testimonials Fullpagecards | html | none | 38 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/testimonials-single` | Testimonials Single | html | none | 18 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/testimonials-single2` | Testimonials Single2 | html | none | 8 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/testimonials-slider` | Testimonials Slider | html | none | 19 |  |  |  |  | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/testimonials-01` | Testimonials 01 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/testimonials-02` | Testimonials 02 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/testimonials-03` | Testimonials 03 | react | shadcn | 10 |  |  |  | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/testimonials-04` | Testimonials 04 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/testimonials-05` | Testimonials 05 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/testimonials-06` | Testimonials 06 | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/testimonials-07` | Testimonials 07 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/testimonials-08` | Testimonials 08 | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/testimonials-09` | Testimonials 09 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-smoothui/inline-testimonials` | Inline Testimonials | react | shadcn | 4 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/reviews-carousel` | Reviews Carousel | react | shadcn | 0 | yes | yes |  | stand-ins | MIT (check before client use) |
-| `oss-syntaxui/showcase-blocks-testimonial-avatartestimonial` | Showcase Blocks Testimonial Avatartestimonial | react | none | 0 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-syntaxui/showcase-blocks-testimonial-testimonialcarousel` | Showcase Blocks Testimonial Testimonialcarousel | react | none | 3 |  | yes |  |  | MIT (check before client use) |
-| `oss-tailark/dusk-testimonials-one` | Dusk testimonials one | react | shadcn | 2 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/dusk-testimonials-two` | Dusk testimonials two | react | shadcn | 2 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-testimonials-five` | Mist testimonials five | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-tailark/mist-testimonials-four` | Mist testimonials four | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-testimonials-one` | Mist testimonials one | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-testimonials-three` | Mist testimonials three | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-testimonials-two` | Mist testimonials two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-testimonials-four` | Veil testimonials four | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-testimonials-one` | Veil testimonials one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-testimonials-three` | Veil testimonials three | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-testimonials-two` | Veil testimonials two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
+| `oss-hyperui/marketing-testimonials-1` | Marketing Testimonials 1 | html | none | 4 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-testimonials-1-dark` | Marketing Testimonials 1 Dark | html | none | 7 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-testimonials-2` | Marketing Testimonials 2 | html | none | 12 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-testimonials-2-dark` | Marketing Testimonials 2 Dark | html | none | 22 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-testimonials-3` | Marketing Testimonials 3 | html | none | 14 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-testimonials-3-dark` | Marketing Testimonials 3 Dark | html | none | 27 |  |  |  | tailwind-4 | MIT |
+| `oss-meraki/cards-testimonial` | Cards Testimonial | html | none | 8 |  |  |  |  | MIT |
+| `oss-meraki/testimonials-card` | Testimonials Card | html | none | 35 |  |  |  |  | MIT |
+| `oss-meraki/testimonials-centered` | Testimonials Centered | html | none | 26 |  |  |  |  | MIT |
+| `oss-meraki/testimonials-centered2` | Testimonials Centered2 | html | none | 19 |  |  |  |  | MIT |
+| `oss-meraki/testimonials-fullpage` | Testimonials Fullpage | html | none | 21 |  |  |  |  | MIT |
+| `oss-meraki/testimonials-fullpagecards` | Testimonials Fullpagecards | html | none | 38 |  |  |  |  | MIT |
+| `oss-meraki/testimonials-single` | Testimonials Single | html | none | 18 |  |  |  |  | MIT |
+| `oss-meraki/testimonials-single2` | Testimonials Single2 | html | none | 8 |  |  |  |  | MIT |
+| `oss-meraki/testimonials-slider` | Testimonials Slider | html | none | 19 |  |  |  |  | MIT |
+| `oss-shadcn-ui-blocks/testimonials-01` | Testimonials 01 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/testimonials-02` | Testimonials 02 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-shadcn-ui-blocks/testimonials-03` | Testimonials 03 | react | shadcn | 10 |  |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/testimonials-04` | Testimonials 04 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/testimonials-05` | Testimonials 05 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/testimonials-06` | Testimonials 06 | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-shadcn-ui-blocks/testimonials-07` | Testimonials 07 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/testimonials-08` | Testimonials 08 | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-shadcn-ui-blocks/testimonials-09` | Testimonials 09 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-smoothui/inline-testimonials` | Inline Testimonials | react | shadcn | 4 |  | yes |  | stand-ins | MIT |
+| `oss-smoothui/reviews-carousel` | Reviews Carousel | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
+| `oss-syntaxui/showcase-blocks-testimonial-avatartestimonial` | Showcase Blocks Testimonial Avatartestimonial | react | none | 0 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-syntaxui/showcase-blocks-testimonial-testimonialcarousel` | Showcase Blocks Testimonial Testimonialcarousel | react | none | 3 |  | yes |  |  | MIT |
+| `oss-tailark/dusk-testimonials-one` | Dusk testimonials one | react | shadcn | 2 |  |  |  | stand-ins | MIT |
+| `oss-tailark/dusk-testimonials-two` | Dusk testimonials two | react | shadcn | 2 |  | yes |  | stand-ins | MIT |
+| `oss-tailark/mist-testimonials-five` | Mist testimonials five | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-tailark/mist-testimonials-four` | Mist testimonials four | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/mist-testimonials-one` | Mist testimonials one | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailark/mist-testimonials-three` | Mist testimonials three | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/mist-testimonials-two` | Mist testimonials two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-testimonials-four` | Veil testimonials four | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-testimonials-one` | Veil testimonials one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-testimonials-three` | Veil testimonials three | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-testimonials-two` | Veil testimonials two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
 
 ## Logo cloud and client logos (`logo-cloud`, 53)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `21st-olewandowski1/logo-cloud-marquee` | Logo Cloud Marquee (trusted by) | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-cult-ui/logo-carousel` | Logo Carousel | react | shadcn | 34 |  | yes | Radix |  | MIT (check before client use) |
-| `oss-daisyui/footer-centered-footer-with-logo-and-social-icons` | Footer: Centered footer with logo and social icons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/footer-footer-with-a-logo-section` | Footer: Footer with a logo section | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/footer-footer-with-logo-and-social-icons` | Footer: Footer with logo and social icons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/navbar-navbar-with-dropdown-center-logo-and-icon` | Navbar: Navbar with dropdown, center logo and icon | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-easyui/logo-particles` | Logo Particles | react | none | 1 |  |  |  |  | MIT (check before client use) |
-| `oss-eldoraui/logo-timeline` | Logo Timeline | react | shadcn | 1 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-hyperui/marketing-logo-clouds-1` | Marketing Logo Clouds 1 | html | none | 14 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-logo-clouds-1-dark` | Marketing Logo Clouds 1 Dark | html | none | 15 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-logo-clouds-2` | Marketing Logo Clouds 2 | html | none | 16 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-logo-clouds-2-dark` | Marketing Logo Clouds 2 Dark | html | none | 18 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-logo-clouds-3` | Marketing Logo Clouds 3 | html | none | 17 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-logo-clouds-3-dark` | Marketing Logo Clouds 3 Dark | html | none | 20 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-logo-clouds-4` | Marketing Logo Clouds 4 | html | none | 39 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-logo-clouds-4-dark` | Marketing Logo Clouds 4 Dark | html | none | 41 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-logo-clouds-5` | Marketing Logo Clouds 5 | html | none | 6 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-logo-clouds-5-dark` | Marketing Logo Clouds 5 Dark | html | none | 13 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-launch-ui/logos-figma` | Logos Figma | react | none | 0 |  |  |  |  | MIT (check before client use) |
-| `oss-launch-ui/logos-github` | Logos Github | react | none | 0 |  |  |  |  | MIT (check before client use) |
-| `oss-launch-ui/logos-launch-ui` | Logos Launch Ui | react | none | 0 |  |  |  |  | MIT (check before client use) |
-| `oss-launch-ui/logos-react` | Logos React | react | none | 0 |  |  |  |  | MIT (check before client use) |
-| `oss-launch-ui/logos-shadcn-ui` | Logos Shadcn Ui | react | none | 0 |  |  |  |  | MIT (check before client use) |
-| `oss-launch-ui/logos-tailwind` | Logos Tailwind | react | none | 0 |  |  |  |  | MIT (check before client use) |
-| `oss-launch-ui/logos-typescript` | Logos Typescript | react | none | 0 |  |  |  |  | MIT (check before client use) |
-| `oss-launch-ui/sections-logos-default` | Sections Logos Default | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-launch-ui/ui-logo` | Ui Logo | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/logo-cloud-01` | Logo Cloud 01 | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/logo-cloud-02` | Logo Cloud 02 | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/logo-cloud-03` | Logo Cloud 03 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/logo-cloud-04` | Logo Cloud 04 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/logo-cloud-05` | Logo Cloud 05 | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/logo-cloud-06` | Logo Cloud 06 | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/logo-cloud-07` | Logo Cloud 07 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/logo-cloud-08` | Logo Cloud 08 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/logo-cloud-09` | Logo Cloud 09 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/logo-cloud-10` | Logo Cloud 10 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/logo-cloud-11` | Logo Cloud 11 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/logo-cloud-12` | Logo Cloud 12 | react | shadcn | 3 |  | yes |  | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-syntaxui/showcase-blocks-logo-cloud-animatedlogocloud` | Showcase Blocks Logo Cloud Animatedlogocloud | react | none | 0 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-blocks-logo-cloud-iconlogocloud` | Showcase Blocks Logo Cloud Iconlogocloud | react | none | 0 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-blocks-logo-cloud-staticlogocloud` | Showcase Blocks Logo Cloud Staticlogocloud | react | none | 0 |  |  |  |  | MIT (check before client use) |
-| `oss-tailark/dusk-logo-cloud-four` | Dusk logo cloud four | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/dusk-logo-cloud-one` | Dusk logo cloud one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/dusk-logo-cloud-three` | Dusk logo cloud three | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/dusk-logo-cloud-two` | Dusk logo cloud two | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-logo-cloud-one` | Mist logo cloud one | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-logo-cloud-two` | Mist logo cloud two | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-logo-cloud-one` | Veil logo cloud one | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-logo-cloud-two` | Veil logo cloud two | react | shadcn | 0 | yes | yes |  | stand-ins | MIT (check before client use) |
-| `oss-uilayouts/footers-animated-logo-footer` | Footers Animated Logo Footer | react | shadcn | 2 |  | yes |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-uilayouts/liquid-glass-logo-lens` | Liquid Glass Logo Lens | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-uilayouts/marquee-logos-marquee` | Marquee Logos Marquee | react | shadcn | 2 |  |  |  | stand-ins | MIT (check before client use) |
+| `21st-olewandowski1/logo-cloud-marquee` | Logo Cloud Marquee (trusted by) | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-cult-ui/logo-carousel` | Logo Carousel | react | shadcn | 34 |  | yes | Radix |  | MIT |
+| `oss-daisyui/footer-centered-footer-with-logo-and-social-icons` | Footer: Centered footer with logo and social icons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/footer-footer-with-a-logo-section` | Footer: Footer with a logo section | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/footer-footer-with-logo-and-social-icons` | Footer: Footer with logo and social icons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/navbar-navbar-with-dropdown-center-logo-and-icon` | Navbar: Navbar with dropdown, center logo and icon | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-easyui/logo-particles` | Logo Particles | react | none | 1 |  |  |  |  | MIT |
+| `oss-eldoraui/logo-timeline` | Logo Timeline | react | shadcn | 1 |  | yes |  | stand-ins | MIT |
+| `oss-hyperui/marketing-logo-clouds-1` | Marketing Logo Clouds 1 | html | none | 14 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-logo-clouds-1-dark` | Marketing Logo Clouds 1 Dark | html | none | 15 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-logo-clouds-2` | Marketing Logo Clouds 2 | html | none | 16 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-logo-clouds-2-dark` | Marketing Logo Clouds 2 Dark | html | none | 18 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-logo-clouds-3` | Marketing Logo Clouds 3 | html | none | 17 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-logo-clouds-3-dark` | Marketing Logo Clouds 3 Dark | html | none | 20 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-logo-clouds-4` | Marketing Logo Clouds 4 | html | none | 39 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-logo-clouds-4-dark` | Marketing Logo Clouds 4 Dark | html | none | 41 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-logo-clouds-5` | Marketing Logo Clouds 5 | html | none | 6 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-logo-clouds-5-dark` | Marketing Logo Clouds 5 Dark | html | none | 13 |  |  |  | tailwind-4 | MIT |
+| `oss-launch-ui/logos-figma` | Logos Figma | react | none | 0 |  |  |  |  | MIT |
+| `oss-launch-ui/logos-github` | Logos Github | react | none | 0 |  |  |  |  | MIT |
+| `oss-launch-ui/logos-launch-ui` | Logos Launch Ui | react | none | 0 |  |  |  |  | MIT |
+| `oss-launch-ui/logos-react` | Logos React | react | none | 0 |  |  |  |  | MIT |
+| `oss-launch-ui/logos-shadcn-ui` | Logos Shadcn Ui | react | none | 0 |  |  |  |  | MIT |
+| `oss-launch-ui/logos-tailwind` | Logos Tailwind | react | none | 0 |  |  |  |  | MIT |
+| `oss-launch-ui/logos-typescript` | Logos Typescript | react | none | 0 |  |  |  |  | MIT |
+| `oss-launch-ui/sections-logos-default` | Sections Logos Default | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-launch-ui/ui-logo` | Ui Logo | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/logo-cloud-01` | Logo Cloud 01 | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/logo-cloud-02` | Logo Cloud 02 | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/logo-cloud-03` | Logo Cloud 03 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/logo-cloud-04` | Logo Cloud 04 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/logo-cloud-05` | Logo Cloud 05 | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/logo-cloud-06` | Logo Cloud 06 | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/logo-cloud-07` | Logo Cloud 07 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/logo-cloud-08` | Logo Cloud 08 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/logo-cloud-09` | Logo Cloud 09 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/logo-cloud-10` | Logo Cloud 10 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/logo-cloud-11` | Logo Cloud 11 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/logo-cloud-12` | Logo Cloud 12 | react | shadcn | 3 |  | yes |  | stand-ins, tailwind-4 | MIT |
+| `oss-syntaxui/showcase-blocks-logo-cloud-animatedlogocloud` | Showcase Blocks Logo Cloud Animatedlogocloud | react | none | 0 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-blocks-logo-cloud-iconlogocloud` | Showcase Blocks Logo Cloud Iconlogocloud | react | none | 0 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-blocks-logo-cloud-staticlogocloud` | Showcase Blocks Logo Cloud Staticlogocloud | react | none | 0 |  |  |  |  | MIT |
+| `oss-tailark/dusk-logo-cloud-four` | Dusk logo cloud four | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailark/dusk-logo-cloud-one` | Dusk logo cloud one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/dusk-logo-cloud-three` | Dusk logo cloud three | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailark/dusk-logo-cloud-two` | Dusk logo cloud two | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailark/mist-logo-cloud-one` | Mist logo cloud one | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailark/mist-logo-cloud-two` | Mist logo cloud two | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailark/veil-logo-cloud-one` | Veil logo cloud one | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailark/veil-logo-cloud-two` | Veil logo cloud two | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
+| `oss-uilayouts/footers-animated-logo-footer` | Footers Animated Logo Footer | react | shadcn | 2 |  | yes |  | nextjs, stand-ins | MIT |
+| `oss-uilayouts/liquid-glass-logo-lens` | Liquid Glass Logo Lens | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-uilayouts/marquee-logos-marquee` | Marquee Logos Marquee | react | shadcn | 2 |  |  |  | stand-ins | MIT |
 
 ## Integrations (`integrations`, 12)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-eldoraui/integrations` | Integrations | react | shadcn | 22 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/integrations-01` | Integrations 01 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/integrations-02` | Integrations 02 | react | shadcn | 2 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/integrations-03` | Integrations 03 | react | shadcn | 2 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/integrations-04` | Integrations 04 | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/integrations-05` | Integrations 05 | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-tailark/dusk-integrations-one` | Dusk integrations one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-integrations-one` | Mist integrations one | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-integrations-three` | Mist integrations three | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-integrations-two` | Mist integrations two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-integrations-one` | Veil integrations one | react | shadcn | 5 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-integrations-two` | Veil integrations two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
+| `oss-eldoraui/integrations` | Integrations | react | shadcn | 22 |  | yes |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/integrations-01` | Integrations 01 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/integrations-02` | Integrations 02 | react | shadcn | 2 |  |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/integrations-03` | Integrations 03 | react | shadcn | 2 |  |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/integrations-04` | Integrations 04 | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-shadcn-ui-blocks/integrations-05` | Integrations 05 | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-tailark/dusk-integrations-one` | Dusk integrations one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/mist-integrations-one` | Mist integrations one | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailark/mist-integrations-three` | Mist integrations three | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailark/mist-integrations-two` | Mist integrations two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-integrations-one` | Veil integrations one | react | shadcn | 5 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-integrations-two` | Veil integrations two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
 
 ## FAQ (`faq`, 33)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-hyperui/marketing-faqs-1` | Marketing Faqs 1 | html | none | 12 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-faqs-1-dark` | Marketing Faqs 1 Dark | html | none | 19 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-faqs-2` | Marketing Faqs 2 | html | none | 7 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-faqs-2-dark` | Marketing Faqs 2 Dark | html | none | 9 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-faqs-3` | Marketing Faqs 3 | html | none | 12 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-faqs-3-dark` | Marketing Faqs 3 Dark | html | none | 19 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-launch-ui/sections-faq-default` | Sections Faq Default | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-meraki/faq-cards` | Faq Cards | html | none | 25 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/faq-centered` | Faq Centered | html | none | 27 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/faq-collapse` | Faq Collapse | html | none | 25 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/faq-collapsewithsidelinks` | Faq Collapsewithsidelinks | html | none | 34 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/faq-grid` | Faq Grid | html | none | 26 |  |  |  |  | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/faq-01` | FAQ 01 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/faq-02` | FAQ 02 | react | shadcn | 0 | yes |  | Base UI | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/faq-03` | FAQ 03 | react | shadcn | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/faq-04` | FAQ 04 | react | shadcn | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/faq-05` | FAQ 05 | react | shadcn | 0 | yes |  | Base UI | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/faq-06` | FAQ 06 | react | shadcn | 0 | yes |  | Base UI | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/faq-07` | FAQ 07 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/faq-08` | FAQ 08 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/faq-09` | FAQ 09 | react | shadcn | 2 |  |  |  |  | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/faq-10` | FAQ 10 | react | shadcn | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/faq-11` | FAQ 11 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/dusk-faqs-one` | Dusk faqs one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-faqs-one` | Mist faqs one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-tailark/mist-faqs-three` | Mist faqs three | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-faqs-two` | Mist faqs two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-faqs-five` | Veil faqs five | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-faqs-four` | Veil faqs four | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-faqs-one` | Veil faqs one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-faqs-three` | Veil faqs three | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-faqs-two` | Veil faqs two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-uilayouts/accordion-faq` | Accordion Faq | react | shadcn | 2 |  | yes |  |  | MIT (check before client use) |
+| `oss-hyperui/marketing-faqs-1` | Marketing Faqs 1 | html | none | 12 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-faqs-1-dark` | Marketing Faqs 1 Dark | html | none | 19 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-faqs-2` | Marketing Faqs 2 | html | none | 7 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-faqs-2-dark` | Marketing Faqs 2 Dark | html | none | 9 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-faqs-3` | Marketing Faqs 3 | html | none | 12 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-faqs-3-dark` | Marketing Faqs 3 Dark | html | none | 19 |  |  |  | tailwind-4 | MIT |
+| `oss-launch-ui/sections-faq-default` | Sections Faq Default | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-meraki/faq-cards` | Faq Cards | html | none | 25 |  |  |  |  | MIT |
+| `oss-meraki/faq-centered` | Faq Centered | html | none | 27 |  |  |  |  | MIT |
+| `oss-meraki/faq-collapse` | Faq Collapse | html | none | 25 |  |  |  |  | MIT |
+| `oss-meraki/faq-collapsewithsidelinks` | Faq Collapsewithsidelinks | html | none | 34 |  |  |  |  | MIT |
+| `oss-meraki/faq-grid` | Faq Grid | html | none | 26 |  |  |  |  | MIT |
+| `oss-shadcn-ui-blocks/faq-01` | FAQ 01 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/faq-02` | FAQ 02 | react | shadcn | 0 | yes |  | Base UI | stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/faq-03` | FAQ 03 | react | shadcn | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/faq-04` | FAQ 04 | react | shadcn | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/faq-05` | FAQ 05 | react | shadcn | 0 | yes |  | Base UI | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/faq-06` | FAQ 06 | react | shadcn | 0 | yes |  | Base UI | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/faq-07` | FAQ 07 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/faq-08` | FAQ 08 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/faq-09` | FAQ 09 | react | shadcn | 2 |  |  |  |  | MIT |
+| `oss-shadcn-ui-blocks/faq-10` | FAQ 10 | react | shadcn | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/faq-11` | FAQ 11 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailark/dusk-faqs-one` | Dusk faqs one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/mist-faqs-one` | Mist faqs one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-tailark/mist-faqs-three` | Mist faqs three | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/mist-faqs-two` | Mist faqs two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-faqs-five` | Veil faqs five | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-faqs-four` | Veil faqs four | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-faqs-one` | Veil faqs one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-faqs-three` | Veil faqs three | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-faqs-two` | Veil faqs two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-uilayouts/accordion-faq` | Accordion Faq | react | shadcn | 2 |  | yes |  |  | MIT |
 
 ## Call to action (`cta`, 37)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-hyperui/marketing-ctas-1` | Marketing Ctas 1 | html | none | 10 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-ctas-1-dark` | Marketing Ctas 1 Dark | html | none | 20 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-ctas-2` | Marketing Ctas 2 | html | none | 10 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-ctas-2-dark` | Marketing Ctas 2 Dark | html | none | 21 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-ctas-3` | Marketing Ctas 3 | html | none | 7 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-ctas-3-dark` | Marketing Ctas 3 Dark | html | none | 15 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-ctas-4` | Marketing Ctas 4 | html | none | 4 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-ctas-4-dark` | Marketing Ctas 4 Dark | html | none | 12 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-ctas-5` | Marketing Ctas 5 | html | none | 4 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-ctas-5-dark` | Marketing Ctas 5 Dark | html | none | 5 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-ctas-6` | Marketing Ctas 6 | html | none | 10 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-ctas-6-dark` | Marketing Ctas 6 Dark | html | none | 23 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-ctas-7` | Marketing Ctas 7 | html | none | 7 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-ctas-7-dark` | Marketing Ctas 7 Dark | html | none | 8 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-ctas-8` | Marketing Ctas 8 | html | none | 13 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-ctas-8-dark` | Marketing Ctas 8 Dark | html | none | 14 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-launch-ui/sections-cta-default` | Sections Cta Default | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-meraki/cta-card` | Cta Card | html | none | 10 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/cta-centered` | Cta Centered | html | none | 12 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/cta-form` | Cta Form | html | none | 16 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/cta-grid` | Cta Grid | html | none | 18 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/cta-image` | Cta Image | html | none | 12 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/cta-simple` | Cta Simple | html | none | 8 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/footers-cta` | Footers Cta | html | none | 24 |  |  |  |  | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/cta-01` | CTA 01 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/cta-02` | CTA 02 | react | shadcn | 10 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/cta-03` | CTA 03 | react | shadcn | 4 |  |  3D/canvas |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/cta-04` | CTA 04 | react | shadcn | 8 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/dusk-call-to-action-one` | Dusk call to action one | react | none | 0 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/dusk-call-to-action-two` | Dusk call to action two | react | none | 0 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-call-to-action-one` | Mist call to action one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-call-to-action-three` | Mist call to action three | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-call-to-action-two` | Mist call to action two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-call-to-action-four` | Veil call to action four | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-call-to-action-one` | Veil call to action one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-call-to-action-three` | Veil call to action three | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-call-to-action-two` | Veil call to action two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
+| `oss-hyperui/marketing-ctas-1` | Marketing Ctas 1 | html | none | 10 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-ctas-1-dark` | Marketing Ctas 1 Dark | html | none | 20 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-ctas-2` | Marketing Ctas 2 | html | none | 10 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-ctas-2-dark` | Marketing Ctas 2 Dark | html | none | 21 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-ctas-3` | Marketing Ctas 3 | html | none | 7 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-ctas-3-dark` | Marketing Ctas 3 Dark | html | none | 15 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-ctas-4` | Marketing Ctas 4 | html | none | 4 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-ctas-4-dark` | Marketing Ctas 4 Dark | html | none | 12 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-ctas-5` | Marketing Ctas 5 | html | none | 4 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-ctas-5-dark` | Marketing Ctas 5 Dark | html | none | 5 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-ctas-6` | Marketing Ctas 6 | html | none | 10 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-ctas-6-dark` | Marketing Ctas 6 Dark | html | none | 23 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-ctas-7` | Marketing Ctas 7 | html | none | 7 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-ctas-7-dark` | Marketing Ctas 7 Dark | html | none | 8 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-ctas-8` | Marketing Ctas 8 | html | none | 13 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-ctas-8-dark` | Marketing Ctas 8 Dark | html | none | 14 |  |  |  | tailwind-4 | MIT |
+| `oss-launch-ui/sections-cta-default` | Sections Cta Default | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-meraki/cta-card` | Cta Card | html | none | 10 |  |  |  |  | MIT |
+| `oss-meraki/cta-centered` | Cta Centered | html | none | 12 |  |  |  |  | MIT |
+| `oss-meraki/cta-form` | Cta Form | html | none | 16 |  |  |  |  | MIT |
+| `oss-meraki/cta-grid` | Cta Grid | html | none | 18 |  |  |  |  | MIT |
+| `oss-meraki/cta-image` | Cta Image | html | none | 12 |  |  |  |  | MIT |
+| `oss-meraki/cta-simple` | Cta Simple | html | none | 8 |  |  |  |  | MIT |
+| `oss-meraki/footers-cta` | Footers Cta | html | none | 24 |  |  |  |  | MIT |
+| `oss-shadcn-ui-blocks/cta-01` | CTA 01 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/cta-02` | CTA 02 | react | shadcn | 10 |  |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/cta-03` | CTA 03 | react | shadcn | 4 |  |  3D/canvas |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/cta-04` | CTA 04 | react | shadcn | 8 |  |  |  | stand-ins | MIT |
+| `oss-tailark/dusk-call-to-action-one` | Dusk call to action one | react | none | 0 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/dusk-call-to-action-two` | Dusk call to action two | react | none | 0 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/mist-call-to-action-one` | Mist call to action one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/mist-call-to-action-three` | Mist call to action three | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/mist-call-to-action-two` | Mist call to action two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-call-to-action-four` | Veil call to action four | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-call-to-action-one` | Veil call to action one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-call-to-action-three` | Veil call to action three | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-call-to-action-two` | Veil call to action two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
 
 ## Newsletter and email sign-up (`newsletter`, 1)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-meraki/forms-newsletter` | Forms Newsletter | html | none | 23 |  |  |  |  | MIT (check before client use) |
+| `oss-meraki/forms-newsletter` | Forms Newsletter | html | none | 23 |  |  |  |  | MIT |
 
 ## Contact section (`contact`, 31)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-hyperui/marketing-contact-forms-1` | Marketing Contact Forms 1 | html | none | 14 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-contact-forms-1-dark` | Marketing Contact Forms 1 Dark | html | none | 24 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-contact-forms-2` | Marketing Contact Forms 2 | html | none | 20 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-contact-forms-2-dark` | Marketing Contact Forms 2 Dark | html | none | 34 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-contact-forms-3` | Marketing Contact Forms 3 | html | none | 31 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-contact-forms-3-dark` | Marketing Contact Forms 3 Dark | html | none | 49 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-contact-forms-4` | Marketing Contact Forms 4 | html | none | 17 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-contact-forms-4-dark` | Marketing Contact Forms 4 Dark | html | none | 29 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-contact-forms-5` | Marketing Contact Forms 5 | html | none | 19 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-contact-forms-5-dark` | Marketing Contact Forms 5 Dark | html | none | 33 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-kokonutui/contact-sheet` | Contact Sheet | react | none | 44 |  | yes |  |  | MIT (check before client use) |
-| `oss-kokonutui/location-picker` | Location Picker | react | none | 56 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/contact-bggradient` | Contact Bggradient | html | none | 48 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/contact-bgimage` | Contact Bgimage | html | none | 47 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/contact-card` | Contact Card | html | none | 70 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/contact-centered` | Contact Centered | html | none | 30 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/contact-form` | Contact Form | html | none | 91 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/contact-grid` | Contact Grid | html | none | 46 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/contact-grid2x2` | Contact Grid2x2 | html | none | 46 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/contact-gridwithimage` | Contact Gridwithimage | html | none | 36 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/contact-image` | Contact Image | html | none | 69 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/contact-map` | Contact Map | html | none | 30 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/contact-pagesidebyside` | Contact Pagesidebyside | html | none | 59 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/contact-simple` | Contact Simple | html | none | 30 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/contact-twocolumn` | Contact Twocolumn | html | none | 25 |  |  |  |  | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/contact-01` | Contact 01 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/contact-02` | Contact 02 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/contact-03` | Contact 03 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-tailark/mist-contact-one` | Mist contact one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-contact-one` | Veil contact one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-contact-two` | Veil contact two | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
+| `oss-hyperui/marketing-contact-forms-1` | Marketing Contact Forms 1 | html | none | 14 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-contact-forms-1-dark` | Marketing Contact Forms 1 Dark | html | none | 24 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-contact-forms-2` | Marketing Contact Forms 2 | html | none | 20 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-contact-forms-2-dark` | Marketing Contact Forms 2 Dark | html | none | 34 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-contact-forms-3` | Marketing Contact Forms 3 | html | none | 31 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-contact-forms-3-dark` | Marketing Contact Forms 3 Dark | html | none | 49 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-contact-forms-4` | Marketing Contact Forms 4 | html | none | 17 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-contact-forms-4-dark` | Marketing Contact Forms 4 Dark | html | none | 29 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-contact-forms-5` | Marketing Contact Forms 5 | html | none | 19 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-contact-forms-5-dark` | Marketing Contact Forms 5 Dark | html | none | 33 |  |  |  | tailwind-4 | MIT |
+| `oss-kokonutui/contact-sheet` | Contact Sheet | react | none | 44 |  | yes |  |  | MIT |
+| `oss-kokonutui/location-picker` | Location Picker | react | none | 56 |  |  |  |  | MIT |
+| `oss-meraki/contact-bggradient` | Contact Bggradient | html | none | 48 |  |  |  |  | MIT |
+| `oss-meraki/contact-bgimage` | Contact Bgimage | html | none | 47 |  |  |  |  | MIT |
+| `oss-meraki/contact-card` | Contact Card | html | none | 70 |  |  |  |  | MIT |
+| `oss-meraki/contact-centered` | Contact Centered | html | none | 30 |  |  |  |  | MIT |
+| `oss-meraki/contact-form` | Contact Form | html | none | 91 |  |  |  |  | MIT |
+| `oss-meraki/contact-grid` | Contact Grid | html | none | 46 |  |  |  |  | MIT |
+| `oss-meraki/contact-grid2x2` | Contact Grid2x2 | html | none | 46 |  |  |  |  | MIT |
+| `oss-meraki/contact-gridwithimage` | Contact Gridwithimage | html | none | 36 |  |  |  |  | MIT |
+| `oss-meraki/contact-image` | Contact Image | html | none | 69 |  |  |  |  | MIT |
+| `oss-meraki/contact-map` | Contact Map | html | none | 30 |  |  |  |  | MIT |
+| `oss-meraki/contact-pagesidebyside` | Contact Pagesidebyside | html | none | 59 |  |  |  |  | MIT |
+| `oss-meraki/contact-simple` | Contact Simple | html | none | 30 |  |  |  |  | MIT |
+| `oss-meraki/contact-twocolumn` | Contact Twocolumn | html | none | 25 |  |  |  |  | MIT |
+| `oss-shadcn-ui-blocks/contact-01` | Contact 01 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/contact-02` | Contact 02 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/contact-03` | Contact 03 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-tailark/mist-contact-one` | Mist contact one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-contact-one` | Veil contact one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-contact-two` | Veil contact two | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 
 ## Team (`team`, 40)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-hyperui/marketing-team-sections-1` | Marketing Team Sections 1 | html | none | 18 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-team-sections-1-dark` | Marketing Team Sections 1 Dark | html | none | 28 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-team-sections-2` | Marketing Team Sections 2 | html | none | 21 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-team-sections-2-dark` | Marketing Team Sections 2 Dark | html | none | 34 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-team-sections-3` | Marketing Team Sections 3 | html | none | 13 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-team-sections-3-dark` | Marketing Team Sections 3 Dark | html | none | 20 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-team-sections-4` | Marketing Team Sections 4 | html | none | 42 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-team-sections-4-dark` | Marketing Team Sections 4 Dark | html | none | 67 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-kokonutui/team-selector` | Team Selector | react | none | 52 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/teams-background` | Teams Background | html | none | 57 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/teams-cards` | Teams Cards | html | none | 80 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/teams-cards2x2` | Teams Cards2x2 | html | none | 93 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/teams-filter` | Teams Filter | html | none | 58 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/teams-gridlist` | Teams Gridlist | html | none | 148 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/teams-sidebyside` | Teams Sidebyside | html | none | 10 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/teams-simple` | Teams Simple | html | none | 18 |  |  |  |  | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/invite-member-01` | Invite Member 01 | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/invite-member-02` | Invite Member 02 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/members-01` | Members 01 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/members-02` | Members 02 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/members-03` | Members 03 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/team-01` | Team 01 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/team-02` | Team 02 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/team-03` | Team 03 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/team-04` | Team 04 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/team-05` | Team 05 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/team-06` | Team 06 | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/team-07` | Team 07 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/team-08` | Team 08 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/team-09` | Team 09 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/team-10` | Team 10 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/team-11` | Team 11 | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/team-12` | Team 12 | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/team-13` | Team 13 | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-tailark/dusk-team-one` | Dusk team one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/dusk-team-two` | Dusk team two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-team-one` | Mist team one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-tailark/mist-team-two` | Mist team two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-tailark/veil-team-one` | Veil team one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-team-two` | Veil team two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
+| `oss-hyperui/marketing-team-sections-1` | Marketing Team Sections 1 | html | none | 18 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-team-sections-1-dark` | Marketing Team Sections 1 Dark | html | none | 28 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-team-sections-2` | Marketing Team Sections 2 | html | none | 21 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-team-sections-2-dark` | Marketing Team Sections 2 Dark | html | none | 34 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-team-sections-3` | Marketing Team Sections 3 | html | none | 13 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-team-sections-3-dark` | Marketing Team Sections 3 Dark | html | none | 20 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-team-sections-4` | Marketing Team Sections 4 | html | none | 42 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-team-sections-4-dark` | Marketing Team Sections 4 Dark | html | none | 67 |  |  |  | tailwind-4 | MIT |
+| `oss-kokonutui/team-selector` | Team Selector | react | none | 52 |  |  |  |  | MIT |
+| `oss-meraki/teams-background` | Teams Background | html | none | 57 |  |  |  |  | MIT |
+| `oss-meraki/teams-cards` | Teams Cards | html | none | 80 |  |  |  |  | MIT |
+| `oss-meraki/teams-cards2x2` | Teams Cards2x2 | html | none | 93 |  |  |  |  | MIT |
+| `oss-meraki/teams-filter` | Teams Filter | html | none | 58 |  |  |  |  | MIT |
+| `oss-meraki/teams-gridlist` | Teams Gridlist | html | none | 148 |  |  |  |  | MIT |
+| `oss-meraki/teams-sidebyside` | Teams Sidebyside | html | none | 10 |  |  |  |  | MIT |
+| `oss-meraki/teams-simple` | Teams Simple | html | none | 18 |  |  |  |  | MIT |
+| `oss-shadcn-ui-blocks/invite-member-01` | Invite Member 01 | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/invite-member-02` | Invite Member 02 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/members-01` | Members 01 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/members-02` | Members 02 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/members-03` | Members 03 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/team-01` | Team 01 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/team-02` | Team 02 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/team-03` | Team 03 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/team-04` | Team 04 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/team-05` | Team 05 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/team-06` | Team 06 | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-shadcn-ui-blocks/team-07` | Team 07 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-shadcn-ui-blocks/team-08` | Team 08 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-shadcn-ui-blocks/team-09` | Team 09 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-shadcn-ui-blocks/team-10` | Team 10 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-shadcn-ui-blocks/team-11` | Team 11 | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-shadcn-ui-blocks/team-12` | Team 12 | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-shadcn-ui-blocks/team-13` | Team 13 | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-tailark/dusk-team-one` | Dusk team one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/dusk-team-two` | Dusk team two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/mist-team-one` | Mist team one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-tailark/mist-team-two` | Mist team two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-tailark/veil-team-one` | Veil team one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-team-two` | Veil team two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
 
 ## Stats section (`stats-section`, 1)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-launch-ui/sections-stats-default` | Sections Stats Default | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
+| `oss-launch-ui/sections-stats-default` | Sections Stats Default | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 
 ## Blog list and article (`blog`, 24)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-hyperui/marketing-blog-cards-1` | Marketing Blog Cards 1 | html | none | 7 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-blog-cards-1-dark` | Marketing Blog Cards 1 Dark | html | none | 14 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-blog-cards-2` | Marketing Blog Cards 2 | html | none | 6 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-blog-cards-2-dark` | Marketing Blog Cards 2 Dark | html | none | 13 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-blog-cards-3` | Marketing Blog Cards 3 | html | none | 6 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-blog-cards-3-dark` | Marketing Blog Cards 3 Dark | html | none | 7 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-blog-cards-4` | Marketing Blog Cards 4 | html | none | 9 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-blog-cards-4-dark` | Marketing Blog Cards 4 Dark | html | none | 19 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-blog-cards-5` | Marketing Blog Cards 5 | html | none | 13 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-blog-cards-5-dark` | Marketing Blog Cards 5 Dark | html | none | 23 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-blog-cards-6` | Marketing Blog Cards 6 | html | none | 7 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-blog-cards-6-dark` | Marketing Blog Cards 6 Dark | html | none | 15 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-meraki/blog-cards` | Blog Cards | html | none | 13 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/blog-centered` | Blog Centered | html | none | 36 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/blog-grid` | Blog Grid | html | none | 20 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/blog-recentposts` | Blog Recentposts | html | none | 40 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/blog-singlepost` | Blog Singlepost | html | none | 12 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/blog-singlepostwithrecent` | Blog Singlepostwithrecent | html | none | 29 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/cards-article` | Cards Article | html | none | 15 |  |  |  |  | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/blog-01` | Blog 01 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/blog-02` | Blog 02 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/blog-03` | Blog 03 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/blog-04` | Blog 04 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/blog-05` | Blog 05 | react | shadcn | 4 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
+| `oss-hyperui/marketing-blog-cards-1` | Marketing Blog Cards 1 | html | none | 7 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-blog-cards-1-dark` | Marketing Blog Cards 1 Dark | html | none | 14 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-blog-cards-2` | Marketing Blog Cards 2 | html | none | 6 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-blog-cards-2-dark` | Marketing Blog Cards 2 Dark | html | none | 13 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-blog-cards-3` | Marketing Blog Cards 3 | html | none | 6 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-blog-cards-3-dark` | Marketing Blog Cards 3 Dark | html | none | 7 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-blog-cards-4` | Marketing Blog Cards 4 | html | none | 9 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-blog-cards-4-dark` | Marketing Blog Cards 4 Dark | html | none | 19 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-blog-cards-5` | Marketing Blog Cards 5 | html | none | 13 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-blog-cards-5-dark` | Marketing Blog Cards 5 Dark | html | none | 23 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-blog-cards-6` | Marketing Blog Cards 6 | html | none | 7 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-blog-cards-6-dark` | Marketing Blog Cards 6 Dark | html | none | 15 |  |  |  | tailwind-4 | MIT |
+| `oss-meraki/blog-cards` | Blog Cards | html | none | 13 |  |  |  |  | MIT |
+| `oss-meraki/blog-centered` | Blog Centered | html | none | 36 |  |  |  |  | MIT |
+| `oss-meraki/blog-grid` | Blog Grid | html | none | 20 |  |  |  |  | MIT |
+| `oss-meraki/blog-recentposts` | Blog Recentposts | html | none | 40 |  |  |  |  | MIT |
+| `oss-meraki/blog-singlepost` | Blog Singlepost | html | none | 12 |  |  |  |  | MIT |
+| `oss-meraki/blog-singlepostwithrecent` | Blog Singlepostwithrecent | html | none | 29 |  |  |  |  | MIT |
+| `oss-meraki/cards-article` | Cards Article | html | none | 15 |  |  |  |  | MIT |
+| `oss-shadcn-ui-blocks/blog-01` | Blog 01 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/blog-02` | Blog 02 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/blog-03` | Blog 03 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/blog-04` | Blog 04 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-shadcn-ui-blocks/blog-05` | Blog 05 | react | shadcn | 4 |  |  |  | nextjs, stand-ins | MIT |
 
 ## Banner and announcement bar (`banner`, 36)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-diceui/banner` | Banner | react | none | 0 |  |  | Radix | stand-ins | MIT (check before client use) |
-| `oss-flowbite-react/banner` | Flowbite React: Banner | react | none | 8 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-hyperui/marketing-announcements-1` | Marketing Announcements 1 | html | none | 1 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-announcements-1-dark` | Marketing Announcements 1 Dark | html | none | 5 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-announcements-2` | Marketing Announcements 2 | html | none | 1 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-announcements-2-dark` | Marketing Announcements 2 Dark | html | none | 6 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-announcements-3` | Marketing Announcements 3 | html | none | 7 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-announcements-3-dark` | Marketing Announcements 3 Dark | html | none | 16 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-announcements-4` | Marketing Announcements 4 | html | none | 9 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-announcements-4-dark` | Marketing Announcements 4 Dark | html | none | 17 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-announcements-5` | Marketing Announcements 5 | html | none | 3 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-announcements-5-dark` | Marketing Announcements 5 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-announcements-6` | Marketing Announcements 6 | html | none | 6 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-announcements-6-dark` | Marketing Announcements 6 Dark | html | none | 14 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-banners-1` | Marketing Banners 1 | html | none | 10 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-banners-1-dark` | Marketing Banners 1 Dark | html | none | 16 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-banners-2` | Marketing Banners 2 | html | none | 10 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-banners-2-dark` | Marketing Banners 2 Dark | html | none | 16 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-banners-3` | Marketing Banners 3 | html | none | 12 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-banners-3-dark` | Marketing Banners 3 Dark | html | none | 18 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-kibo/announcement` | Announcement | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-kibo/banner` | Banner | react | shadcn | 0 | yes |  | Radix |  | MIT (check before client use) |
-| `oss-meraki/cookies-banner` | Cookies Banner | html | none | 11 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/cookies-bannerwithactionbuttons` | Cookies Bannerwithactionbuttons | html | none | 14 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/cookies-card` | Cookies Card | html | none | 12 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/cookies-card2` | Cookies Card2 | html | none | 25 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/cookies-fullwidth` | Cookies Fullwidth | html | none | 11 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/cookies-fullwidthwithactionbuttons` | Cookies Fullwidthwithactionbuttons | html | none | 9 |  |  |  |  | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/banner-01` | Banner 01 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/banner-02` | Banner 02 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/banner-03` | Banner 03 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/banner-04` | Banner 04 | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-syntaxui/showcase-blocks-banner-collapsiblebanner` | Showcase Blocks Banner Collapsiblebanner | react | none | 3 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-blocks-banner-cookiebanner` | Showcase Blocks Banner Cookiebanner | react | none | 8 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-blocks-banner-floatingbanner` | Showcase Blocks Banner Floatingbanner | react | none | 2 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-blocks-banner-simplebanner` | Showcase Blocks Banner Simplebanner | react | none | 1 |  |  |  |  | MIT (check before client use) |
+| `oss-diceui/banner` | Banner | react | none | 0 |  |  | Radix | stand-ins | MIT |
+| `oss-flowbite-react/banner` | Flowbite React: Banner | react | none | 8 |  |  |  | stand-ins | MIT |
+| `oss-hyperui/marketing-announcements-1` | Marketing Announcements 1 | html | none | 1 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-announcements-1-dark` | Marketing Announcements 1 Dark | html | none | 5 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-announcements-2` | Marketing Announcements 2 | html | none | 1 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-announcements-2-dark` | Marketing Announcements 2 Dark | html | none | 6 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-announcements-3` | Marketing Announcements 3 | html | none | 7 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-announcements-3-dark` | Marketing Announcements 3 Dark | html | none | 16 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-announcements-4` | Marketing Announcements 4 | html | none | 9 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-announcements-4-dark` | Marketing Announcements 4 Dark | html | none | 17 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-announcements-5` | Marketing Announcements 5 | html | none | 3 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-announcements-5-dark` | Marketing Announcements 5 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-announcements-6` | Marketing Announcements 6 | html | none | 6 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-announcements-6-dark` | Marketing Announcements 6 Dark | html | none | 14 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-banners-1` | Marketing Banners 1 | html | none | 10 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-banners-1-dark` | Marketing Banners 1 Dark | html | none | 16 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-banners-2` | Marketing Banners 2 | html | none | 10 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-banners-2-dark` | Marketing Banners 2 Dark | html | none | 16 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-banners-3` | Marketing Banners 3 | html | none | 12 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-banners-3-dark` | Marketing Banners 3 Dark | html | none | 18 |  |  |  | tailwind-4 | MIT |
+| `oss-kibo/announcement` | Announcement | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-kibo/banner` | Banner | react | shadcn | 0 | yes |  | Radix |  | MIT |
+| `oss-meraki/cookies-banner` | Cookies Banner | html | none | 11 |  |  |  |  | MIT |
+| `oss-meraki/cookies-bannerwithactionbuttons` | Cookies Bannerwithactionbuttons | html | none | 14 |  |  |  |  | MIT |
+| `oss-meraki/cookies-card` | Cookies Card | html | none | 12 |  |  |  |  | MIT |
+| `oss-meraki/cookies-card2` | Cookies Card2 | html | none | 25 |  |  |  |  | MIT |
+| `oss-meraki/cookies-fullwidth` | Cookies Fullwidth | html | none | 11 |  |  |  |  | MIT |
+| `oss-meraki/cookies-fullwidthwithactionbuttons` | Cookies Fullwidthwithactionbuttons | html | none | 9 |  |  |  |  | MIT |
+| `oss-shadcn-ui-blocks/banner-01` | Banner 01 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-shadcn-ui-blocks/banner-02` | Banner 02 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/banner-03` | Banner 03 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/banner-04` | Banner 04 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-syntaxui/showcase-blocks-banner-collapsiblebanner` | Showcase Blocks Banner Collapsiblebanner | react | none | 3 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-blocks-banner-cookiebanner` | Showcase Blocks Banner Cookiebanner | react | none | 8 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-blocks-banner-floatingbanner` | Showcase Blocks Banner Floatingbanner | react | none | 2 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-blocks-banner-simplebanner` | Showcase Blocks Banner Simplebanner | react | none | 1 |  |  |  |  | MIT |
 
 ## Footer (`footer`, 53)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `21st-mohammadshehadeh/rounded-top-footer` | Rounded Top Footer | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-daisyui/footer-centered-footer-with-social-icons` | Footer: Centered footer with social icons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/footer-footer-vertical-by-default-horizontal-for-sm-and-up` | Footer: Footer (vertical by default, horizontal for sm and up) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/footer-footer-with-2-rows` | Footer: Footer with 2 rows | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/footer-footer-with-a-form` | Footer: Footer with a form | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/footer-footer-with-copyright-text` | Footer: Footer with copyright text | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/footer-footer-with-copyright-text-and-social-icons` | Footer: Footer with copyright text and social icons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/footer-footer-with-links-and-social-icons` | Footer: Footer with links and social icons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/footer-two-footer` | Footer: Two footer | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-flowbite-react/footer` | Flowbite React: Footer | react | none | 2 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-hyperui/marketing-footers-1` | Marketing Footers 1 | html | none | 74 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-footers-1-dark` | Marketing Footers 1 Dark | html | none | 128 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-footers-2` | Marketing Footers 2 | html | none | 31 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-footers-2-dark` | Marketing Footers 2 Dark | html | none | 55 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-footers-3` | Marketing Footers 3 | html | none | 41 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-footers-3-dark` | Marketing Footers 3 Dark | html | none | 72 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-footers-4` | Marketing Footers 4 | html | none | 69 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-footers-4-dark` | Marketing Footers 4 Dark | html | none | 121 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-footers-5` | Marketing Footers 5 | html | none | 50 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-footers-5-dark` | Marketing Footers 5 Dark | html | none | 85 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-footers-6` | Marketing Footers 6 | html | none | 13 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-footers-6-dark` | Marketing Footers 6 Dark | html | none | 24 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-launch-ui/sections-footer-default` | Sections Footer Default | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-launch-ui/ui-footer` | Ui Footer | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-meraki/footers-centered` | Footers Centered | html | none | 37 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/footers-ctawithlinks` | Footers Ctawithlinks | html | none | 59 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/footers-ctawithlinks2` | Footers Ctawithlinks2 | html | none | 167 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/footers-details` | Footers Details | html | none | 45 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/footers-links` | Footers Links | html | none | 129 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/footers-simple` | Footers Simple | html | none | 15 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/footers-simplewithlinks` | Footers Simplewithlinks | html | none | 27 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/footers-subscribeform` | Footers Subscribeform | html | none | 30 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/footers-subscribefromandlinks` | Footers Subscribefromandlinks | html | none | 52 |  |  |  |  | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/footer-01` | Footer 01 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/footer-02` | Footer 02 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/footer-03` | Footer 03 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/footer-04` | Footer 04 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/footer-05` | Footer 05 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/footer-06` | Footer 06 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-syntaxui/showcase-blocks-footer-minimalcenteredfooter` | Showcase Blocks Footer Minimalcenteredfooter | react | none | 8 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-blocks-footer-minimalsocialsfooter` | Showcase Blocks Footer Minimalsocialsfooter | react | none | 8 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-blocks-footer-twocolumnfooter` | Showcase Blocks Footer Twocolumnfooter | react | none | 20 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/dusk-footer-one` | Dusk footer one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/dusk-footer-two` | Dusk footer two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-footer-four` | Mist footer four | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-footer-one` | Mist footer one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-footer-three` | Mist footer three | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-footer-two` | Mist footer two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-footer-four` | Veil footer four | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-footer-one` | Veil footer one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-footer-three` | Veil footer three | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-footer-two` | Veil footer two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-uilayouts/footers-hover-footer` | Footers Hover Footer | react | shadcn | 7 |  |  |  | stand-ins | MIT (check before client use) |
+| `21st-mohammadshehadeh/rounded-top-footer` | Rounded Top Footer | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-daisyui/footer-centered-footer-with-social-icons` | Footer: Centered footer with social icons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/footer-footer-vertical-by-default-horizontal-for-sm-and-up` | Footer: Footer (vertical by default, horizontal for sm and up) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/footer-footer-with-2-rows` | Footer: Footer with 2 rows | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/footer-footer-with-a-form` | Footer: Footer with a form | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/footer-footer-with-copyright-text` | Footer: Footer with copyright text | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/footer-footer-with-copyright-text-and-social-icons` | Footer: Footer with copyright text and social icons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/footer-footer-with-links-and-social-icons` | Footer: Footer with links and social icons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/footer-two-footer` | Footer: Two footer | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-flowbite-react/footer` | Flowbite React: Footer | react | none | 2 |  |  |  | stand-ins | MIT |
+| `oss-hyperui/marketing-footers-1` | Marketing Footers 1 | html | none | 74 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-footers-1-dark` | Marketing Footers 1 Dark | html | none | 128 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-footers-2` | Marketing Footers 2 | html | none | 31 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-footers-2-dark` | Marketing Footers 2 Dark | html | none | 55 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-footers-3` | Marketing Footers 3 | html | none | 41 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-footers-3-dark` | Marketing Footers 3 Dark | html | none | 72 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-footers-4` | Marketing Footers 4 | html | none | 69 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-footers-4-dark` | Marketing Footers 4 Dark | html | none | 121 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-footers-5` | Marketing Footers 5 | html | none | 50 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-footers-5-dark` | Marketing Footers 5 Dark | html | none | 85 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-footers-6` | Marketing Footers 6 | html | none | 13 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-footers-6-dark` | Marketing Footers 6 Dark | html | none | 24 |  |  |  | tailwind-4 | MIT |
+| `oss-launch-ui/sections-footer-default` | Sections Footer Default | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-launch-ui/ui-footer` | Ui Footer | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-meraki/footers-centered` | Footers Centered | html | none | 37 |  |  |  |  | MIT |
+| `oss-meraki/footers-ctawithlinks` | Footers Ctawithlinks | html | none | 59 |  |  |  |  | MIT |
+| `oss-meraki/footers-ctawithlinks2` | Footers Ctawithlinks2 | html | none | 167 |  |  |  |  | MIT |
+| `oss-meraki/footers-details` | Footers Details | html | none | 45 |  |  |  |  | MIT |
+| `oss-meraki/footers-links` | Footers Links | html | none | 129 |  |  |  |  | MIT |
+| `oss-meraki/footers-simple` | Footers Simple | html | none | 15 |  |  |  |  | MIT |
+| `oss-meraki/footers-simplewithlinks` | Footers Simplewithlinks | html | none | 27 |  |  |  |  | MIT |
+| `oss-meraki/footers-subscribeform` | Footers Subscribeform | html | none | 30 |  |  |  |  | MIT |
+| `oss-meraki/footers-subscribefromandlinks` | Footers Subscribefromandlinks | html | none | 52 |  |  |  |  | MIT |
+| `oss-shadcn-ui-blocks/footer-01` | Footer 01 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/footer-02` | Footer 02 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/footer-03` | Footer 03 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/footer-04` | Footer 04 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/footer-05` | Footer 05 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-shadcn-ui-blocks/footer-06` | Footer 06 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-syntaxui/showcase-blocks-footer-minimalcenteredfooter` | Showcase Blocks Footer Minimalcenteredfooter | react | none | 8 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-blocks-footer-minimalsocialsfooter` | Showcase Blocks Footer Minimalsocialsfooter | react | none | 8 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-blocks-footer-twocolumnfooter` | Showcase Blocks Footer Twocolumnfooter | react | none | 20 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/dusk-footer-one` | Dusk footer one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/dusk-footer-two` | Dusk footer two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/mist-footer-four` | Mist footer four | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/mist-footer-one` | Mist footer one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/mist-footer-three` | Mist footer three | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/mist-footer-two` | Mist footer two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-footer-four` | Veil footer four | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-footer-one` | Veil footer one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-footer-three` | Veil footer three | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/veil-footer-two` | Veil footer two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-uilayouts/footers-hover-footer` | Footers Hover Footer | react | shadcn | 7 |  |  |  | stand-ins | MIT |
 
 ## Email templates (`email-template`, 9)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-daisyui/input-email-input-with-icon-and-validator` | Input: Email input with icon and validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/input-email-input-with-icon-validator-button-join` | Input: Email input with icon, validator, button, join | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-meraki/email-templates-invite` | Email Templates Invite | html | none | 20 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/email-templates-news` | Email Templates News | html | none | 39 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/email-templates-notification` | Email Templates Notification | html | none | 36 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/email-templates-notificationwithimage` | Email Templates Notificationwithimage | html | none | 36 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/email-templates-verification` | Email Templates Verification | html | none | 38 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/email-templates-welcome` | Email Templates Welcome | html | none | 44 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/email-templates-welcomewithvideo` | Email Templates Welcomewithvideo | html | none | 30 |  |  |  |  | MIT (check before client use) |
+| `oss-daisyui/input-email-input-with-icon-and-validator` | Input: Email input with icon and validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/input-email-input-with-icon-validator-button-join` | Input: Email input with icon, validator, button, join | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-meraki/email-templates-invite` | Email Templates Invite | html | none | 20 |  |  |  |  | MIT |
+| `oss-meraki/email-templates-news` | Email Templates News | html | none | 39 |  |  |  |  | MIT |
+| `oss-meraki/email-templates-notification` | Email Templates Notification | html | none | 36 |  |  |  |  | MIT |
+| `oss-meraki/email-templates-notificationwithimage` | Email Templates Notificationwithimage | html | none | 36 |  |  |  |  | MIT |
+| `oss-meraki/email-templates-verification` | Email Templates Verification | html | none | 38 |  |  |  |  | MIT |
+| `oss-meraki/email-templates-welcome` | Email Templates Welcome | html | none | 44 |  |  |  |  | MIT |
+| `oss-meraki/email-templates-welcomewithvideo` | Email Templates Welcomewithvideo | html | none | 30 |  |  |  |  | MIT |
 
 ## Content and about sections (`content`, 130)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-daisyui/card-card-with-centered-content-and-paddings` | Card: Card with centered content and paddings | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/navbar-responsive-collapse-on-small-screen-full-content-on-large-sc` | Navbar: Responsive (collapse on small screen, full content on large screen) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/skeleton-skeleton-circle-with-content` | Skeleton: Skeleton - circle with content | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/skeleton-skeleton-rectangle-with-content` | Skeleton: Skeleton - rectangle with content | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/steps-with-custom-content-in-step-icon` | Steps: With custom content in step-icon | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/steps-with-data-content` | Steps: With data-content | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/tab-radio-tabs-border-tab-content` | Tab: radio tabs-border + tab content | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/tab-radio-tabs-box-tab-content` | Tab: radio tabs-box + tab content | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/tab-radio-tabs-lift-tab-content` | Tab: radio tabs-lift + tab content | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/tab-radio-tabs-lift-tab-content-on-bottom` | Tab: radio tabs-lift + tab content on bottom | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/tab-radio-tabs-lift-with-icons-tab-content` | Tab: radio tabs-lift with icons + tab content | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/tooltip-tooltip-with-tooltip-content` | Tooltip: Tooltip with tooltip-content | html | daisyui | 1 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-diceui/compare-slider` | Compare Slider | react | none | 0 |  |  | Radix | stand-ins | MIT (check before client use) |
-| `oss-hyperui/marketing-sections-1` | Marketing Sections 1 | html | none | 2 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-sections-1-dark` | Marketing Sections 1 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-sections-2` | Marketing Sections 2 | html | none | 2 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-sections-2-dark` | Marketing Sections 2 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-sections-3` | Marketing Sections 3 | html | none | 2 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-sections-3-dark` | Marketing Sections 3 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-sections-4` | Marketing Sections 4 | html | none | 2 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-sections-4-dark` | Marketing Sections 4 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-sections-5` | Marketing Sections 5 | html | none | 6 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-sections-5-dark` | Marketing Sections 5 Dark | html | none | 13 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-sections-6` | Marketing Sections 6 | html | none | 70 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-sections-6-dark` | Marketing Sections 6 Dark | html | none | 82 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-kibo/comparison` | Comparison | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-kibo/stories` | Stories | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-launch-ui/sections-items-default` | Sections Items Default | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-launch-ui/sections-navbar-default` | Sections Navbar Default | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-launch-ui/ui-section` | Ui Section | react | none | 0 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/portfolio-cards` | Portfolio Cards | html | none | 18 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/portfolio-centered` | Portfolio Centered | html | none | 13 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/portfolio-filter` | Portfolio Filter | html | none | 28 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/portfolio-hovereffect` | Portfolio Hovereffect | html | none | 10 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/portfolio-sidelinks` | Portfolio Sidelinks | html | none | 20 |  |  |  |  | MIT (check before client use) |
-| `oss-motion-primitives/image-comparison` | Image Comparison | react | none | 0 |  |  |  |  | MIT (check before client use) |
-| `oss-smoothui/content-skeleton` | Content Skeleton | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/job-listing-component` | Job Listing Component | react | shadcn | 6 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-syntaxui/showcase-animations-hover-hoverjigglebutton` | Showcase Animations Hover Hoverjigglebutton | react | none | 1 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-animations-hover-hoverpopbutton` | Showcase Animations Hover Hoverpopbutton | react | none | 1 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-animations-hover-hoverpulsebutton` | Showcase Animations Hover Hoverpulsebutton | react | none | 1 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-animations-hover-hovertadabutton` | Showcase Animations Hover Hovertadabutton | react | none | 1 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-animations-hover-hovervibratebutton` | Showcase Animations Hover Hovervibratebutton | react | none | 1 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-animations-skewedinfinitescroll` | Showcase Animations Skewedinfinitescroll | react | none | 4 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-accordion-minimalaccordion` | Showcase Components Accordion Minimalaccordion | react | none | 7 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-breadcrumb-simplebreadcrumb` | Showcase Components Breadcrumb Simplebreadcrumb | react | none | 1 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-button-3dbutton` | Showcase Components Button 3dbutton | react | none | 4 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-button-borderglowbutton` | Showcase Components Button Borderglowbutton | react | none | 2 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-button-bouncebutton` | Showcase Components Button Bouncebutton | react | none | 1 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-button-ecomodebutton` | Showcase Components Button Ecomodebutton | react | none | 3 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-button-gradientfillbutton` | Showcase Components Button Gradientfillbutton | react | none | 5 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-button-heartbeatbutton` | Showcase Components Button Heartbeatbutton | react | none | 1 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-button-magneticbutton` | Showcase Components Button Magneticbutton | react | none | 1 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-button-neubrutalismbutton` | Showcase Components Button Neubrutalismbutton | react | none | 3 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-button-rotatingcompletebutton` | Showcase Components Button Rotatingcompletebutton | react | none | 2 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-button-shimmerbutton` | Showcase Components Button Shimmerbutton | react | none | 2 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-button-shinebutton` | Showcase Components Button Shinebutton | react | none | 2 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-button-starwarsbutton` | Showcase Components Button Starwarsbutton | react | none | 6 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-button-stitchesbutton` | Showcase Components Button Stitchesbutton | react | none | 5 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-button-textrevealbutton` | Showcase Components Button Textrevealbutton | react | none | 1 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-input-taginput` | Showcase Components Input Taginput | react | none | 3 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-loaders-bounceloader` | Showcase Components Loaders Bounceloader | react | none | 3 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-loaders-classicloader` | Showcase Components Loaders Classicloader | react | none | 1 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-loaders-constellationloader` | Showcase Components Loaders Constellationloader | react | none | 1 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-loaders-morphingshapesloader` | Showcase Components Loaders Morphingshapesloader | react | none | 1 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-loaders-neonglowloader` | Showcase Components Loaders Neonglowloader | react | none | 3 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-loaders-orbitingloader` | Showcase Components Loaders Orbitingloader | react | none | 3 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-loaders-particleswarmloader` | Showcase Components Loaders Particleswarmloader | react | none | 1 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-loaders-pulsatingdots` | Showcase Components Loaders Pulsatingdots | react | none | 3 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-loaders-pulsatinggradientloader` | Showcase Components Loaders Pulsatinggradientloader | react | none | 2 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-loaders-rippleloader` | Showcase Components Loaders Rippleloader | react | none | 3 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-loaders-ripplewaveloader` | Showcase Components Loaders Ripplewaveloader | react | none | 1 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-loaders-rotatingdotsloader` | Showcase Components Loaders Rotatingdotsloader | react | none | 4 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-loaders-rotatingringsloader` | Showcase Components Loaders Rotatingringsloader | react | none | 1 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-loaders-spinningcubeloader` | Showcase Components Loaders Spinningcubeloader | react | none | 1 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-loaders-spiralloader` | Showcase Components Loaders Spiralloader | react | none | 1 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-loaders-staggeredfadeloader` | Showcase Components Loaders Staggeredfadeloader | react | none | 1 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-loaders-waveloader` | Showcase Components Loaders Waveloader | react | none | 1 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-loaders-whirlpoolloader` | Showcase Components Loaders Whirlpoolloader | react | none | 1 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-stepper-checkedstepper` | Showcase Components Stepper Checkedstepper | react | shadcn | 7 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-stepper-dottedstepper` | Showcase Components Stepper Dottedstepper | react | none | 11 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-tabs-buttonshapetabs` | Showcase Components Tabs Buttonshapetabs | react | none | 4 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-tabs-icontabs` | Showcase Components Tabs Icontabs | react | none | 8 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-tabs-linetabs` | Showcase Components Tabs Linetabs | react | none | 8 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-tabs-simpletabs` | Showcase Components Tabs Simpletabs | react | none | 1 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-text-textflip` | Showcase Components Text Textflip | react | none | 1 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-text-textgradient` | Showcase Components Text Textgradient | react | none | 3 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-text-textrotate` | Showcase Components Text Textrotate | react | none | 1 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-text-textscramble` | Showcase Components Text Textscramble | react | none | 1 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-toggle-icontoggle` | Showcase Components Toggle Icontoggle | react | none | 2 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-toggle-labeledtoggle` | Showcase Components Toggle Labeledtoggle | react | none | 3 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-toggle-neubrutalismtoggle` | Showcase Components Toggle Neubrutalismtoggle | react | none | 5 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-toggle-simpletoggle` | Showcase Components Toggle Simpletoggle | react | none | 1 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-components-toggle-slidetoggle` | Showcase Components Toggle Slidetoggle | react | none | 3 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-effects-backgroundbricks` | Showcase Effects Backgroundbricks | react | none | 1 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-effects-backgroundcross` | Showcase Effects Backgroundcross | react | none | 1 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-effects-backgrounddots` | Showcase Effects Backgrounddots | react | none | 1 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-effects-backgroundgrid` | Showcase Effects Backgroundgrid | react | none | 1 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-effects-backgroundplus` | Showcase Effects Backgroundplus | react | none | 1 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-effects-backgroundxo` | Showcase Effects Backgroundxo | react | none | 1 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-effects-emojiconfetti` | Showcase Effects Emojiconfetti | react | none | 1 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-effects-gradients-customgradientgenerator` | Showcase Effects Gradients Customgradientgenerator | react | none | 8 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-syntaxui/showcase-effects-gradients-gradientcards` | Showcase Effects Gradients Gradientcards | react | none | 105 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-syntaxui/showcase-effects-imagefade` | Showcase Effects Imagefade | react | none | 0 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-playground-circularprogress` | Showcase Playground Circularprogress | react | none | 3 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-playground-copypastebutton` | Showcase Playground Copypastebutton | react | none | 2 |  | yes |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-ui-group-animationcards` | Showcase Ui Group Animationcards | react | none | 0 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-syntaxui/showcase-ui-group-backgroundcards` | Showcase Ui Group Backgroundcards | react | none | 0 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-syntaxui/showcase-ui-group-blockcards` | Showcase Ui Group Blockcards | react | none | 0 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-syntaxui/showcase-ui-group-buttoncards` | Showcase Ui Group Buttoncards | react | none | 0 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-syntaxui/showcase-ui-group-card` | Showcase Ui Group Card | react | none | 7 |  |  |  |  | MIT (check before client use) |
-| `oss-syntaxui/showcase-ui-group-componentcards` | Showcase Ui Group Componentcards | react | none | 0 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-syntaxui/showcase-ui-group-effectcards` | Showcase Ui Group Effectcards | react | none | 1 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-syntaxui/showcase-ui-group-hoveranimationcards` | Showcase Ui Group Hoveranimationcards | react | none | 0 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-syntaxui/showcase-ui-group-loadercards` | Showcase Ui Group Loadercards | react | none | 5 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-syntaxui/showcase-ui-group-textcards` | Showcase Ui Group Textcards | react | none | 0 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-syntaxui/showcase-ui-group-togglecards` | Showcase Ui Group Togglecards | react | none | 5 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/dusk-content-four` | Dusk content four | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/dusk-content-one` | Dusk content one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/dusk-content-three` | Dusk content three | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/dusk-content-two` | Dusk content two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-content-four` | Mist content four | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-content-one` | Mist content one | react | shadcn | 1 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/mist-content-three` | Mist content three | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-tailark/mist-content-two` | Mist content two | react | shadcn | 1 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-content-one` | Veil content one | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-content-three` | Veil content three | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailark/veil-content-two` | Veil content two | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-uilayouts/linear-modal-center-content` | Linear Modal Center Content | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-uilayouts/noise-effect-section-noise` | Noise Effect Section Noise | react | shadcn | 4 |  |  |  |  | MIT (check before client use) |
+| `oss-daisyui/card-card-with-centered-content-and-paddings` | Card: Card with centered content and paddings | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/navbar-responsive-collapse-on-small-screen-full-content-on-large-sc` | Navbar: Responsive (collapse on small screen, full content on large screen) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/skeleton-skeleton-circle-with-content` | Skeleton: Skeleton - circle with content | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/skeleton-skeleton-rectangle-with-content` | Skeleton: Skeleton - rectangle with content | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/steps-with-custom-content-in-step-icon` | Steps: With custom content in step-icon | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/steps-with-data-content` | Steps: With data-content | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/tab-radio-tabs-border-tab-content` | Tab: radio tabs-border + tab content | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/tab-radio-tabs-box-tab-content` | Tab: radio tabs-box + tab content | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/tab-radio-tabs-lift-tab-content` | Tab: radio tabs-lift + tab content | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/tab-radio-tabs-lift-tab-content-on-bottom` | Tab: radio tabs-lift + tab content on bottom | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/tab-radio-tabs-lift-with-icons-tab-content` | Tab: radio tabs-lift with icons + tab content | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/tooltip-tooltip-with-tooltip-content` | Tooltip: Tooltip with tooltip-content | html | daisyui | 1 |  |  |  | tailwind-4 | MIT |
+| `oss-diceui/compare-slider` | Compare Slider | react | none | 0 |  |  | Radix | stand-ins | MIT |
+| `oss-hyperui/marketing-sections-1` | Marketing Sections 1 | html | none | 2 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-sections-1-dark` | Marketing Sections 1 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-sections-2` | Marketing Sections 2 | html | none | 2 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-sections-2-dark` | Marketing Sections 2 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-sections-3` | Marketing Sections 3 | html | none | 2 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-sections-3-dark` | Marketing Sections 3 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-sections-4` | Marketing Sections 4 | html | none | 2 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-sections-4-dark` | Marketing Sections 4 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-sections-5` | Marketing Sections 5 | html | none | 6 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-sections-5-dark` | Marketing Sections 5 Dark | html | none | 13 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-sections-6` | Marketing Sections 6 | html | none | 70 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-sections-6-dark` | Marketing Sections 6 Dark | html | none | 82 |  |  |  | tailwind-4 | MIT |
+| `oss-kibo/comparison` | Comparison | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-kibo/stories` | Stories | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-launch-ui/sections-items-default` | Sections Items Default | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-launch-ui/sections-navbar-default` | Sections Navbar Default | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-launch-ui/ui-section` | Ui Section | react | none | 0 |  |  |  |  | MIT |
+| `oss-meraki/portfolio-cards` | Portfolio Cards | html | none | 18 |  |  |  |  | MIT |
+| `oss-meraki/portfolio-centered` | Portfolio Centered | html | none | 13 |  |  |  |  | MIT |
+| `oss-meraki/portfolio-filter` | Portfolio Filter | html | none | 28 |  |  |  |  | MIT |
+| `oss-meraki/portfolio-hovereffect` | Portfolio Hovereffect | html | none | 10 |  |  |  |  | MIT |
+| `oss-meraki/portfolio-sidelinks` | Portfolio Sidelinks | html | none | 20 |  |  |  |  | MIT |
+| `oss-motion-primitives/image-comparison` | Image Comparison | react | none | 0 |  |  |  |  | MIT |
+| `oss-smoothui/content-skeleton` | Content Skeleton | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-smoothui/job-listing-component` | Job Listing Component | react | shadcn | 6 |  | yes |  | stand-ins | MIT |
+| `oss-syntaxui/showcase-animations-hover-hoverjigglebutton` | Showcase Animations Hover Hoverjigglebutton | react | none | 1 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-animations-hover-hoverpopbutton` | Showcase Animations Hover Hoverpopbutton | react | none | 1 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-animations-hover-hoverpulsebutton` | Showcase Animations Hover Hoverpulsebutton | react | none | 1 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-animations-hover-hovertadabutton` | Showcase Animations Hover Hovertadabutton | react | none | 1 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-animations-hover-hovervibratebutton` | Showcase Animations Hover Hovervibratebutton | react | none | 1 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-animations-skewedinfinitescroll` | Showcase Animations Skewedinfinitescroll | react | none | 4 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-components-accordion-minimalaccordion` | Showcase Components Accordion Minimalaccordion | react | none | 7 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-breadcrumb-simplebreadcrumb` | Showcase Components Breadcrumb Simplebreadcrumb | react | none | 1 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-syntaxui/showcase-components-button-3dbutton` | Showcase Components Button 3dbutton | react | none | 4 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-components-button-borderglowbutton` | Showcase Components Button Borderglowbutton | react | none | 2 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-components-button-bouncebutton` | Showcase Components Button Bouncebutton | react | none | 1 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-button-ecomodebutton` | Showcase Components Button Ecomodebutton | react | none | 3 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-button-gradientfillbutton` | Showcase Components Button Gradientfillbutton | react | none | 5 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-components-button-heartbeatbutton` | Showcase Components Button Heartbeatbutton | react | none | 1 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-components-button-magneticbutton` | Showcase Components Button Magneticbutton | react | none | 1 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-button-neubrutalismbutton` | Showcase Components Button Neubrutalismbutton | react | none | 3 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-components-button-rotatingcompletebutton` | Showcase Components Button Rotatingcompletebutton | react | none | 2 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-button-shimmerbutton` | Showcase Components Button Shimmerbutton | react | none | 2 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-button-shinebutton` | Showcase Components Button Shinebutton | react | none | 2 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-components-button-starwarsbutton` | Showcase Components Button Starwarsbutton | react | none | 6 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-button-stitchesbutton` | Showcase Components Button Stitchesbutton | react | none | 5 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-components-button-textrevealbutton` | Showcase Components Button Textrevealbutton | react | none | 1 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-components-input-taginput` | Showcase Components Input Taginput | react | none | 3 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-components-loaders-bounceloader` | Showcase Components Loaders Bounceloader | react | none | 3 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-components-loaders-classicloader` | Showcase Components Loaders Classicloader | react | none | 1 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-components-loaders-constellationloader` | Showcase Components Loaders Constellationloader | react | none | 1 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-loaders-morphingshapesloader` | Showcase Components Loaders Morphingshapesloader | react | none | 1 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-loaders-neonglowloader` | Showcase Components Loaders Neonglowloader | react | none | 3 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-loaders-orbitingloader` | Showcase Components Loaders Orbitingloader | react | none | 3 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-loaders-particleswarmloader` | Showcase Components Loaders Particleswarmloader | react | none | 1 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-loaders-pulsatingdots` | Showcase Components Loaders Pulsatingdots | react | none | 3 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-loaders-pulsatinggradientloader` | Showcase Components Loaders Pulsatinggradientloader | react | none | 2 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-loaders-rippleloader` | Showcase Components Loaders Rippleloader | react | none | 3 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-loaders-ripplewaveloader` | Showcase Components Loaders Ripplewaveloader | react | none | 1 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-loaders-rotatingdotsloader` | Showcase Components Loaders Rotatingdotsloader | react | none | 4 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-loaders-rotatingringsloader` | Showcase Components Loaders Rotatingringsloader | react | none | 1 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-loaders-spinningcubeloader` | Showcase Components Loaders Spinningcubeloader | react | none | 1 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-loaders-spiralloader` | Showcase Components Loaders Spiralloader | react | none | 1 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-loaders-staggeredfadeloader` | Showcase Components Loaders Staggeredfadeloader | react | none | 1 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-loaders-waveloader` | Showcase Components Loaders Waveloader | react | none | 1 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-loaders-whirlpoolloader` | Showcase Components Loaders Whirlpoolloader | react | none | 1 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-stepper-checkedstepper` | Showcase Components Stepper Checkedstepper | react | shadcn | 7 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-stepper-dottedstepper` | Showcase Components Stepper Dottedstepper | react | none | 11 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-tabs-buttonshapetabs` | Showcase Components Tabs Buttonshapetabs | react | none | 4 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-tabs-icontabs` | Showcase Components Tabs Icontabs | react | none | 8 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-tabs-linetabs` | Showcase Components Tabs Linetabs | react | none | 8 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-tabs-simpletabs` | Showcase Components Tabs Simpletabs | react | none | 1 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-components-text-textflip` | Showcase Components Text Textflip | react | none | 1 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-text-textgradient` | Showcase Components Text Textgradient | react | none | 3 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-components-text-textrotate` | Showcase Components Text Textrotate | react | none | 1 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-text-textscramble` | Showcase Components Text Textscramble | react | none | 1 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-components-toggle-icontoggle` | Showcase Components Toggle Icontoggle | react | none | 2 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-components-toggle-labeledtoggle` | Showcase Components Toggle Labeledtoggle | react | none | 3 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-components-toggle-neubrutalismtoggle` | Showcase Components Toggle Neubrutalismtoggle | react | none | 5 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-components-toggle-simpletoggle` | Showcase Components Toggle Simpletoggle | react | none | 1 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-components-toggle-slidetoggle` | Showcase Components Toggle Slidetoggle | react | none | 3 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-effects-backgroundbricks` | Showcase Effects Backgroundbricks | react | none | 1 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-effects-backgroundcross` | Showcase Effects Backgroundcross | react | none | 1 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-effects-backgrounddots` | Showcase Effects Backgrounddots | react | none | 1 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-effects-backgroundgrid` | Showcase Effects Backgroundgrid | react | none | 1 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-effects-backgroundplus` | Showcase Effects Backgroundplus | react | none | 1 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-effects-backgroundxo` | Showcase Effects Backgroundxo | react | none | 1 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-effects-emojiconfetti` | Showcase Effects Emojiconfetti | react | none | 1 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-effects-gradients-customgradientgenerator` | Showcase Effects Gradients Customgradientgenerator | react | none | 8 |  | yes |  | stand-ins | MIT |
+| `oss-syntaxui/showcase-effects-gradients-gradientcards` | Showcase Effects Gradients Gradientcards | react | none | 105 |  | yes |  | stand-ins | MIT |
+| `oss-syntaxui/showcase-effects-imagefade` | Showcase Effects Imagefade | react | none | 0 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-playground-circularprogress` | Showcase Playground Circularprogress | react | none | 3 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-playground-copypastebutton` | Showcase Playground Copypastebutton | react | none | 2 |  | yes |  |  | MIT |
+| `oss-syntaxui/showcase-ui-group-animationcards` | Showcase Ui Group Animationcards | react | none | 0 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-syntaxui/showcase-ui-group-backgroundcards` | Showcase Ui Group Backgroundcards | react | none | 0 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-syntaxui/showcase-ui-group-blockcards` | Showcase Ui Group Blockcards | react | none | 0 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-syntaxui/showcase-ui-group-buttoncards` | Showcase Ui Group Buttoncards | react | none | 0 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-syntaxui/showcase-ui-group-card` | Showcase Ui Group Card | react | none | 7 |  |  |  |  | MIT |
+| `oss-syntaxui/showcase-ui-group-componentcards` | Showcase Ui Group Componentcards | react | none | 0 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-syntaxui/showcase-ui-group-effectcards` | Showcase Ui Group Effectcards | react | none | 1 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-syntaxui/showcase-ui-group-hoveranimationcards` | Showcase Ui Group Hoveranimationcards | react | none | 0 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-syntaxui/showcase-ui-group-loadercards` | Showcase Ui Group Loadercards | react | none | 5 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-syntaxui/showcase-ui-group-textcards` | Showcase Ui Group Textcards | react | none | 0 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-syntaxui/showcase-ui-group-togglecards` | Showcase Ui Group Togglecards | react | none | 5 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/dusk-content-four` | Dusk content four | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailark/dusk-content-one` | Dusk content one | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/dusk-content-three` | Dusk content three | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/dusk-content-two` | Dusk content two | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-tailark/mist-content-four` | Mist content four | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailark/mist-content-one` | Mist content one | react | shadcn | 1 |  |  |  | stand-ins | MIT |
+| `oss-tailark/mist-content-three` | Mist content three | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
+| `oss-tailark/mist-content-two` | Mist content two | react | shadcn | 1 |  |  |  | stand-ins | MIT |
+| `oss-tailark/veil-content-one` | Veil content one | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailark/veil-content-three` | Veil content three | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailark/veil-content-two` | Veil content two | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-uilayouts/linear-modal-center-content` | Linear Modal Center Content | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-uilayouts/noise-effect-section-noise` | Noise Effect Section Noise | react | shadcn | 4 |  |  |  |  | MIT |

@@ -133,7 +133,7 @@ for (const src of fs.readdirSync(lib, { withFileTypes: true }).filter((e) => e.i
       bg: meta.bg || null,
       wide: !!meta.wide,
       license: licenceId(licence),
-      licenceNote: /check|before client|not sure|unclear/i.test(`${licence} ${meta.notes || ''}`) ? 'check before client use' : '',
+      licenceNote: /check before|before client use|not sure|unclear/i.test(`${licence} ${meta.notes || ''}`) ? 'check before client use' : '',
       tags: meta.tags || [],
       url: meta.url || null,
       path: `design-system/library/${src.name}/${p.name}`,

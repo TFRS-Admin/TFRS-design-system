@@ -6,554 +6,554 @@
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-daisyui/calendar-cally-calendar-example` | Calendar: Cally calendar example | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/calendar-cally-date-picker-example` | Calendar: Cally date picker example | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/calendar-vanilla-calendar-pro-cdn-example` | Calendar: Vanilla Calendar Pro CDN Example | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/calendar-vanilla-calendar-pro-example` | Calendar: Vanilla Calendar Pro Example | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/input-date-input` | Input: Date input | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/input-datetime-local-input` | Input: datetime-local input | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/input-time-input` | Input: Time input | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/label-label-for-date-input` | Label: Label for date input | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/validator-date-input-requirement-validator` | Validator: Date input requirement validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-diceui/calendar` | Calendar | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-diceui/relative-time-card` | Relative Time Card | react | none | 0 |  |  | Radix | stand-ins | MIT (check before client use) |
-| `oss-diceui/time-picker` | Time Picker | react | shadcn | 0 | yes |  | Radix | stand-ins | MIT (check before client use) |
-| `oss-expansions/ui-calendar` | Ui Calendar | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-expansions/ui-datetime-picker` | Ui Datetime Picker | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-flowbite-react/datepicker` | Flowbite React: Datepicker | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-intentui/components-ui-calendar` | Components Ui Calendar | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT (check before client use) |
-| `oss-intentui/components-ui-date-field` | Components Ui Date Field | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-intentui/components-ui-date-picker` | Components Ui Date Picker | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT (check before client use) |
-| `oss-intentui/components-ui-date-range-picker` | Components Ui Date Range Picker | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT (check before client use) |
-| `oss-intentui/components-ui-range-calendar` | Components Ui Range Calendar | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-intentui/components-ui-time-field` | Components Ui Time Field | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-kibo/calendar` | Calendar | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-kibo/mini-calendar` | Mini Calendar | react | shadcn | 0 | yes |  | Radix |  | MIT (check before client use) |
-| `oss-kibo/relative-time` | Relative Time | react | shadcn | 0 | yes |  | Radix |  | MIT (check before client use) |
-| `oss-kokonutui/slot-picker` | Slot Picker | react | none | 82 |  |  |  |  | MIT (check before client use) |
-| `oss-kokonutui/stay-picker` | Stay Picker | react | none | 96 |  | yes |  |  | MIT (check before client use) |
-| `oss-kokonutui/timezone-planner` | Timezone Planner | react | none | 83 |  |  |  |  | MIT (check before client use) |
-| `oss-kokonutui/wheel-picker` | Wheel Picker | react | none | 16 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/inputs-date` | Inputs Date | html | none | 12 |  |  |  |  | MIT (check before client use) |
-| `oss-smoothui/calendar` | Calendar | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-smoothui/duration-picker` | Duration Picker | react | shadcn | 0 | yes | yes |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/time-machine-stack` | Time Machine Stack | react | shadcn | 1 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailgrids/calendar` | Calendar | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT (check before client use) |
-| `oss-tailgrids/date-field` | Date Field | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT (check before client use) |
-| `oss-tailgrids/date-picker` | Date Picker | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT (check before client use) |
-| `oss-tailgrids/range-calendar` | Range Calendar | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT (check before client use) |
-| `oss-tailgrids/time-field` | Time Field | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailgrids/time-picker` | Time Picker | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tremor/calendar` | Calendar | react | none | 51 |  |  |  | stand-ins | Apache-2.0 (check before client use) |
-| `oss-tremor/datepicker` | DatePicker | react | none | 78 |  |  | Radix | stand-ins | Apache-2.0 (check before client use) |
-| `oss-uilayouts/form-datetime-picker-date-picker` | Form Datetime Picker Date Picker | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-uilayouts/form-datetime-picker-index` | Form Datetime Picker Index | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-uilayouts/form-datetime-picker-time-picker` | Form Datetime Picker Time Picker | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
+| `oss-daisyui/calendar-cally-calendar-example` | Calendar: Cally calendar example | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/calendar-cally-date-picker-example` | Calendar: Cally date picker example | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/calendar-vanilla-calendar-pro-cdn-example` | Calendar: Vanilla Calendar Pro CDN Example | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/calendar-vanilla-calendar-pro-example` | Calendar: Vanilla Calendar Pro Example | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/input-date-input` | Input: Date input | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/input-datetime-local-input` | Input: datetime-local input | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/input-time-input` | Input: Time input | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/label-label-for-date-input` | Label: Label for date input | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/validator-date-input-requirement-validator` | Validator: Date input requirement validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-diceui/calendar` | Calendar | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-diceui/relative-time-card` | Relative Time Card | react | none | 0 |  |  | Radix | stand-ins | MIT |
+| `oss-diceui/time-picker` | Time Picker | react | shadcn | 0 | yes |  | Radix | stand-ins | MIT |
+| `oss-expansions/ui-calendar` | Ui Calendar | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-expansions/ui-datetime-picker` | Ui Datetime Picker | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-flowbite-react/datepicker` | Flowbite React: Datepicker | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-intentui/components-ui-calendar` | Components Ui Calendar | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
+| `oss-intentui/components-ui-date-field` | Components Ui Date Field | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
+| `oss-intentui/components-ui-date-picker` | Components Ui Date Picker | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
+| `oss-intentui/components-ui-date-range-picker` | Components Ui Date Range Picker | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
+| `oss-intentui/components-ui-range-calendar` | Components Ui Range Calendar | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
+| `oss-intentui/components-ui-time-field` | Components Ui Time Field | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-kibo/calendar` | Calendar | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-kibo/mini-calendar` | Mini Calendar | react | shadcn | 0 | yes |  | Radix |  | MIT |
+| `oss-kibo/relative-time` | Relative Time | react | shadcn | 0 | yes |  | Radix |  | MIT |
+| `oss-kokonutui/slot-picker` | Slot Picker | react | none | 82 |  |  |  |  | MIT |
+| `oss-kokonutui/stay-picker` | Stay Picker | react | none | 96 |  | yes |  |  | MIT |
+| `oss-kokonutui/timezone-planner` | Timezone Planner | react | none | 83 |  |  |  |  | MIT |
+| `oss-kokonutui/wheel-picker` | Wheel Picker | react | none | 16 |  |  |  |  | MIT |
+| `oss-meraki/inputs-date` | Inputs Date | html | none | 12 |  |  |  |  | MIT |
+| `oss-smoothui/calendar` | Calendar | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-smoothui/duration-picker` | Duration Picker | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
+| `oss-smoothui/time-machine-stack` | Time Machine Stack | react | shadcn | 1 |  |  |  | stand-ins | MIT |
+| `oss-tailgrids/calendar` | Calendar | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
+| `oss-tailgrids/date-field` | Date Field | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
+| `oss-tailgrids/date-picker` | Date Picker | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
+| `oss-tailgrids/range-calendar` | Range Calendar | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
+| `oss-tailgrids/time-field` | Time Field | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-tailgrids/time-picker` | Time Picker | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tremor/calendar` | Calendar | react | none | 51 |  |  |  | stand-ins | Apache-2.0 |
+| `oss-tremor/datepicker` | DatePicker | react | none | 78 |  |  | Radix | stand-ins | Apache-2.0 |
+| `oss-uilayouts/form-datetime-picker-date-picker` | Form Datetime Picker Date Picker | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-uilayouts/form-datetime-picker-index` | Form Datetime Picker Index | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-uilayouts/form-datetime-picker-time-picker` | Form Datetime Picker Time Picker | react | none | 0 |  |  |  | stand-ins | MIT |
 
 ## File upload and dropzone (`file-upload`, 27)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `21st-minidev/file-dropzone` | File Dropzone | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-cult-ui/file-icons` | File Icons | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-cult-ui/halo-dropzone` | Halo Dropzone | react | shadcn | 239 |  |  |  |  | MIT (check before client use) |
-| `oss-daisyui/file-input-disabled` | File-Input: Disabled | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/file-input-file-input` | File-Input: File input | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/file-input-file-input-ghost` | File-Input: File input ghost | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/file-input-primary-color` | File-Input: Primary color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/file-input-sizes` | File-Input: Sizes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/file-input-with-fieldset-and-label` | File-Input: With fieldset and label | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-diceui/file-upload` | File Upload | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-easyui/file-upload-card` | File Upload Card | react | none | 26 |  | yes |  |  | MIT (check before client use) |
-| `oss-flowbite-react/fileinput` | Flowbite React: FileInput | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-hyperui/application-file-uploaders-1` | Application File Uploaders 1 | html | none | 2 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-file-uploaders-1-dark` | Application File Uploaders 1 Dark | html | none | 5 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-file-uploaders-2` | Application File Uploaders 2 | html | none | 6 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-file-uploaders-2-dark` | Application File Uploaders 2 Dark | html | none | 13 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-intentui/components-ui-drop-zone` | Components Ui Drop Zone | react | shadcn | 0 | yes |  | React Aria |  | MIT (check before client use) |
-| `oss-intentui/components-ui-file-trigger` | Components Ui File Trigger | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-kibo/dropzone` | Dropzone | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-kokonutui/file-upload` | File Upload | react | none | 99 |  | yes |  |  | MIT (check before client use) |
-| `oss-meraki/inputs-file` | Inputs File | html | none | 16 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/tables-files` | Tables Files | html | none | 177 |  |  |  |  | MIT (check before client use) |
-| `oss-prompt-kit/prompt-kit-file-upload` | Prompt Kit File Upload | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/animated-file-upload` | Animated File Upload | react | shadcn | 0 | yes | yes |  | stand-ins | MIT (check before client use) |
-| `oss-uilayouts/form-file-upload-chat-form` | Form File Upload Chat Form | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-uilayouts/form-file-upload-img-preview` | Form File Upload Img Preview | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-uilayouts/form-file-upload-index` | Form File Upload Index | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
+| `21st-minidev/file-dropzone` | File Dropzone | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-cult-ui/file-icons` | File Icons | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-cult-ui/halo-dropzone` | Halo Dropzone | react | shadcn | 239 |  |  |  |  | MIT |
+| `oss-daisyui/file-input-disabled` | File-Input: Disabled | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/file-input-file-input` | File-Input: File input | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/file-input-file-input-ghost` | File-Input: File input ghost | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/file-input-primary-color` | File-Input: Primary color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/file-input-sizes` | File-Input: Sizes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/file-input-with-fieldset-and-label` | File-Input: With fieldset and label | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-diceui/file-upload` | File Upload | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-easyui/file-upload-card` | File Upload Card | react | none | 26 |  | yes |  |  | MIT |
+| `oss-flowbite-react/fileinput` | Flowbite React: FileInput | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-hyperui/application-file-uploaders-1` | Application File Uploaders 1 | html | none | 2 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-file-uploaders-1-dark` | Application File Uploaders 1 Dark | html | none | 5 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-file-uploaders-2` | Application File Uploaders 2 | html | none | 6 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-file-uploaders-2-dark` | Application File Uploaders 2 Dark | html | none | 13 |  |  |  | tailwind-4 | MIT |
+| `oss-intentui/components-ui-drop-zone` | Components Ui Drop Zone | react | shadcn | 0 | yes |  | React Aria |  | MIT |
+| `oss-intentui/components-ui-file-trigger` | Components Ui File Trigger | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-kibo/dropzone` | Dropzone | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-kokonutui/file-upload` | File Upload | react | none | 99 |  | yes |  |  | MIT |
+| `oss-meraki/inputs-file` | Inputs File | html | none | 16 |  |  |  |  | MIT |
+| `oss-meraki/tables-files` | Tables Files | html | none | 177 |  |  |  |  | MIT |
+| `oss-prompt-kit/prompt-kit-file-upload` | Prompt Kit File Upload | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-smoothui/animated-file-upload` | Animated File Upload | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
+| `oss-uilayouts/form-file-upload-chat-form` | Form File Upload Chat Form | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-uilayouts/form-file-upload-img-preview` | Form File Upload Img Preview | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-uilayouts/form-file-upload-index` | Form File Upload Index | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 
 ## One-time code input (`otp`, 11)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-daisyui/otp-otp` | Otp: OTP | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/otp-otp-disabled` | Otp: OTP disabled | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/otp-otp-joined` | Otp: OTP joined | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/otp-otp-with-6-digits` | Otp: OTP with 6 digits | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/otp-otp-with-different-colors` | Otp: OTP with different colors | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/otp-otp-with-different-sizes` | Otp: OTP with different sizes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-eldoraui/clerk-otp` | Clerk Otp | react | shadcn | 16 |  | yes |  |  | MIT (check before client use) |
-| `oss-intentui/components-ui-input-otp` | Components Ui Input Otp | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-smoothui/otp-field` | Otp Field | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/otp-slots` | Otp Slots | react | shadcn | 0 | yes | yes |  | stand-ins | MIT (check before client use) |
-| `oss-tailgrids/otp-input` | Otp Input | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
+| `oss-daisyui/otp-otp` | Otp: OTP | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/otp-otp-disabled` | Otp: OTP disabled | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/otp-otp-joined` | Otp: OTP joined | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/otp-otp-with-6-digits` | Otp: OTP with 6 digits | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/otp-otp-with-different-colors` | Otp: OTP with different colors | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/otp-otp-with-different-sizes` | Otp: OTP with different sizes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-eldoraui/clerk-otp` | Clerk Otp | react | shadcn | 16 |  | yes |  |  | MIT |
+| `oss-intentui/components-ui-input-otp` | Components Ui Input Otp | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-smoothui/otp-field` | Otp Field | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/otp-slots` | Otp Slots | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
+| `oss-tailgrids/otp-input` | Otp Input | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 
 ## Password input and strength (`password`, 8)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-daisyui/input-password-input-with-icon-and-validator` | Input: Password input with icon and validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/validator-password-requirement-validator` | Validator: Password requirement validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-uilayouts/form-password-confirm-pass-check` | Form Password Confirm Pass Check | react | shadcn | 10 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-uilayouts/form-password-pass-strength-dotted-indicator` | Form Password Pass Strength Dotted Indicator | react | shadcn | 13 |  |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/form-password-pass-strength-hover-indicator` | Form Password Pass Strength Hover Indicator | react | shadcn | 14 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-uilayouts/form-password-pass-strength-indicator` | Form Password Pass Strength Indicator | react | shadcn | 8 |  |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/form-password-pass-strength-inline-indicator` | Form Password Pass Strength Inline Indicator | react | shadcn | 7 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-uilayouts/form-password-showhide-pass` | Form Password Showhide Pass | react | shadcn | 1 |  |  |  |  | MIT (check before client use) |
+| `oss-daisyui/input-password-input-with-icon-and-validator` | Input: Password input with icon and validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/validator-password-requirement-validator` | Validator: Password requirement validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-uilayouts/form-password-confirm-pass-check` | Form Password Confirm Pass Check | react | shadcn | 10 |  |  |  | stand-ins | MIT |
+| `oss-uilayouts/form-password-pass-strength-dotted-indicator` | Form Password Pass Strength Dotted Indicator | react | shadcn | 13 |  |  |  |  | MIT |
+| `oss-uilayouts/form-password-pass-strength-hover-indicator` | Form Password Pass Strength Hover Indicator | react | shadcn | 14 |  |  |  | stand-ins | MIT |
+| `oss-uilayouts/form-password-pass-strength-indicator` | Form Password Pass Strength Indicator | react | shadcn | 8 |  |  |  |  | MIT |
+| `oss-uilayouts/form-password-pass-strength-inline-indicator` | Form Password Pass Strength Inline Indicator | react | shadcn | 7 |  |  |  | stand-ins | MIT |
+| `oss-uilayouts/form-password-showhide-pass` | Form Password Showhide Pass | react | shadcn | 1 |  |  |  |  | MIT |
 
 ## Color picker (`color-picker`, 13)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-cult-ui/color-picker` | Color Picker | react | none | 16 |  | yes |  |  | MIT (check before client use) |
-| `oss-daisyui/input-input-colors` | Input: Input colors | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-diceui/color-picker` | Color Picker | react | shadcn | 11 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-diceui/color-swatch` | Color Swatch | react | shadcn | 2 |  |  | Radix | stand-ins | MIT (check before client use) |
-| `oss-intentui/components-ui-color-area` | Components Ui Color Area | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-intentui/components-ui-color-picker` | Components Ui Color Picker | react | none | 0 |  |  | React Aria | stand-ins | MIT (check before client use) |
-| `oss-intentui/components-ui-color-swatch` | Components Ui Color Swatch | react | none | 0 |  |  |  | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-intentui/components-ui-color-swatch-picker` | Components Ui Color Swatch Picker | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-intentui/components-ui-color-thumb` | Components Ui Color Thumb | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-intentui/components-ui-color-wheel` | Components Ui Color Wheel | react | shadcn | 1 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-kibo/color-picker` | Color Picker | react | shadcn | 13 |  |  | Radix |  | MIT (check before client use) |
-| `oss-uilayouts/color-picker-index` | Color Picker Index | react | none | 2 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-uilayouts/color-picker-raws-color-picker` | Color Picker Raws Color Picker | react | shadcn | 10 |  |  |  | stand-ins | MIT (check before client use) |
+| `oss-cult-ui/color-picker` | Color Picker | react | none | 16 |  | yes |  |  | MIT |
+| `oss-daisyui/input-input-colors` | Input: Input colors | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-diceui/color-picker` | Color Picker | react | shadcn | 11 |  |  |  | stand-ins | MIT |
+| `oss-diceui/color-swatch` | Color Swatch | react | shadcn | 2 |  |  | Radix | stand-ins | MIT |
+| `oss-intentui/components-ui-color-area` | Components Ui Color Area | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-intentui/components-ui-color-picker` | Components Ui Color Picker | react | none | 0 |  |  | React Aria | stand-ins | MIT |
+| `oss-intentui/components-ui-color-swatch` | Components Ui Color Swatch | react | none | 0 |  |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-intentui/components-ui-color-swatch-picker` | Components Ui Color Swatch Picker | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-intentui/components-ui-color-thumb` | Components Ui Color Thumb | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-intentui/components-ui-color-wheel` | Components Ui Color Wheel | react | shadcn | 1 |  |  |  | stand-ins | MIT |
+| `oss-kibo/color-picker` | Color Picker | react | shadcn | 13 |  |  | Radix |  | MIT |
+| `oss-uilayouts/color-picker-index` | Color Picker Index | react | none | 2 |  |  |  | stand-ins | MIT |
+| `oss-uilayouts/color-picker-raws-color-picker` | Color Picker Raws Color Picker | react | shadcn | 10 |  |  |  | stand-ins | MIT |
 
 ## Rating (`rating`, 15)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-daisyui/mask-star` | Mask: Star | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/mask-star-2-bold-star` | Mask: Star-2 (bold star) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/rating-half-stars` | Rating: half stars | html | daisyui | 10 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/rating-mask-heart-with-multiple-colors` | Rating: mask-heart with multiple colors | html | daisyui | 5 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/rating-mask-star-2-with-warning-color` | Rating: mask-star-2 with warning color | html | daisyui | 5 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/rating-rating` | Rating: Rating | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/rating-read-only-rating` | Rating: Read-only Rating | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/rating-sizes` | Rating: Sizes | html | daisyui | 25 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/rating-with-rating-hidden` | Rating: with `rating-hidden` | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-diceui/rating` | Rating | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-flowbite-react/rating` | Flowbite React: Rating | react | none | 10 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-kibo/rating` | Rating | react | shadcn | 0 | yes |  | Radix |  | MIT (check before client use) |
-| `oss-kokonutui/helpful-rating` | Helpful Rating | react | none | 49 |  | yes |  |  | MIT (check before client use) |
-| `oss-smoothui/github-stars-animation` | Github Stars Animation | react | shadcn | 0 | yes | yes |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/gravity-stars` | Gravity Stars | react | none | 1 |  | yes |  | stand-ins | MIT (check before client use) |
+| `oss-daisyui/mask-star` | Mask: Star | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/mask-star-2-bold-star` | Mask: Star-2 (bold star) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/rating-half-stars` | Rating: half stars | html | daisyui | 10 |  |  |  | tailwind-4 | MIT |
+| `oss-daisyui/rating-mask-heart-with-multiple-colors` | Rating: mask-heart with multiple colors | html | daisyui | 5 |  |  |  | tailwind-4 | MIT |
+| `oss-daisyui/rating-mask-star-2-with-warning-color` | Rating: mask-star-2 with warning color | html | daisyui | 5 |  |  |  | tailwind-4 | MIT |
+| `oss-daisyui/rating-rating` | Rating: Rating | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/rating-read-only-rating` | Rating: Read-only Rating | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/rating-sizes` | Rating: Sizes | html | daisyui | 25 |  |  |  | tailwind-4 | MIT |
+| `oss-daisyui/rating-with-rating-hidden` | Rating: with `rating-hidden` | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-diceui/rating` | Rating | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-flowbite-react/rating` | Flowbite React: Rating | react | none | 10 |  |  |  | stand-ins | MIT |
+| `oss-kibo/rating` | Rating | react | shadcn | 0 | yes |  | Radix |  | MIT |
+| `oss-kokonutui/helpful-rating` | Helpful Rating | react | none | 49 |  | yes |  |  | MIT |
+| `oss-smoothui/github-stars-animation` | Github Stars Animation | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
+| `oss-smoothui/gravity-stars` | Gravity Stars | react | none | 1 |  | yes |  | stand-ins | MIT |
 
 ## Select, combobox, multi-select (`select`, 53)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `21st-halaska-studio/combobox` | Combobox (searchable select) | react | none | 10 |  |  |  |  | MIT (check before client use) |
-| `21st-laziekiki/filter-token-bar` | Filter Token Bar (Linear-style filters) | react | none | 72 |  | yes |  |  | MIT (check before client use) |
-| `oss-cult-ui/base-select` | Base Select | react | shadcn | 0 | yes |  | Base UI | tailwind-4 | MIT (check before client use) |
-| `oss-cult-ui/halo-select` | Halo Select | react | shadcn | 50 |  | yes |  | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/label-label-for-select` | Label: Label for select | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/select-accent-color` | Select: Accent color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/select-disabled` | Select: Disabled | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/select-error-color` | Select: Error color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/select-ghost-no-background` | Select: Ghost (no background) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/select-info-color` | Select: Info color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/select-neutral-color` | Select: Neutral color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/select-primary-color` | Select: Primary color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/select-secondary-color` | Select: Secondary color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/select-select` | Select: Select | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/select-sizes` | Select: Sizes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/select-success-color` | Select: Success color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/select-warning-color` | Select: Warning color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/select-with-fieldset-and-labels` | Select: With fieldset and labels | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/validator-select-requirement-validator` | Validator: Select requirement validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-diceui/combobox` | Combobox | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-diceui/faceted` | Faceted | react | shadcn | 0 | yes |  | Radix, cmdk | stand-ins | MIT (check before client use) |
-| `oss-diceui/listbox` | Listbox | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-diceui/select` | Select | react | none | 0 |  |  | Radix | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-expansions/ui-multiple-selector` | Ui Multiple Selector | react | shadcn | 0 | yes |  | cmdk | stand-ins | MIT (check before client use) |
-| `oss-expansions/ui-select` | Ui Select | react | shadcn | 0 | yes |  | Radix |  | MIT (check before client use) |
-| `oss-flowbite-react/select` | Flowbite React: Select | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-hyperui/application-selects-1` | Application Selects 1 | html | none | 2 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-selects-1-dark` | Application Selects 1 Dark | html | none | 6 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-selects-2` | Application Selects 2 | html | none | 2 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-selects-2-dark` | Application Selects 2 Dark | html | none | 6 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-selects-3` | Application Selects 3 | html | none | 3 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-selects-3-dark` | Application Selects 3 Dark | html | none | 8 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-selects-1` | Neobrutalism Selects 1 | html | none | 1 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-selects-1-dark` | Neobrutalism Selects 1 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-selects-2` | Neobrutalism Selects 2 | html | none | 1 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-selects-2-dark` | Neobrutalism Selects 2 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-selects-3` | Neobrutalism Selects 3 | html | none | 1 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-selects-3-dark` | Neobrutalism Selects 3 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-intentui/components-ui-combo-box` | Components Ui Combo Box | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-intentui/components-ui-multiple-select` | Components Ui Multiple Select | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-intentui/components-ui-native-select` | Components Ui Native Select | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-intentui/components-ui-select` | Components Ui Select | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-kibo/combobox` | Combobox | react | shadcn | 0 | yes |  | Radix |  | MIT (check before client use) |
-| `oss-kokonutui/platform-picker` | Platform Picker | react | none | 40 |  | yes |  |  | MIT (check before client use) |
-| `oss-smoothui/combobox` | Combobox | react | shadcn | 0 | yes | yes | Radix, cmdk | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-smoothui/country-picker` | Country Picker | react | shadcn | 0 | yes | yes |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/select` | Select | react | shadcn | 0 | yes | yes |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/social-selector` | Social Selector | react | shadcn | 0 | yes | yes |  | stand-ins | MIT (check before client use) |
-| `oss-tailgrids/combobox` | Combobox | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-tailgrids/native-select` | Native Select | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailgrids/select` | Select | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-tremor/select` | Select | react | none | 43 |  |  | Radix | stand-ins, tailwind-4 | Apache-2.0 (check before client use) |
-| `oss-uilayouts/form-multiple-selector` | Form Multiple Selector | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
+| `21st-halaska-studio/combobox` | Combobox (searchable select) | react | none | 10 |  |  |  |  | MIT |
+| `21st-laziekiki/filter-token-bar` | Filter Token Bar (Linear-style filters) | react | none | 72 |  | yes |  |  | MIT |
+| `oss-cult-ui/base-select` | Base Select | react | shadcn | 0 | yes |  | Base UI | tailwind-4 | MIT |
+| `oss-cult-ui/halo-select` | Halo Select | react | shadcn | 50 |  | yes |  | stand-ins, tailwind-4 | MIT |
+| `oss-daisyui/label-label-for-select` | Label: Label for select | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/select-accent-color` | Select: Accent color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/select-disabled` | Select: Disabled | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/select-error-color` | Select: Error color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/select-ghost-no-background` | Select: Ghost (no background) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/select-info-color` | Select: Info color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/select-neutral-color` | Select: Neutral color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/select-primary-color` | Select: Primary color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/select-secondary-color` | Select: Secondary color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/select-select` | Select: Select | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/select-sizes` | Select: Sizes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/select-success-color` | Select: Success color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/select-warning-color` | Select: Warning color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/select-with-fieldset-and-labels` | Select: With fieldset and labels | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/validator-select-requirement-validator` | Validator: Select requirement validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-diceui/combobox` | Combobox | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-diceui/faceted` | Faceted | react | shadcn | 0 | yes |  | Radix, cmdk | stand-ins | MIT |
+| `oss-diceui/listbox` | Listbox | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-diceui/select` | Select | react | none | 0 |  |  | Radix | stand-ins, tailwind-4 | MIT |
+| `oss-expansions/ui-multiple-selector` | Ui Multiple Selector | react | shadcn | 0 | yes |  | cmdk | stand-ins | MIT |
+| `oss-expansions/ui-select` | Ui Select | react | shadcn | 0 | yes |  | Radix |  | MIT |
+| `oss-flowbite-react/select` | Flowbite React: Select | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-hyperui/application-selects-1` | Application Selects 1 | html | none | 2 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-selects-1-dark` | Application Selects 1 Dark | html | none | 6 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-selects-2` | Application Selects 2 | html | none | 2 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-selects-2-dark` | Application Selects 2 Dark | html | none | 6 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-selects-3` | Application Selects 3 | html | none | 3 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-selects-3-dark` | Application Selects 3 Dark | html | none | 8 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-selects-1` | Neobrutalism Selects 1 | html | none | 1 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-selects-1-dark` | Neobrutalism Selects 1 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-selects-2` | Neobrutalism Selects 2 | html | none | 1 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-selects-2-dark` | Neobrutalism Selects 2 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-selects-3` | Neobrutalism Selects 3 | html | none | 1 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-selects-3-dark` | Neobrutalism Selects 3 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT |
+| `oss-intentui/components-ui-combo-box` | Components Ui Combo Box | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
+| `oss-intentui/components-ui-multiple-select` | Components Ui Multiple Select | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
+| `oss-intentui/components-ui-native-select` | Components Ui Native Select | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-intentui/components-ui-select` | Components Ui Select | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
+| `oss-kibo/combobox` | Combobox | react | shadcn | 0 | yes |  | Radix |  | MIT |
+| `oss-kokonutui/platform-picker` | Platform Picker | react | none | 40 |  | yes |  |  | MIT |
+| `oss-smoothui/combobox` | Combobox | react | shadcn | 0 | yes | yes | Radix, cmdk | stand-ins, tailwind-4 | MIT |
+| `oss-smoothui/country-picker` | Country Picker | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
+| `oss-smoothui/select` | Select | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
+| `oss-smoothui/social-selector` | Social Selector | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
+| `oss-tailgrids/combobox` | Combobox | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
+| `oss-tailgrids/native-select` | Native Select | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailgrids/select` | Select | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
+| `oss-tremor/select` | Select | react | none | 43 |  |  | Radix | stand-ins, tailwind-4 | Apache-2.0 |
+| `oss-uilayouts/form-multiple-selector` | Form Multiple Selector | react | none | 0 |  |  |  | stand-ins | MIT |
 
 ## Checkbox (`checkbox`, 34)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `21st-felipemenezes098/choice-cards` | Choice Cards (add-on checkbox cards) | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-daisyui/checkbox-checkbox` | Checkbox: Checkbox | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/checkbox-checkbox-with-custom-colors` | Checkbox: Checkbox with custom colors | html | daisyui | 5 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/checkbox-colors` | Checkbox: Colors | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/checkbox-disabled` | Checkbox: Disabled | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/checkbox-indeterminate` | Checkbox: Indeterminate | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/checkbox-sizes` | Checkbox: Sizes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/checkbox-with-fieldset-and-label` | Checkbox: With fieldset and label | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/collapse-collapse-with-checkbox` | Collapse: Collapse with checkbox | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/collapse-collapse-with-checkbox-and-close-on-click-outside` | Collapse: Collapse with checkbox and close on click outside | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/collapse-custom-colors-for-collapse-that-works-with-checkbox` | Collapse: Custom colors for collapse that works with checkbox | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/swap-activate-using-class-name-instead-of-checkbox` | Swap: Activate using class name instead of checkbox | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/theme-controller-theme-controller-using-a-checkbox` | Theme-Controller: Theme Controller using a checkbox | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/validator-checkbox-requirement-validator` | Validator: Checkbox requirement validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-diceui/checkbox` | Checkbox | react | none | 0 |  |  | Radix | stand-ins | MIT (check before client use) |
-| `oss-diceui/checkbox-group` | Checkbox Group | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-flowbite-react/checkbox` | Flowbite React: Checkbox | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-hyperui/application-checkboxes-1` | Application Checkboxes 1 | html | none | 6 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-checkboxes-1-dark` | Application Checkboxes 1 Dark | html | none | 19 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-checkboxes-2` | Application Checkboxes 2 | html | none | 9 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-checkboxes-2-dark` | Application Checkboxes 2 Dark | html | none | 25 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-checkboxes-3` | Application Checkboxes 3 | html | none | 10 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-checkboxes-3-dark` | Application Checkboxes 3 Dark | html | none | 27 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-checkboxes-1` | Neobrutalism Checkboxes 1 | html | none | 0 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-checkboxes-1-dark` | Neobrutalism Checkboxes 1 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-checkboxes-2` | Neobrutalism Checkboxes 2 | html | none | 0 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-checkboxes-2-dark` | Neobrutalism Checkboxes 2 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-checkboxes-3` | Neobrutalism Checkboxes 3 | html | none | 6 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-checkboxes-3-dark` | Neobrutalism Checkboxes 3 Dark | html | none | 17 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-intentui/components-ui-checkbox` | Components Ui Checkbox | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-smoothui/checkbox` | Checkbox | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/checkbox-group` | Checkbox Group | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailgrids/checkbox` | Checkbox | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tremor/checkbox` | Checkbox | react | none | 12 |  |  | Radix | stand-ins | Apache-2.0 (check before client use) |
+| `21st-felipemenezes098/choice-cards` | Choice Cards (add-on checkbox cards) | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-daisyui/checkbox-checkbox` | Checkbox: Checkbox | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/checkbox-checkbox-with-custom-colors` | Checkbox: Checkbox with custom colors | html | daisyui | 5 |  |  |  | tailwind-4 | MIT |
+| `oss-daisyui/checkbox-colors` | Checkbox: Colors | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/checkbox-disabled` | Checkbox: Disabled | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/checkbox-indeterminate` | Checkbox: Indeterminate | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/checkbox-sizes` | Checkbox: Sizes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/checkbox-with-fieldset-and-label` | Checkbox: With fieldset and label | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/collapse-collapse-with-checkbox` | Collapse: Collapse with checkbox | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/collapse-collapse-with-checkbox-and-close-on-click-outside` | Collapse: Collapse with checkbox and close on click outside | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/collapse-custom-colors-for-collapse-that-works-with-checkbox` | Collapse: Custom colors for collapse that works with checkbox | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/swap-activate-using-class-name-instead-of-checkbox` | Swap: Activate using class name instead of checkbox | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/theme-controller-theme-controller-using-a-checkbox` | Theme-Controller: Theme Controller using a checkbox | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/validator-checkbox-requirement-validator` | Validator: Checkbox requirement validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-diceui/checkbox` | Checkbox | react | none | 0 |  |  | Radix | stand-ins | MIT |
+| `oss-diceui/checkbox-group` | Checkbox Group | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-flowbite-react/checkbox` | Flowbite React: Checkbox | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-hyperui/application-checkboxes-1` | Application Checkboxes 1 | html | none | 6 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-checkboxes-1-dark` | Application Checkboxes 1 Dark | html | none | 19 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-checkboxes-2` | Application Checkboxes 2 | html | none | 9 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-checkboxes-2-dark` | Application Checkboxes 2 Dark | html | none | 25 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-checkboxes-3` | Application Checkboxes 3 | html | none | 10 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-checkboxes-3-dark` | Application Checkboxes 3 Dark | html | none | 27 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-checkboxes-1` | Neobrutalism Checkboxes 1 | html | none | 0 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-checkboxes-1-dark` | Neobrutalism Checkboxes 1 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-checkboxes-2` | Neobrutalism Checkboxes 2 | html | none | 0 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-checkboxes-2-dark` | Neobrutalism Checkboxes 2 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-checkboxes-3` | Neobrutalism Checkboxes 3 | html | none | 6 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-checkboxes-3-dark` | Neobrutalism Checkboxes 3 Dark | html | none | 17 |  |  |  | tailwind-4 | MIT |
+| `oss-intentui/components-ui-checkbox` | Components Ui Checkbox | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
+| `oss-smoothui/checkbox` | Checkbox | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/checkbox-group` | Checkbox Group | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-tailgrids/checkbox` | Checkbox | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tremor/checkbox` | Checkbox | react | none | 12 |  |  | Radix | stand-ins | Apache-2.0 |
 
 ## Radio buttons (`radio`, 31)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-cult-ui/choice-poll` | Choice Poll | react | shadcn | 0 | yes |  | Radix |  | MIT (check before client use) |
-| `oss-cult-ui/poll-widget` | Poll Widget | react | shadcn | 0 | yes | yes | Radix | stand-ins | MIT (check before client use) |
-| `oss-daisyui/accordion-accordion-using-radio-inputs` | Accordion: Accordion using radio inputs | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/filter-filter-using-html-form-radio-buttons-and-reset-button` | Filter: Filter using HTML form, radio buttons and reset button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/radio-accent-color` | Radio: Accent color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/radio-disabled` | Radio: Disabled | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/radio-error-color` | Radio: Error color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/radio-info-color` | Radio: Info color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/radio-neutral-color` | Radio: Neutral color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/radio-primary-color` | Radio: Primary color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/radio-radio` | Radio: Radio | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/radio-radio-sizes` | Radio: Radio sizes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/radio-radio-with-custom-colors` | Radio: Radio with custom colors | html | daisyui | 10 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/radio-secondary-color` | Radio: Secondary color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/radio-success-color` | Radio: Success color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/radio-warning-color` | Radio: Warning color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/theme-controller-theme-controller-using-a-radio-button` | Theme-Controller: Theme Controller using a radio button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/theme-controller-theme-controller-using-a-radio-input` | Theme-Controller: Theme Controller using a radio input | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-diceui/radio-group` | Radio Group | react | none | 0 |  |  | Radix |  | MIT (check before client use) |
-| `oss-flowbite-react/radio` | Flowbite React: Radio | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-hyperui/application-radio-groups-1` | Application Radio Groups 1 | html | none | 12 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-radio-groups-1-dark` | Application Radio Groups 1 Dark | html | none | 21 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-radio-groups-2` | Application Radio Groups 2 | html | none | 14 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-radio-groups-2-dark` | Application Radio Groups 2 Dark | html | none | 29 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-radio-groups-3` | Application Radio Groups 3 | html | none | 6 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-radio-groups-3-dark` | Application Radio Groups 3 Dark | html | none | 8 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-intentui/components-ui-choice-box` | Components Ui Choice Box | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-intentui/components-ui-radio` | Components Ui Radio | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-kibo/choicebox` | Choicebox | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/radio-group` | Radio Group | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailgrids/radio-input` | Radio Input | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
+| `oss-cult-ui/choice-poll` | Choice Poll | react | shadcn | 0 | yes |  | Radix |  | MIT |
+| `oss-cult-ui/poll-widget` | Poll Widget | react | shadcn | 0 | yes | yes | Radix | stand-ins | MIT |
+| `oss-daisyui/accordion-accordion-using-radio-inputs` | Accordion: Accordion using radio inputs | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/filter-filter-using-html-form-radio-buttons-and-reset-button` | Filter: Filter using HTML form, radio buttons and reset button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/radio-accent-color` | Radio: Accent color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/radio-disabled` | Radio: Disabled | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/radio-error-color` | Radio: Error color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/radio-info-color` | Radio: Info color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/radio-neutral-color` | Radio: Neutral color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/radio-primary-color` | Radio: Primary color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/radio-radio` | Radio: Radio | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/radio-radio-sizes` | Radio: Radio sizes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/radio-radio-with-custom-colors` | Radio: Radio with custom colors | html | daisyui | 10 |  |  |  | tailwind-4 | MIT |
+| `oss-daisyui/radio-secondary-color` | Radio: Secondary color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/radio-success-color` | Radio: Success color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/radio-warning-color` | Radio: Warning color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/theme-controller-theme-controller-using-a-radio-button` | Theme-Controller: Theme Controller using a radio button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/theme-controller-theme-controller-using-a-radio-input` | Theme-Controller: Theme Controller using a radio input | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-diceui/radio-group` | Radio Group | react | none | 0 |  |  | Radix |  | MIT |
+| `oss-flowbite-react/radio` | Flowbite React: Radio | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-hyperui/application-radio-groups-1` | Application Radio Groups 1 | html | none | 12 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-radio-groups-1-dark` | Application Radio Groups 1 Dark | html | none | 21 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-radio-groups-2` | Application Radio Groups 2 | html | none | 14 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-radio-groups-2-dark` | Application Radio Groups 2 Dark | html | none | 29 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-radio-groups-3` | Application Radio Groups 3 | html | none | 6 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-radio-groups-3-dark` | Application Radio Groups 3 Dark | html | none | 8 |  |  |  | tailwind-4 | MIT |
+| `oss-intentui/components-ui-choice-box` | Components Ui Choice Box | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
+| `oss-intentui/components-ui-radio` | Components Ui Radio | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
+| `oss-kibo/choicebox` | Choicebox | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-smoothui/radio-group` | Radio Group | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-tailgrids/radio-input` | Radio Input | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 
 ## Switch and toggle (`switch`, 37)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-cult-ui/halo-switch` | Halo Switch | react | shadcn | 19 |  | yes | Base UI |  | MIT (check before client use) |
-| `oss-cult-ui/halo-toggle-group` | Halo Toggle Group | react | shadcn | 17 |  | yes | Base UI |  | MIT (check before client use) |
-| `oss-daisyui/theme-controller-theme-controller-using-a-toggle` | Theme-Controller: Theme Controller using a toggle | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/theme-controller-theme-controller-using-a-toggle-with-custom-colors` | Theme-Controller: Theme Controller using a toggle with custom colors | html | daisyui | 4 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/theme-controller-theme-controller-using-a-toggle-with-icons` | Theme-Controller: Theme Controller using a toggle with icons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/theme-controller-theme-controller-using-a-toggle-with-icons-inside` | Theme-Controller: Theme Controller using a toggle with icons inside | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/theme-controller-theme-controller-using-a-toggle-with-text` | Theme-Controller: Theme Controller using a toggle with text | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/toggle-colors` | Toggle: Colors | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/toggle-disabled` | Toggle: Disabled | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/toggle-indeterminate` | Toggle: Indeterminate | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/toggle-sizes` | Toggle: Sizes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/toggle-toggle-switch` | Toggle: Toggle (switch) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/toggle-toggle-with-custom-colors` | Toggle: Toggle with custom colors | html | daisyui | 5 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/toggle-toggle-with-icons-inside` | Toggle: Toggle with icons inside | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/toggle-with-fieldset-and-label` | Toggle: With fieldset and label | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/validator-toggle-requirement-validator` | Validator: Toggle requirement validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-diceui/switch` | Switch | react | none | 0 |  |  | Radix |  | MIT (check before client use) |
-| `oss-flowbite-react/toggleswitch` | Flowbite React: ToggleSwitch | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-hyperui/application-toggles-1` | Application Toggles 1 | html | none | 2 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-toggles-1-dark` | Application Toggles 1 Dark | html | none | 6 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-toggles-2` | Application Toggles 2 | html | none | 3 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-toggles-2-dark` | Application Toggles 2 Dark | html | none | 8 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-toggles-3` | Application Toggles 3 | html | none | 3 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-toggles-3-dark` | Application Toggles 3 Dark | html | none | 7 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-toggles-4` | Application Toggles 4 | html | none | 3 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-toggles-4-dark` | Application Toggles 4 Dark | html | none | 9 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-intentui/components-ui-switch` | Components Ui Switch | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-intentui/components-ui-toggle` | Components Ui Toggle | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-intentui/components-ui-toggle-group` | Components Ui Toggle Group | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-smoothui/morph-toggle` | Morph Toggle | react | shadcn | 0 | yes | yes |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/music-toggle` | Music Toggle | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/switch` | Switch | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/toggle` | Toggle | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/toggle-group` | Toggle Group | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailgrids/switch` | Switch | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tremor/switch` | Switch | react | none | 19 |  |  | Radix | stand-ins | Apache-2.0 (check before client use) |
-| `oss-tremor/toggle` | Toggle | react | none | 14 |  |  | Radix | stand-ins | Apache-2.0 (check before client use) |
+| `oss-cult-ui/halo-switch` | Halo Switch | react | shadcn | 19 |  | yes | Base UI |  | MIT |
+| `oss-cult-ui/halo-toggle-group` | Halo Toggle Group | react | shadcn | 17 |  | yes | Base UI |  | MIT |
+| `oss-daisyui/theme-controller-theme-controller-using-a-toggle` | Theme-Controller: Theme Controller using a toggle | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/theme-controller-theme-controller-using-a-toggle-with-custom-colors` | Theme-Controller: Theme Controller using a toggle with custom colors | html | daisyui | 4 |  |  |  | tailwind-4 | MIT |
+| `oss-daisyui/theme-controller-theme-controller-using-a-toggle-with-icons` | Theme-Controller: Theme Controller using a toggle with icons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/theme-controller-theme-controller-using-a-toggle-with-icons-inside` | Theme-Controller: Theme Controller using a toggle with icons inside | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/theme-controller-theme-controller-using-a-toggle-with-text` | Theme-Controller: Theme Controller using a toggle with text | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/toggle-colors` | Toggle: Colors | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/toggle-disabled` | Toggle: Disabled | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/toggle-indeterminate` | Toggle: Indeterminate | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/toggle-sizes` | Toggle: Sizes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/toggle-toggle-switch` | Toggle: Toggle (switch) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/toggle-toggle-with-custom-colors` | Toggle: Toggle with custom colors | html | daisyui | 5 |  |  |  | tailwind-4 | MIT |
+| `oss-daisyui/toggle-toggle-with-icons-inside` | Toggle: Toggle with icons inside | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/toggle-with-fieldset-and-label` | Toggle: With fieldset and label | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/validator-toggle-requirement-validator` | Validator: Toggle requirement validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-diceui/switch` | Switch | react | none | 0 |  |  | Radix |  | MIT |
+| `oss-flowbite-react/toggleswitch` | Flowbite React: ToggleSwitch | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-hyperui/application-toggles-1` | Application Toggles 1 | html | none | 2 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-toggles-1-dark` | Application Toggles 1 Dark | html | none | 6 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-toggles-2` | Application Toggles 2 | html | none | 3 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-toggles-2-dark` | Application Toggles 2 Dark | html | none | 8 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-toggles-3` | Application Toggles 3 | html | none | 3 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-toggles-3-dark` | Application Toggles 3 Dark | html | none | 7 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-toggles-4` | Application Toggles 4 | html | none | 3 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-toggles-4-dark` | Application Toggles 4 Dark | html | none | 9 |  |  |  | tailwind-4 | MIT |
+| `oss-intentui/components-ui-switch` | Components Ui Switch | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-intentui/components-ui-toggle` | Components Ui Toggle | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
+| `oss-intentui/components-ui-toggle-group` | Components Ui Toggle Group | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
+| `oss-smoothui/morph-toggle` | Morph Toggle | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
+| `oss-smoothui/music-toggle` | Music Toggle | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-smoothui/switch` | Switch | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/toggle` | Toggle | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/toggle-group` | Toggle Group | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-tailgrids/switch` | Switch | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tremor/switch` | Switch | react | none | 19 |  |  | Radix | stand-ins | Apache-2.0 |
+| `oss-tremor/toggle` | Toggle | react | none | 14 |  |  | Radix | stand-ins | Apache-2.0 |
 
 ## Slider and range (`slider`, 19)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-daisyui/range-accent-color` | Range: Accent color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/range-error-color` | Range: Error color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/range-info-color` | Range: Info color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/range-neutral-color` | Range: Neutral color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/range-primary-color` | Range: Primary color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/range-range` | Range: Range | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/range-range-with-custom-color-and-no-fill` | Range: Range with custom color and no fill | html | daisyui | 1 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/range-secondary-color` | Range: Secondary color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/range-sizes` | Range: Sizes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/range-success-color` | Range: Success color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/range-vertical` | Range: Vertical | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/range-warning-color` | Range: Warning color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-expansions/ui-dual-range-slider` | Ui Dual Range Slider | react | shadcn | 0 | yes |  | Radix | stand-ins | MIT (check before client use) |
-| `oss-flowbite-react/rangeslider` | Flowbite React: RangeSlider | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-kokonutui/detent-dial` | Detent Dial | react | none | 24 |  |  |  |  | MIT (check before client use) |
-| `oss-smoothui/scrubber` | Scrubber | react | shadcn | 0 | yes | yes |  | stand-ins | MIT (check before client use) |
-| `oss-uilayouts/form-slider-dual-range-slider` | Form Slider Dual Range Slider | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-uilayouts/form-slider-position-range-slider` | Form Slider Position Range Slider | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-uilayouts/form-slider-static-range-slider` | Form Slider Static Range Slider | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
+| `oss-daisyui/range-accent-color` | Range: Accent color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/range-error-color` | Range: Error color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/range-info-color` | Range: Info color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/range-neutral-color` | Range: Neutral color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/range-primary-color` | Range: Primary color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/range-range` | Range: Range | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/range-range-with-custom-color-and-no-fill` | Range: Range with custom color and no fill | html | daisyui | 1 |  |  |  | tailwind-4 | MIT |
+| `oss-daisyui/range-secondary-color` | Range: Secondary color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/range-sizes` | Range: Sizes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/range-success-color` | Range: Success color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/range-vertical` | Range: Vertical | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/range-warning-color` | Range: Warning color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-expansions/ui-dual-range-slider` | Ui Dual Range Slider | react | shadcn | 0 | yes |  | Radix | stand-ins | MIT |
+| `oss-flowbite-react/rangeslider` | Flowbite React: RangeSlider | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-kokonutui/detent-dial` | Detent Dial | react | none | 24 |  |  |  |  | MIT |
+| `oss-smoothui/scrubber` | Scrubber | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
+| `oss-uilayouts/form-slider-dual-range-slider` | Form Slider Dual Range Slider | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-uilayouts/form-slider-position-range-slider` | Form Slider Position Range Slider | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-uilayouts/form-slider-static-range-slider` | Form Slider Static Range Slider | react | none | 0 |  |  |  | stand-ins | MIT |
 
 ## Tags input (`tags-input`, 8)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-daisyui/collapse-collapse-using-details-and-summary-tag` | Collapse: Collapse using details and summary tag | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-diceui/tags-input` | Tags Input | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-intentui/components-ui-tag-field` | Components Ui Tag Field | react | none | 0 |  |  | React Aria | stand-ins | MIT (check before client use) |
-| `oss-intentui/components-ui-tag-group` | Components Ui Tag Group | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT (check before client use) |
-| `oss-kibo/tags` | Tags | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-smoothui/animated-tags` | Animated Tags | react | shadcn | 0 | yes | yes |  | stand-ins | MIT (check before client use) |
-| `oss-uilayouts/form-tags-input-index` | Form Tags Input Index | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-uilayouts/form-tags-input-tagsedit-false` | Form Tags Input Tagsedit False | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
+| `oss-daisyui/collapse-collapse-using-details-and-summary-tag` | Collapse: Collapse using details and summary tag | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-diceui/tags-input` | Tags Input | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-intentui/components-ui-tag-field` | Components Ui Tag Field | react | none | 0 |  |  | React Aria | stand-ins | MIT |
+| `oss-intentui/components-ui-tag-group` | Components Ui Tag Group | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
+| `oss-kibo/tags` | Tags | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-smoothui/animated-tags` | Animated Tags | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
+| `oss-uilayouts/form-tags-input-index` | Form Tags Input Index | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-uilayouts/form-tags-input-tagsedit-false` | Form Tags Input Tagsedit False | react | none | 0 |  |  |  | stand-ins | MIT |
 
 ## Number and quantity input (`number-input`, 8)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-daisyui/input-number-input-with-validator` | Input: Number input with validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/input-telephone-number-input-with-icon-and-validator` | Input: Telephone number input with icon and validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/validator-number-input-requirement-validator` | Validator: Number input requirement validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-intentui/components-ui-number-field` | Components Ui Number Field | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT (check before client use) |
-| `oss-kokonutui/amount-pad` | Amount Pad | react | none | 57 |  |  |  |  | MIT (check before client use) |
-| `oss-smoothui/number-field` | Number Field | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailgrids/number-field` | Number Field | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT (check before client use) |
-| `oss-uilayouts/motion-number-motion-number-input` | Motion Number Motion Number Input | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
+| `oss-daisyui/input-number-input-with-validator` | Input: Number input with validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/input-telephone-number-input-with-icon-and-validator` | Input: Telephone number input with icon and validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/validator-number-input-requirement-validator` | Validator: Number input requirement validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-intentui/components-ui-number-field` | Components Ui Number Field | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
+| `oss-kokonutui/amount-pad` | Amount Pad | react | none | 57 |  |  |  |  | MIT |
+| `oss-smoothui/number-field` | Number Field | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-tailgrids/number-field` | Number Field | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
+| `oss-uilayouts/motion-number-motion-number-input` | Motion Number Motion Number Input | react | shadcn | 0 | yes |  |  |  | MIT |
 
 ## Search box (`search`, 7)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-cult-ui/halo-search` | Halo Search | react | shadcn | 42 |  |  3D/canvas |  |  | MIT (check before client use) |
-| `oss-daisyui/input-search-input-with-icon` | Input: Search input with icon | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/navbar-navbar-with-search-input-and-dropdown` | Navbar: Navbar with search input and dropdown | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-intentui/components-ui-search-field` | Components Ui Search Field | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT (check before client use) |
-| `oss-meraki/forms-search` | Forms Search | html | none | 14 |  |  |  |  | MIT (check before client use) |
-| `oss-smoothui/favicon-search` | Favicon Search | react | shadcn | 0 | yes | yes |  | stand-ins | MIT (check before client use) |
-| `oss-tailgrids/search-field` | Search Field | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
+| `oss-cult-ui/halo-search` | Halo Search | react | shadcn | 42 |  |  3D/canvas |  |  | MIT |
+| `oss-daisyui/input-search-input-with-icon` | Input: Search input with icon | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/navbar-navbar-with-search-input-and-dropdown` | Navbar: Navbar with search input and dropdown | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-intentui/components-ui-search-field` | Components Ui Search Field | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
+| `oss-meraki/forms-search` | Forms Search | html | none | 14 |  |  |  |  | MIT |
+| `oss-smoothui/favicon-search` | Favicon Search | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
+| `oss-tailgrids/search-field` | Search Field | react | none | 0 |  |  |  | stand-ins | MIT |
 
 ## Textarea (`textarea`, 16)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-daisyui/textarea-disabled` | Textarea: Disabled | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/textarea-ghost-no-background` | Textarea: Ghost (no background) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/textarea-sizes` | Textarea: Sizes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/textarea-textarea` | Textarea: Textarea | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/textarea-textarea-colors` | Textarea: Textarea colors | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/textarea-with-form-control-and-labels` | Textarea: With form control and labels | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-diceui/mention` | Mention | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-diceui/textarea` | Textarea | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-expansions/ui-autosize-textarea` | Ui Autosize Textarea | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-expansions/ui-textarea` | Ui Textarea | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-flowbite-react/textarea` | Flowbite React: Textarea | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-intentui/components-ui-textarea` | Components Ui Textarea | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-meraki/inputs-textarea` | Inputs Textarea | html | none | 12 |  |  |  |  | MIT (check before client use) |
-| `oss-smoothui/textarea` | Textarea | react | shadcn | 0 | yes |  | Base UI | stand-ins | MIT (check before client use) |
-| `oss-tailgrids/text-area` | Text Area | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT (check before client use) |
-| `oss-tremor/textarea` | Textarea | react | none | 22 |  |  |  | stand-ins | Apache-2.0 (check before client use) |
+| `oss-daisyui/textarea-disabled` | Textarea: Disabled | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/textarea-ghost-no-background` | Textarea: Ghost (no background) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/textarea-sizes` | Textarea: Sizes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/textarea-textarea` | Textarea: Textarea | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/textarea-textarea-colors` | Textarea: Textarea colors | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/textarea-with-form-control-and-labels` | Textarea: With form control and labels | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-diceui/mention` | Mention | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-diceui/textarea` | Textarea | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-expansions/ui-autosize-textarea` | Ui Autosize Textarea | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-expansions/ui-textarea` | Ui Textarea | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-flowbite-react/textarea` | Flowbite React: Textarea | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-intentui/components-ui-textarea` | Components Ui Textarea | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-meraki/inputs-textarea` | Inputs Textarea | html | none | 12 |  |  |  |  | MIT |
+| `oss-smoothui/textarea` | Textarea | react | shadcn | 0 | yes |  | Base UI | stand-ins | MIT |
+| `oss-tailgrids/text-area` | Text Area | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
+| `oss-tremor/textarea` | Textarea | react | none | 22 |  |  |  | stand-ins | Apache-2.0 |
 
 ## Whole forms and form layouts (`form`, 30)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `21st-clevision/form-layout` | Form Layout (sectioned settings form) | react | shadcn | 0 | yes |  | Base UI | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/fieldset-fieldset-fieldset-legend-and-label` | Fieldset: Fieldset fieldset-legend and label | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/fieldset-fieldset-with-background-and-border` | Fieldset: Fieldset with background and border | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/fieldset-fieldset-with-multiple-inputs` | Fieldset: Fieldset with multiple inputs | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/fieldset-fieldset-with-multiple-join-items` | Fieldset: Fieldset with multiple join items | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/filter-filter-without-html-form` | Filter: Filter without HTML form | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/input-url-with-icon-and-validator` | Input: URL with icon and validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/input-with-fieldset-and-fieldset-legend` | Input: With fieldset and fieldset-legend | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/input-with-fieldset-and-label` | Input: With fieldset and label | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/validator-form-requirement-validator` | Validator: Form requirement validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/validator-phone-number-requirement-validator` | Validator: Phone Number requirement validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/validator-url-input-requirement-validator` | Validator: URL input requirement validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/validator-username-requirement-validator` | Validator: Username requirement validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/validator-validator` | Validator: Validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/validator-validator-and-validator-hint` | Validator: Validator and validator-hint | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-diceui/form` | Form | react | shadcn | 0 | yes |  | Radix | stand-ins | MIT (check before client use) |
-| `oss-diceui/key-value` | Key Value | react | none | 0 |  |  | Radix | stand-ins | MIT (check before client use) |
-| `oss-diceui/query-builder` | Query Builder | react | shadcn | 0 | yes |  | Radix | stand-ins | MIT (check before client use) |
-| `oss-easyui/idea-form` | Idea Form | react | none | 4 |  | yes |  |  | MIT (check before client use) |
-| `oss-expansions/ui-form` | Ui Form | react | shadcn | 0 | yes |  | Radix |  | MIT (check before client use) |
-| `oss-hyperui/application-form-layouts-1` | Application Form Layouts 1 | html | none | 28 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-form-layouts-1-dark` | Application Form Layouts 1 Dark | html | none | 56 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-form-layouts-2` | Application Form Layouts 2 | html | none | 32 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-form-layouts-2-dark` | Application Form Layouts 2 Dark | html | none | 67 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-form-layouts-3` | Application Form Layouts 3 | html | none | 29 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-form-layouts-3-dark` | Application Form Layouts 3 Dark | html | none | 60 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-meraki/forms-newsletter2` | Forms Newsletter2 | html | none | 15 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/forms-simple` | Forms Simple | html | none | 45 |  |  |  |  | MIT (check before client use) |
-| `oss-smoothui/form` | Form | react | shadcn | 2 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-uilayouts/form-phone-number-index` | Form Phone Number Index | react | shadcn | 1 |  |  |  | stand-ins | MIT (check before client use) |
+| `21st-clevision/form-layout` | Form Layout (sectioned settings form) | react | shadcn | 0 | yes |  | Base UI | tailwind-4 | MIT |
+| `oss-daisyui/fieldset-fieldset-fieldset-legend-and-label` | Fieldset: Fieldset fieldset-legend and label | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/fieldset-fieldset-with-background-and-border` | Fieldset: Fieldset with background and border | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/fieldset-fieldset-with-multiple-inputs` | Fieldset: Fieldset with multiple inputs | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/fieldset-fieldset-with-multiple-join-items` | Fieldset: Fieldset with multiple join items | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/filter-filter-without-html-form` | Filter: Filter without HTML form | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/input-url-with-icon-and-validator` | Input: URL with icon and validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/input-with-fieldset-and-fieldset-legend` | Input: With fieldset and fieldset-legend | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/input-with-fieldset-and-label` | Input: With fieldset and label | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/validator-form-requirement-validator` | Validator: Form requirement validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/validator-phone-number-requirement-validator` | Validator: Phone Number requirement validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/validator-url-input-requirement-validator` | Validator: URL input requirement validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/validator-username-requirement-validator` | Validator: Username requirement validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/validator-validator` | Validator: Validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/validator-validator-and-validator-hint` | Validator: Validator and validator-hint | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-diceui/form` | Form | react | shadcn | 0 | yes |  | Radix | stand-ins | MIT |
+| `oss-diceui/key-value` | Key Value | react | none | 0 |  |  | Radix | stand-ins | MIT |
+| `oss-diceui/query-builder` | Query Builder | react | shadcn | 0 | yes |  | Radix | stand-ins | MIT |
+| `oss-easyui/idea-form` | Idea Form | react | none | 4 |  | yes |  |  | MIT |
+| `oss-expansions/ui-form` | Ui Form | react | shadcn | 0 | yes |  | Radix |  | MIT |
+| `oss-hyperui/application-form-layouts-1` | Application Form Layouts 1 | html | none | 28 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-form-layouts-1-dark` | Application Form Layouts 1 Dark | html | none | 56 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-form-layouts-2` | Application Form Layouts 2 | html | none | 32 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-form-layouts-2-dark` | Application Form Layouts 2 Dark | html | none | 67 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-form-layouts-3` | Application Form Layouts 3 | html | none | 29 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-form-layouts-3-dark` | Application Form Layouts 3 Dark | html | none | 60 |  |  |  | tailwind-4 | MIT |
+| `oss-meraki/forms-newsletter2` | Forms Newsletter2 | html | none | 15 |  |  |  |  | MIT |
+| `oss-meraki/forms-simple` | Forms Simple | html | none | 45 |  |  |  |  | MIT |
+| `oss-smoothui/form` | Form | react | shadcn | 2 |  | yes |  | stand-ins | MIT |
+| `oss-uilayouts/form-phone-number-index` | Form Phone Number Index | react | shadcn | 1 |  |  |  | stand-ins | MIT |
 
 ## Text input and label (`input`, 111)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `21st-mahmoudilyan/input` | Input (validation states) | react | shadcn | 7 |  |  |  |  | MIT (check before client use) |
-| `oss-cult-ui/halo-field` | Halo Field | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-cult-ui/halo-input` | Halo Input | react | shadcn | 17 |  | yes | Base UI |  | MIT (check before client use) |
-| `oss-daisyui/accordion-using-accordion-and-join-together` | Accordion: Using Accordion and Join together | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/countdown-large-text-with-labels` | Countdown: Large text with labels | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/countdown-large-text-with-labels-under` | Countdown: Large text with labels under | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/indicator-for-an-input` | Indicator: for an input | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/input-disabled` | Input: Disabled | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/input-ghost-style` | Input: Ghost style | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/input-sizes` | Input: Sizes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/input-text-input` | Input: Text input | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/input-text-input-with-data-list-suggestion` | Input: Text input with data list suggestion | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/input-text-input-with-text-label-inside` | Input: Text input with text label inside | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/input-username-text-input-with-icon-and-validator` | Input: Username text input with icon and validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/join-custom-border-radius` | Join: Custom border radius | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/join-group-items-vertically` | Join: Group items vertically | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/join-join` | Join: Join | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/join-responsive-it-s-vertical-on-small-screen-and-horizontal-on-l` | Join: Responsive: it's vertical on small screen and horizontal on large screen | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/join-with-extra-elements-in-the-group` | Join: With extra elements in the group | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/label-floating-label` | Label: Floating Label | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/label-floating-label-with-different-sizes` | Label: Floating Label with Different Sizes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/label-label-for-input` | Label: Label for input | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/label-label-for-input-at-the-end` | Label: Label for input at the end | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/label-responsive-size-floating-label` | Label: Responsive Size Floating Label | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/mockup-phone-iphone-mockup` | Mockup-Phone: iPhone mockup | html | daisyui | 1 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/mockup-phone-with-color-and-wallpaper` | Mockup-Phone: With color and wallpaper | html | daisyui | 1 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-diceui/editable` | Editable | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-diceui/input` | Input | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-diceui/input-group` | Input Group | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-diceui/label` | Label | react | none | 0 |  |  | Radix |  | MIT (check before client use) |
-| `oss-diceui/mask-input` | Mask Input | react | none | 0 |  |  | Radix | stand-ins | MIT (check before client use) |
-| `oss-diceui/phone-input` | Phone Input | react | none | 0 |  |  | Radix | stand-ins | MIT (check before client use) |
-| `oss-expansions/ui-floating-label-input` | Ui Floating Label Input | react | shadcn | 1 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-expansions/ui-input` | Ui Input | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-expansions/ui-label` | Ui Label | react | none | 0 |  |  | Radix |  | MIT (check before client use) |
-| `oss-flowbite-react/floatinglabel` | Flowbite React: FloatingLabel | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-flowbite-react/label` | Flowbite React: Label | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-flowbite-react/textinput` | Flowbite React: TextInput | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-hyperui/application-inputs-1` | Application Inputs 1 | html | none | 2 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-1-dark` | Application Inputs 1 Dark | html | none | 6 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-10` | Application Inputs 10 | html | none | 1 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-10-dark` | Application Inputs 10 Dark | html | none | 2 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-11` | Application Inputs 11 | html | none | 3 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-11-dark` | Application Inputs 11 Dark | html | none | 8 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-12` | Application Inputs 12 | html | none | 3 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-12-dark` | Application Inputs 12 Dark | html | none | 8 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-13` | Application Inputs 13 | html | none | 3 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-13-dark` | Application Inputs 13 Dark | html | none | 8 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-14` | Application Inputs 14 | html | none | 3 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-14-dark` | Application Inputs 14 Dark | html | none | 8 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-2` | Application Inputs 2 | html | none | 3 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-2-dark` | Application Inputs 2 Dark | html | none | 8 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-3` | Application Inputs 3 | html | none | 4 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-3-dark` | Application Inputs 3 Dark | html | none | 10 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-4` | Application Inputs 4 | html | none | 2 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-4-dark` | Application Inputs 4 Dark | html | none | 6 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-5` | Application Inputs 5 | html | none | 2 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-5-dark` | Application Inputs 5 Dark | html | none | 6 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-6` | Application Inputs 6 | html | none | 8 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-6-dark` | Application Inputs 6 Dark | html | none | 15 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-7` | Application Inputs 7 | html | none | 7 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-7-dark` | Application Inputs 7 Dark | html | none | 14 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-8` | Application Inputs 8 | html | none | 4 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-8-dark` | Application Inputs 8 Dark | html | none | 8 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-9` | Application Inputs 9 | html | none | 5 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-inputs-9-dark` | Application Inputs 9 Dark | html | none | 10 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-inputs-1` | Neobrutalism Inputs 1 | html | none | 1 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-inputs-1-dark` | Neobrutalism Inputs 1 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-inputs-2` | Neobrutalism Inputs 2 | html | none | 1 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-inputs-2-dark` | Neobrutalism Inputs 2 Dark | html | none | 5 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-inputs-3` | Neobrutalism Inputs 3 | html | none | 4 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-inputs-3-dark` | Neobrutalism Inputs 3 Dark | html | none | 10 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-inputs-4` | Neobrutalism Inputs 4 | html | none | 1 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-inputs-4-dark` | Neobrutalism Inputs 4 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-inputs-5` | Neobrutalism Inputs 5 | html | none | 7 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-inputs-5-dark` | Neobrutalism Inputs 5 Dark | html | none | 16 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-inputs-6` | Neobrutalism Inputs 6 | html | none | 7 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-inputs-6-dark` | Neobrutalism Inputs 6 Dark | html | none | 16 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-intentui/components-ui-color-field` | Components Ui Color Field | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-intentui/components-ui-field` | Components Ui Field | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT (check before client use) |
-| `oss-intentui/components-ui-input` | Components Ui Input | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-intentui/components-ui-text-field` | Components Ui Text Field | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-kokonutui/card-field` | Card Field | react | none | 83 |  |  |  |  | MIT (check before client use) |
-| `oss-kokonutui/dot-field` | Dot Field | react | none | 8 |  |  |  |  | MIT (check before client use) |
-| `oss-kokonutui/flow-field` | Wind. Streamlines that part around the cursor, swirl in its  | react | none | 1 |  |  |  |  | MIT (check before client use) |
-| `oss-kokonutui/signature-pad` | Signature Pad | react | none | 30 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/inputs-addon` | Inputs Addon | html | none | 16 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/inputs-cardnumber` | Inputs Cardnumber | html | none | 14 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/inputs-customfile` | Inputs Customfile | html | none | 11 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/inputs-disabled` | Inputs Disabled | html | none | 13 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/inputs-emailwithicon` | Inputs Emailwithicon | html | none | 13 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/inputs-emailwithmessage` | Inputs Emailwithmessage | html | none | 13 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/inputs-errorwithmessage` | Inputs Errorwithmessage | html | none | 13 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/inputs-passwordwithshowicon` | Inputs Passwordwithshowicon | html | none | 17 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/inputs-simple` | Inputs Simple | html | none | 12 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/inputs-textareawithmessage` | Inputs Textareawithmessage | html | none | 14 |  |  |  |  | MIT (check before client use) |
-| `oss-prompt-kit/prompt-kit-prompt-input` | Prompt Kit Prompt Input | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/field` | Field | react | shadcn | 0 | yes |  | Base UI | stand-ins | MIT (check before client use) |
-| `oss-smoothui/float-input` | Float Input | react | shadcn | 2 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/input` | Input | react | shadcn | 0 | yes |  | Base UI | stand-ins | MIT (check before client use) |
-| `oss-smoothui/input-group` | Input Group | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/magnetic-field` | Magnetic Field | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/pixel-flow-field` | Pixel Flow Field | react | none | 2 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-tailgrids/field` | Field | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT (check before client use) |
-| `oss-tailgrids/input` | Input | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailgrids/input-group` | Input Group | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailgrids/label` | Label | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailgrids/text-field` | Text Field | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-tremor/input` | Input | react | none | 35 |  |  |  | stand-ins | Apache-2.0 (check before client use) |
-| `oss-tremor/label` | Label | react | none | 4 |  |  | Radix | stand-ins | Apache-2.0 (check before client use) |
-| `oss-uilayouts/animated-beam-multiple-input` | Animated Beam Multiple Input | react | shadcn | 8 |  |  |  | stand-ins | MIT (check before client use) |
+| `21st-mahmoudilyan/input` | Input (validation states) | react | shadcn | 7 |  |  |  |  | MIT |
+| `oss-cult-ui/halo-field` | Halo Field | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-cult-ui/halo-input` | Halo Input | react | shadcn | 17 |  | yes | Base UI |  | MIT |
+| `oss-daisyui/accordion-using-accordion-and-join-together` | Accordion: Using Accordion and Join together | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/countdown-large-text-with-labels` | Countdown: Large text with labels | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/countdown-large-text-with-labels-under` | Countdown: Large text with labels under | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/indicator-for-an-input` | Indicator: for an input | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/input-disabled` | Input: Disabled | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/input-ghost-style` | Input: Ghost style | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/input-sizes` | Input: Sizes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/input-text-input` | Input: Text input | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/input-text-input-with-data-list-suggestion` | Input: Text input with data list suggestion | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/input-text-input-with-text-label-inside` | Input: Text input with text label inside | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/input-username-text-input-with-icon-and-validator` | Input: Username text input with icon and validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/join-custom-border-radius` | Join: Custom border radius | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/join-group-items-vertically` | Join: Group items vertically | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/join-join` | Join: Join | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/join-responsive-it-s-vertical-on-small-screen-and-horizontal-on-l` | Join: Responsive: it's vertical on small screen and horizontal on large screen | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/join-with-extra-elements-in-the-group` | Join: With extra elements in the group | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/label-floating-label` | Label: Floating Label | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/label-floating-label-with-different-sizes` | Label: Floating Label with Different Sizes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/label-label-for-input` | Label: Label for input | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/label-label-for-input-at-the-end` | Label: Label for input at the end | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/label-responsive-size-floating-label` | Label: Responsive Size Floating Label | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/mockup-phone-iphone-mockup` | Mockup-Phone: iPhone mockup | html | daisyui | 1 |  |  |  | tailwind-4 | MIT |
+| `oss-daisyui/mockup-phone-with-color-and-wallpaper` | Mockup-Phone: With color and wallpaper | html | daisyui | 1 |  |  |  | tailwind-4 | MIT |
+| `oss-diceui/editable` | Editable | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-diceui/input` | Input | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-diceui/input-group` | Input Group | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-diceui/label` | Label | react | none | 0 |  |  | Radix |  | MIT |
+| `oss-diceui/mask-input` | Mask Input | react | none | 0 |  |  | Radix | stand-ins | MIT |
+| `oss-diceui/phone-input` | Phone Input | react | none | 0 |  |  | Radix | stand-ins | MIT |
+| `oss-expansions/ui-floating-label-input` | Ui Floating Label Input | react | shadcn | 1 |  |  |  | stand-ins | MIT |
+| `oss-expansions/ui-input` | Ui Input | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-expansions/ui-label` | Ui Label | react | none | 0 |  |  | Radix |  | MIT |
+| `oss-flowbite-react/floatinglabel` | Flowbite React: FloatingLabel | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-flowbite-react/label` | Flowbite React: Label | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-flowbite-react/textinput` | Flowbite React: TextInput | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-hyperui/application-inputs-1` | Application Inputs 1 | html | none | 2 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-1-dark` | Application Inputs 1 Dark | html | none | 6 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-10` | Application Inputs 10 | html | none | 1 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-10-dark` | Application Inputs 10 Dark | html | none | 2 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-11` | Application Inputs 11 | html | none | 3 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-11-dark` | Application Inputs 11 Dark | html | none | 8 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-12` | Application Inputs 12 | html | none | 3 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-12-dark` | Application Inputs 12 Dark | html | none | 8 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-13` | Application Inputs 13 | html | none | 3 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-13-dark` | Application Inputs 13 Dark | html | none | 8 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-14` | Application Inputs 14 | html | none | 3 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-14-dark` | Application Inputs 14 Dark | html | none | 8 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-2` | Application Inputs 2 | html | none | 3 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-2-dark` | Application Inputs 2 Dark | html | none | 8 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-3` | Application Inputs 3 | html | none | 4 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-3-dark` | Application Inputs 3 Dark | html | none | 10 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-4` | Application Inputs 4 | html | none | 2 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-4-dark` | Application Inputs 4 Dark | html | none | 6 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-5` | Application Inputs 5 | html | none | 2 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-5-dark` | Application Inputs 5 Dark | html | none | 6 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-6` | Application Inputs 6 | html | none | 8 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-6-dark` | Application Inputs 6 Dark | html | none | 15 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-7` | Application Inputs 7 | html | none | 7 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-7-dark` | Application Inputs 7 Dark | html | none | 14 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-8` | Application Inputs 8 | html | none | 4 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-8-dark` | Application Inputs 8 Dark | html | none | 8 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-9` | Application Inputs 9 | html | none | 5 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-inputs-9-dark` | Application Inputs 9 Dark | html | none | 10 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-inputs-1` | Neobrutalism Inputs 1 | html | none | 1 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-inputs-1-dark` | Neobrutalism Inputs 1 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-inputs-2` | Neobrutalism Inputs 2 | html | none | 1 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-inputs-2-dark` | Neobrutalism Inputs 2 Dark | html | none | 5 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-inputs-3` | Neobrutalism Inputs 3 | html | none | 4 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-inputs-3-dark` | Neobrutalism Inputs 3 Dark | html | none | 10 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-inputs-4` | Neobrutalism Inputs 4 | html | none | 1 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-inputs-4-dark` | Neobrutalism Inputs 4 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-inputs-5` | Neobrutalism Inputs 5 | html | none | 7 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-inputs-5-dark` | Neobrutalism Inputs 5 Dark | html | none | 16 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-inputs-6` | Neobrutalism Inputs 6 | html | none | 7 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-inputs-6-dark` | Neobrutalism Inputs 6 Dark | html | none | 16 |  |  |  | tailwind-4 | MIT |
+| `oss-intentui/components-ui-color-field` | Components Ui Color Field | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-intentui/components-ui-field` | Components Ui Field | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
+| `oss-intentui/components-ui-input` | Components Ui Input | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
+| `oss-intentui/components-ui-text-field` | Components Ui Text Field | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-kokonutui/card-field` | Card Field | react | none | 83 |  |  |  |  | MIT |
+| `oss-kokonutui/dot-field` | Dot Field | react | none | 8 |  |  |  |  | MIT |
+| `oss-kokonutui/flow-field` | Wind. Streamlines that part around the cursor, swirl in its  | react | none | 1 |  |  |  |  | MIT |
+| `oss-kokonutui/signature-pad` | Signature Pad | react | none | 30 |  |  |  |  | MIT |
+| `oss-meraki/inputs-addon` | Inputs Addon | html | none | 16 |  |  |  |  | MIT |
+| `oss-meraki/inputs-cardnumber` | Inputs Cardnumber | html | none | 14 |  |  |  |  | MIT |
+| `oss-meraki/inputs-customfile` | Inputs Customfile | html | none | 11 |  |  |  |  | MIT |
+| `oss-meraki/inputs-disabled` | Inputs Disabled | html | none | 13 |  |  |  |  | MIT |
+| `oss-meraki/inputs-emailwithicon` | Inputs Emailwithicon | html | none | 13 |  |  |  |  | MIT |
+| `oss-meraki/inputs-emailwithmessage` | Inputs Emailwithmessage | html | none | 13 |  |  |  |  | MIT |
+| `oss-meraki/inputs-errorwithmessage` | Inputs Errorwithmessage | html | none | 13 |  |  |  |  | MIT |
+| `oss-meraki/inputs-passwordwithshowicon` | Inputs Passwordwithshowicon | html | none | 17 |  |  |  |  | MIT |
+| `oss-meraki/inputs-simple` | Inputs Simple | html | none | 12 |  |  |  |  | MIT |
+| `oss-meraki/inputs-textareawithmessage` | Inputs Textareawithmessage | html | none | 14 |  |  |  |  | MIT |
+| `oss-prompt-kit/prompt-kit-prompt-input` | Prompt Kit Prompt Input | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-smoothui/field` | Field | react | shadcn | 0 | yes |  | Base UI | stand-ins | MIT |
+| `oss-smoothui/float-input` | Float Input | react | shadcn | 2 |  | yes |  | stand-ins | MIT |
+| `oss-smoothui/input` | Input | react | shadcn | 0 | yes |  | Base UI | stand-ins | MIT |
+| `oss-smoothui/input-group` | Input Group | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-smoothui/magnetic-field` | Magnetic Field | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/pixel-flow-field` | Pixel Flow Field | react | none | 2 |  | yes |  | stand-ins | MIT |
+| `oss-tailgrids/field` | Field | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
+| `oss-tailgrids/input` | Input | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailgrids/input-group` | Input Group | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailgrids/label` | Label | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailgrids/text-field` | Text Field | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-tremor/input` | Input | react | none | 35 |  |  |  | stand-ins | Apache-2.0 |
+| `oss-tremor/label` | Label | react | none | 4 |  |  | Radix | stand-ins | Apache-2.0 |
+| `oss-uilayouts/animated-beam-multiple-input` | Animated Beam Multiple Input | react | shadcn | 8 |  |  |  | stand-ins | MIT |

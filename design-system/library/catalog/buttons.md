@@ -6,154 +6,154 @@
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-cult-ui/bg-animate-button` | Bg Animate Button | react | none | 24 |  |  | Radix |  | MIT (check before client use) |
-| `oss-cult-ui/copy-button` | Copy Button | react | none | 0 |  | yes |  |  | MIT (check before client use) |
-| `oss-cult-ui/cosmic-button` | Cosmic Button | react | shadcn | 25 |  |  |  |  | MIT (check before client use) |
-| `oss-cult-ui/family-button` | Family Button | react | none | 24 |  | yes |  |  | MIT (check before client use) |
-| `oss-cult-ui/glow-button` | Glow Button | react | shadcn | 10 |  |  |  |  | MIT (check before client use) |
-| `oss-cult-ui/gradient-button-group` | Gradient Button Group | react | shadcn | 73 |  | yes |  |  | MIT (check before client use) |
-| `oss-cult-ui/halo-button` | Halo Button | react | shadcn | 24 |  | yes | Base UI |  | MIT (check before client use) |
-| `oss-cult-ui/metal-button` | Metal Button | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-cult-ui/neumorph-button` | Neumorph Button | react | none | 45 |  | yes |  |  | MIT (check before client use) |
-| `oss-cult-ui/organic-button` | Organic Button | react | shadcn | 6 |  |  | Radix |  | MIT (check before client use) |
-| `oss-cult-ui/texture-button` | Texture Button | react | shadcn | 83 |  |  | Radix |  | MIT (check before client use) |
-| `oss-daisyui/alert-alert-with-buttons-responsive` | Alert: Alert with buttons + responsive | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/aura-aura-around-a-button` | Aura: Aura around a button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/badge-badge-in-a-button` | Badge: Badge in a button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/button-active-buttons` | Button: Active buttons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/button-button` | Button: Button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/button-button-block` | Button: Button block | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/button-button-sizes` | Button: Button sizes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/button-button-with-icon` | Button: Button with Icon | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/button-button-with-loading-spinner` | Button: Button with loading spinner | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/button-buttons-colors` | Button: Buttons colors | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/button-buttons-with-any-html-tags` | Button: Buttons with any HTML tags | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/button-dash-buttons` | Button: Dash buttons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/button-disabled-buttons` | Button: Disabled buttons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/button-neutral-button-with-outline-or-dash-style` | Button: neutral button with outline or dash style | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/button-outline-buttons` | Button: Outline buttons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/button-responsive-button` | Button: Responsive button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/button-soft-buttons` | Button: Soft buttons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/button-square-button-and-circle-button` | Button: Square button and circle button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/button-wide-button` | Button: Wide button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/carousel-carousel-with-indicator-buttons` | Carousel: Carousel with indicator buttons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/carousel-carousel-with-next-prev-buttons` | Carousel: Carousel with next/prev buttons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/fab-a-single-fab-floating-action-button` | Fab: A single FAB (Floating Action Button) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/fab-fab-and-flower-speed-dial-with-svg-icons` | Fab: FAB and Flower Speed Dial with SVG icons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/fab-fab-and-speed-dial-vertical` | Fab: FAB and Speed Dial (vertical) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/fab-fab-and-speed-dial-with-labels` | Fab: FAB and Speed Dial with labels | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/fab-fab-and-speed-dial-with-labels-and-fab-close-button` | Fab: FAB and Speed Dial with labels and fab-close button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/fab-fab-and-speed-dial-with-labels-and-fab-main-action-button` | Fab: FAB and Speed Dial with labels and fab-main-action Button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/fab-fab-and-speed-dial-with-rectangle-buttons` | Fab: FAB and Speed Dial with rectangle buttons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/fab-fab-and-speed-dial-with-svg-icons` | Fab: FAB and Speed Dial with SVG icons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/fab-fab-flower-and-speed-dial` | Fab: FAB Flower and Speed Dial | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/fab-fab-flower-without-a-main-action-button` | Fab: FAB Flower without a main action button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/filter-filter-using-html-form-checkboxes-and-a-reset-button` | Filter: Filter using HTML form, checkboxes, and a reset button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/indicator-a-button-as-an-indicator-for-a-card` | Indicator: A button as an indicator for a card | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/indicator-for-button` | Indicator: for button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/join-join-radio-inputs-with-btn-style` | Join: Join radio inputs with btn style | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/stat-with-custom-colors-and-button` | Stat: With custom colors and button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/swap-hamburger-button` | Swap: Hamburger button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-diceui/button` | Button | react | none | 0 |  |  | Radix |  | MIT (check before client use) |
-| `oss-diceui/button-group` | Button Group | react | none | 0 |  |  | Radix | stand-ins | MIT (check before client use) |
-| `oss-diceui/speed-dial` | Speed Dial | react | none | 0 |  |  | Radix | stand-ins | MIT (check before client use) |
-| `oss-easyui/beam-button` | Beam Button | react | none | 32 |  | yes | Radix |  | MIT (check before client use) |
-| `oss-easyui/colored-button` | Colored Button | react | none | 6 |  | yes |  |  | MIT (check before client use) |
-| `oss-easyui/firefly-button` | Firefly Button | react | none | 3 |  | yes |  |  | MIT (check before client use) |
-| `oss-easyui/key-button` | Key Button | react | none | 4 |  |  |  |  | MIT (check before client use) |
-| `oss-easyui/reaction-bar` | Reaction Bar | react | shadcn | 0 | yes | yes |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-easyui/sparkle-button` | Sparkle Button | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-eldoraui/animated-shiny-button` | Animated Shiny Button | react | none | 10 |  |  |  |  | MIT (check before client use) |
-| `oss-eldoraui/live-button` | Live Button | react | none | 20 |  |  |  |  | MIT (check before client use) |
-| `oss-expansions/ui-button` | Ui Button | react | shadcn | 0 | yes |  | Radix |  | MIT (check before client use) |
-| `oss-expansions/ui-loading-button` | Ui Loading Button | react | shadcn | 0 | yes |  | Radix | stand-ins | MIT (check before client use) |
-| `oss-expansions/ui-magic-back-button` | Ui Magic Back Button | react | none | 0 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-flowbite-react/button` | Flowbite React: Button | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-flowbite-react/buttongroup` | Flowbite React: ButtonGroup | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-flowbite-react/clipboard` | Flowbite React: Clipboard | react | none | 33 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-hyperui/application-button-groups-1` | Application Button Groups 1 | html | none | 15 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-button-groups-1-dark` | Application Button Groups 1 Dark | html | none | 25 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-button-groups-2` | Application Button Groups 2 | html | none | 15 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-button-groups-2-dark` | Application Button Groups 2 Dark | html | none | 25 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-button-groups-3` | Application Button Groups 3 | html | none | 10 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-button-groups-3-dark` | Application Button Groups 3 Dark | html | none | 17 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-button-groups-4` | Application Button Groups 4 | html | none | 10 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-button-groups-4-dark` | Application Button Groups 4 Dark | html | none | 17 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-button-groups-5` | Application Button Groups 5 | html | none | 10 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/application-button-groups-5-dark` | Application Button Groups 5 Dark | html | none | 17 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-buttons-1` | Marketing Buttons 1 | html | none | 10 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-buttons-1-dark` | Marketing Buttons 1 Dark | html | none | 23 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-buttons-2` | Marketing Buttons 2 | html | none | 8 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-buttons-2-dark` | Marketing Buttons 2 Dark | html | none | 18 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-buttons-3` | Marketing Buttons 3 | html | none | 10 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-buttons-3-dark` | Marketing Buttons 3 Dark | html | none | 23 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-buttons-4` | Marketing Buttons 4 | html | none | 12 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-buttons-4-dark` | Marketing Buttons 4 Dark | html | none | 28 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-buttons-5` | Marketing Buttons 5 | html | none | 9 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-buttons-5-dark` | Marketing Buttons 5 Dark | html | none | 19 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-buttons-1` | Neobrutalism Buttons 1 | html | none | 2 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-buttons-1-dark` | Neobrutalism Buttons 1 Dark | html | none | 6 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-buttons-2` | Neobrutalism Buttons 2 | html | none | 1 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-buttons-2-dark` | Neobrutalism Buttons 2 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-buttons-3` | Neobrutalism Buttons 3 | html | none | 1 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-buttons-3-dark` | Neobrutalism Buttons 3 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-buttons-4` | Neobrutalism Buttons 4 | html | none | 1 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-buttons-4-dark` | Neobrutalism Buttons 4 Dark | html | none | 5 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-buttons-5` | Neobrutalism Buttons 5 | html | none | 2 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/neobrutalism-buttons-5-dark` | Neobrutalism Buttons 5 Dark | html | none | 6 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-intentui/components-ui-button` | Components Ui Button | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT (check before client use) |
-| `oss-intentui/components-ui-button-group` | Components Ui Button Group | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-kokonutui/attract-button` | Attract Button | react | none | 11 |  |  |  |  | MIT (check before client use) |
-| `oss-kokonutui/bell-button` | Bell Button | react | none | 25 |  |  |  |  | MIT (check before client use) |
-| `oss-kokonutui/gradient-button` | Gradient Button | react | none | 117 |  |  |  |  | MIT (check before client use) |
-| `oss-kokonutui/hold-button` | Hold Button | react | none | 58 |  |  |  |  | MIT (check before client use) |
-| `oss-kokonutui/particle-button` | Particle Button | react | none | 5 |  |  |  |  | MIT (check before client use) |
-| `oss-kokonutui/save-button` | Save Button | react | none | 61 |  | yes |  |  | MIT (check before client use) |
-| `oss-kokonutui/slide-text-button` | Slide Text Button with animated vertical text transition | react | none | 0 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-kokonutui/switch-button` | Switch Button | react | none | 13 |  |  |  |  | MIT (check before client use) |
-| `oss-kokonutui/tear-button` | Tear Button | react | none | 27 |  |  |  |  | MIT (check before client use) |
-| `oss-kokonutui/undo-button` | Undo Button | react | none | 28 |  | yes |  |  | MIT (check before client use) |
-| `oss-kokonutui/v0-button` | V0 Button | react | none | 2 |  |  |  |  | MIT (check before client use) |
-| `oss-launch-ui/ui-button` | Ui Button | react | shadcn | 0 | yes |  | Radix |  | MIT (check before client use) |
-| `oss-magicui/shimmer-button` | Shimmer Button | react | none | 2 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-meraki/buttons-group` | Buttons Group | html | none | 15 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/buttons-groupicons` | Buttons Groupicons | html | none | 15 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/buttons-groupwithicons` | Buttons Groupwithicons | html | none | 15 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/buttons-icon` | Buttons Icon | html | none | 3 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/buttons-primary` | Buttons Primary | html | none | 3 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/buttons-socialbuttongroup` | Buttons Socialbuttongroup | html | none | 10 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/buttons-socialbuttongroupcolumn` | Buttons Socialbuttongroupcolumn | html | none | 12 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/buttons-socialbuttongroupcolumnnocolor` | Buttons Socialbuttongroupcolumnnocolor | html | none | 24 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/buttons-socialbuttongroupnocolor` | Buttons Socialbuttongroupnocolor | html | none | 18 |  |  |  |  | MIT (check before client use) |
-| `oss-prompt-kit/prompt-kit-scroll-button` | Prompt Kit Scroll Button | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/button-copy` | Button Copy | react | shadcn | 0 | yes | yes |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/clip-corners-button` | Clip Corners Button | react | shadcn | 0 | yes | yes |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/dot-morph-button` | Dot Morph Button | react | shadcn | 0 | yes | yes |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/emoji-reaction` | Emoji Reaction | react | shadcn | 3 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/magnetic-button` | Magnetic Button | react | shadcn | 0 | yes | yes | Radix | stand-ins | MIT (check before client use) |
-| `oss-smoothui/smooth-button` | Smooth Button | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailgrids/button` | Button | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailgrids/button-group` | Button Group | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-tailgrids/social-button` | Social Button | react | shadcn | 21 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-tremor/button` | Button | react | none | 39 |  |  | Radix | stand-ins | Apache-2.0 (check before client use) |
-| `oss-uilayouts/button-btn-active` | Button Btn Active | react | shadcn | 11 |  |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/button-btn-animated-gradient` | Button Btn Animated Gradient | react | none | 6 |  |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/button-btn-arrow-right` | Button Btn Arrow Right | react | none | 8 |  |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/button-btn-bg-shine` | Button Btn Bg Shine | react | none | 9 |  |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/button-btn-black-shadow` | Button Btn Black Shadow | react | none | 13 |  |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/button-btn-click-down` | Button Btn Click Down | react | shadcn | 10 |  |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/button-btn-creative-right` | Button Btn Creative Right | react | none | 2 |  |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/button-btn-creative-top` | Button Btn Creative Top | react | none | 1 |  |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/button-btn-cross-arrow` | Button Btn Cross Arrow | react | shadcn | 6 |  |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/button-btn-hover-down` | Button Btn Hover Down | react | shadcn | 10 |  |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/button-btn-hover-left-flip` | Button Btn Hover Left Flip | react | none | 9 |  |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/button-btn-hover-multiple` | Button Btn Hover Multiple | react | shadcn | 9 |  |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/button-btn-hover-outline` | Button Btn Hover Outline | react | none | 0 |  |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/button-btn-hover-right` | Button Btn Hover Right | react | none | 6 |  |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/button-btn-hover-top-flip` | Button Btn Hover Top Flip | react | shadcn | 9 |  |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/button-btn-hover-top-slowflip` | Button Btn Hover Top Slowflip | react | shadcn | 7 |  |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/button-btn-hover-underline` | Button Btn Hover Underline | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/button-btn-hover14` | Button Btn Hover14 | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/button-btn-rotating-gradient` | Button Btn Rotating Gradient | react | shadcn | 3 |  |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/button-btn-text-change` | Button Btn Text Change | react | shadcn | 6 |  |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/liquid-gradient-github-repo-btn` | Liquid Gradient Github Repo Btn | react | shadcn | 23 |  |  |  | stand-ins | MIT (check before client use) |
+| `oss-cult-ui/bg-animate-button` | Bg Animate Button | react | none | 24 |  |  | Radix |  | MIT |
+| `oss-cult-ui/copy-button` | Copy Button | react | none | 0 |  | yes |  |  | MIT |
+| `oss-cult-ui/cosmic-button` | Cosmic Button | react | shadcn | 25 |  |  |  |  | MIT |
+| `oss-cult-ui/family-button` | Family Button | react | none | 24 |  | yes |  |  | MIT |
+| `oss-cult-ui/glow-button` | Glow Button | react | shadcn | 10 |  |  |  |  | MIT |
+| `oss-cult-ui/gradient-button-group` | Gradient Button Group | react | shadcn | 73 |  | yes |  |  | MIT |
+| `oss-cult-ui/halo-button` | Halo Button | react | shadcn | 24 |  | yes | Base UI |  | MIT |
+| `oss-cult-ui/metal-button` | Metal Button | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-cult-ui/neumorph-button` | Neumorph Button | react | none | 45 |  | yes |  |  | MIT |
+| `oss-cult-ui/organic-button` | Organic Button | react | shadcn | 6 |  |  | Radix |  | MIT |
+| `oss-cult-ui/texture-button` | Texture Button | react | shadcn | 83 |  |  | Radix |  | MIT |
+| `oss-daisyui/alert-alert-with-buttons-responsive` | Alert: Alert with buttons + responsive | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/aura-aura-around-a-button` | Aura: Aura around a button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/badge-badge-in-a-button` | Badge: Badge in a button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/button-active-buttons` | Button: Active buttons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/button-button` | Button: Button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/button-button-block` | Button: Button block | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/button-button-sizes` | Button: Button sizes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/button-button-with-icon` | Button: Button with Icon | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/button-button-with-loading-spinner` | Button: Button with loading spinner | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/button-buttons-colors` | Button: Buttons colors | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/button-buttons-with-any-html-tags` | Button: Buttons with any HTML tags | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/button-dash-buttons` | Button: Dash buttons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/button-disabled-buttons` | Button: Disabled buttons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/button-neutral-button-with-outline-or-dash-style` | Button: neutral button with outline or dash style | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/button-outline-buttons` | Button: Outline buttons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/button-responsive-button` | Button: Responsive button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/button-soft-buttons` | Button: Soft buttons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/button-square-button-and-circle-button` | Button: Square button and circle button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/button-wide-button` | Button: Wide button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/carousel-carousel-with-indicator-buttons` | Carousel: Carousel with indicator buttons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/carousel-carousel-with-next-prev-buttons` | Carousel: Carousel with next/prev buttons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/fab-a-single-fab-floating-action-button` | Fab: A single FAB (Floating Action Button) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/fab-fab-and-flower-speed-dial-with-svg-icons` | Fab: FAB and Flower Speed Dial with SVG icons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/fab-fab-and-speed-dial-vertical` | Fab: FAB and Speed Dial (vertical) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/fab-fab-and-speed-dial-with-labels` | Fab: FAB and Speed Dial with labels | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/fab-fab-and-speed-dial-with-labels-and-fab-close-button` | Fab: FAB and Speed Dial with labels and fab-close button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/fab-fab-and-speed-dial-with-labels-and-fab-main-action-button` | Fab: FAB and Speed Dial with labels and fab-main-action Button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/fab-fab-and-speed-dial-with-rectangle-buttons` | Fab: FAB and Speed Dial with rectangle buttons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/fab-fab-and-speed-dial-with-svg-icons` | Fab: FAB and Speed Dial with SVG icons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/fab-fab-flower-and-speed-dial` | Fab: FAB Flower and Speed Dial | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/fab-fab-flower-without-a-main-action-button` | Fab: FAB Flower without a main action button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/filter-filter-using-html-form-checkboxes-and-a-reset-button` | Filter: Filter using HTML form, checkboxes, and a reset button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/indicator-a-button-as-an-indicator-for-a-card` | Indicator: A button as an indicator for a card | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/indicator-for-button` | Indicator: for button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/join-join-radio-inputs-with-btn-style` | Join: Join radio inputs with btn style | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/stat-with-custom-colors-and-button` | Stat: With custom colors and button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/swap-hamburger-button` | Swap: Hamburger button | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-diceui/button` | Button | react | none | 0 |  |  | Radix |  | MIT |
+| `oss-diceui/button-group` | Button Group | react | none | 0 |  |  | Radix | stand-ins | MIT |
+| `oss-diceui/speed-dial` | Speed Dial | react | none | 0 |  |  | Radix | stand-ins | MIT |
+| `oss-easyui/beam-button` | Beam Button | react | none | 32 |  | yes | Radix |  | MIT |
+| `oss-easyui/colored-button` | Colored Button | react | none | 6 |  | yes |  |  | MIT |
+| `oss-easyui/firefly-button` | Firefly Button | react | none | 3 |  | yes |  |  | MIT |
+| `oss-easyui/key-button` | Key Button | react | none | 4 |  |  |  |  | MIT |
+| `oss-easyui/reaction-bar` | Reaction Bar | react | shadcn | 0 | yes | yes |  | nextjs, stand-ins | MIT |
+| `oss-easyui/sparkle-button` | Sparkle Button | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-eldoraui/animated-shiny-button` | Animated Shiny Button | react | none | 10 |  |  |  |  | MIT |
+| `oss-eldoraui/live-button` | Live Button | react | none | 20 |  |  |  |  | MIT |
+| `oss-expansions/ui-button` | Ui Button | react | shadcn | 0 | yes |  | Radix |  | MIT |
+| `oss-expansions/ui-loading-button` | Ui Loading Button | react | shadcn | 0 | yes |  | Radix | stand-ins | MIT |
+| `oss-expansions/ui-magic-back-button` | Ui Magic Back Button | react | none | 0 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-flowbite-react/button` | Flowbite React: Button | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-flowbite-react/buttongroup` | Flowbite React: ButtonGroup | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-flowbite-react/clipboard` | Flowbite React: Clipboard | react | none | 33 |  |  |  | stand-ins | MIT |
+| `oss-hyperui/application-button-groups-1` | Application Button Groups 1 | html | none | 15 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-button-groups-1-dark` | Application Button Groups 1 Dark | html | none | 25 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-button-groups-2` | Application Button Groups 2 | html | none | 15 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-button-groups-2-dark` | Application Button Groups 2 Dark | html | none | 25 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-button-groups-3` | Application Button Groups 3 | html | none | 10 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-button-groups-3-dark` | Application Button Groups 3 Dark | html | none | 17 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-button-groups-4` | Application Button Groups 4 | html | none | 10 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-button-groups-4-dark` | Application Button Groups 4 Dark | html | none | 17 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-button-groups-5` | Application Button Groups 5 | html | none | 10 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/application-button-groups-5-dark` | Application Button Groups 5 Dark | html | none | 17 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-buttons-1` | Marketing Buttons 1 | html | none | 10 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-buttons-1-dark` | Marketing Buttons 1 Dark | html | none | 23 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-buttons-2` | Marketing Buttons 2 | html | none | 8 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-buttons-2-dark` | Marketing Buttons 2 Dark | html | none | 18 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-buttons-3` | Marketing Buttons 3 | html | none | 10 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-buttons-3-dark` | Marketing Buttons 3 Dark | html | none | 23 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-buttons-4` | Marketing Buttons 4 | html | none | 12 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-buttons-4-dark` | Marketing Buttons 4 Dark | html | none | 28 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-buttons-5` | Marketing Buttons 5 | html | none | 9 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-buttons-5-dark` | Marketing Buttons 5 Dark | html | none | 19 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-buttons-1` | Neobrutalism Buttons 1 | html | none | 2 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-buttons-1-dark` | Neobrutalism Buttons 1 Dark | html | none | 6 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-buttons-2` | Neobrutalism Buttons 2 | html | none | 1 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-buttons-2-dark` | Neobrutalism Buttons 2 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-buttons-3` | Neobrutalism Buttons 3 | html | none | 1 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-buttons-3-dark` | Neobrutalism Buttons 3 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-buttons-4` | Neobrutalism Buttons 4 | html | none | 1 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-buttons-4-dark` | Neobrutalism Buttons 4 Dark | html | none | 5 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-buttons-5` | Neobrutalism Buttons 5 | html | none | 2 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/neobrutalism-buttons-5-dark` | Neobrutalism Buttons 5 Dark | html | none | 6 |  |  |  | tailwind-4 | MIT |
+| `oss-intentui/components-ui-button` | Components Ui Button | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-intentui/components-ui-button-group` | Components Ui Button Group | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-kokonutui/attract-button` | Attract Button | react | none | 11 |  |  |  |  | MIT |
+| `oss-kokonutui/bell-button` | Bell Button | react | none | 25 |  |  |  |  | MIT |
+| `oss-kokonutui/gradient-button` | Gradient Button | react | none | 117 |  |  |  |  | MIT |
+| `oss-kokonutui/hold-button` | Hold Button | react | none | 58 |  |  |  |  | MIT |
+| `oss-kokonutui/particle-button` | Particle Button | react | none | 5 |  |  |  |  | MIT |
+| `oss-kokonutui/save-button` | Save Button | react | none | 61 |  | yes |  |  | MIT |
+| `oss-kokonutui/slide-text-button` | Slide Text Button with animated vertical text transition | react | none | 0 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-kokonutui/switch-button` | Switch Button | react | none | 13 |  |  |  |  | MIT |
+| `oss-kokonutui/tear-button` | Tear Button | react | none | 27 |  |  |  |  | MIT |
+| `oss-kokonutui/undo-button` | Undo Button | react | none | 28 |  | yes |  |  | MIT |
+| `oss-kokonutui/v0-button` | V0 Button | react | none | 2 |  |  |  |  | MIT |
+| `oss-launch-ui/ui-button` | Ui Button | react | shadcn | 0 | yes |  | Radix |  | MIT |
+| `oss-magicui/shimmer-button` | Shimmer Button | react | none | 2 |  |  |  | tailwind-4 | MIT |
+| `oss-meraki/buttons-group` | Buttons Group | html | none | 15 |  |  |  |  | MIT |
+| `oss-meraki/buttons-groupicons` | Buttons Groupicons | html | none | 15 |  |  |  |  | MIT |
+| `oss-meraki/buttons-groupwithicons` | Buttons Groupwithicons | html | none | 15 |  |  |  |  | MIT |
+| `oss-meraki/buttons-icon` | Buttons Icon | html | none | 3 |  |  |  |  | MIT |
+| `oss-meraki/buttons-primary` | Buttons Primary | html | none | 3 |  |  |  |  | MIT |
+| `oss-meraki/buttons-socialbuttongroup` | Buttons Socialbuttongroup | html | none | 10 |  |  |  |  | MIT |
+| `oss-meraki/buttons-socialbuttongroupcolumn` | Buttons Socialbuttongroupcolumn | html | none | 12 |  |  |  |  | MIT |
+| `oss-meraki/buttons-socialbuttongroupcolumnnocolor` | Buttons Socialbuttongroupcolumnnocolor | html | none | 24 |  |  |  |  | MIT |
+| `oss-meraki/buttons-socialbuttongroupnocolor` | Buttons Socialbuttongroupnocolor | html | none | 18 |  |  |  |  | MIT |
+| `oss-prompt-kit/prompt-kit-scroll-button` | Prompt Kit Scroll Button | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/button-copy` | Button Copy | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
+| `oss-smoothui/clip-corners-button` | Clip Corners Button | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
+| `oss-smoothui/dot-morph-button` | Dot Morph Button | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
+| `oss-smoothui/emoji-reaction` | Emoji Reaction | react | shadcn | 3 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/magnetic-button` | Magnetic Button | react | shadcn | 0 | yes | yes | Radix | stand-ins | MIT |
+| `oss-smoothui/smooth-button` | Smooth Button | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-tailgrids/button` | Button | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailgrids/button-group` | Button Group | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailgrids/social-button` | Social Button | react | shadcn | 21 |  |  |  | stand-ins | MIT |
+| `oss-tremor/button` | Button | react | none | 39 |  |  | Radix | stand-ins | Apache-2.0 |
+| `oss-uilayouts/button-btn-active` | Button Btn Active | react | shadcn | 11 |  |  |  |  | MIT |
+| `oss-uilayouts/button-btn-animated-gradient` | Button Btn Animated Gradient | react | none | 6 |  |  |  |  | MIT |
+| `oss-uilayouts/button-btn-arrow-right` | Button Btn Arrow Right | react | none | 8 |  |  |  |  | MIT |
+| `oss-uilayouts/button-btn-bg-shine` | Button Btn Bg Shine | react | none | 9 |  |  |  |  | MIT |
+| `oss-uilayouts/button-btn-black-shadow` | Button Btn Black Shadow | react | none | 13 |  |  |  |  | MIT |
+| `oss-uilayouts/button-btn-click-down` | Button Btn Click Down | react | shadcn | 10 |  |  |  |  | MIT |
+| `oss-uilayouts/button-btn-creative-right` | Button Btn Creative Right | react | none | 2 |  |  |  |  | MIT |
+| `oss-uilayouts/button-btn-creative-top` | Button Btn Creative Top | react | none | 1 |  |  |  |  | MIT |
+| `oss-uilayouts/button-btn-cross-arrow` | Button Btn Cross Arrow | react | shadcn | 6 |  |  |  |  | MIT |
+| `oss-uilayouts/button-btn-hover-down` | Button Btn Hover Down | react | shadcn | 10 |  |  |  |  | MIT |
+| `oss-uilayouts/button-btn-hover-left-flip` | Button Btn Hover Left Flip | react | none | 9 |  |  |  |  | MIT |
+| `oss-uilayouts/button-btn-hover-multiple` | Button Btn Hover Multiple | react | shadcn | 9 |  |  |  |  | MIT |
+| `oss-uilayouts/button-btn-hover-outline` | Button Btn Hover Outline | react | none | 0 |  |  |  |  | MIT |
+| `oss-uilayouts/button-btn-hover-right` | Button Btn Hover Right | react | none | 6 |  |  |  |  | MIT |
+| `oss-uilayouts/button-btn-hover-top-flip` | Button Btn Hover Top Flip | react | shadcn | 9 |  |  |  |  | MIT |
+| `oss-uilayouts/button-btn-hover-top-slowflip` | Button Btn Hover Top Slowflip | react | shadcn | 7 |  |  |  |  | MIT |
+| `oss-uilayouts/button-btn-hover-underline` | Button Btn Hover Underline | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-uilayouts/button-btn-hover14` | Button Btn Hover14 | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-uilayouts/button-btn-rotating-gradient` | Button Btn Rotating Gradient | react | shadcn | 3 |  |  |  |  | MIT |
+| `oss-uilayouts/button-btn-text-change` | Button Btn Text Change | react | shadcn | 6 |  |  |  |  | MIT |
+| `oss-uilayouts/liquid-gradient-github-repo-btn` | Liquid Gradient Github Repo Btn | react | shadcn | 23 |  |  |  | stand-ins | MIT |

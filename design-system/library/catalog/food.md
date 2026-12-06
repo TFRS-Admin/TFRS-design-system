@@ -10,4 +10,4 @@ None yet.
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `21st-olewandowski1/booking-split` | Appointment Booking Split | react | shadcn | 0 | yes |  |  |  | MIT-0 (check before client use) |
+| `21st-olewandowski1/booking-split` | Appointment Booking Split | react | shadcn | 0 | yes |  |  |  | MIT-0 |

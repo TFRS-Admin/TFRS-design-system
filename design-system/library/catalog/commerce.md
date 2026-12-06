@@ -6,67 +6,67 @@
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `21st-dhxwhy/product-rail-gallery` | Product Rail Gallery (clothing rail hero) | react | shadcn | 0 | yes |  |  |  | MIT (check before client use) |
-| `oss-hyperui/marketing-product-cards-1` | Marketing Product Cards 1 | html | none | 5 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-product-cards-1-dark` | Marketing Product Cards 1 Dark | html | none | 11 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-product-cards-2` | Marketing Product Cards 2 | html | none | 11 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-product-cards-2-dark` | Marketing Product Cards 2 Dark | html | none | 22 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-product-cards-3` | Marketing Product Cards 3 | html | none | 13 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-product-cards-3-dark` | Marketing Product Cards 3 Dark | html | none | 19 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-product-cards-4` | Marketing Product Cards 4 | html | none | 7 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-product-cards-4-dark` | Marketing Product Cards 4 Dark | html | none | 15 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-product-cards-5` | Marketing Product Cards 5 | html | none | 16 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-product-cards-5-dark` | Marketing Product Cards 5 Dark | html | none | 34 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-product-cards-6` | Marketing Product Cards 6 | html | none | 7 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-product-cards-6-dark` | Marketing Product Cards 6 Dark | html | none | 14 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-product-cards-7` | Marketing Product Cards 7 | html | none | 15 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-product-cards-7-dark` | Marketing Product Cards 7 Dark | html | none | 31 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-product-cards-8` | Marketing Product Cards 8 | html | none | 6 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-product-cards-8-dark` | Marketing Product Cards 8 Dark | html | none | 11 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-product-collections-1` | Marketing Product Collections 1 | html | none | 10 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-product-collections-1-dark` | Marketing Product Collections 1 Dark | html | none | 20 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-product-collections-2` | Marketing Product Collections 2 | html | none | 10 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-product-collections-2-dark` | Marketing Product Collections 2 Dark | html | none | 20 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-product-collections-3` | Marketing Product Collections 3 | html | none | 38 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-product-collections-3-dark` | Marketing Product Collections 3 Dark | html | none | 79 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-product-collections-4` | Marketing Product Collections 4 | html | none | 54 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-product-collections-4-dark` | Marketing Product Collections 4 Dark | html | none | 116 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-meraki/cards-product` | Cards Product | html | none | 8 |  |  |  |  | MIT (check before client use) |
-| `oss-smoothui/product-card` | Product Card | react | shadcn | 11 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-uilayouts/card-product-card1` | Card Product Card1 | react | shadcn | 3 |  | yes |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-uilayouts/card-product-card2` | Card Product Card2 | react | shadcn | 9 |  | yes | Radix | nextjs, stand-ins | MIT (check before client use) |
-| `oss-uilayouts/card-product-card3` | Card Product Card3 | react | shadcn | 7 |  | yes |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-uilayouts/card-product-card4` | Card Product Card4 | react | shadcn | 5 |  | yes |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-uilayouts/card-product-card5` | Card Product Card5 | react | shadcn | 5 |  | yes |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-uilayouts/card-product-card6` | Card Product Card6 | react | shadcn | 5 |  | yes |  | nextjs, stand-ins | MIT (check before client use) |
+| `21st-dhxwhy/product-rail-gallery` | Product Rail Gallery (clothing rail hero) | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-hyperui/marketing-product-cards-1` | Marketing Product Cards 1 | html | none | 5 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-product-cards-1-dark` | Marketing Product Cards 1 Dark | html | none | 11 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-product-cards-2` | Marketing Product Cards 2 | html | none | 11 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-product-cards-2-dark` | Marketing Product Cards 2 Dark | html | none | 22 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-product-cards-3` | Marketing Product Cards 3 | html | none | 13 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-product-cards-3-dark` | Marketing Product Cards 3 Dark | html | none | 19 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-product-cards-4` | Marketing Product Cards 4 | html | none | 7 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-product-cards-4-dark` | Marketing Product Cards 4 Dark | html | none | 15 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-product-cards-5` | Marketing Product Cards 5 | html | none | 16 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-product-cards-5-dark` | Marketing Product Cards 5 Dark | html | none | 34 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-product-cards-6` | Marketing Product Cards 6 | html | none | 7 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-product-cards-6-dark` | Marketing Product Cards 6 Dark | html | none | 14 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-product-cards-7` | Marketing Product Cards 7 | html | none | 15 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-product-cards-7-dark` | Marketing Product Cards 7 Dark | html | none | 31 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-product-cards-8` | Marketing Product Cards 8 | html | none | 6 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-product-cards-8-dark` | Marketing Product Cards 8 Dark | html | none | 11 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-product-collections-1` | Marketing Product Collections 1 | html | none | 10 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-product-collections-1-dark` | Marketing Product Collections 1 Dark | html | none | 20 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-product-collections-2` | Marketing Product Collections 2 | html | none | 10 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-product-collections-2-dark` | Marketing Product Collections 2 Dark | html | none | 20 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-product-collections-3` | Marketing Product Collections 3 | html | none | 38 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-product-collections-3-dark` | Marketing Product Collections 3 Dark | html | none | 79 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-product-collections-4` | Marketing Product Collections 4 | html | none | 54 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-product-collections-4-dark` | Marketing Product Collections 4 Dark | html | none | 116 |  |  |  | tailwind-4 | MIT |
+| `oss-meraki/cards-product` | Cards Product | html | none | 8 |  |  |  |  | MIT |
+| `oss-smoothui/product-card` | Product Card | react | shadcn | 11 |  | yes |  | stand-ins | MIT |
+| `oss-uilayouts/card-product-card1` | Card Product Card1 | react | shadcn | 3 |  | yes |  | nextjs, stand-ins | MIT |
+| `oss-uilayouts/card-product-card2` | Card Product Card2 | react | shadcn | 9 |  | yes | Radix | nextjs, stand-ins | MIT |
+| `oss-uilayouts/card-product-card3` | Card Product Card3 | react | shadcn | 7 |  | yes |  | nextjs, stand-ins | MIT |
+| `oss-uilayouts/card-product-card4` | Card Product Card4 | react | shadcn | 5 |  | yes |  | nextjs, stand-ins | MIT |
+| `oss-uilayouts/card-product-card5` | Card Product Card5 | react | shadcn | 5 |  | yes |  | nextjs, stand-ins | MIT |
+| `oss-uilayouts/card-product-card6` | Card Product Card6 | react | shadcn | 5 |  | yes |  | nextjs, stand-ins | MIT |
 
 ## Cart (`cart`, 7)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-hyperui/marketing-carts-1` | Marketing Carts 1 | html | none | 19 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-carts-1-dark` | Marketing Carts 1 Dark | html | none | 36 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-carts-2` | Marketing Carts 2 | html | none | 31 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-carts-2-dark` | Marketing Carts 2 Dark | html | none | 63 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-carts-3` | Marketing Carts 3 | html | none | 30 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-hyperui/marketing-carts-3-dark` | Marketing Carts 3 Dark | html | none | 61 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-kokonutui/cart-button` | Cart Button | react | none | 57 |  | yes |  |  | MIT (check before client use) |
+| `oss-hyperui/marketing-carts-1` | Marketing Carts 1 | html | none | 19 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-carts-1-dark` | Marketing Carts 1 Dark | html | none | 36 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-carts-2` | Marketing Carts 2 | html | none | 31 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-carts-2-dark` | Marketing Carts 2 Dark | html | none | 63 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-carts-3` | Marketing Carts 3 | html | none | 30 |  |  |  | tailwind-4 | MIT |
+| `oss-hyperui/marketing-carts-3-dark` | Marketing Carts 3 Dark | html | none | 61 |  |  |  | tailwind-4 | MIT |
+| `oss-kokonutui/cart-button` | Cart Button | react | none | 57 |  | yes |  |  | MIT |
 
 ## Checkout and payment (`checkout`, 4)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-kibo/credit-card` | Credit Card | react | shadcn | 4 |  |  |  |  | MIT (check before client use) |
-| `oss-kokonutui/currency-transfer` | Currency Transfer | react | none | 73 |  |  |  |  | MIT (check before client use) |
-| `oss-kokonutui/tip-selector` | Tip Selector | react | none | 62 |  |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/buy-me-coffee` | Buy Me Coffee | react | shadcn | 16 |  |  |  |  | MIT (check before client use) |
+| `oss-kibo/credit-card` | Credit Card | react | shadcn | 4 |  |  |  |  | MIT |
+| `oss-kokonutui/currency-transfer` | Currency Transfer | react | none | 73 |  |  |  |  | MIT |
+| `oss-kokonutui/tip-selector` | Tip Selector | react | none | 62 |  |  |  |  | MIT |
+| `oss-uilayouts/buy-me-coffee` | Buy Me Coffee | react | shadcn | 16 |  |  |  |  | MIT |
 
 ## Orders, invoices, receipts (`order`, 5)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-daisyui/hero-hero-with-figure-but-reverse-order` | Hero: Hero with figure but reverse order | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-kokonutui/receipt-printer` | Receipt Printer | react | none | 37 |  |  |  |  | MIT (check before client use) |
-| `oss-meraki/tables-invoices` | Tables Invoices | html | none | 188 |  |  |  |  | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/order-confirmation-01` | Order Confirmation 01 | react | shadcn | 3 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-shadcn-ui-blocks/order-confirmation-02` | Order Confirmation 02 | react | shadcn | 4 |  |  |  | stand-ins | MIT (check before client use) |
+| `oss-daisyui/hero-hero-with-figure-but-reverse-order` | Hero: Hero with figure but reverse order | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-kokonutui/receipt-printer` | Receipt Printer | react | none | 37 |  |  |  |  | MIT |
+| `oss-meraki/tables-invoices` | Tables Invoices | html | none | 188 |  |  |  |  | MIT |
+| `oss-shadcn-ui-blocks/order-confirmation-01` | Order Confirmation 01 | react | shadcn | 3 |  |  |  | stand-ins | MIT |
+| `oss-shadcn-ui-blocks/order-confirmation-02` | Order Confirmation 02 | react | shadcn | 4 |  |  |  | stand-ins | MIT |

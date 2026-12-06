@@ -6,119 +6,119 @@
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-cult-ui/gradient-heading` | Gradient Heading | react | shadcn | 12 |  |  | Radix |  | MIT (check before client use) |
-| `oss-cult-ui/pixel-heading-character` | Pixel Heading Character | react | shadcn | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-cult-ui/pixel-heading-word` | Pixel Heading Word | react | shadcn | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-cult-ui/pixel-paragraph-words` | Pixel Paragraph Words | react | shadcn | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-cult-ui/pixel-paragraph-words-inverse` | Pixel Paragraph Words Inverse | react | shadcn | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-cult-ui/rolling-number` | Rolling Number | react | none | 0 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-cult-ui/text-animate` | Text Animate | react | none | 2 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-cult-ui/text-gif` | Text Gif | react | none | 0 |  |  |  | nextjs, stand-ins | MIT (check before client use) |
-| `oss-cult-ui/timer` | Timer | react | shadcn | 3 |  |  |  |  | MIT (check before client use) |
-| `oss-cult-ui/typewriter` | Typewriter | react | none | 1 |  | yes |  |  | MIT (check before client use) |
-| `oss-daisyui/countdown-clock-countdown` | Countdown: Clock countdown | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/countdown-clock-countdown-with-colons` | Countdown: Clock countdown with colons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/countdown-countdown` | Countdown: Countdown | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/countdown-in-boxes` | Countdown: In boxes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/countdown-large-text-with-2-digits` | Countdown: Large text with 2 digits | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/skeleton-skeleton-text-animated-gradient-text` | Skeleton: skeleton-text - animated gradient text | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/swap-swap-icons-with-flip-effect` | Swap: Swap icons with flip effect | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/swap-swap-icons-with-rotate-effect` | Swap: Swap icons with rotate effect | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/swap-swap-text` | Swap: Swap text | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/text-rotate-custom-line-height` | Text-Rotate: Custom line height | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/text-rotate-rotating-3-words-with-custom-duration` | Text-Rotate: Rotating 3 words with custom duration | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/text-rotate-rotating-6-words` | Text-Rotate: Rotating 6 words | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/text-rotate-rotating-words-in-a-sentence` | Text-Rotate: Rotating words in a sentence | html | daisyui | 6 |  |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-daisyui/text-rotate-text-rotate` | Text-Rotate: Text Rotate | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-easyui/glitch-text` | Glitch Text | react | none | 2 |  |  |  |  | MIT (check before client use) |
-| `oss-easyui/highlighter` | Highlighter | react | none | 1 |  |  |  |  | MIT (check before client use) |
-| `oss-eldoraui/animated-shiny-text` | Animated Shiny Text | react | none | 2 |  |  |  |  | MIT (check before client use) |
-| `oss-eldoraui/aurora-text` | Aurora Text | react | none | 4 |  |  |  |  | MIT (check before client use) |
-| `oss-eldoraui/blur-in-text` | Blur In Text | react | none | 0 |  | yes |  |  | MIT (check before client use) |
-| `oss-eldoraui/fade-text` | Fade Text | react | none | 0 |  | yes |  |  | MIT (check before client use) |
-| `oss-eldoraui/font-weight-text` | Font Weight Text | react | none | 0 |  |  |  |  | MIT (check before client use) |
-| `oss-eldoraui/gradual-spacing-text` | Gradual Spacing Text | react | none | 0 |  | yes |  |  | MIT (check before client use) |
-| `oss-eldoraui/letter-pull-up-text` | Letter Pull Up Text | react | none | 0 |  | yes |  |  | MIT (check before client use) |
-| `oss-eldoraui/line-shadow-text` | Line Shadow Text | react | none | 0 |  | yes |  |  | MIT (check before client use) |
-| `oss-eldoraui/scale-letter-text` | Scale Letter Text | react | none | 2 |  |  |  |  | MIT (check before client use) |
-| `oss-eldoraui/seperate-away-text` | Seperate Away Text | react | none | 0 |  | yes |  |  | MIT (check before client use) |
-| `oss-eldoraui/text-animate` | Text Animate | react | none | 0 |  | yes |  |  | MIT (check before client use) |
-| `oss-eldoraui/wavy-text` | Wavy Text | react | none | 0 |  | yes |  |  | MIT (check before client use) |
-| `oss-eldoraui/word-pull-up-text` | Word Pull Up Text | react | none | 0 |  | yes |  |  | MIT (check before client use) |
-| `oss-expansions/ui-blockquote` | Ui Blockquote | react | none | 4 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-expansions/ui-typewriter` | Ui Typewriter | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-fancy/text-basic-number-ticker` | Basic Number Ticker | react | none | 0 |  |  |  |  | MIT (check before client use) |
-| `oss-fancy/text-breathing-text` | Breathing Text | react | none | 0 |  | yes |  |  | MIT (check before client use) |
-| `oss-fancy/text-letter-3d-swap` | Letter 3d Swap | react | none | 0 |  |  |  |  | MIT (check before client use) |
-| `oss-fancy/text-letter-swap-forward-anim` | Letter Swap Forward Anim | react | none | 0 |  | yes |  |  | MIT (check before client use) |
-| `oss-fancy/text-letter-swap-pingpong-anim` | Letter Swap Pingpong Anim | react | none | 0 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-fancy/text-random-letter-swap-forward-anim` | Random Letter Swap Forward Anim | react | none | 0 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-fancy/text-random-letter-swap-pingpong-anim` | Random Letter Swap Pingpong Anim | react | none | 0 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-fancy/text-scramble-hover` | Scramble Hover | react | none | 0 |  | yes |  |  | MIT (check before client use) |
-| `oss-fancy/text-scramble-in` | Scramble In | react | none | 0 |  |  |  |  | MIT (check before client use) |
-| `oss-fancy/text-scroll-and-swap-text` | Scroll And Swap Text | react | none | 0 |  | yes |  |  | MIT (check before client use) |
-| `oss-fancy/text-text-along-path` | Text Along Path | react | none | 0 |  | yes |  |  | MIT (check before client use) |
-| `oss-fancy/text-text-cursor-proximity` | Text Cursor Proximity | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-fancy/text-text-highlighter` | Text Highlighter | react | none | 0 |  | yes |  |  | MIT (check before client use) |
-| `oss-fancy/text-text-rotate` | Text Rotate | react | none | 0 |  |  |  |  | MIT (check before client use) |
-| `oss-fancy/text-typewriter` | Typewriter | react | none | 0 |  | yes |  |  | MIT (check before client use) |
-| `oss-fancy/text-underline-center` | Underline Center | react | none | 0 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-fancy/text-underline-comes-in-goes-out` | Underline Comes In Goes Out | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-fancy/text-underline-goes-out-comes-in` | Underline Goes Out Comes In | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-fancy/text-underline-to-background` | Underline To Background | react | none | 1 |  | yes |  |  | MIT (check before client use) |
-| `oss-fancy/text-variable-font-and-cursor` | Variable Font And Cursor | react | none | 0 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-fancy/text-variable-font-cursor-proximity` | Variable Font Cursor Proximity | react | none | 0 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-fancy/text-variable-font-hover-by-letter` | Variable Font Hover By Letter | react | none | 0 |  | yes |  |  | MIT (check before client use) |
-| `oss-fancy/text-variable-font-hover-by-random-letter` | Variable Font Hover By Random Letter | react | none | 0 |  | yes |  |  | MIT (check before client use) |
-| `oss-fancy/text-vertical-cut-reveal` | Vertical Cut Reveal | react | none | 0 |  | yes |  |  | MIT (check before client use) |
-| `oss-flowbite-react/blockquote` | Flowbite React: Blockquote | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-intentui/components-ui-heading` | Components Ui Heading | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-intentui/components-ui-text` | Components Ui Text | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-kibo/ticker` | Ticker | react | shadcn | 4 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-kokonutui/cradle-text` | Cradle Text | react | none | 6 |  |  |  |  | MIT (check before client use) |
-| `oss-kokonutui/dynamic-text` | Dynamic Text. Morphing text where letters are physical | react | shadcn | 0 | yes |  |  | tailwind-4 | MIT (check before client use) |
-| `oss-kokonutui/glitch-text` | Glitch Text (Signal Text). Flat text that bursts into hard-c | react | none | 2 |  |  |  |  | MIT (check before client use) |
-| `oss-kokonutui/marker-text` | Marker Text | react | none | 12 |  |  |  |  | MIT (check before client use) |
-| `oss-kokonutui/page-flip` | Page Flip | react | none | 44 |  | yes |  |  | MIT (check before client use) |
-| `oss-kokonutui/plucked-text` | Plucked Text | react | none | 8 |  |  |  |  | MIT (check before client use) |
-| `oss-kokonutui/shadow-text` | Shadow Text | react | none | 12 |  |  |  |  | MIT (check before client use) |
-| `oss-kokonutui/split-flap-text` | Split Flap Text | react | none | 3 |  |  |  |  | MIT (check before client use) |
-| `oss-kokonutui/spoiler-text` | Spoiler Text | react | none | 27 |  |  |  |  | MIT (check before client use) |
-| `oss-kokonutui/swoosh-text` | Extruded Text | react | none | 1 |  |  |  |  | MIT (check before client use) |
-| `oss-kokonutui/type-writer` | Typewriter | react | none | 2 |  | yes |  |  | MIT (check before client use) |
-| `oss-magicui/number-ticker` | Number Ticker | react | none | 0 |  | yes |  |  | MIT (check before client use) |
-| `oss-motion-primitives/sliding-number` | Sliding Number | react | none | 0 |  |  |  |  | MIT (check before client use) |
-| `oss-motion-primitives/spinning-text` | Spinning Text | react | none | 0 |  | yes |  |  | MIT (check before client use) |
-| `oss-motion-primitives/text-effect` | Text Effect | react | none | 0 |  |  |  |  | MIT (check before client use) |
-| `oss-motion-primitives/text-loop` | Text Loop | react | none | 0 |  |  |  |  | MIT (check before client use) |
-| `oss-motion-primitives/text-morph` | Text Morph | react | none | 0 |  | yes |  |  | MIT (check before client use) |
-| `oss-motion-primitives/text-roll` | Text Roll | react | none | 0 |  |  |  |  | MIT (check before client use) |
-| `oss-motion-primitives/text-scramble` | Text Scramble | react | none | 0 |  | yes |  |  | MIT (check before client use) |
-| `oss-smoothui/arcade-pixel` | Arcade Pixel | react | none | 17 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/bottom-up-letters` | Bottom Up Letters | react | none | 0 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/depth-parallax-words` | Depth Parallax Words | react | none | 0 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/digit-roll` | Digit Roll | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/fluid-hover-highlight` | Fluid Hover Highlight | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/focus-blur-resolve` | Focus Blur Resolve | react | none | 0 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/gravity-letters` | Gravity Letters | react | none | 0 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/number-flow` | Number Flow | react | shadcn | 0 | yes |  |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/per-character-rise` | Per Character Rise | react | none | 0 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/per-word-crossfade` | Per Word Crossfade | react | none | 0 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/perspective-text-3d` | Perspective Text 3d | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/ransom-note` | Ransom Note | react | none | 7 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/reveal-text` | Reveal Text | react | none | 0 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/rolling-text` | Rolling Text | react | none | 0 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/scramble-hover` | Scramble Hover | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/shine-text` | Shine Text | react | none | 0 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/soft-blur-in` | Soft Blur In | react | none | 0 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/text-morph` | Text Morph | react | none | 0 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/top-down-letters` | Top Down Letters | react | none | 0 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/typewriter-text` | Typewriter Text | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-smoothui/wave-text` | Wave Text | react | none | 0 |  | yes |  | stand-ins | MIT (check before client use) |
-| `oss-uilayouts/countdown-flipcountdown` | Countdown Flipcountdown | react | shadcn | 16 |  |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/countdown-special-offer` | Countdown Special Offer | react | none | 38 |  |  |  |  | MIT (check before client use) |
-| `oss-uilayouts/scroll-animation-text-scroll` | Scroll Animation Text Scroll | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-uilayouts/text-animation-scroll-text-animation` | Text Animation Scroll Text Animation | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-uilayouts/text-animation-text-marque-animationone` | Text Animation Text Marque Animationone | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-uilayouts/text-animation-text-marque-animationtwo` | Text Animation Text Marque Animationtwo | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
-| `oss-uilayouts/text-animation-text-randomized-index` | Text Animation Text Randomized Index | react | none | 0 |  |  |  | stand-ins | MIT (check before client use) |
+| `oss-cult-ui/gradient-heading` | Gradient Heading | react | shadcn | 12 |  |  | Radix |  | MIT |
+| `oss-cult-ui/pixel-heading-character` | Pixel Heading Character | react | shadcn | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-cult-ui/pixel-heading-word` | Pixel Heading Word | react | shadcn | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-cult-ui/pixel-paragraph-words` | Pixel Paragraph Words | react | shadcn | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-cult-ui/pixel-paragraph-words-inverse` | Pixel Paragraph Words Inverse | react | shadcn | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-cult-ui/rolling-number` | Rolling Number | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-cult-ui/text-animate` | Text Animate | react | none | 2 |  | yes |  | stand-ins | MIT |
+| `oss-cult-ui/text-gif` | Text Gif | react | none | 0 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-cult-ui/timer` | Timer | react | shadcn | 3 |  |  |  |  | MIT |
+| `oss-cult-ui/typewriter` | Typewriter | react | none | 1 |  | yes |  |  | MIT |
+| `oss-daisyui/countdown-clock-countdown` | Countdown: Clock countdown | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/countdown-clock-countdown-with-colons` | Countdown: Clock countdown with colons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/countdown-countdown` | Countdown: Countdown | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/countdown-in-boxes` | Countdown: In boxes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/countdown-large-text-with-2-digits` | Countdown: Large text with 2 digits | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/skeleton-skeleton-text-animated-gradient-text` | Skeleton: skeleton-text - animated gradient text | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/swap-swap-icons-with-flip-effect` | Swap: Swap icons with flip effect | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/swap-swap-icons-with-rotate-effect` | Swap: Swap icons with rotate effect | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/swap-swap-text` | Swap: Swap text | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/text-rotate-custom-line-height` | Text-Rotate: Custom line height | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/text-rotate-rotating-3-words-with-custom-duration` | Text-Rotate: Rotating 3 words with custom duration | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/text-rotate-rotating-6-words` | Text-Rotate: Rotating 6 words | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-daisyui/text-rotate-rotating-words-in-a-sentence` | Text-Rotate: Rotating words in a sentence | html | daisyui | 6 |  |  |  | tailwind-4 | MIT |
+| `oss-daisyui/text-rotate-text-rotate` | Text-Rotate: Text Rotate | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-easyui/glitch-text` | Glitch Text | react | none | 2 |  |  |  |  | MIT |
+| `oss-easyui/highlighter` | Highlighter | react | none | 1 |  |  |  |  | MIT |
+| `oss-eldoraui/animated-shiny-text` | Animated Shiny Text | react | none | 2 |  |  |  |  | MIT |
+| `oss-eldoraui/aurora-text` | Aurora Text | react | none | 4 |  |  |  |  | MIT |
+| `oss-eldoraui/blur-in-text` | Blur In Text | react | none | 0 |  | yes |  |  | MIT |
+| `oss-eldoraui/fade-text` | Fade Text | react | none | 0 |  | yes |  |  | MIT |
+| `oss-eldoraui/font-weight-text` | Font Weight Text | react | none | 0 |  |  |  |  | MIT |
+| `oss-eldoraui/gradual-spacing-text` | Gradual Spacing Text | react | none | 0 |  | yes |  |  | MIT |
+| `oss-eldoraui/letter-pull-up-text` | Letter Pull Up Text | react | none | 0 |  | yes |  |  | MIT |
+| `oss-eldoraui/line-shadow-text` | Line Shadow Text | react | none | 0 |  | yes |  |  | MIT |
+| `oss-eldoraui/scale-letter-text` | Scale Letter Text | react | none | 2 |  |  |  |  | MIT |
+| `oss-eldoraui/seperate-away-text` | Seperate Away Text | react | none | 0 |  | yes |  |  | MIT |
+| `oss-eldoraui/text-animate` | Text Animate | react | none | 0 |  | yes |  |  | MIT |
+| `oss-eldoraui/wavy-text` | Wavy Text | react | none | 0 |  | yes |  |  | MIT |
+| `oss-eldoraui/word-pull-up-text` | Word Pull Up Text | react | none | 0 |  | yes |  |  | MIT |
+| `oss-expansions/ui-blockquote` | Ui Blockquote | react | none | 4 |  |  |  | stand-ins | MIT |
+| `oss-expansions/ui-typewriter` | Ui Typewriter | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-fancy/text-basic-number-ticker` | Basic Number Ticker | react | none | 0 |  |  |  |  | MIT |
+| `oss-fancy/text-breathing-text` | Breathing Text | react | none | 0 |  | yes |  |  | MIT |
+| `oss-fancy/text-letter-3d-swap` | Letter 3d Swap | react | none | 0 |  |  |  |  | MIT |
+| `oss-fancy/text-letter-swap-forward-anim` | Letter Swap Forward Anim | react | none | 0 |  | yes |  |  | MIT |
+| `oss-fancy/text-letter-swap-pingpong-anim` | Letter Swap Pingpong Anim | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-fancy/text-random-letter-swap-forward-anim` | Random Letter Swap Forward Anim | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-fancy/text-random-letter-swap-pingpong-anim` | Random Letter Swap Pingpong Anim | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-fancy/text-scramble-hover` | Scramble Hover | react | none | 0 |  | yes |  |  | MIT |
+| `oss-fancy/text-scramble-in` | Scramble In | react | none | 0 |  |  |  |  | MIT |
+| `oss-fancy/text-scroll-and-swap-text` | Scroll And Swap Text | react | none | 0 |  | yes |  |  | MIT |
+| `oss-fancy/text-text-along-path` | Text Along Path | react | none | 0 |  | yes |  |  | MIT |
+| `oss-fancy/text-text-cursor-proximity` | Text Cursor Proximity | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-fancy/text-text-highlighter` | Text Highlighter | react | none | 0 |  | yes |  |  | MIT |
+| `oss-fancy/text-text-rotate` | Text Rotate | react | none | 0 |  |  |  |  | MIT |
+| `oss-fancy/text-typewriter` | Typewriter | react | none | 0 |  | yes |  |  | MIT |
+| `oss-fancy/text-underline-center` | Underline Center | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-fancy/text-underline-comes-in-goes-out` | Underline Comes In Goes Out | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-fancy/text-underline-goes-out-comes-in` | Underline Goes Out Comes In | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-fancy/text-underline-to-background` | Underline To Background | react | none | 1 |  | yes |  |  | MIT |
+| `oss-fancy/text-variable-font-and-cursor` | Variable Font And Cursor | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-fancy/text-variable-font-cursor-proximity` | Variable Font Cursor Proximity | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-fancy/text-variable-font-hover-by-letter` | Variable Font Hover By Letter | react | none | 0 |  | yes |  |  | MIT |
+| `oss-fancy/text-variable-font-hover-by-random-letter` | Variable Font Hover By Random Letter | react | none | 0 |  | yes |  |  | MIT |
+| `oss-fancy/text-vertical-cut-reveal` | Vertical Cut Reveal | react | none | 0 |  | yes |  |  | MIT |
+| `oss-flowbite-react/blockquote` | Flowbite React: Blockquote | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-intentui/components-ui-heading` | Components Ui Heading | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-intentui/components-ui-text` | Components Ui Text | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-kibo/ticker` | Ticker | react | shadcn | 4 |  |  |  | stand-ins | MIT |
+| `oss-kokonutui/cradle-text` | Cradle Text | react | none | 6 |  |  |  |  | MIT |
+| `oss-kokonutui/dynamic-text` | Dynamic Text. Morphing text where letters are physical | react | shadcn | 0 | yes |  |  | tailwind-4 | MIT |
+| `oss-kokonutui/glitch-text` | Glitch Text (Signal Text). Flat text that bursts into hard-c | react | none | 2 |  |  |  |  | MIT |
+| `oss-kokonutui/marker-text` | Marker Text | react | none | 12 |  |  |  |  | MIT |
+| `oss-kokonutui/page-flip` | Page Flip | react | none | 44 |  | yes |  |  | MIT |
+| `oss-kokonutui/plucked-text` | Plucked Text | react | none | 8 |  |  |  |  | MIT |
+| `oss-kokonutui/shadow-text` | Shadow Text | react | none | 12 |  |  |  |  | MIT |
+| `oss-kokonutui/split-flap-text` | Split Flap Text | react | none | 3 |  |  |  |  | MIT |
+| `oss-kokonutui/spoiler-text` | Spoiler Text | react | none | 27 |  |  |  |  | MIT |
+| `oss-kokonutui/swoosh-text` | Extruded Text | react | none | 1 |  |  |  |  | MIT |
+| `oss-kokonutui/type-writer` | Typewriter | react | none | 2 |  | yes |  |  | MIT |
+| `oss-magicui/number-ticker` | Number Ticker | react | none | 0 |  | yes |  |  | MIT |
+| `oss-motion-primitives/sliding-number` | Sliding Number | react | none | 0 |  |  |  |  | MIT |
+| `oss-motion-primitives/spinning-text` | Spinning Text | react | none | 0 |  | yes |  |  | MIT |
+| `oss-motion-primitives/text-effect` | Text Effect | react | none | 0 |  |  |  |  | MIT |
+| `oss-motion-primitives/text-loop` | Text Loop | react | none | 0 |  |  |  |  | MIT |
+| `oss-motion-primitives/text-morph` | Text Morph | react | none | 0 |  | yes |  |  | MIT |
+| `oss-motion-primitives/text-roll` | Text Roll | react | none | 0 |  |  |  |  | MIT |
+| `oss-motion-primitives/text-scramble` | Text Scramble | react | none | 0 |  | yes |  |  | MIT |
+| `oss-smoothui/arcade-pixel` | Arcade Pixel | react | none | 17 |  | yes |  | stand-ins | MIT |
+| `oss-smoothui/bottom-up-letters` | Bottom Up Letters | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-smoothui/depth-parallax-words` | Depth Parallax Words | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-smoothui/digit-roll` | Digit Roll | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-smoothui/fluid-hover-highlight` | Fluid Hover Highlight | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-smoothui/focus-blur-resolve` | Focus Blur Resolve | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-smoothui/gravity-letters` | Gravity Letters | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-smoothui/number-flow` | Number Flow | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-smoothui/per-character-rise` | Per Character Rise | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-smoothui/per-word-crossfade` | Per Word Crossfade | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-smoothui/perspective-text-3d` | Perspective Text 3d | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/ransom-note` | Ransom Note | react | none | 7 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/reveal-text` | Reveal Text | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-smoothui/rolling-text` | Rolling Text | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-smoothui/scramble-hover` | Scramble Hover | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/shine-text` | Shine Text | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-smoothui/soft-blur-in` | Soft Blur In | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-smoothui/text-morph` | Text Morph | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-smoothui/top-down-letters` | Top Down Letters | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-smoothui/typewriter-text` | Typewriter Text | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/wave-text` | Wave Text | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-uilayouts/countdown-flipcountdown` | Countdown Flipcountdown | react | shadcn | 16 |  |  |  |  | MIT |
+| `oss-uilayouts/countdown-special-offer` | Countdown Special Offer | react | none | 38 |  |  |  |  | MIT |
+| `oss-uilayouts/scroll-animation-text-scroll` | Scroll Animation Text Scroll | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-uilayouts/text-animation-scroll-text-animation` | Text Animation Scroll Text Animation | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-uilayouts/text-animation-text-marque-animationone` | Text Animation Text Marque Animationone | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-uilayouts/text-animation-text-marque-animationtwo` | Text Animation Text Marque Animationtwo | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-uilayouts/text-animation-text-randomized-index` | Text Animation Text Randomized Index | react | none | 0 |  |  |  | stand-ins | MIT |
