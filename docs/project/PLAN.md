@@ -80,3 +80,42 @@ design-superpowers:ds-consumer, ds-manage, design-review; design-skills:design-s
 
 ## Questions for the owner
 See the end of `SPEC-design-system-v2.md`. Defaults apply unless Travis answers.
+
+---
+
+# Plan
+
+**Plan ID:** P-003
+**Status:** Draft 2026-12-06, waiting for Travis's yes on `SPEC-library-catalog.md`
+**Risk tier:** Tier 1 for docs, catalog files and scripts; Tier 2 only where it adds a CI check or touches tfrs-ai-os skills.
+
+## Goal
+Coding agents can find, pick and use the right library part on their own: every part indexed with fit facts, written picking rules, and ready-made packs and kits that are proven to work together.
+
+## Done looks like
+- [ ] `catalog.json` and `CATALOG.md` cover every part; `check:catalog` passes.
+- [ ] `AGENT-GUIDE.md` and the `dsg-library-picker` skill exist; the 5-brief agent test passes.
+- [ ] TFRS and neutral `theme.css`; the viewer switches systems.
+- [ ] Five packs and two kits; `check:packs` passes; Packs tab in the viewer.
+
+## Out of scope
+Editing downloaded part code; grading parts; a public or paid registry; copying parts into live apps.
+
+## Approach
+Full spec: `SPEC-library-catalog.md`. Build order: taxonomy, catalog, agent guide and theme bridge, packs, kits.
+
+## Tasks
+T-023 to T-032 in `TASKS.md`.
+
+## Risks
+| Risk | Impact | What we do about it |
+|---|---|---|
+| Scripted categories are wrong for some parts | Med | Agent review of anything unplaced, 30-part hand spot-check |
+| "Theme-ready" test misses parts that use CSS variables differently | Med | Spot-check; the fact is regenerated so the test can be improved later |
+| Packs mix parts that clash (two motion libraries, two primitive libraries) | Med | Family rule enforced by check:packs |
+
+## Skills used
+agent-skills:spec-driven-development, planning-and-task-breakdown; tfrs-core:tfrs-component-intake, tfrs-design-system; design-how-component-docs, design-how-token-mapping.
+
+## Questions for the owner
+See the end of `SPEC-library-catalog.md`. Defaults apply unless Travis answers.

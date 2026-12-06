@@ -16,6 +16,19 @@
 **Session notes:** [did it run long or get compacted? anything tried that failed twice?]
 ```
 
+
+## 2026-12-06 — Spec for the library catalog, picking guide, packs and kits (P-003)
+**By:** claude session   **Tasks:** T-023 to T-032 (planned)   **PR:** draft, this branch   **Tier:** 1 (docs only)
+**Skills used:** agent-skills:spec-driven-development (Phase 0 capability map, then the spec), planning-and-task-breakdown
+**What happened (plain English):** Travis asked for the library to be indexed and catalogued so coding agents know how to pick and use parts, plus packs and kits of parts that fit together. Wrote SPEC-library-catalog.md (taxonomy, catalog, agent guide, theme bridge, packs, kits; registry later), plan P-003 and tasks T-023 to T-032. No code yet.
+**Verification:** Profiled the library first: 1,557 parts, 52 sources; 849 use the shared shadcn color names (theme-ready), 522 import a motion library; most common tags are source names, not part types. NOT checked: anything built, since nothing is built yet.
+**Rollback target:** not applicable
+**Decisions:** none until Travis answers the spec's open questions
+**Follow-ups / needs owner:** Travis's yes on the spec and plan
+**Session notes:** none
+
+---
+
 ## 2026-12-03 — Board, quote lines, sign-in and configurator kit (T-008, T-009)
 **By:** claude session   **Tasks:** T-008, T-009   **PR:** #4   **Tier:** 2 (shared design system)
 **Skills used:** tfrs-core:tfrs-design-workflow, tfrs-core:tfrs-component-intake, agent-skills:frontend-ui-engineering
