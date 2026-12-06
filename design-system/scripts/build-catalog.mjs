@@ -41,7 +41,7 @@ const MOTION = ['motion', 'framer-motion', 'gsap', '@gsap/react', 'react-spring'
 const CANVAS = ['three', '@react-three/fiber', '@react-three/drei', 'ogl', 'cobe', '@paper-design/shaders-react', 'matter-js'];
 const PRIMITIVES = { '@radix-ui': 'Radix', 'radix-ui': 'Radix', '@base-ui/react': 'Base UI', 'react-aria-components': 'React Aria', '@react-aria': 'React Aria', '@react-stately': 'React Aria', '@headlessui/react': 'Headless UI', vaul: 'Vaul', cmdk: 'cmdk' };
 const ICONS = { 'lucide-react': 'Lucide', 'lucide-react-legacy': 'Lucide', '@tabler/icons-react': 'Tabler', '@heroicons/react': 'Heroicons', 'react-icons': 'react-icons', '@remixicon/react': 'Remix', '@hugeicons/react': 'Hugeicons', '@radix-ui/react-icons': 'Radix icons' };
-const SKIP_PKGS = new Set(['react', 'react-dom']);
+const SKIP_PKGS = new Set(['react', 'react-dom', 'cn']); // cn = the usual class-name helper (@/lib/utils), not a real package
 const IMPORT_RE = /(?:^\s*(?:import|export)\b[^'"\n;]*?\bfrom\s*|^\s*import\s*|\bimport\s*\(\s*)['"]([^'"]+)['"]/gm;
 
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]));
@@ -61,7 +61,9 @@ const facts = (dir, meta) => {
   }
   const packages = [...pkgs].sort();
   const colorSystem = SHADCN.test(code) ? 'shadcn' : (DAISY_SIMPLE.test(code) || DAISY.test(code)) ? 'daisyui' : 'none';
-  const hardCodedColors = (code.match(PALETTE) || []).length;
+  const fixed = code.match(PALETTE) || [];
+  const hardCodedColors = fixed.length;
+  const fixedColorSamples = [...new Set(fixed)].slice(0, 6);
   const primitives = [...new Set(packages.map((p) => PRIMITIVES[p] || PRIMITIVES[p.split('/')[0]]).filter(Boolean))].sort();
   const icons = [...new Set(packages.map((p) => ICONS[p]).filter(Boolean))].sort();
   const needs = [];
@@ -75,6 +77,7 @@ const facts = (dir, meta) => {
     colorSystem,
     themeReady: colorSystem !== 'none' && hardCodedColors === 0,
     hardCodedColors,
+    fixedColorSamples,
     packages,
     motion: packages.some((p) => MOTION.includes(p)),
     canvas: packages.some((p) => CANVAS.includes(p)),
@@ -109,14 +112,18 @@ for (const src of fs.readdirSync(lib, { withFileTypes: true }).filter((e) => e.i
     if (!fs.existsSync(metaFile)) continue;
     let meta;
     try { meta = JSON.parse(fs.readFileSync(metaFile, 'utf8')); } catch { continue; }
-    const kitWords = new Set(tokens(src.name.replace(/^(oss|21st)-/, '')));
-    const nameWords = [...tokens(p.name), ...tokens(meta.name)].filter((w) => !IGNORE.has(w) && !kitWords.has(w));
+    const kit = tokens(src.name.replace(/^(oss|21st)-/, ''));
+    const kitWords = new Set(kit);
+    const dropKit = (ws) => { let i = 0; while (i < ws.length && i < kit.length && ws[i] === kit[i]) i++; return i === kit.length ? ws.slice(i) : ws; };
+    const nameWords = [...dropKit(tokens(p.name)), '|', ...dropKit(tokens(meta.name))].filter((w) => !IGNORE.has(w));
     const tagWords = (meta.tags || []).flatMap((t) => [...tokens(t), '|']).filter((w) => !IGNORE.has(w) && !kitWords.has(w));
     let placed = meta.catalog?.category && meta.catalog?.slot ? { ...meta.catalog, how: 'set by hand' } : null;
     if (!placed) { const r = place(nameWords); if (r) placed = { ...r, how: 'name' }; }
     if (!placed) { const r = place(tagWords); if (r) placed = { ...r, how: 'tags' }; }
     if (!placed && taxonomy.sourceDefaults[src.name]) placed = { ...taxonomy.sourceDefaults[src.name], how: 'source' };
     if (!placed) placed = { category: 'other', slot: 'unplaced', how: 'none' };
+    const remap = (taxonomy.sectionRemap || {})[`${placed.category}/${placed.slot}`];
+    if (remap && placed.how !== 'set by hand' && ((taxonomy.sectionSources || []).includes(src.name) || /^marketing/.test(p.name))) placed = { ...remap, how: placed.how };
     const licence = meta.license || '';
     const partFacts = facts(dir, meta);
     const forced = (taxonomy.colorSystemBySource || {})[src.name];
@@ -134,6 +141,7 @@ for (const src of fs.readdirSync(lib, { withFileTypes: true }).filter((e) => e.i
       wide: !!meta.wide,
       license: licenceId(licence),
       licenceNote: /check before|before client use|not sure|unclear/i.test(`${licence} ${meta.notes || ''}`) ? 'check before client use' : '',
+      notes: meta.notes || '',
       tags: meta.tags || [],
       url: meta.url || null,
       path: `design-system/library/${src.name}/${p.name}`,

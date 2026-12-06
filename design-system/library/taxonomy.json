@@ -1364,5 +1364,26 @@
   },
   "colorSystemBySource": {
     "oss-daisyui": "daisyui"
+  },
+  "sectionSources": [
+    "oss-shadcn-ui-blocks",
+    "oss-tailark",
+    "oss-launch-ui",
+    "oss-meraki",
+    "oss-tailgrids"
+  ],
+  "sectionRemap": {
+    "data/stat": {
+      "category": "marketing",
+      "slot": "stats-section"
+    },
+    "data/timeline": {
+      "category": "marketing",
+      "slot": "content"
+    },
+    "data/card": {
+      "category": "marketing",
+      "slot": "content"
+    }
   }
 }

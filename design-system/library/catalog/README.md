@@ -6,17 +6,17 @@ Columns: **Colors** = which color names the part uses (`shadcn` follows any them
 
 | Category | Parts | File |
 |---|---|---|
-| AI and chat | 72 | [ai-chat.md](ai-chat.md) |
+| AI and chat | 73 | [ai-chat.md](ai-chat.md) |
 | Whole pages and screens | 103 | [pages.md](pages.md) |
 | Shop and payments | 49 | [commerce.md](commerce.md) |
 | Food and hospitality | 1 | [food.md](food.md) |
-| Website sections | 644 | [marketing.md](marketing.md) |
+| Website sections | 702 | [marketing.md](marketing.md) |
 | Navigation | 328 | [navigation.md](navigation.md) |
-| Pop-ups and overlays | 119 | [overlays.md](overlays.md) |
+| Pop-ups and overlays | 118 | [overlays.md](overlays.md) |
 | Buttons | 151 | [buttons.md](buttons.md) |
-| Forms and inputs | 471 | [forms.md](forms.md) |
+| Forms and inputs | 470 | [forms.md](forms.md) |
 | Charts and maps | 62 | [charts.md](charts.md) |
-| Data display | 513 | [data.md](data.md) |
+| Data display | 456 | [data.md](data.md) |
 | Feedback and status | 199 | [feedback.md](feedback.md) |
 | Images, video and carousels | 113 | [media.md](media.md) |
 | Text effects | 116 | [text-effects.md](text-effects.md) |

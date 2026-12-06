@@ -1,5 +1,6 @@
 // Finds library parts in the catalog. Best fits come first.
-// Usage: npm run find -- --slot pricing [--app base44] [--colors shadcn] [--motion no] [--text "glass"] [--limit 15] [--json]
+// Usage: npm run find -- --slot pricing [--app base44] [--colors shadcn] [--motion no] [--text "glass"] [--limit 15] [--long] [--json]
+// --long adds each part's notes, fixed colors and folder; --json prints every fact.
 // Run `npm run find -- --slots` to list every slot id.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -31,4 +32,10 @@ console.log(`${found.length} part(s) match. Showing ${Math.min(limit, found.leng
 for (const p of found.slice(0, limit)) {
   const fit = app ? ` | ${app}: ${p.targets?.[app]?.fit}${p.targets?.[app]?.missing?.length ? ` (needs ${p.targets[app].missing.join(', ')})` : ''}` : '';
   console.log(`- ${p.id} | ${p.name} | ${p.format}, colors ${p.colorSystem}${p.themeReady ? ' (theme-ready)' : `, ${p.hardCodedColors} fixed`}${p.motion ? ', motion' : ''}${p.canvas ? ', 3D/canvas' : ''}${p.needs.length ? `, needs ${p.needs.join(', ')}` : ''}${fit} | ${p.license}${p.licenceNote ? ' (check before client use)' : ''}`);
+  if (args.includes('--long')) {
+    if (p.notes) console.log(`    notes: ${p.notes}`);
+    if (p.fixedColorSamples?.length) console.log(`    fixed colors: ${p.fixedColorSamples.join(', ')}`);
+    console.log(`    folder: ${p.path}`);
+  }
 }
+if (found.length > limit) console.log(`(${found.length - limit} more: add --limit ${found.length})`);

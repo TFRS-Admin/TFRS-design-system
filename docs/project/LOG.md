@@ -18,6 +18,19 @@
 
 
 
+
+## 2026-12-06 — Agent picking guide and part finder (T-027)
+**By:** claude session   **Tasks:** T-027   **PR:** #28   **Tier:** 1
+**Skills used:** agent-skills:documentation-and-adrs, agent-skills:context-engineering
+**What happened (plain English):** Wrote design-system/library/AGENT-GUIDE.md (find, choose, copy in, packages, gaps, keep the catalog right) and `npm run find` (filters the catalog by slot, app, colors, motion, text; best fit first). A fresh agent with only the guide picked a part and an alternate for 5 briefs (restaurant hero, ops data table, agency pricing, AI chat input, TFRS stat cards); all picks were licence-cleared and rated ready for Base44.
+**Verification:** Test agent run once; it reported 7 gaps, all fixed: --limit and a "more" line, --long shows notes, fixed colors and folder, prompt-kit parts now land in chat (kit name was stripped from part names), marketing stats sections from section kits moved out of the dashboard stat slot, "cn" no longer counted as a package, tie-break and stand-ins explained. check:catalog passes after the rebuild. NOT checked: a second test run after the fixes.
+**Rollback target:** not applicable
+**Decisions:** none
+**Follow-ups / needs owner:** none
+**Session notes:** none
+
+---
+
 ## 2026-12-06 — Library catalog built (T-023 to T-025, T-026 script)
 **By:** claude session   **Tasks:** T-023, T-024, T-025, T-026   **PR:** this branch   **Tier:** 1
 **Skills used:** agent-skills:incremental-implementation, tfrs-core:tfrs-component-intake
