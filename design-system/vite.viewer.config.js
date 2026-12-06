@@ -9,6 +9,10 @@ export default defineConfig({
   plugins: [
     // Stand-ins: when a downloaded part imports a helper the download left out (for example @/components/ui/modal-utils/cx or next/image),
     // look in that part's own stand-ins/ folder first. Nothing outside the part changes. See library/STAND-INS.md.
+    { name: 'require-shim', enforce: 'pre', transform(code, id) { // a few untouched parts call require("poly-decomp") in the browser; hand them the package instead
+      if (!id.includes('/library/') || !code.includes('require("poly-decomp")')) return null;
+      return { code: "import __polyDecomp from 'poly-decomp';\n" + code.replace(/require\("poly-decomp"\)/g, '__polyDecomp'), map: null };
+    } },
     { name: 'part-stand-ins', enforce: 'pre', resolveId(source, importer) {
       if (!importer) return null;
       const m = importer.replace(/\\/g, '/').match(/\/library\/([^/]+)\/([^/]+)\//);
@@ -17,7 +21,7 @@ export default defineConfig({
       const spec = src.startsWith('@repo/shadcn-ui/components/ui/') ? src.split('/').pop() : src.startsWith('@/hooks/') ? src.slice(2) : src.startsWith(root + '/hooks/') ? src.slice(root.length + 1) : src.startsWith('@/components/') ? src.replace(/^@\/components\/[^/]+\//, '') : src.startsWith(root + '/components/') ? src.slice(root.length + 1).replace(/^components\/[^/]+\//, '') : (['next/image','next/link','next/navigation'].includes(src) ? src : null);
       // a helper kept under its full path (for example @/registry/default/ui/other-part) is found by that path
       const full = src.startsWith('@repo/') ? 'repo/' + src.slice(6) : src.startsWith('@/') ? src.slice(2) : src.startsWith(root + '/') ? src.slice(root.length + 1) : null;
-      for (const sp of [spec, full]) {
+      const rel = /^\.\.?\//.test(src) ? src.replace(/^(\.\.?\/)+/, '') : null; const alt = src.startsWith('@smoothui/') ? 'smoothui-pkg/' + src.slice(10) : src.startsWith('@docs/') ? 'docs/' + src.slice(6) : null; for (const sp of [spec, full, rel, alt, src === 'lucide-react' ? src : null]) {
         if (!sp) continue;
         const base = path.resolve(__dirname, 'library', m[1], m[2], 'stand-ins', sp);
         for (const ext of ['', '.tsx', '.ts', '.jsx', '.js', '/index.tsx', '/index.ts']) { if (fs.existsSync(base + ext) && fs.statSync(base + ext).isFile()) return base + ext; }

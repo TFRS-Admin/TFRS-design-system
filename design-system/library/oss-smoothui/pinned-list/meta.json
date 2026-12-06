@@ -1,0 +1,21 @@
+{
+  "name": "Pinned List",
+  "source": "educlopez/smoothui (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of educlopez/smoothui (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "smoothui",
+    "pinned"
+  ],
+  "notes": "Component.tsx is the repo's index.tsx exactly. Demo.tsx is the repo's own docs example with its import pointed at ./Component. Author's own helper files kept in stand-ins/ (shared files from the same repo). Uses icons (Figma) that the current lucide-react dropped, so a stand-in points lucide-react at the older 0.468 release (installed as lucide-react-legacy).",
+  "url": "https://github.com/educlopez/smoothui",
+  "standInImports": [
+    "@docs/components",
+    "@docs/examples",
+    "@docs/hooks",
+    "@repo",
+    "@smoothui/data",
+    "lucide-react-legacy",
+    "next"
+  ]
+}

@@ -7,6 +7,6 @@
     "fancy",
     "text"
   ],
-  "notes": "Component.tsx exactly as in the repo. It is its own demo.",
+  "notes": "Component.tsx exactly as in the repo. Demo.tsx is the repo's own example (text/random-letter-swap-demo.tsx) with its import pointed at ./Component.",
   "url": "https://github.com/danielpetho/fancy"
 }

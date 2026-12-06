@@ -7,6 +7,6 @@
     "eldora",
     "text"
   ],
-  "notes": "Component.tsx exactly as in the repo. It is its own demo.",
+  "notes": "Component.tsx exactly as in the repo. Demo.tsx is a small example written for the viewer because the component needs props and the repo has no example file.",
   "url": "https://github.com/karthikmudunuri/eldoraui"
 }
