@@ -234,3 +234,7 @@
 **By:** claude session   **Tasks:** T-021   **PR:** #7   **Tier:** 1 (library folder only)
 **What happened (plain English):** Added Feature Grid Spotlight Cards, Activity Timeline and Data Table (21 saved parts). Skipped for now: Dashboard Shell (its download is missing a helper file it imports, so it cannot run), and the ones built on base-ui or react-aria (Sidebar, Form, Complex Data Table, Modal), which need a rewrite. Still to import by hand: Filter Token Bar, Spin Ring Stats, Reading Morph Card, Scroll Stacking Cards, Card Deal, Arc Gallery, Choice Cards, Stepper, Booking Split, Notification Popover, Approval Queue, File Viewer.
 **Verification:** `npm run check:library` passes (21 parts); viewer and public showcase build; opened in a browser, no page errors. Not checked: dark backdrop on each part, phone width.
+
+## 2026-12-06 — Library round 7: Filter Token Bar, Spin Ring Stats
+- Added `21st-laziekiki/filter-token-bar` and `21st-systra-tools/spin-ring-stats` (framer-motion and lucide only). 23 saved parts.
+- Checked: `check:library` passes, viewer builds, no page errors in a headless browser. Photos and web fonts could not load in the sandbox. Dark mode and phone widths not checked.
