@@ -7,7 +7,8 @@ import { cn } from "@/lib/utils"
 import { Button } from "@/registry/bases/base/ui/button"
 import { XIcon } from "lucide-react"
 
-function Dialog({ ...props }: DialogPrimitive.Root.Props) {
+// Viewer only: the example opens its dialog on load, which would cover the whole library page, so it starts closed here.
+function Dialog({ open: _open, defaultOpen: _defaultOpen, ...props }: DialogPrimitive.Root.Props) {
   return <DialogPrimitive.Root data-slot="dialog" {...props} />
 }
 
