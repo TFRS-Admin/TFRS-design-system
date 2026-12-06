@@ -14,9 +14,9 @@ export default defineConfig({
       const m = importer.replace(/\\/g, '/').match(/\/library\/([^/]+)\/([^/]+)\//);
       if (!m) return null;
       const src = source.replace(/\\/g, '/'); const root = path.resolve(__dirname, 'src').replace(/\\/g, '/'); // the @ alias may already have turned @/ into the src path
-      const spec = src.startsWith('@/hooks/') ? src.slice(2) : src.startsWith(root + '/hooks/') ? src.slice(root.length + 1) : src.startsWith('@/components/') ? src.replace(/^@\/components\/[^/]+\//, '') : src.startsWith(root + '/components/') ? src.slice(root.length + 1).replace(/^components\/[^/]+\//, '') : (['next/image','next/link','next/navigation'].includes(src) ? src : null);
+      const spec = src.startsWith('@repo/shadcn-ui/components/ui/') ? src.split('/').pop() : src.startsWith('@/hooks/') ? src.slice(2) : src.startsWith(root + '/hooks/') ? src.slice(root.length + 1) : src.startsWith('@/components/') ? src.replace(/^@\/components\/[^/]+\//, '') : src.startsWith(root + '/components/') ? src.slice(root.length + 1).replace(/^components\/[^/]+\//, '') : (['next/image','next/link','next/navigation'].includes(src) ? src : null);
       // a helper kept under its full path (for example @/registry/default/ui/other-part) is found by that path
-      const full = src.startsWith('@/') ? src.slice(2) : src.startsWith(root + '/') ? src.slice(root.length + 1) : null;
+      const full = src.startsWith('@repo/') ? 'repo/' + src.slice(6) : src.startsWith('@/') ? src.slice(2) : src.startsWith(root + '/') ? src.slice(root.length + 1) : null;
       for (const sp of [spec, full]) {
         if (!sp) continue;
         const base = path.resolve(__dirname, 'library', m[1], m[2], 'stand-ins', sp);
@@ -27,6 +27,7 @@ export default defineConfig({
     react(), viteSingleFile(),
   ],
   resolve: { alias: [
+    { find: '@repo/shadcn-ui/lib/utils', replacement: path.resolve(__dirname, 'src/lib/utils.js') }, // Kibo's shared cn helper
     { find: '@', replacement: path.resolve(__dirname, 'src') },
   ] },
   build: { outDir: 'dist-viewer', emptyOutDir: true, rollupOptions: { input: path.resolve(__dirname, 'viewer.html') } },

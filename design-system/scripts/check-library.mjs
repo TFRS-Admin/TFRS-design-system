@@ -14,7 +14,7 @@ for (const src of fs.existsSync(lib) ? fs.readdirSync(lib, { withFileTypes: true
     let sampleOnly = []; try { { const mm = JSON.parse(fs.readFileSync(path.join(dir, 'meta.json'), 'utf8')); sampleOnly = [...(mm.sampleTextImports || []), ...(mm.standInImports || [])]; } } catch {}
     for (const f of walk(dir).filter((f) => /\.(jsx?|tsx?)$/.test(f))) {
       for (const m of fs.readFileSync(f, 'utf8').matchAll(/(?:^\s*(?:import|export)\b[^'"\n;]*?\bfrom\s*|^\s*import\s*|\bimport\s*\(\s*)['"]([^'"]+)['"]/gm)) {
-        const spec = m[1]; if (spec.startsWith('.') || spec.startsWith('@/')) continue;
+        const spec = m[1]; if (spec.startsWith('.') || spec.startsWith('@/') || (spec.startsWith('@repo/') && fs.existsSync(path.join(dir, 'stand-ins')))) continue; // @repo/... is the part's own monorepo, kept in stand-ins/
         const name = spec.startsWith('@') ? spec.split('/').slice(0, 2).join('/') : spec.split('/')[0];
         if (!have.has(name) && !sampleOnly.includes(name)) problems.push(`${rel}: needs the package "${name}", which is not installed (npm install ${name})`);
       }
