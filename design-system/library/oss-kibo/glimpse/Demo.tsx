@@ -6,10 +6,9 @@ import {
   GlimpseTitle,
   GlimpseTrigger,
 } from './Component';
-import { glimpse } from "@repo/glimpse/server";
 
-const Example = async () => {
-  const data = await glimpse("https://github.com/haydenbleasel/ultracite");
+const Example = () => {
+  const data = { image: "", title: "Ultracite", description: "A highly opinionated, zero-config linter and formatter." };
 
   return (
     <div>

@@ -320,3 +320,11 @@
 ## 2026-12-06: Fancy parts
 - Added all 45 Fancy parts (632 in the viewer). Components untouched; each uses the repo's own example. Installed lenis, lodash, matter-js, svg-path-commander and uuid; next/image has a plain stand-in. Viewer builds; only the known Kibo gantt date error remains.
 - Fixed the public demo deploy: its install step (npm ci) failed because the lock file was out of step after installing kit packages. Added design-system/.npmrc (legacy-peer-deps) and refreshed the lock file.
+
+## 2026-12-06: Eldora UI parts
+- Added all 46 Eldora UI parts (678 in the viewer). Components untouched; each uses the repo's own example. Installed headlessui, react-three-fiber 8 (v9 needs React 19), ogl, react-spring and react-tweet. Public demo build now passes; its final "deploy to GitHub Pages" step still fails, which is a repo Pages setting for the owner.
+
+## 2026-12-06: Easy UI, Smooth UI, and a blank-page fix
+- Added all 24 Easy UI and 231 Smooth UI parts (933 in the viewer). Smooth UI is a monorepo, so its own shared files sit in each part's stand-ins/ folder; relative imports and a few extra package names are now resolved from there too. Parts that need props and have no repo example got a small example written for the viewer (marked in their notes).
+- Found and fixed a real problem: the faker package (fake data in five Kibo examples) was too new and threw an error on load, which blanked the whole library page. Pinned @faker-js/faker 10.3.0. Also added a plain fix for one Fancy part that calls require, and an older lucide-react (installed as lucide-react-legacy) for parts that use icons the new one dropped.
+- Smoke test: opened all 933 saved parts in a real browser; every one shows except one Cult UI part whose example file is missing from the repo.

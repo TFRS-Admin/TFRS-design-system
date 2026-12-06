@@ -7,6 +7,6 @@
     "fancy",
     "background"
   ],
-  "notes": "Component.tsx exactly as in the repo. It is its own demo. Author's own helper files kept in stand-ins/: @/hooks/use-debounced-dimensions.",
+  "notes": "Component.tsx exactly as in the repo. Demo.tsx is the repo's own example (background/animated-gradient-demo.tsx) with its import pointed at ./Component. Author's own helper files kept in stand-ins/: @/hooks/use-debounced-dimensions.",
   "url": "https://github.com/danielpetho/fancy"
 }
