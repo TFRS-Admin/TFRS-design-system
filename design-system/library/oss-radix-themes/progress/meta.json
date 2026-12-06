@@ -1,0 +1,12 @@
+{
+  "name": "Radix Themes: progress",
+  "source": "radix-ui/themes (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of radix-ui/themes (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "radix-themes",
+    "progress"
+  ],
+  "notes": "Component.tsx is the repo's own playground page exactly (apps/playground/app/(themeable)/sink/progress/page.tsx), which shows every variant of the component. Uses the installed @radix-ui/themes 3.3.0 package and its styles.css. The page's own helper files are kept in stand-ins/ (_utils.tsx, docs-section.tsx, copied from the same folder).",
+  "url": "https://github.com/radix-ui/themes/blob/main/apps/playground/app/(themeable)/sink/progress/page.tsx"
+}

@@ -50,7 +50,7 @@
 | `oss-hyperui/marketing-carts-2-dark` | Marketing Carts 2 Dark | html | none | 63 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/marketing-carts-3` | Marketing Carts 3 | html | none | 30 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/marketing-carts-3-dark` | Marketing Carts 3 Dark | html | none | 61 |  |  |  | tailwind-4 | MIT |
-| `oss-kokonutui/cart-button` | Cart Button | react | none | 57 |  | yes |  |  | MIT |
+| `oss-kokonutui/cart-button` | Cart Button | react | none | 57 |  | yes |  | stand-ins | MIT |
 
 ## Checkout and payment (`checkout`, 4)
 
