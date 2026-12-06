@@ -289,3 +289,8 @@
 - Checked all 53 parts against their 21st.dev pages. Kept 42 shown as MIT or MIT-0. Removed 11: ten show no licence and Complex Data Table is AGPL-3.0. Their names and reasons are in `design-system/library/THIRD-PARTY.md`. The part-checker now refuses any licence that is not MIT, MIT-0, Apache, BSD, ISC or Ours.
 - Missing helper files: one rule in `library/STAND-INS.md`; the viewer build looks in each part's `stand-ins/` folder automatically, so per-part aliases are gone.
 - Picture slots listed in `library/_media/MANIFEST.md`. No photos saved: this session cannot download images.
+
+## 2026-12-06: Parked parts, bookmarked templates
+- Parts with unclear licences are labelled "parked" in library/THIRD-PARTY.md for a later recreate workflow.
+- Checked the 11 bookmarked templates: 7 MIT, 3 no licence shown (parked), listed in library/TEMPLATES.md.
+- Saved the 6 MIT templates with public repos as full copies in design-system/library-templates/ (LICENSE kept). The link checker skips that folder. Settle needs the paid download.

@@ -1,6 +1,6 @@
 # Bookmarked full-app templates
 
-These are whole apps (many pages, a backend or a CMS), not single parts, so they are not in the viewer. Licence checked on each 21st.dev page on 2026-12-06. Same gate as parts: only free-to-use-and-resell stays cleared.
+These are whole apps (many pages, a backend or a CMS), not single parts, so they are not in the viewer. The six MIT ones with public repos are saved as full copies in `design-system/library-templates/` (each with its own LICENSE, unchanged). Licence checked on each 21st.dev page on 2026-12-06. Same gate as parts: only free-to-use-and-resell stays cleared.
 
 ## Cleared (MIT)
 
@@ -12,7 +12,7 @@ These are whole apps (many pages, a backend or a CMS), not single parts, so they
 | CoreUI Free React Admin Template | `https://github.com/coreui/coreui-free-react-admin-template` |
 | Next Elite (Next.js starter) | `https://github.com/salmanshahriar/Next-Elite` |
 | Hikari (SaaS starter, Stripe + Supabase) | `https://github.com/antoineross/Hikari` |
-| Settle, Payment Operations Dashboard ($53, MIT per its page) | `https://21st.dev/community/templates/settle-payment-operations-dashboard` |
+| Settle, Payment Operations Dashboard ($53, MIT per its page; not copied yet, it needs the purchase download from 21st.dev) | `https://21st.dev/community/templates/settle-payment-operations-dashboard` |
 
 ## Parked: licence not shown (for the reverse-engineer and recreate workflow)
 

@@ -1,0 +1,138 @@
+{
+  "navigation": {
+    "uiComponents": "Composants UI"
+  },
+  "auth": {
+    "login": {
+      "clickToFill": "Cliquez pour remplir les identifiants"
+    }
+  },
+  "home": {
+    "hero": {
+      "deployToVercel": "Déployer sur Vercel",
+      "starOnGithub": "Mettre une étoile sur GitHub",
+      "components": {
+        "title": "Plus de 50 composants personnalisés et réutilisables",
+        "seeAll": "tout voir",
+        "seeAllLabel": "Voir les plus de 50 composants personnalisés et réutilisables",
+        "description": "Accélérez votre travail avec une vaste collection de composants Tailwind CSS et Radix UI accessibles et entièrement personnalisables, conçus pour les applications web modernes."
+      },
+      "demo": {
+        "primary": "Principal",
+        "success": "Succès",
+        "outline": "Contour",
+        "destructive": "Destructif",
+        "loading": "Chargement",
+        "starLabel": "Bouton étoile de démonstration",
+        "switchLabel": "Interrupteur de démonstration",
+        "checkboxLabel": "Case à cocher de démonstration",
+        "pickDate": "Choisir une date",
+        "pickDateLabel": "Bouton de démonstration pour choisir une date"
+      },
+      "deployment": {
+        "title": "Déploiement instantané",
+        "description": "Déployez Next-Elite directement sur le réseau edge mondial de Vercel grâce à une intégration fluide en un clic."
+      },
+      "speed": {
+        "title": "Des performances fulgurantes",
+        "description": "Optimisé pour une efficacité maximale. Chargements de page instantanés, ressources statiques hautement optimisées et scores Lighthouse d'élite en accessibilité, SEO et bonnes pratiques.",
+        "lighthouse": {
+          "performance": "Performance",
+          "accessibility": "Accessibilité",
+          "bestPractices": "Bonnes pratiques",
+          "seo": "SEO"
+        }
+      },
+      "auth": {
+        "title": "RBAC et Better Auth",
+        "description": "Authentification de niveau entreprise avec Better Auth : e-mail/mot de passe, Google OAuth, gestion des sessions et RBAC basé sur les permissions, prêts à l'emploi."
+      },
+      "opensInNewTab": "(s’ouvre dans un nouvel onglet)"
+    },
+    "showcase": {
+      "title": "Construit avec des composants",
+      "seeAll": "tout voir",
+      "seeAllLabel": "Voir tous les composants utilisés pour construire ces écrans",
+      "tabs": {
+        "dashboard": "Tableau de bord",
+        "data": "Données",
+        "profile": "Profil"
+      }
+    },
+    "features": {
+      "title": "Plus de fonctionnalités",
+      "dashboards": {
+        "title": "Des tableaux de bord prêts à l'emploi",
+        "description": "Tableaux de bord admin et utilisateur avec navigation, profil et paramètres prêts."
+      },
+      "auth": {
+        "title": "Connexion déjà prête",
+        "description": "Connexion e-mail et Google, inscription et réinitialisation. Seuls les connectés entrent."
+      },
+      "roles": {
+        "title": "Le bon accès pour chaque rôle",
+        "description": "Admins et utilisateurs ont leur tableau de bord. Un nouveau rôle tient en quelques lignes."
+      },
+      "components": {
+        "title": "50+ composants assortis",
+        "description": "Formulaires, tableaux, graphiques, dialogues et plus, au même style en clair et en sombre."
+      },
+      "i18n": {
+        "title": "Six langues, dont l'arabe",
+        "description": "Anglais, bengali, arabe, français, espagnol et chinois, avec support complet de droite à gauche."
+      },
+      "a11y": {
+        "title": "Utilisable par tous",
+        "description": "Utilisable au clavier et au lecteur d'écran, texte lisible et animations réduites."
+      },
+      "performance": {
+        "title": "Des pages rapides et faciles à trouver",
+        "description": "Pages légères et rapides, avec sitemap et aperçus de liens pour la recherche et les réseaux."
+      },
+      "quality": {
+        "title": "Un code qui reste propre",
+        "description": "Types, lint et tests tournent avant chaque push et sur chaque pull request."
+      },
+      "deploy": {
+        "title": "Prêt à lancer",
+        "description": "Déployez sur Vercel en un clic ou partout avec Docker. Retirez la démo en une commande."
+      }
+    },
+    "footer": {
+      "title": "Démarrez en quelques minutes",
+      "description": "Clonez le dépôt, copiez l'environnement local, installez les dépendances, lancez votre serveur de développement, personnalisez l'application à votre guise et déployez.",
+      "installTitle": "Installer et lancer",
+      "copy": "Copier",
+      "copied": "Copié",
+      "copyLabel": "Copier les commandes",
+      "copiedToast": "Copié dans le presse-papiers",
+      "copyError": "Impossible de copier les commandes",
+      "opensInNewTab": "(s’ouvre dans un nouvel onglet)",
+      "installCommands": "Commandes d’installation",
+      "copiedStatus": "Commandes copiées"
+    }
+  },
+  "uiComponents": {
+    "title": "Composants UI",
+    "description": "Parcourez plus de 50 primitives shadcn/ui et composants personnalisés avec variantes, tailles et états interactifs.",
+    "onThisPage": "Sur cette page",
+    "sections": {
+      "actions": "Actions",
+      "actionsDesc": "Boutons, bascules et actions groupées.",
+      "forms": "Formulaires",
+      "formsDesc": "Champs, sélecteurs et formulaires validés.",
+      "charts": "Données et graphiques",
+      "chartsDesc": "Graphiques, tableaux de données et cartes de statistiques.",
+      "dataDisplay": "Affichage des données",
+      "dataDisplayDesc": "Cartes, avatars, badges et indicateurs d'état.",
+      "feedback": "Retour",
+      "feedbackDesc": "Alertes, notifications, progression et états de chargement.",
+      "overlays": "Superpositions",
+      "overlaysDesc": "Dialogues, panneaux, popovers, menus et infobulles.",
+      "navigation": "Navigation",
+      "navigationDesc": "Menus, onglets, fils d'Ariane et liens.",
+      "layout": "Mise en page",
+      "layoutDesc": "Accordéons, sections repliables, carrousels et séparateurs."
+    }
+  }
+}

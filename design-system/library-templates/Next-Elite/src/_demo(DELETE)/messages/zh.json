@@ -1,0 +1,138 @@
+{
+  "navigation": {
+    "uiComponents": "UI 组件"
+  },
+  "auth": {
+    "login": {
+      "clickToFill": "点击填充凭据"
+    }
+  },
+  "home": {
+    "hero": {
+      "deployToVercel": "部署到 Vercel",
+      "starOnGithub": "在 GitHub 上加星",
+      "components": {
+        "title": "50+ 个可复用的自定义组件",
+        "seeAll": "查看全部",
+        "seeAllLabel": "查看全部 50+ 个可复用的自定义组件",
+        "description": "借助大量无障碍、完全可定制的 Tailwind CSS 与 Radix UI 组件加速开发，专为现代 Web 应用设计。"
+      },
+      "demo": {
+        "primary": "主要",
+        "success": "成功",
+        "outline": "描边",
+        "destructive": "危险",
+        "loading": "加载中",
+        "starLabel": "演示星标按钮",
+        "switchLabel": "演示开关",
+        "checkboxLabel": "演示复选框",
+        "pickDate": "选择日期",
+        "pickDateLabel": "演示日期选择按钮"
+      },
+      "deployment": {
+        "title": "即时部署",
+        "description": "一键无缝集成，将 Next-Elite 直接部署到 Vercel 全球边缘网络。"
+      },
+      "speed": {
+        "title": "极速性能",
+        "description": "为最高效率而优化。页面即时加载，静态资源高度优化，并在无障碍、SEO 和最佳实践方面获得顶级 Lighthouse 分数。",
+        "lighthouse": {
+          "performance": "性能",
+          "accessibility": "无障碍",
+          "bestPractices": "最佳实践",
+          "seo": "SEO"
+        }
+      },
+      "auth": {
+        "title": "RBAC 与 Better Auth",
+        "description": "基于 Better Auth 的企业级认证：邮箱/密码、Google OAuth、会话管理以及基于权限的 RBAC，开箱即用。"
+      },
+      "opensInNewTab": "（在新标签页打开）"
+    },
+    "showcase": {
+      "title": "用组件构建",
+      "seeAll": "查看全部",
+      "seeAllLabel": "查看构建这些页面所用的全部组件",
+      "tabs": {
+        "dashboard": "仪表盘",
+        "data": "数据",
+        "profile": "个人资料"
+      }
+    },
+    "features": {
+      "title": "更多功能",
+      "dashboards": {
+        "title": "开箱即用的控制台",
+        "description": "管理员和用户控制台，导航、个人资料和设置页面都已就绪。"
+      },
+      "auth": {
+        "title": "登录功能已就绪",
+        "description": "邮箱和 Google 登录、注册与重置密码，只有登录用户才能进入。"
+      },
+      "roles": {
+        "title": "每个角色都有合适的权限",
+        "description": "管理员和用户各有专属控制台和菜单，新增角色只需几行代码。"
+      },
+      "components": {
+        "title": "50+ 风格统一的组件",
+        "description": "表单、表格、图表、对话框等，浅色和深色模式风格一致。"
+      },
+      "i18n": {
+        "title": "六种语言，包括阿拉伯语",
+        "description": "英语、孟加拉语、阿拉伯语、法语、西班牙语和中文，完整支持从右到左。"
+      },
+      "a11y": {
+        "title": "人人都能使用",
+        "description": "支持键盘和屏幕阅读器，文字清晰易读，并支持减少动态效果。"
+      },
+      "performance": {
+        "title": "页面快，也容易被找到",
+        "description": "页面轻量快速，并为搜索和社交应用提供站点地图和链接预览。"
+      },
+      "quality": {
+        "title": "代码始终保持整洁",
+        "description": "每次推送前和每个拉取请求都会运行类型检查、代码检查和测试。"
+      },
+      "deploy": {
+        "title": "随时可以上线",
+        "description": "一键部署到 Vercel，或用 Docker 部署到任何地方，一条命令移除演示。"
+      }
+    },
+    "footer": {
+      "title": "几分钟即可上手",
+      "description": "克隆仓库，复制本地环境配置，安装依赖，启动开发服务器，按需定制应用并部署。",
+      "installTitle": "安装并运行",
+      "copy": "复制",
+      "copied": "已复制",
+      "copyLabel": "复制命令",
+      "copiedToast": "已复制到剪贴板",
+      "copyError": "无法复制命令",
+      "opensInNewTab": "（在新标签页打开）",
+      "installCommands": "安装命令",
+      "copiedStatus": "命令已复制"
+    }
+  },
+  "uiComponents": {
+    "title": "UI 组件",
+    "description": "浏览 50+ 个 shadcn/ui 基础组件和自定义组件的变体、尺寸和交互状态。",
+    "onThisPage": "本页目录",
+    "sections": {
+      "actions": "操作",
+      "actionsDesc": "按钮、开关和组合操作。",
+      "forms": "表单",
+      "formsDesc": "输入框、选择器和带校验的表单。",
+      "charts": "数据与图表",
+      "chartsDesc": "图表、数据表格和统计卡片。",
+      "dataDisplay": "数据展示",
+      "dataDisplayDesc": "卡片、头像、徽章和状态指示器。",
+      "feedback": "反馈",
+      "feedbackDesc": "提示、通知、进度和加载状态。",
+      "overlays": "浮层",
+      "overlaysDesc": "对话框、抽屉、弹出框、菜单和工具提示。",
+      "navigation": "导航",
+      "navigationDesc": "菜单、标签页、面包屑和链接。",
+      "layout": "布局",
+      "layoutDesc": "手风琴、折叠面板、轮播和分隔线。"
+    }
+  }
+}

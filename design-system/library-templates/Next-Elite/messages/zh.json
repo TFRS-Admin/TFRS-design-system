@@ -1,0 +1,148 @@
+{
+  "common": {
+    "appName": "Next Elite",
+    "selectLanguage": "选择语言",
+    "loading": "加载中...",
+    "error": "错误",
+    "success": "成功",
+    "cancel": "取消",
+    "confirm": "确认",
+    "save": "保存",
+    "delete": "删除",
+    "edit": "编辑",
+    "close": "关闭",
+    "back": "返回",
+    "next": "下一步",
+    "previous": "上一步",
+    "submit": "提交",
+    "search": "搜索",
+    "filter": "筛选",
+    "reset": "重置",
+    "noData": "暂无数据",
+    "toggleTheme": "切换主题",
+    "sidebar": "侧边栏",
+    "toggleSidebar": "切换侧边栏",
+    "skipToContent": "跳到主要内容",
+    "showPassword": "显示密码",
+    "hidePassword": "隐藏密码",
+    "breadcrumbs": "面包屑导航",
+    "table": "表格",
+    "previousSlide": "上一张幻灯片",
+    "nextSlide": "下一张幻灯片",
+    "collapseSidebar": "收起侧边栏",
+    "expandSidebar": "展开侧边栏",
+    "showingRange": "显示第 {from}-{to} 项，共 {total} 项",
+    "previousPage": "上一页",
+    "nextPage": "下一页"
+  },
+  "theme": {
+    "light": "浅色",
+    "dark": "深色",
+    "system": "系统"
+  },
+  "navigation": {
+    "home": "首页",
+    "services": "服务",
+    "contact": "联系我们",
+    "language": "语言",
+    "dashboard": "仪表板",
+    "profile": "个人资料",
+    "settings": "设置",
+    "logout": "退出登录",
+    "accountMenu": "账户菜单",
+    "login": "登录",
+    "workspace": "工作区",
+    "analytics": "分析",
+    "primary": "主导航",
+    "menu": "菜单"
+  },
+  "auth": {
+    "login": {
+      "title": "登录",
+      "email": "电子邮件",
+      "password": "密码",
+      "emailPlaceholder": "请输入您的电子邮件",
+      "passwordPlaceholder": "请输入您的密码",
+      "submit": "登录",
+      "forgotPassword": "忘记密码？",
+      "noAccount": "还没有账号？",
+      "signUp": "注册",
+      "invalidCredentials": "凭据无效。",
+      "signInWithGoogle": "使用 Google 登录",
+      "orContinueWith": "或继续使用"
+    },
+    "register": {
+      "title": "创建账户",
+      "name": "姓名",
+      "namePlaceholder": "您的姓名",
+      "passwordPlaceholder": "至少 8 个字符",
+      "confirmPassword": "确认密码",
+      "confirmPasswordPlaceholder": "再次输入密码",
+      "submit": "创建账户",
+      "haveAccount": "已有账户？",
+      "signUpFailed": "注册失败，请重试。"
+    },
+    "logout": {
+      "title": "退出登录",
+      "confirm": "您确定要退出登录吗？"
+    },
+    "passwordReset": {
+      "title": "重置密码",
+      "email": "电子邮件",
+      "submit": "发送重置链接",
+      "submitted": "如果该邮箱存在账号，您将很快收到重置链接。"
+    }
+  },
+  "dashboard": {
+    "admin": {
+      "title": "管理员仪表板",
+      "description": "监控平台活动并管理工作区。",
+      "totalUsers": "用户总数",
+      "activeSessions": "活跃会话",
+      "adminUsers": "管理员用户",
+      "adminInfo": "管理员信息",
+      "loggedInAs": "当前登录身份为",
+      "adminOnly": "此页面仅限管理员访问。"
+    },
+    "user": {
+      "title": "用户仪表板",
+      "description": "查看您的账户概览和最近活动。",
+      "profile": "用户资料",
+      "email": "电子邮件",
+      "role": "角色",
+      "userId": "用户 ID"
+    }
+  },
+  "profile": {
+    "title": "个人资料",
+    "description": "查看并更新您的个人账户信息。",
+    "accountInfo": "账户信息",
+    "email": "电子邮件",
+    "role": "角色"
+  },
+  "settings": {
+    "title": "设置",
+    "description": "管理您的工作区设置和偏好。",
+    "preferences": "偏好设置",
+    "theme": "主题",
+    "language": "语言"
+  },
+  "sidebar": {
+    "adminPanel": "管理面板",
+    "userPanel": "用户面板",
+    "admin": "管理员",
+    "user": "用户",
+    "menu": "菜单",
+    "theme": "主题",
+    "language": "语言",
+    "tools": "工具"
+  },
+  "errors": {
+    "401": "未授权",
+    "404": "页面未找到",
+    "500": "内部服务器错误",
+    "generic": "出错了，请稍后再试。",
+    "tryAgain": "重试",
+    "backToHome": "返回首页"
+  }
+}

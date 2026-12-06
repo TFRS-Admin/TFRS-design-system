@@ -1,0 +1,13 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "entry": [
+    "src/app/**/{page,layout,loading,error,not-found,template,default,sitemap,robots,manifest,route}.{ts,tsx}",
+    "src/components/ui/*.tsx"
+  ],
+  "project": ["src/**/*.{js,jsx,ts,tsx}", "e2e/**/*.{ts,tsx}"],
+  "ignoreIssues": {
+    "src/components/ui/**": ["exports"]
+  },
+  "ignoreDependencies": ["tw-animate-css", "tailwindcss"],
+  "ignoreExportsUsedInFile": true
+}

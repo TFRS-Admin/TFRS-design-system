@@ -1,0 +1,76 @@
+---
+title: Documentation
+description: Run Hikari locally, connect your subscription, and deploy your application.
+---
+
+Hikari gives you an individual account, a protected Dashboard, and one recurring Stripe subscription in an MIT-licensed Next.js application. Start with a working local account, then configure billing and your hosted providers.
+
+## Start building
+
+<Cards>
+  <Card
+    title="Run locally"
+    href="/docs/getting-started"
+    description="Clone Hikari, start Supabase, and create your first account."
+  />
+  <Card
+    title="Connect subscriptions"
+    href="/docs/features/payments"
+    description="Configure Stripe Checkout, webhooks, and Customer Portal."
+  />
+  <Card
+    title="Deploy to Vercel"
+    href="/docs/deployment/vercel"
+    description="Publish one application with a fresh Supabase project."
+  />
+</Cards>
+
+## Build on the included paths
+
+Signup opens Dashboard immediately. Account holds subscription controls. The server checks the Supabase session before serving protected pages and checks persisted subscription state before granting subscriber access.
+
+Docs and Blog use local MDX with Fumadocs. You can change the content, sidebar, and landing page in the same repository as your application. Read [Project structure](/docs/getting-started/project-structure) to find the right edit point.
+
+## When to consider CoreMVP
+
+Hikari is free MIT source for individual accounts, recurring subscriptions, Docs and Blog. You run, customize and operate it with your own providers. CoreMVP is a premium startup application foundation delivered as source code, adding shared Organizations with invitations and roles, persisted Projects, and lifetime/one-time payments with guest checkout.
+
+If those collaboration or payment paths fit your product, explore the [CoreMVP Next.js product](https://coremvp.com/en/products/nextjs) and [CoreMVP demo](https://nextjs.coremvp.com). Visit [CoreMVP](https://coremvp.com/en#pricing) for source access and current commercial terms. Start with Hikari’s local account when its included scope is sufficient; neither product includes hosting.
+
+<Cards>
+  <Card
+    title="From Hikari to CoreMVP"
+    href="/docs/coremvp"
+    description="Understand the separate foundation and plan where your existing work belongs."
+  />
+  <Card
+    title="Building Beyond Hikari"
+    href="/blog/building-beyond-hikari"
+    description="See why shared work needs membership, permissions and persisted ownership."
+  />
+</Cards>
+
+## Choose your next task
+
+<Cards>
+  <Card
+    title="Authentication"
+    href="/docs/features/authentication"
+    description="Understand signup, sessions, protected routes, and recovery."
+  />
+  <Card
+    title="Publish your content"
+    href="/docs/features/documentation"
+    description="Add Docs and Blog pages from MDX."
+  />
+  <Card
+    title="Environment variables"
+    href="/docs/reference/environment"
+    description="Find each value and keep server credentials private."
+  />
+  <Card
+    title="Verify your application"
+    href="/docs/reference/testing"
+    description="Run the checks for the boundary you changed."
+  />
+</Cards>

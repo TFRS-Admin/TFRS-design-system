@@ -1,0 +1,138 @@
+{
+  "navigation": {
+    "uiComponents": "UI Components"
+  },
+  "auth": {
+    "login": {
+      "clickToFill": "Click to fill in the credentials"
+    }
+  },
+  "home": {
+    "hero": {
+      "deployToVercel": "Deploy to Vercel",
+      "starOnGithub": "Star on GitHub",
+      "components": {
+        "title": "50+ custom, reusable components",
+        "seeAll": "see all",
+        "seeAllLabel": "See all 50+ custom, reusable components",
+        "description": "Accelerate your workflow with a vast collection of accessible, fully customizable Tailwind CSS and Radix UI components designed for modern web apps."
+      },
+      "demo": {
+        "primary": "Primary",
+        "success": "Success",
+        "outline": "Outline",
+        "destructive": "Destructive",
+        "loading": "Loading",
+        "starLabel": "Demo star button",
+        "switchLabel": "Demo switch",
+        "checkboxLabel": "Demo checkbox",
+        "pickDate": "Pick date",
+        "pickDateLabel": "Demo pick date button"
+      },
+      "deployment": {
+        "title": "Instant Deployment",
+        "description": "Deploy Next-Elite directly to Vercel's global edge network with a seamless, single-click integration."
+      },
+      "speed": {
+        "title": "Blazing Fast Speeds",
+        "description": "Performance optimized for maximum efficiency. Experience instant page loads, highly optimized static assets, and elite Lighthouse scores across accessibility, SEO, and best practices.",
+        "lighthouse": {
+          "performance": "Performance",
+          "accessibility": "Accessibility",
+          "bestPractices": "Best Practices",
+          "seo": "SEO"
+        }
+      },
+      "auth": {
+        "title": "RBAC & Better Auth",
+        "description": "Enterprise-grade auth with Better Auth - email/password, Google OAuth, session handling, and permission-based RBAC out of the box."
+      },
+      "opensInNewTab": "(opens in a new tab)"
+    },
+    "showcase": {
+      "title": "Built with components",
+      "seeAll": "see all",
+      "seeAllLabel": "See all components used to build these screens",
+      "tabs": {
+        "dashboard": "Dashboard",
+        "data": "Data",
+        "profile": "Profile"
+      }
+    },
+    "features": {
+      "title": "More features",
+      "dashboards": {
+        "title": "Dashboards ready to build on",
+        "description": "Admin and user dashboards with navigation, profile and settings pages ready to go."
+      },
+      "auth": {
+        "title": "Sign-in already built",
+        "description": "Email and Google sign-in, sign-up and password reset. Only signed-in users get in."
+      },
+      "roles": {
+        "title": "The right access for each role",
+        "description": "Admins and users get their own dashboard and menu. New roles take a few lines."
+      },
+      "components": {
+        "title": "50+ matching components",
+        "description": "Forms, tables, charts, dialogs and more, styled to match in light and dark mode."
+      },
+      "i18n": {
+        "title": "Six languages, including Arabic",
+        "description": "English, Bengali, Arabic, French, Spanish and Chinese, with full right-to-left support."
+      },
+      "a11y": {
+        "title": "Usable by everyone",
+        "description": "Works with keyboards and screen readers, with readable text and reduced motion."
+      },
+      "performance": {
+        "title": "Fast pages, easy to find",
+        "description": "Small, fast pages with a sitemap and link previews for search and social apps."
+      },
+      "quality": {
+        "title": "Code that stays clean",
+        "description": "Type checks, linting and tests run before every push and on every pull request."
+      },
+      "deploy": {
+        "title": "Ready to launch",
+        "description": "Deploy to Vercel in one click or anywhere with Docker. Remove the demo in one command."
+      }
+    },
+    "footer": {
+      "title": "Get started in minutes",
+      "description": "Clone the repository, copy the local environment, install dependencies, launch your development server, customize the application as you like, and deploy.",
+      "installTitle": "Install & run",
+      "copy": "Copy",
+      "copied": "Copied",
+      "copyLabel": "Copy commands",
+      "copiedToast": "Copied to clipboard",
+      "copyError": "Could not copy commands",
+      "opensInNewTab": "(opens in a new tab)",
+      "installCommands": "Install commands",
+      "copiedStatus": "Commands copied to clipboard"
+    }
+  },
+  "uiComponents": {
+    "title": "UI Components",
+    "description": "Browse 50+ shadcn/ui primitives and custom components with variants, sizes, and interactive states.",
+    "onThisPage": "On this page",
+    "sections": {
+      "actions": "Actions",
+      "actionsDesc": "Buttons, toggles, and grouped actions.",
+      "forms": "Forms",
+      "formsDesc": "Inputs, pickers, and validated forms.",
+      "charts": "Data & Charts",
+      "chartsDesc": "Charts, data tables, and stat cards.",
+      "dataDisplay": "Data Display",
+      "dataDisplayDesc": "Cards, avatars, badges, and status indicators.",
+      "feedback": "Feedback",
+      "feedbackDesc": "Alerts, toasts, progress, and loading states.",
+      "overlays": "Overlays",
+      "overlaysDesc": "Dialogs, sheets, popovers, menus, and tooltips.",
+      "navigation": "Navigation",
+      "navigationDesc": "Menus, tabs, breadcrumbs, and links.",
+      "layout": "Layout",
+      "layoutDesc": "Accordions, collapsibles, carousels, and separators."
+    }
+  }
+}

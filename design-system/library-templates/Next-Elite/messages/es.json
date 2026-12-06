@@ -1,0 +1,148 @@
+{
+  "common": {
+    "appName": "Next Elite",
+    "selectLanguage": "Seleccionar idioma",
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "save": "Guardar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "close": "Cerrar",
+    "back": "Volver",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "submit": "Enviar",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "reset": "Restablecer",
+    "noData": "No hay datos disponibles",
+    "toggleTheme": "Cambiar tema",
+    "sidebar": "Barra lateral",
+    "toggleSidebar": "Alternar barra lateral",
+    "skipToContent": "Saltar al contenido",
+    "showPassword": "Mostrar contraseña",
+    "hidePassword": "Ocultar contraseña",
+    "breadcrumbs": "Migas de pan",
+    "table": "Tabla",
+    "previousSlide": "Diapositiva anterior",
+    "nextSlide": "Diapositiva siguiente",
+    "collapseSidebar": "Contraer barra lateral",
+    "expandSidebar": "Expandir barra lateral",
+    "showingRange": "Mostrando {from}-{to} de {total}",
+    "previousPage": "Página anterior",
+    "nextPage": "Página siguiente"
+  },
+  "theme": {
+    "light": "Claro",
+    "dark": "Oscuro",
+    "system": "Sistema"
+  },
+  "navigation": {
+    "home": "Inicio",
+    "services": "Servicios",
+    "contact": "Contacto",
+    "language": "Idioma",
+    "dashboard": "Panel de control",
+    "profile": "Perfil",
+    "settings": "Ajustes",
+    "logout": "Cerrar sesión",
+    "accountMenu": "Menú de la cuenta",
+    "login": "Iniciar sesión",
+    "workspace": "Espacio de trabajo",
+    "analytics": "Analítica",
+    "primary": "Principal",
+    "menu": "Menú"
+  },
+  "auth": {
+    "login": {
+      "title": "Iniciar sesión",
+      "email": "Correo electrónico",
+      "password": "Contraseña",
+      "emailPlaceholder": "Ingrese su correo electrónico",
+      "passwordPlaceholder": "Ingrese su contraseña",
+      "submit": "Iniciar sesión",
+      "forgotPassword": "¿Olvidó su contraseña?",
+      "noAccount": "¿No tiene una cuenta?",
+      "signUp": "Registrarse",
+      "invalidCredentials": "Credenciales inválidas.",
+      "signInWithGoogle": "Iniciar sesión con Google",
+      "orContinueWith": "O continuar con"
+    },
+    "register": {
+      "title": "Crear una cuenta",
+      "name": "Nombre",
+      "namePlaceholder": "Tu nombre",
+      "passwordPlaceholder": "Al menos 8 caracteres",
+      "confirmPassword": "Confirmar contraseña",
+      "confirmPasswordPlaceholder": "Reingresa tu contraseña",
+      "submit": "Crear cuenta",
+      "haveAccount": "¿Ya tienes una cuenta?",
+      "signUpFailed": "Registro fallido. Inténtalo de nuevo."
+    },
+    "logout": {
+      "title": "Cerrar sesión",
+      "confirm": "¿Está seguro de que desea cerrar sesión?"
+    },
+    "passwordReset": {
+      "title": "Restablecer contraseña",
+      "email": "Correo electrónico",
+      "submit": "Enviar enlace de restablecimiento",
+      "submitted": "Si existe una cuenta con ese correo, recibirá un enlace de restablecimiento en breve."
+    }
+  },
+  "dashboard": {
+    "admin": {
+      "title": "Panel de Admin",
+      "description": "Supervisa la actividad de la plataforma y gestiona tu espacio.",
+      "totalUsers": "Total de usuarios",
+      "activeSessions": "Sesiones activas",
+      "adminUsers": "Usuarios Admin",
+      "adminInfo": "Información de Admin",
+      "loggedInAs": "Sesión iniciada como",
+      "adminOnly": "Esta página solo es accesible para administradores."
+    },
+    "user": {
+      "title": "Panel de Usuario",
+      "description": "Consulta tu cuenta y actividad reciente.",
+      "profile": "Perfil de Usuario",
+      "email": "Correo electrónico",
+      "role": "Rol",
+      "userId": "ID de Usuario"
+    }
+  },
+  "profile": {
+    "title": "Perfil",
+    "description": "Ver y actualizar su información de cuenta personal.",
+    "accountInfo": "Información de la cuenta",
+    "email": "Correo electrónico",
+    "role": "Rol"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "description": "Gestiona la configuración y preferencias de tu espacio de trabajo.",
+    "preferences": "Preferencias",
+    "theme": "Tema",
+    "language": "Idioma"
+  },
+  "sidebar": {
+    "adminPanel": "Panel de Admin",
+    "userPanel": "Panel de Usuario",
+    "admin": "Admin",
+    "user": "Usuario",
+    "menu": "Menú",
+    "theme": "Tema",
+    "language": "Idioma",
+    "tools": "Herramientas"
+  },
+  "errors": {
+    "401": "No autorizado",
+    "404": "Página no encontrada",
+    "500": "Error interno del servidor",
+    "generic": "Algo salió mal. Por favor intente de nuevo.",
+    "tryAgain": "Intentar de nuevo",
+    "backToHome": "Volver al inicio"
+  }
+}
