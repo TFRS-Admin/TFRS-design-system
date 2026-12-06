@@ -269,3 +269,6 @@
 
 ## 2026-12-06 — Library rounds 17-18: Arc Gallery, Approval Queue (as downloaded)
 - Added `21st-reacthive/arc-gallery` (WebGL; needs internet for its pictures and font) and `21st-my/approval-queue` unchanged. Approval Queue's download left out nine helper files; stand-ins sit in `approval-queue-utils/` with one more alias. 35 saved parts. Clicked approve and reject in the queue: the toast and the reject dialog appeared, no page errors.
+
+## 2026-12-06 — Library rounds 19-20: Reading Morph Card, File Viewer (as downloaded)
+- Added `21st-kedhareswer/reading-morph-card` unchanged (needs internet for its pictures and font) and `21st-bankkroll/file-viewer` unchanged. File Viewer needed two more common packages (`next-themes`, `react-resizable-panels`, installed) plus a standard shadcn `resizable` stand-in beside it. The author ships the colour-highlighting line switched off, so code shows plain; noted in meta. The part-checker now lets a part list import lines that only appear inside sample text (`sampleTextImports`). 37 saved parts. Clicking a file in the viewer worked, no page errors.

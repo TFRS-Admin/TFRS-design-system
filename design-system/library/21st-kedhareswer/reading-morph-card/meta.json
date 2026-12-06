@@ -1,0 +1,9 @@
+{
+  "name": "Reading Morph Card (two-face book card)",
+  "source": "21st.dev · @kedhareswer",
+  "license": "Free on 21st.dev; author's terms apply, check before client use",
+  "tags": ["card", "morph", "hover", "carousel", "book", "media", "animation"],
+  "notes": "Saved as downloaded; the author's own demo is the preview. Hover or tab onto the card to turn it light. Its scene pictures load from kedhar-components.pages.dev and its font from Google Fonts, so it needs internet; without them the card is a plain dark panel. The demo fills the screen height, so it is tall in the viewer.",
+  "url": "https://21st.dev/r/kedhareswer/reading-morph-card",
+  "wide": true
+}

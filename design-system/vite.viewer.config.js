@@ -18,6 +18,7 @@ export default defineConfig({
     { find: '@/components/ui/modal-utils', replacement: path.resolve(__dirname, 'library/21st-boardui/modal/modal-utils') },
     { find: '@/components/ui/table-20-utils', replacement: path.resolve(__dirname, 'library/21st-felipemenezes098/complex-data-table/table-20-utils') },
     { find: '@/components/ui/approval-queue-utils', replacement: path.resolve(__dirname, 'library/21st-my/approval-queue/approval-queue-utils') },
+    { find: '@/components/ui/resizable', replacement: path.resolve(__dirname, 'library/21st-bankkroll/file-viewer/resizable-stand-in/resizable') },
     { find: '@', replacement: path.resolve(__dirname, 'src') },
   ] },
   build: { outDir: 'dist-viewer', emptyOutDir: true, rollupOptions: { input: path.resolve(__dirname, 'viewer.html') } },

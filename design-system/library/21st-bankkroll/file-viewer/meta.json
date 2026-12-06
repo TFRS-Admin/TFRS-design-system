@@ -1,0 +1,21 @@
+{
+  "name": "File Viewer (file tree + code pane)",
+  "source": "21st.dev \u00b7 @bankkroll",
+  "license": "Free on 21st.dev; author's terms apply, check before client use",
+  "tags": [
+    "code",
+    "file-tree",
+    "viewer",
+    "docs",
+    "dev-tools",
+    "resizable"
+  ],
+  "notes": "Saved as downloaded; the author's own demo is the preview. The download imports a shadcn 'resizable' part that was not included, so a standard stand-in sits in resizable-stand-in/. The author ships the Shiki highlighting import commented out ('uncomment once installed'), so as downloaded the code shows as plain text, not coloured; turn it on by installing shiki and uncommenting that one line. Needs next-themes and react-resizable-panels (installed).",
+  "url": "https://21st.dev/r/bankkroll/file-viewer",
+  "wide": true,
+  "sampleTextImports": [
+    "utils",
+    "ui",
+    "shiki"
+  ]
+}
