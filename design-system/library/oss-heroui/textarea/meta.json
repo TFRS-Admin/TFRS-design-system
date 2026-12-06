@@ -1,0 +1,15 @@
+{
+  "name": "HeroUI: textarea",
+  "source": "heroui-inc/heroui (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of heroui-inc/heroui (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "heroui",
+    "react-19",
+    "tailwind-4",
+    "textarea"
+  ],
+  "sandbox": true,
+  "notes": "demos/ holds the repo's own demo files exactly (apps/docs/src/demos/en/textarea/*.tsx), 7 of them; the docs-only index.ts is left out. HeroUI v3 needs React 19 and Tailwind 4, so the part is shown by the separate sandbox build (design-system/sandbox) inside an isolated frame, with the installed @heroui/react 3.2.8 package.",
+  "url": "https://github.com/heroui-inc/heroui/tree/main/apps/docs/src/demos/en/textarea"
+}
