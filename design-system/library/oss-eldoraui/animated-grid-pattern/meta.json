@@ -1,0 +1,12 @@
+{
+  "name": "Animated Grid Pattern",
+  "source": "karthikmudunuri/eldoraui (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of karthikmudunuri/eldoraui (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "eldora",
+    "animated"
+  ],
+  "notes": "Component.tsx exactly as in the repo. Demo.tsx is the repo's own basic example with its import pointed at ./Component.",
+  "url": "https://github.com/karthikmudunuri/eldoraui"
+}
