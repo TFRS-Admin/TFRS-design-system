@@ -20,7 +20,7 @@ The design system (colors, type, 55 component files, a showcase) is imported und
 
 ## In progress
 - T-022 Open-source list: source copies done; parts in the viewer so far: Magic UI 7, Kokonut UI 121, Motion Primitives 33, Cult UI 141, Kibo UI 40. Next: load parts lazily (file is 22 MB), then fancy, uilayouts, tablecn, the rest.
-- Resume here: T-022 part 2 (pick and import parts from magicui, cult-ui, motion-primitives, kokonutui, fancy, uilayouts, tablecn, kibo).
+- Resume here: T-022 part 2 (next kits: fancy, tablecn, then the rest of the list). Magic UI, Cult UI, Motion Primitives, Kokonut UI, Kibo and UI Layouts are done.
 
 ## Blocked or waiting
 - T-003 waits on the owner approving the design-system spec

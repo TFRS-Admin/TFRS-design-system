@@ -1,0 +1,15 @@
+{
+  "name": "Form File Upload Img Preview",
+  "source": "ui-layouts/uilayouts (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of ui-layouts/uilayouts (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "UI Layouts",
+    "form"
+  ],
+  "notes": "Component.tsx exactly as in the repo (apps/ui-layout/registry/components/form/file-upload/img-preview.tsx); it is its own demo. Uses next/image, next/link or next/navigation, so plain stand-ins sit in its stand-ins/ folder (see library/STAND-INS.md). Its file-upload helper is the author's own components/ui/file-upload.tsx from the repo, kept in stand-ins/.",
+  "url": "https://github.com/ui-layouts/uilayouts",
+  "standInImports": [
+    "next"
+  ]
+}

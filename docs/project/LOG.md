@@ -312,3 +312,7 @@
 ## 2026-12-06: Third batch of open-source parts (Kibo UI)
 - Added all 40 Kibo UI parts (384 in the viewer). Kibo is a monorepo, so its own shared files (button, field, scroll area and others) sit in each part's stand-ins/ folder, and its shared cn helper is aliased to the viewer's own. Pinned react-icons 5.5.0 (newer versions dropped an icon Kibo uses). Installed tiptap, dnd-kit, shiki, sandpack and the other packages Kibo needs.
 - Viewer file is now about 22 MB. Next: load parts one at a time so it stays fast.
+
+## 2026-12-06: UI Layouts parts and the multi-file viewer
+- Added all 203 UI Layouts parts (587 in the viewer). Components untouched; helpers are the authors' own files in each part's stand-ins/ folder.
+- One 25 MB file broke at runtime, so the viewer now also builds as many small files (npm run viewer:multi, one file per kit, loaded only when you open it). The private artifact is published this way and shows all 587 parts. Known gaps: repo pictures not bundled, and the Kibo gantt example has a date error.

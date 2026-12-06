@@ -1,0 +1,15 @@
+{
+  "name": "Footers Animated Logo Footer",
+  "source": "ui-layouts/uilayouts (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of ui-layouts/uilayouts (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "UI Layouts",
+    "footers"
+  ],
+  "notes": "Component.tsx exactly as in the repo (apps/ui-layout/registry/components/footers/animated-logo-footer.tsx); it is its own demo. Uses next/image, next/link or next/navigation, so plain stand-ins sit in its stand-ins/ folder (see library/STAND-INS.md).",
+  "url": "https://github.com/ui-layouts/uilayouts",
+  "standInImports": [
+    "next"
+  ]
+}

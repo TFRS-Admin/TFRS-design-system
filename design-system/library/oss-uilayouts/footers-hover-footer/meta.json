@@ -1,0 +1,12 @@
+{
+  "name": "Footers Hover Footer",
+  "source": "ui-layouts/uilayouts (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of ui-layouts/uilayouts (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "UI Layouts",
+    "footers"
+  ],
+  "notes": "Component.tsx exactly as in the repo (apps/ui-layout/registry/components/footers/hover-footer.tsx); it is its own demo. Its cursor-follow-text helper is the author's own components/ui/cursor-follow-text.tsx from the repo, kept in stand-ins/.",
+  "url": "https://github.com/ui-layouts/uilayouts"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Spotlight Cards Spotlight Card3",
+  "source": "ui-layouts/uilayouts (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of ui-layouts/uilayouts (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "UI Layouts",
+    "spotlight-cards"
+  ],
+  "notes": "Component.tsx exactly as in the repo (apps/ui-layout/registry/components/spotlight-cards/spotlight-card3.tsx); it is its own demo. Uses next/image, next/link or next/navigation, so plain stand-ins sit in its stand-ins/ folder (see library/STAND-INS.md). Its spotlight helper is the author's own components/ui/spotlight.tsx from the repo, kept in stand-ins/.",
+  "url": "https://github.com/ui-layouts/uilayouts",
+  "standInImports": [
+    "next"
+  ]
+}
