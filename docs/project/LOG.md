@@ -352,3 +352,6 @@ Added all 660 HyperUI examples (MIT): each is the repo's own HTML file, shown in
 
 ## 2026-12-06: TailGrids (60) and Meraki UI (228)
 Added 60 TailGrids components with all their documentation examples, and 228 Meraki UI examples (both MIT). Meraki pages are shown in isolated frames with a Tailwind stylesheet generated ahead of time. The part stand-in finder now prefers a relative file that really exists next to the importing file. Added react-resizable-panels 4 beside 2, plus @tailgrids/icons and react-aria. Smoke test: 3600 cards, only the known Cult UI gradient fails.
+
+## 2026-12-06: daisyUI imported
+591 daisyUI 5 examples from the repo's docs pages, each shown in an isolated frame with a pre-generated stylesheet (library/_shared/daisyui.css.txt). Library now 3179 parts; smoke test shows only the known Cult UI part failing.
