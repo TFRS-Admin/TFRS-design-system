@@ -1,0 +1,15 @@
+{
+  "name": "Flowbite React: ListGroup",
+  "source": "themesberg/flowbite-react (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of themesberg/flowbite-react (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "flowbite-react",
+    "listgroup"
+  ],
+  "notes": "Stories.tsx is the repo's own Storybook file exactly (apps/storybook/src/ListGroup.stories.tsx); it uses the installed flowbite-react 0.12.17 package. The preview shows every story. Flowbite's own blue 'primary' scale was added to the viewer's Tailwind setup so its primary-700 style names have colors.",
+  "url": "https://github.com/themesberg/flowbite-react/blob/main/apps/storybook/src/ListGroup.stories.tsx",
+  "standInImports": [
+    "@storybook/react-vite"
+  ]
+}

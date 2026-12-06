@@ -1,0 +1,16 @@
+{
+  "name": "Flowbite React: Dropdown",
+  "source": "themesberg/flowbite-react (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of themesberg/flowbite-react (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "flowbite-react",
+    "dropdown"
+  ],
+  "notes": "Stories.tsx is the repo's own Storybook file exactly (apps/storybook/src/Dropdown.stories.tsx); it uses the installed flowbite-react 0.12.17 package. The preview shows every story. Flowbite's own blue 'primary' scale was added to the viewer's Tailwind setup so its primary-700 style names have colors. The Storybook 'action' helper is stood in (stand-ins/storybook/actions.ts).",
+  "url": "https://github.com/themesberg/flowbite-react/blob/main/apps/storybook/src/Dropdown.stories.tsx",
+  "standInImports": [
+    "@storybook/react-vite",
+    "storybook"
+  ]
+}

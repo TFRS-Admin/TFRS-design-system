@@ -355,3 +355,6 @@ Added 60 TailGrids components with all their documentation examples, and 228 Mer
 
 ## 2026-12-06: daisyUI imported
 591 daisyUI 5 examples from the repo's docs pages, each shown in an isolated frame with a pre-generated stylesheet (library/_shared/daisyui.css.txt). Library now 3179 parts; smoke test shows only the known Cult UI part failing.
+
+## 2026-12-06: Flowbite React imported
+46 of the repo's own Storybook files, run with the installed flowbite-react 0.12.17 package. Flowbite's blue primary scale added to the viewer's Tailwind setup (names only); storybook/actions stood in. Library now 3225 parts; smoke test shows only the known Cult UI part failing.
