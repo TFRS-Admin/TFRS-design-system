@@ -34,4 +34,4 @@
 - Blocked tasks must say what they are waiting on and who must act.
 - Found something unplanned? Add a new row. Do not hide it in a PR.
 - Every `TODO(T-xxx)` code comment must match a row here that is not `done`.
-| T-022 | Open-source list: untouched source copies and a curated first batch of parts in the viewer | P-002 | 1 | T-021 | review | | 86 licence-checked repos in the private sources repo; index merged; first batch of parts shows in the viewer | Copies done; parts batch in progress. Parked: tauri-ui, gluestack-ui (no LICENSE file) |
+| T-022 | Open-source list: untouched source copies and a curated first batch of parts in the viewer | P-002 | 1 | T-021 | review | | 86 licence-checked repos in the private sources repo; index merged; first batch of parts shows in the viewer | Copies done; first batch of parts in the viewer (Magic UI 7, Kokonut UI 121); more kits next. Parked: tauri-ui, gluestack-ui (no LICENSE file) |
