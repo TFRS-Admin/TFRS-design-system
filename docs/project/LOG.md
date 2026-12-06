@@ -266,3 +266,6 @@
 
 ## 2026-12-06 — Library rounds 15-16: Scroll Stacking Cards, Choice Cards (as downloaded)
 - Added `21st-aakashmehra/scroll-stacking-cards` (the author's own demo is its preview) and `21st-felipemenezes098/choice-cards`. Choice Cards needed shadcn field sub-parts the download left out: a stand-in sits beside it and a small rule in `vite.viewer.config.js` gives it only to that part. 33 saved parts. Both load with no page errors.
+
+## 2026-12-06 — Library rounds 17-18: Arc Gallery, Approval Queue (as downloaded)
+- Added `21st-reacthive/arc-gallery` (WebGL; needs internet for its pictures and font) and `21st-my/approval-queue` unchanged. Approval Queue's download left out nine helper files; stand-ins sit in `approval-queue-utils/` with one more alias. 35 saved parts. Clicked approve and reject in the queue: the toast and the reject dialog appeared, no page errors.
