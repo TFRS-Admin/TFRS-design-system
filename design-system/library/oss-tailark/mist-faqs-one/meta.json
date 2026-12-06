@@ -1,0 +1,17 @@
+{
+  "name": "Mist faqs one",
+  "source": "tailark/blocks (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENCE.md file of tailark/blocks (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "tailark",
+    "mist",
+    "faqs"
+  ],
+  "notes": "Component.tsx is the block's own file exactly (radix version); its own helper files are kept in stand-ins/.",
+  "url": "https://github.com/tailark/blocks",
+  "standInImports": [
+    "@/registry",
+    "next"
+  ]
+}

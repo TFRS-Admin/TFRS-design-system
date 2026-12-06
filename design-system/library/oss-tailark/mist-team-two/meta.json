@@ -1,0 +1,18 @@
+{
+  "name": "Mist team two",
+  "source": "tailark/blocks (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENCE.md file of tailark/blocks (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "tailark",
+    "mist",
+    "team"
+  ],
+  "notes": "Component.tsx is the block's own file exactly (radix version); its own helper files are kept in stand-ins/. Uses icons (Twitter) that the current lucide-react dropped, so a stand-in points lucide-react at the older 0.468 release (installed as lucide-react-legacy).",
+  "url": "https://github.com/tailark/blocks",
+  "standInImports": [
+    "@/registry",
+    "lucide-react-legacy",
+    "next"
+  ]
+}
