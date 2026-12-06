@@ -340,3 +340,6 @@
 
 ## 2026-12-06: Intent UI (88 parts) and React 19 patterns
 Added 88 Intent UI parts. The viewer now lets React 19 style code (a context used as its own provider, and use()) run on React 18, which fixed 11 failing parts. Sidebar and navbar have small written demos; chart, color thumb and dropdown show their building blocks. Smoke test: 1518 parts, only the Cult UI animated gradient fails (its example file is missing upstream).
+
+## 2026-12-06: Tremor (39 components)
+Added 39 Tremor components (Apache-2.0), each with the repo's own Storybook examples shown in the preview. Installed react-day-picker 8 beside 9 for Tremor's calendar and the date picker (a one-line stand-in points at it). Smoke test: 1557 parts, only the known Cult UI gradient fails.
