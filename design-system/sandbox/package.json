@@ -1,0 +1,36 @@
+{
+  "name": "tfrs-ds-sandbox",
+  "private": true,
+  "type": "module",
+  "description": "A second, separate setup (React 19 and Tailwind 4) that shows library parts which need the newer versions. Each part is shown inside an isolated frame by the viewer. See README.md.",
+  "scripts": {
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@gravity-ui/icons": "^2.23.1",
+    "@heroui/react": "^3.2.8",
+    "@heroui/styles": "^3.2.8",
+    "@iconify/react": "^6.0.4",
+    "@internationalized/date": "^3.12.4",
+    "@react-aria/ssr": "^3.10.1",
+    "@react-aria/utils": "^3.34.1",
+    "@react-stately/data": "^3.16.1",
+    "@react-stately/utils": "^3.12.1",
+    "@react-types/color": "^3.2.0",
+    "@react-types/shared": "^3.37.1",
+    "@tanstack/react-table": "^9.3.1",
+    "clsx": "^2.1.1",
+    "m3-ripple": "^1.1.3",
+    "react": "^19.2.0",
+    "react-aria": "^3.54.0",
+    "react-aria-components": "^1.23.0",
+    "react-dom": "^19.2.0",
+    "tailwind-variants": "^4.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.1.0",
+    "vite": "^5.4.11"
+  }
+}
