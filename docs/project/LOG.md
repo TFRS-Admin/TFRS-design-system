@@ -248,3 +248,6 @@
 
 ## 2026-12-06 — Library round 9: Sidebar (as downloaded)
 - Added `21st-wensity/sidebar` unchanged, using the newly installed `@base-ui/react`. 26 saved parts. Builds and loads with no page errors; not looked at closely in dark mode or on a phone.
+
+## 2026-12-06 — Library round 10: Form Layout (as downloaded)
+- Added `21st-clevision/form-layout` unchanged (base-ui). 27 saved parts. Loads with no page errors. It was written for Tailwind 4 and the viewer runs Tailwind 3, so some state styles may look plainer; noted in its meta.json.
