@@ -254,3 +254,6 @@
 
 ## 2026-12-06 — Library round 11: Modal Dialog (as downloaded)
 - Added `21st-boardui/modal` unchanged (react-aria). Its download left out six helper files, so plain stand-ins sit in `modal-utils/` beside it, wired by one extra alias in `vite.viewer.config.js`; `library-compat.cjs` gained some color names. 28 saved parts. Opens and closes with no page errors. The Tailwind 4 backdrop height does not apply here (noted in meta).
+
+## 2026-12-06 — Library round 12: Complex Data Table (as downloaded)
+- Added `21st-felipemenezes098/complex-data-table` unchanged. Its download left out six helper files, so stand-ins (base-ui menu and checkbox, plain table, button, badge, input) sit in `table-20-utils/`, wired by another alias in `vite.viewer.config.js`. 29 saved parts. Loads and a sort click ran with no page errors; menus and paging not clicked through.

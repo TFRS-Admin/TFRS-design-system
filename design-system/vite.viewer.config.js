@@ -9,6 +9,7 @@ export default defineConfig({
   resolve: { alias: [
     // Helper files that came with a downloaded part but live beside it, not in src/.
     { find: '@/components/ui/modal-utils', replacement: path.resolve(__dirname, 'library/21st-boardui/modal/modal-utils') },
+    { find: '@/components/ui/table-20-utils', replacement: path.resolve(__dirname, 'library/21st-felipemenezes098/complex-data-table/table-20-utils') },
     { find: '@', replacement: path.resolve(__dirname, 'src') },
   ] },
   build: { outDir: 'dist-viewer', emptyOutDir: true, rollupOptions: { input: path.resolve(__dirname, 'viewer.html') } },

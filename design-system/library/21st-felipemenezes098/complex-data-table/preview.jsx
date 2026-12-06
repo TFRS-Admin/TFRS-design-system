@@ -1,0 +1,2 @@
+import { Table20 } from './Component';
+export default function Preview() { return <div className="flex w-full items-center justify-center p-6"><Table20 /></div>; }
