@@ -2,6 +2,8 @@
 // Only adds extra names. Nothing here changes an existing TFRS color, so the apps are unaffected.
 const c = (v) => `hsl(var(--${v}) / <alpha-value>)`;
 module.exports = {
+  // Flowbite React's own primary scale (from its Tailwind plugin), so its numbered primary-700 etc. names exist.
+  primaryScale: { 50: '#EBF5FF', 100: '#E1EFFE', 200: '#C3DDFD', 300: '#A4CAFE', 400: '#76A9FA', 500: '#3F83F8', 600: '#1C64F2', 700: '#1A56DB', 800: '#1E429F', 900: '#233876' },
   colors: { surface: c('card'), sunken: c('muted'), raised: c('card'), bg: c('background'), fg: c('foreground'), 'fg-muted': c('muted-foreground'), 'fg-subtle': c('muted-foreground'),
     'border-strong': c('input'), 'accent-soft': c('accent'), 'on-accent': c('primary-foreground'), danger: c('destructive'),
     ink: c('foreground'), 'ink-dark': c('foreground'), 'ink-muted': c('muted-foreground'), 'ink-light': c('muted-foreground'), panel: c('card'),

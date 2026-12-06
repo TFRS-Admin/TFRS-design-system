@@ -1,0 +1,13 @@
+{
+  "name": "Templates Analytics Dashboard 3 Dark",
+  "source": "markmead/hyperui (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of markmead/hyperui (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "hyperui",
+    "templates",
+    "analytics-dashboard"
+  ],
+  "notes": "Component.html is the repo's own file exactly (public/examples/templates/analytics-dashboard/3-dark.html). It is built for Tailwind 4 and is shown in an isolated frame using the repo's own stylesheet (library/_shared/hyperui-component.css.txt).",
+  "url": "https://github.com/markmead/hyperui/blob/main/public/examples/templates/analytics-dashboard/3-dark.html"
+}

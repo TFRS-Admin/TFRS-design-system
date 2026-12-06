@@ -17,12 +17,14 @@ export default defineConfig({
       if (!importer) return null;
       const m = importer.replace(/\\/g, '/').match(/\/library\/([^/]+)\/([^/]+)\//);
       if (!m) return null;
+      // a plain relative import that really exists next to the importing file is used as is
+      if (/^\.\.?\//.test(source)) { const base0 = path.resolve(path.dirname(importer), source); for (const ext of ['', '.tsx', '.ts', '.jsx', '.js']) { if (fs.existsSync(base0 + ext) && fs.statSync(base0 + ext).isFile()) return base0 + ext; } }
       if (source === 'react' && !importer.includes('react-use.js')) return path.resolve(__dirname, 'src/react-use.js');
       const src = source.replace(/\\/g, '/'); const root = path.resolve(__dirname, 'src').replace(/\\/g, '/'); // the @ alias may already have turned @/ into the src path
-      const spec = src.startsWith('@repo/shadcn-ui/components/ui/') ? src.split('/').pop() : src.startsWith('@/hooks/') ? src.slice(2) : src.startsWith(root + '/hooks/') ? src.slice(root.length + 1) : src.startsWith('@/components/') ? src.replace(/^@\/components\/[^/]+\//, '') : src.startsWith(root + '/components/') ? src.slice(root.length + 1).replace(/^components\/[^/]+\//, '') : (['next/image','next/link','next/navigation'].includes(src) ? src : null);
+      const spec = src.startsWith('@repo/shadcn-ui/components/ui/') ? src.split('/').pop() : src.startsWith('@/hooks/') ? src.slice(2) : src.startsWith(root + '/hooks/') ? src.slice(root.length + 1) : src.startsWith('@/components/') ? src.replace(/^@\/components\/[^/]+\//, '') : src.startsWith(root + '/components/') ? src.slice(root.length + 1).replace(/^components\/[^/]+\//, '') : (['next/image','next/link','next/navigation','storybook/actions'].includes(src) ? src : null);
       // a helper kept under its full path (for example @/registry/default/ui/other-part) is found by that path
       const full = src.startsWith('@repo/') ? 'repo/' + src.slice(6) : src.startsWith('@/') ? src.slice(2) : src.startsWith(root + '/') ? src.slice(root.length + 1) : null;
-      const rel = /^\.\.?\//.test(src) ? src.replace(/^(\.\.?\/)+/, '') : null; const alt = src.startsWith('@smoothui/') ? 'smoothui-pkg/' + src.slice(10) : src.startsWith('@docs/') ? 'docs/' + src.slice(6) : null; for (const sp of [spec, full, rel, alt, ['lucide-react','react-day-picker'].includes(src) ? src : null]) {
+      const rel = /^\.\.?\//.test(src) ? src.replace(/^(\.\.?\/)+/, '') : null; const alt = src.startsWith('@smoothui/') ? 'smoothui-pkg/' + src.slice(10) : src.startsWith('@docs/') ? 'docs/' + src.slice(6) : null; for (const sp of [spec, full, rel, alt, ['lucide-react','react-day-picker','react-resizable-panels'].includes(src) ? src : null]) {
         if (!sp) continue;
         const base = path.resolve(__dirname, 'library', m[1], m[2], 'stand-ins', sp);
         for (const ext of ['', '.tsx', '.ts', '.jsx', '.js', '/index.tsx', '/index.ts']) { if (fs.existsSync(base + ext) && fs.statSync(base + ext).isFile()) return base + ext; }

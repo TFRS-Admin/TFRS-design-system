@@ -356,3 +356,18 @@ Added 88 Intent UI parts. The viewer now lets React 19 style code (a context use
 
 ## 2026-12-06: Tremor (39 components)
 Added 39 Tremor components (Apache-2.0), each with the repo's own Storybook examples shown in the preview. Installed react-day-picker 8 beside 9 for Tremor's calendar and the date picker (a one-line stand-in points at it). Smoke test: 1557 parts, only the known Cult UI gradient fails.
+
+## 2026-12-06: Dice UI (83 parts)
+Added 83 Dice UI parts (MIT, Radix version) with the repo's own examples. Dice UI marks its parts with cn-* style hooks that its own build expands; library/_shared/diceui-style.js does the same expansion in the browser (from its style-new-york.css). Installed @base-ui/utils, the @diceui packages and @videojs/react. Smoke test: 1640 parts, only the known Cult UI gradient fails.
+
+## 2026-12-06: HyperUI (660 examples) and dialog fix
+Added all 660 HyperUI examples (MIT): each is the repo's own HTML file, shown in an isolated frame with the repo's own stylesheet so it cannot affect the rest of the library. Fixed four Shadcn UI Blocks parts (invite-member 1 and 2, login 05, signup 05) whose examples open a dialog on load and covered the whole library page; their helper dialog file now starts closed. Smoke test: 3273 cards, only the known Cult UI gradient fails.
+
+## 2026-12-06: TailGrids (60) and Meraki UI (228)
+Added 60 TailGrids components with all their documentation examples, and 228 Meraki UI examples (both MIT). Meraki pages are shown in isolated frames with a Tailwind stylesheet generated ahead of time. The part stand-in finder now prefers a relative file that really exists next to the importing file. Added react-resizable-panels 4 beside 2, plus @tailgrids/icons and react-aria. Smoke test: 3600 cards, only the known Cult UI gradient fails.
+
+## 2026-12-06: daisyUI imported
+591 daisyUI 5 examples from the repo's docs pages, each shown in an isolated frame with a pre-generated stylesheet (library/_shared/daisyui.css.txt). Library now 3179 parts; smoke test shows only the known Cult UI part failing.
+
+## 2026-12-06: Flowbite React imported
+46 of the repo's own Storybook files, run with the installed flowbite-react 0.12.17 package. Flowbite's blue primary scale added to the viewer's Tailwind setup (names only); storybook/actions stood in. Library now 3225 parts; smoke test shows only the known Cult UI part failing.

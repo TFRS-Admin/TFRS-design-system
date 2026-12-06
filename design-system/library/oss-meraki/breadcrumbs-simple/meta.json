@@ -1,0 +1,12 @@
+{
+  "name": "Breadcrumbs Simple",
+  "source": "merakiuilabs/merakiui (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of merakiuilabs/merakiui (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "meraki",
+    "breadcrumbs"
+  ],
+  "notes": "Component.html is the repo's own file exactly (components/breadcrumbs/Simple.html). It is built for Tailwind 3 and is shown in an isolated frame; the Tailwind stylesheet it needs was generated from all Meraki files (library/_shared/meraki.css.txt) because the page's own link to the Tailwind web script cannot be used here. Its pictures are web links, so they only load online.",
+  "url": "https://github.com/merakiuilabs/merakiui/blob/main/components/breadcrumbs/Simple.html"
+}

@@ -5,7 +5,7 @@ const status = (n) => ({ DEFAULT: c(n), subtle: c(`${n}-subtle`), text: c(`${n}-
 const compat = require('./library-compat.cjs');
 module.exports = {
   darkMode: ['class'],
-  content: ['./index.html', './viewer.html', './src/**/*.{js,jsx,ts,tsx}', './library/**/*.{js,jsx,ts,tsx}'],
+  content: ['./index.html', './viewer.html', './src/**/*.{js,jsx,ts,tsx}', './library/**/*.{js,jsx,ts,tsx}', './node_modules/flowbite-react/dist/components/**/*.js'],
   theme: {
     container: { center: true, padding: '1.5rem', screens: { '2xl': '1400px' } },
     extend: {
@@ -13,7 +13,7 @@ module.exports = {
         ...compat.colors,
         border: c('border'), input: c('input'), ring: c('ring'),
         background: c('background'), foreground: c('foreground'),
-        primary: pair('primary'), secondary: pair('secondary'), muted: pair('muted'),
+        primary: { ...pair('primary'), ...compat.primaryScale }, secondary: pair('secondary'), muted: pair('muted'),
         accent: pair('accent'), popover: pair('popover'), card: pair('card'), brand: pair('brand'),
         destructive: { ...pair('destructive'), subtle: c('destructive-subtle'), text: c('destructive-text') },
         success: status('success'), warning: status('warning'), info: status('info'),
