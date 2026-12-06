@@ -39,6 +39,6 @@ Optional: upload the repo as a zip instead of only linking the demo (only needed
 ## Things to decide before it goes public
 
 - **License.** The repo has none, so strictly nobody may reuse the code. For a public template choose one (MIT is the usual free choice). Not added here because it is your call.
-- **Real details in the demo.** The configurator screen shows the Texas First Response phone number and brand, and some screens say "Travis D." Fine if you want it, otherwise say so and these get swapped for generic sample data.
+- **Demo data:** done. Company name, phone, email, contract number and your name are replaced with generic sample values (Acme Fleet, (555) 010-0100, example.com). Vendor and product names in the sample tables are still industry names; say if you want those swapped too.
 - **Stale labels.** The System page header says "v1.2" and "v1.0" while the package is v2.0.1. Fix if you want the listing to look current.
 - Per the project rules, nothing from AGPL/GPL apps was copied; sourced 21st.dev components were rebuilt.

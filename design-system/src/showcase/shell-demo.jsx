@@ -93,7 +93,7 @@ export function ShellDemo({ variant = 'hub', roles = ['admin'], actions, sidebar
   const workspaces = variant === 'portal' ? null : [{ id: 'hub', name: 'Vendor and Catalog Hub', short: 'VC' }, { id: 'client', name: 'Client Hub', short: 'CH', roles: ['admin', 'leadership'] }, { id: 'supply', name: 'TFRSupply', short: 'TS' }];
   const first = { hub: 'skus', client: 'municipalities', supply: 'listings' };
   return (
-    <AppShell workspaces={workspaces} agency={{ short: 'TF', name: 'Texas First Response' }} workspaceId={ws} onWorkspaceChange={(id) => { setWs(id); setActive(first[id]); }}
+    <AppShell workspaces={workspaces} agency={{ short: 'AF', name: 'Acme Fleet' }} workspaceId={ws} onWorkspaceChange={(id) => { setWs(id); setActive(first[id]); }}
       sidebarTone={sidebarTone} nav={nav} activeId={active} onNavigate={(id) => setActive(id)} product={variant === 'portal' ? 'Agency portal' : 'Hub'} roles={roles}
       attention={variant === 'portal' ? undefined : EXTRAS[ws].attention}
       quickActions={variant === 'portal' ? [{ id: 'new-build', label: 'Start a new build', icon: Plus }, { id: 'ask', label: 'Ask for a quote', icon: MessageSquare }] : EXTRAS[ws].quick}

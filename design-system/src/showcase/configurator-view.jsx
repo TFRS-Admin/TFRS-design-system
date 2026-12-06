@@ -38,11 +38,11 @@ export function ConfiguratorView({ actions }) {
   return (
     <div className="dark flex min-h-screen flex-col lg:h-screen bg-background text-foreground">
       <header className="flex h-14 shrink-0 items-center gap-6 border-b px-4 md:px-6">
-        <span className="flex shrink-0 items-center gap-2 font-display text-base font-bold uppercase tracking-[0.03em]"><span aria-hidden className="size-6 rounded-sm bg-destructive" /><span className="hidden sm:inline">Texas First Response</span></span>
+        <span className="flex shrink-0 items-center gap-2 font-display text-base font-bold uppercase tracking-[0.03em]"><span aria-hidden className="size-6 rounded-sm bg-destructive" /><span className="hidden sm:inline">Acme Fleet</span></span>
         <div role="tablist" aria-label="Vertical" className="flex min-w-0 gap-1 overflow-x-auto">
           {VERTICALS.map((v) => <button key={v} role="tab" aria-selected={vertical === v} onClick={() => setVertical(v)} className={cn('h-14 shrink-0 whitespace-nowrap border-b-2 px-3 text-sm font-medium outline-none focus-visible:ring-2 focus-visible:ring-ring', vertical === v ? 'border-primary text-foreground' : 'border-transparent text-muted-foreground hover:text-foreground')}>{v}</button>)}
         </div>
-        <div className="ml-auto flex shrink-0 items-center gap-2">{actions}<span className="hidden text-sm text-muted-foreground lg:inline">(832) 225-2838</span></div>
+        <div className="ml-auto flex shrink-0 items-center gap-2">{actions}<span className="hidden text-sm text-muted-foreground lg:inline">(555) 010-0100</span></div>
       </header>
       <div className="grid min-h-0 min-w-0 flex-1 lg:grid-cols-[minmax(0,1fr)_30rem]">
         <section aria-label="Vehicle" className="flex min-h-0 min-w-0 flex-col gap-3 p-4 md:p-5">

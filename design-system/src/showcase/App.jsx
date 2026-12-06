@@ -65,7 +65,7 @@ const SHOTS = import.meta.glob('./review/*.jpg', { eager: true, import: 'default
 import tokens from '../../tokens/tokens.json';
 import contrast from '../../reports/contrast.json';
 
-const VIEWS = [['system', 'System'], ['shell', 'Sidebar'], ['portal', 'Portal'], ['kit', 'Boards, quotes, sign-in'], ['polish', 'Before / after'], ['hub', 'Hub dashboard'], ['catalog', 'SKU catalog'], ['review', 'Price review'], ['record', 'SKU record'], ['documents', 'Documents'], ['reports', 'Reports'], ['integrations', 'Integrations'], ['states', 'States & inputs'], ['batch1', 'Inbox, timeline, tags, tree'], ['vendor', 'Vendor profile'], ['configurator', 'Configurator'], ['website', 'tx1rs.com']];
+const VIEWS = [['system', 'System'], ['shell', 'Sidebar'], ['portal', 'Portal'], ['kit', 'Boards, quotes, sign-in'], ['polish', 'Before / after'], ['hub', 'Hub dashboard'], ['catalog', 'SKU catalog'], ['review', 'Price review'], ['record', 'SKU record'], ['documents', 'Documents'], ['reports', 'Reports'], ['integrations', 'Integrations'], ['states', 'States & inputs'], ['batch1', 'Inbox, timeline, tags, tree'], ['vendor', 'Vendor profile'], ['configurator', 'Configurator'], ['website', 'example.com']];
 const getView = () => (typeof location !== 'undefined' && location.hash.slice(1)) || 'system';
 
 export default function App() {
@@ -145,9 +145,9 @@ function SystemDocs({ switcher }) {
       <main className="mx-auto max-w-6xl px-4 pb-24 md:px-8">
         <div className="grid gap-6 border-b py-10 lg:grid-cols-[1fr_22rem]">
           <div>
-            <p className="type-crumb">Texas First Response Services</p>
+            <p className="type-crumb">Acme Fleet Services</p>
             <h1 className="type-h1 mt-1 text-3xl">Design system v1.2</h1>
-            <p className="mt-3 max-w-2xl text-sm text-muted-foreground">Tokens, components and reference screens for the Fleet Database (Hub), CPQ, job tracker, configurator and tx1rs.com. Built for Base44: shadcn new-york, Radix, Tailwind 3.4. Light is the operations layer, dark is the brand layer.</p>
+            <p className="mt-3 max-w-2xl text-sm text-muted-foreground">Tokens, components and reference screens for the Fleet Database (Hub), CPQ, job tracker, configurator and example.com. Built for Base44: shadcn new-york, Radix, Tailwind 3.4. Light is the operations layer, dark is the brand layer.</p>
           </div>
           <dl className="grid grid-cols-[1fr_auto] gap-x-4 gap-y-1.5 self-end rounded-md border bg-card p-4 text-sm">
             <dt className="text-muted-foreground">Contrast pairs at AA</dt><dd className="num text-right font-mono">{pass}/{contrast.length}</dd>
@@ -310,10 +310,10 @@ const HUB_VIEWS = ['vendor', 'hub', 'catalog', 'review', 'documents', 'reports',
 function HubApp({ view, go, actions }) {
   const [custom, setCustom] = React.useState({ pins: ['review'] });
   return (
-    <AppShell workspaces={HUB_WORKSPACES} agency={{ short: 'TF', name: 'Texas First Response' }} workspaceId="hub" nav={NAV} roles={['admin']} product="Fleet Database"
+    <AppShell workspaces={HUB_WORKSPACES} agency={{ short: 'AF', name: 'Acme Fleet' }} workspaceId="hub" nav={NAV} roles={['admin']} product="Fleet Database"
       activeId={view === 'record' || view === 'vendor' ? 'catalog' : view} onNavigate={(id) => HUB_VIEWS.includes(id) && go(id)} initialRecents={['catalog', 'documents']}
       customization={custom} onCustomizationChange={setCustom} onCustomizationReset={() => setCustom({})}
-      user={{ name: 'Travis D.', initials: 'TD', role: 'Admin' }} actions={actions}>
+      user={{ name: 'Alex D.', initials: 'AD', role: 'Admin' }} actions={actions}>
       {view === 'hub' && <HubDashboard go={go} />}
       {view === 'catalog' && <Catalog go={go} />}
       {view === 'review' && <Review />}
@@ -472,7 +472,7 @@ function BrandBar({ switcher, children }) {
     <header className="sticky top-0 z-30 border-b bg-background">
       <div className="flex h-14 items-center gap-3 px-4 md:px-8">
         <span aria-hidden className="grid size-8 place-items-center rounded-sm bg-destructive font-display text-sm font-bold text-destructive-foreground">TF</span>
-        <span className="mr-4 hidden font-display text-sm font-bold uppercase tracking-[0.04em] sm:inline">Texas First Response</span>
+        <span className="mr-4 hidden font-display text-sm font-bold uppercase tracking-[0.04em] sm:inline">Acme Fleet</span>
         {switcher}{children}
       </div>
     </header>
@@ -541,8 +541,8 @@ function Configurator({ actions }) {
   );
 }
 
-/* ---------------- Public website (tx1rs.com, brand layer) ---------------- */
-// Real content from tx1rs.com (Nov 27, 2026): services, partner brands, agencies served, contract and certifications.
+/* ---------------- Public website (example.com, brand layer) ---------------- */
+// Real content from example.com (Nov 27, 2026): services, partner brands, agencies served, contract and certifications.
 const SERVICES = [
   { title: 'Patrol and tactical', description: 'Turnkey patrol upfits with ballistic protection, prisoner transport, and the warning and comms hardware your agency already runs.', includes: ['Federal Signal', 'Whelen', 'Angel Armor IIIA', 'Pro-Gard', 'Havis', 'Westin'] },
   { title: 'Wildland brush trucks', description: '4x4 diesel brush truck for pump-and-roll work, with a 500-gallon tank ready on delivery. F-550 or Ram 5500.', includes: ['500-gal tank', 'Rowe pump', 'Akron turret', '6.7L Cummins'] },
@@ -566,7 +566,7 @@ function Website({ switcher }) {
               <p className="mt-4 max-w-xl text-lg text-muted-foreground">SBA-certified upfitter in Dickinson, TX. Patrol, wildland, fire command and K9 builds on Ford, RAM and Chevrolet, with a 10-day build once parts are on hand and a lifetime workmanship warranty.</p>
               <div className="mt-6 flex flex-wrap gap-3"><Button variant="brand" size="lg" onClick={() => document.getElementById('quote')?.scrollIntoView()}>Request a quote</Button><Button variant="outline" size="lg">Price a patrol build</Button></div>
               <dl className="mt-8 grid grid-cols-2 gap-x-6 gap-y-3 border-t pt-5 text-sm sm:grid-cols-4">
-                <div><dt className="type-eyebrow">Contract</dt><dd>TIPS USA <span className="num font-mono">#260404</span></dd></div>
+                <div><dt className="type-eyebrow">Contract</dt><dd>State cooperative <span className="num font-mono">#000000</span></dd></div>
                 <div><dt className="type-eyebrow">Certified</dt><dd>SDVOSB · WOSB · HUBZone</dd></div>
                 <div><dt className="type-eyebrow">CAGE</dt><dd className="font-mono">9WTU3</dd></div>
                 <div><dt className="type-eyebrow">NAICS</dt><dd className="num font-mono">811121</dd></div>
@@ -601,11 +601,11 @@ function Website({ switcher }) {
             </ul>
           </section>
           <section id="quote" aria-label="Request a quote" className="scroll-mt-24">
-            <QuoteRequest phone="(832) 225-2838" promises={[
+            <QuoteRequest phone="(555) 010-0100" promises={[
               { title: '10-day build', text: 'Once all parts are on hand, so the unit is out of service as little as possible.' },
               { title: 'Lifetime workmanship warranty', text: 'On every installation we perform, for the life of the vehicle.' },
-              { title: 'No-bid purchasing', text: 'Eligible agencies buy through TIPS USA contract #260404.' },
-            ]} onSubmit={() => new Promise((r) => setTimeout(r, 600)).then(() => toast.success('Request sent to sales@tx1rs.com.'))} />
+              { title: 'No-bid purchasing', text: 'Eligible agencies buy through State cooperative contract #000000.' },
+            ]} onSubmit={() => new Promise((r) => setTimeout(r, 600)).then(() => toast.success('Request sent to sales@example.com.'))} />
           </section>
         </div>
       </main>
@@ -633,7 +633,7 @@ function Documents({ go }) {
   const [sel, setSel] = React.useState(new Set());
   const rows = React.useMemo(() => applyFilters(DOCS, filters, (r, f) => f === 'tags' ? r.tags.find((t) => filters.find((x) => x.field === 'tags')?.values.includes(t)) : r[f]), [filters]);
   return (<>
-    <PageHeader eyebrow="Catalog" title="Documents" description="Everything that lands in inventory@tx1rs.com, plus POs and job photos. Price files go to review." actions={<Button><Upload />Upload</Button>} />
+    <PageHeader eyebrow="Catalog" title="Documents" description="Everything that lands in inventory@example.com, plus POs and job photos. Price files go to review." actions={<Button><Upload />Upload</Button>} />
     <div className="mb-3 flex min-h-control-sm flex-wrap items-center gap-2">
       {sel.size ? (<>
         <span className="text-sm font-medium num" aria-live="polite">{sel.size} selected</span>
@@ -672,10 +672,10 @@ function Reports() {
   </>);
 }
 const CALLS = [
-  { id: 'c1', when: '18:02', target: 'Shopify', method: 'POST', url: 'https://tfrsupply.myshopify.com/admin/api/2026-10/graphql.json', status: 200, ms: 412, bytes: 2210, label: 'productSet WHE-LIBERTY2-48',
+  { id: 'c1', when: '18:02', target: 'Shopify', method: 'POST', url: 'https://demo-store.myshopify.com/admin/api/2026-10/graphql.json', status: 200, ms: 412, bytes: 2210, label: 'productSet WHE-LIBERTY2-48',
     request: { headers: { 'content-type': 'application/json', 'x-shopify-access-token': '••••••' }, body: { query: 'mutation productSet($input: ProductSetInput!) { … }', variables: { input: { handle: 'whe-liberty2-48', variants: [{ sku: 'WHE-LIBERTY2-48', price: '2730.00' }] } } } },
     response: { headers: { 'content-type': 'application/json', 'x-request-id': 'b1f0…' }, body: { data: { productSet: { product: { id: 'gid://shopify/Product/1', handle: 'whe-liberty2-48' }, userErrors: [] } } } } },
-  { id: 'c2', when: '17:58', target: 'Shopify', method: 'POST', url: 'https://tfrsupply.myshopify.com/admin/api/2026-10/graphql.json', status: 422, ms: 288, bytes: 640, label: 'productSet C3-Z3-SRN',
+  { id: 'c2', when: '17:58', target: 'Shopify', method: 'POST', url: 'https://demo-store.myshopify.com/admin/api/2026-10/graphql.json', status: 422, ms: 288, bytes: 640, label: 'productSet C3-Z3-SRN',
     request: { headers: { 'content-type': 'application/json' }, body: { variables: { input: { handle: 'c3-z3-srn', files: [] } } } },
     response: { headers: { 'content-type': 'application/json' }, body: { data: { productSet: { userErrors: [{ field: ['files'], message: 'Product needs at least one image' }] } } } } },
   { id: 'c3', when: '17:40', target: 'QuickBooks', method: 'GET', url: 'https://quickbooks.api.intuit.com/v3/company/•••/item?minorversion=75', status: 200, ms: 655, bytes: 18432, label: 'Item sync',
@@ -725,11 +725,11 @@ const FINDINGS = [
   ['Purposeless gold glow', 'Radial gold gradient behind the configurator and website heroes; spotlight that follows the cursor on service cards.', 'Removed. Flat navy, hairline rules, gold only where it means "act here".'],
   ['Marketing slogans in software', '"One system. Every TFRS app." "Built for the call. Installed in Texas." Happy talk on screens people use to do work.', 'Plain statements of what the page does and what the numbers are.'],
   ['Hero with nothing in it', 'The configurator spent 60% of the first screen on a headline. The website hero was a slogan and two buttons.', 'Configurator opens on the vehicle and build number. Website hero shows a real patrol build sheet with part numbers and prices.'],
-  ['Fake-looking data', '"Sample County Sheriff", a scrolling marquee of invented agencies, a "Popular" badge with no basis.', 'Static rows of the 24 brands and 20 agencies already shown on tx1rs.com, plus the real TIPS contract, CAGE code and certifications.'],
+  ['Fake-looking data', '"Sample County Sheriff", a scrolling marquee of invented agencies, a "Popular" badge with no basis.', 'Static rows of the 24 brands and 20 agencies already shown on example.com, plus the real TIPS contract, CAGE code and certifications.'],
   ['Every group is the same rounded card', 'Same radius (8px), same padding, same grey gap on every screen, so density never changes.', 'Radius 6px. Lists and queues are tables and divided rows; cards only where a thing is a thing.'],
   ['Charts titled by type, not finding', '"Quoted value by day" with gold-tinted bar lists that looked like highlighted rows.', 'Chart title states the finding. Bar lists use a thin rule under the row so the number reads first.'],
 ];
-const PAIRS = [['desktop-light-hub', 'Hub dashboard'], ['desktop-dark-website', 'tx1rs.com'], ['desktop-dark-configurator', 'Configurator'], ['desktop-light-reports', 'Reports'], ['desktop-dark-documents', 'Documents'], ['desktop-light-system', 'System page']];
+const PAIRS = [['desktop-light-hub', 'Hub dashboard'], ['desktop-dark-website', 'example.com'], ['desktop-dark-configurator', 'Configurator'], ['desktop-light-reports', 'Reports'], ['desktop-dark-documents', 'Documents'], ['desktop-light-system', 'System page']];
 function Polish({ switcher }) {
   const [pair, setPair] = React.useState(PAIRS[0][0]);
   return (

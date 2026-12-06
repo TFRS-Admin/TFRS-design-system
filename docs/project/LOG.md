@@ -181,3 +181,4 @@
 - Added `template-21st/` (listing text, step list, five 2880x1800 preview images) and `.github/workflows/pages.yml` (publishes the showcase to GitHub Pages). Configurator image path now uses the build base so it works under the Pages sub-path.
 - Verified: `vite build` of the showcase passes with the Pages base; served locally and captured all five screenshots with no page errors. Not verified: the Pages deploy itself (needs Travis to turn Pages on), the full verify scripts (not re-run, only one image path changed).
 - Nothing submitted to 21st.dev. Tier 2 (CI change), needs Travis's approval.
+- Follow-up (Travis): replaced company name, phone, emails, contract number and user name in the showcase with generic demo data and retook the five previews.
