@@ -29,6 +29,9 @@
 **Decisions:** theme.css files are plain :root/.dark (app-ready); the viewer scopes them itself.
 **Follow-ups / needs owner:** republish the viewer artifact after the packs land (one republish).
 **Session notes:** none
+
+---
+
 ## 2026-12-06 — Catalog check in CI (T-026)
 **By:** claude session   **Tasks:** T-026   **PR:** this branch   **Tier:** 2 (CI change)
 **Skills used:** agent-skills:ci-cd-and-automation
