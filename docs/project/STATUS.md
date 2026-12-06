@@ -27,7 +27,6 @@ The design system (colors, type, 55 component files, a showcase) is imported und
 - T-003 waits on the owner approving the design-system spec
 
 ## Needs the owner
-- [ ] Approve the small PR that adds the library catalog check to the automatic checks (T-026, Tier 2).
 - [ ] 21st.dev template: approve the PR, turn on GitHub Pages (Source: GitHub Actions), then submit using `template-21st/SUBMISSION.md`. Also decide a license.
 - [ ] Review the sidebar menu fix PR (side-by-side pictures in the thread), then merge. The v2.0.1 release is created automatically on merge (new release workflow, Tier 2 so it needs his approval).
 
