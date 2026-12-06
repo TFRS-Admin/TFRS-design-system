@@ -15,9 +15,13 @@ export default defineConfig({
       if (!m) return null;
       const src = source.replace(/\\/g, '/'); const root = path.resolve(__dirname, 'src').replace(/\\/g, '/'); // the @ alias may already have turned @/ into the src path
       const spec = src.startsWith('@/hooks/') ? src.slice(2) : src.startsWith(root + '/hooks/') ? src.slice(root.length + 1) : src.startsWith('@/components/') ? src.replace(/^@\/components\/[^/]+\//, '') : src.startsWith(root + '/components/') ? src.slice(root.length + 1).replace(/^components\/[^/]+\//, '') : (['next/image','next/link','next/navigation'].includes(src) ? src : null);
-      if (!spec) return null;
-      const base = path.resolve(__dirname, 'library', m[1], m[2], 'stand-ins', spec);
-      for (const ext of ['', '.tsx', '.ts', '.jsx', '.js', '/index.tsx', '/index.ts']) { if (fs.existsSync(base + ext) && fs.statSync(base + ext).isFile()) return base + ext; }
+      // a helper kept under its full path (for example @/registry/default/ui/other-part) is found by that path
+      const full = src.startsWith('@/') ? src.slice(2) : src.startsWith(root + '/') ? src.slice(root.length + 1) : null;
+      for (const sp of [spec, full]) {
+        if (!sp) continue;
+        const base = path.resolve(__dirname, 'library', m[1], m[2], 'stand-ins', sp);
+        for (const ext of ['', '.tsx', '.ts', '.jsx', '.js', '/index.tsx', '/index.ts']) { if (fs.existsSync(base + ext) && fs.statSync(base + ext).isFile()) return base + ext; }
+      }
       return null;
     } },
     react(), viteSingleFile(),

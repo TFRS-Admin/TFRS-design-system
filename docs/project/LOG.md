@@ -304,3 +304,7 @@
 - 7 Magic UI parts (marquee, shimmer button, animated list, number ticker, terminal, orbiting circles, border beam) and all 121 Kokonut UI parts added under design-system/library/oss-*. Component files are exactly as in the repos; each is its own example or uses the repo's own example.
 - Stand-ins now also cover next/link, next/navigation and @/hooks/*; author-supplied helper files (drawer, dropdown menu, textarea hook) sit in the part's stand-ins/ folder. Magic UI's animation CSS is in library/_shared/magicui.css.
 - Installed vaul. Check passes, viewer builds, no page errors.
+
+## 2026-12-06: Second batch of open-source parts
+- Added all 33 Motion Primitives and all 141 Cult UI parts (344 parts in the viewer). Components untouched; helpers are the authors' own files in each part's stand-ins/ folder; five parts have a small viewer example written because the repo has none (marked in their notes). Two Cult UI parts show the component alone because their example needs a file the repo does not contain.
+- Installed packages the parts need (hugeicons, paper-design shaders-react, three, jotai, cobe, react-player 2, embla, radix extras, next-themes and others). Viewer builds; only missing repo pictures show errors (listed in library/_media/MANIFEST.md).
