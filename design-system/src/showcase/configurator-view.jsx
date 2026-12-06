@@ -38,11 +38,11 @@ export function ConfiguratorView({ actions }) {
   return (
     <div className="dark flex min-h-screen flex-col lg:h-screen bg-background text-foreground">
       <header className="flex h-14 shrink-0 items-center gap-6 border-b px-4 md:px-6">
-        <span className="flex shrink-0 items-center gap-2 font-display text-base font-bold uppercase tracking-[0.03em]"><span aria-hidden className="size-6 rounded-sm bg-destructive" /><span className="hidden sm:inline">Texas First Response</span></span>
+        <span className="flex shrink-0 items-center gap-2 font-display text-base font-bold uppercase tracking-[0.03em]"><span aria-hidden className="size-6 rounded-sm bg-destructive" /><span className="hidden sm:inline">Acme Fleet</span></span>
         <div role="tablist" aria-label="Vertical" className="flex min-w-0 gap-1 overflow-x-auto">
           {VERTICALS.map((v) => <button key={v} role="tab" aria-selected={vertical === v} onClick={() => setVertical(v)} className={cn('h-14 shrink-0 whitespace-nowrap border-b-2 px-3 text-sm font-medium outline-none focus-visible:ring-2 focus-visible:ring-ring', vertical === v ? 'border-primary text-foreground' : 'border-transparent text-muted-foreground hover:text-foreground')}>{v}</button>)}
         </div>
-        <div className="ml-auto flex shrink-0 items-center gap-2">{actions}<span className="hidden text-sm text-muted-foreground lg:inline">(832) 225-2838</span></div>
+        <div className="ml-auto flex shrink-0 items-center gap-2">{actions}<span className="hidden text-sm text-muted-foreground lg:inline">(555) 010-0100</span></div>
       </header>
       <div className="grid min-h-0 min-w-0 flex-1 lg:grid-cols-[minmax(0,1fr)_30rem]">
         <section aria-label="Vehicle" className="flex min-h-0 min-w-0 flex-col gap-3 p-4 md:p-5">
@@ -55,7 +55,7 @@ export function ConfiguratorView({ actions }) {
             </div>
           </div>
           <figure className="relative h-64 min-h-0 flex-1 overflow-hidden rounded-xl sm:h-80 lg:h-auto bg-stage text-stage-foreground shadow-card">
-            <img src={`/stage/tahoe-${view}-${paint}.webp`} alt={`2027 Chevrolet Tahoe PPV, ${view} view, ${swatches.find((s) => s[0] === paint)[1]}`} className="absolute inset-0 size-full scale-[1.3] object-contain" />
+            <img src={`${import.meta.env.BASE_URL}stage/tahoe-${view}-${paint}.webp`} alt={`2027 Chevrolet Tahoe PPV, ${view} view, ${swatches.find((s) => s[0] === paint)[1]}`} className="absolute inset-0 size-full scale-[1.3] object-contain" />
             <button type="button" className="absolute left-3 top-3 rounded-md bg-card/95 px-3 py-1.5 text-xs font-semibold text-foreground shadow-card">Lighting: red / blue · <span className="underline">Change</span></button>
             <span className="absolute right-4 top-14 hidden rounded-md sm:top-4 sm:block bg-card/95 px-3 py-1.5 text-xs font-semibold text-foreground shadow-card">2027 Chevrolet Tahoe PPV / SSV · {swatches.find((s) => s[0] === paint)[1]}</span>
           </figure>

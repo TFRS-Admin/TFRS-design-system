@@ -23,6 +23,7 @@
 | T-016 | Tag v2.0.0 and publish the changelog | P-002 | 1 | T-015 | done | | Release v2.0.0 exists | Travis published it 2026-12-03 23:23 UTC; tag points at 8658d8e (verified) |
 | T-017 | v2.1.0: kanban, calendar, Gantt for the Employee Portal | P-002 | 2 | T-016 | todo | | Each passes the gates; jobs board performance check | Needed only by the website Employee Portal |
 | T-018 | Sidebar menu fix to match Travis's GHL recording (v2.0.1) | P-002 | 1 | T-016 | doing | | Three levels, one Recents list, flat rows; verify-shell green; Travis confirms the look | PR #5. Release v2.0.1 is created automatically on merge (release workflow); apps on v2.0.0 re-run install-into-app.sh |
+| T-019 | Prepare repo for 21st.dev template listing (demo site workflow, previews, listing text) | P-002 | 2 | T-016 | review | | Template-21st/SUBMISSION.md has every field; Pages demo URL loads after owner steps | Adds CI workflow (Tier 2). Not submitted to 21st.dev; owner submits |
 
 ## Rules
 - Rows are in the order to work on them. `Depends on` is `none` or a comma-separated list of task IDs.
