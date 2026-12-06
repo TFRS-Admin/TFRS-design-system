@@ -1,0 +1,38 @@
+{
+  "name": "TFRS design system",
+  "status": "v2.0.1, approved",
+  "description": "Navy and gold, Archivo type, sentence-case labels, raised white cards. The source of truth for the ops hub, the website and the configurator.",
+  "path": "design-system/ (rules in DESIGN.md and DESIGN-COMPONENTS.md)",
+  "colors": [
+    {
+      "name": "Navy 900",
+      "value": "#111c2a"
+    },
+    {
+      "name": "Navy 950",
+      "value": "#0a1018"
+    },
+    {
+      "name": "Gold 500",
+      "value": "#c9a84c"
+    },
+    {
+      "name": "Red 600 (emergency only)",
+      "value": "#c00a14"
+    },
+    {
+      "name": "Background",
+      "value": "#f8f8f7"
+    }
+  ],
+  "fonts": [
+    "Archivo (UI)",
+    "Archivo Narrow (display)",
+    "JetBrains Mono (numbers)"
+  ],
+  "uses": [
+    "Ops hub",
+    "tx1rs.com website",
+    "Vehicle configurator"
+  ]
+}

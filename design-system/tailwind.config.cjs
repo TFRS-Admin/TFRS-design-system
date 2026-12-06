@@ -4,7 +4,7 @@ const pair = (n) => ({ DEFAULT: c(n), foreground: c(`${n}-foreground`) });
 const status = (n) => ({ DEFAULT: c(n), subtle: c(`${n}-subtle`), text: c(`${n}-text`) });
 module.exports = {
   darkMode: ['class'],
-  content: ['./index.html', './src/**/*.{js,jsx,ts,tsx}'],
+  content: ['./index.html', './viewer.html', './src/**/*.{js,jsx,ts,tsx}', './library/**/*.{js,jsx,ts,tsx}'],
   theme: {
     container: { center: true, padding: '1.5rem', screens: { '2xl': '1400px' } },
     extend: {

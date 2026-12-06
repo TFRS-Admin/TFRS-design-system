@@ -25,6 +25,7 @@
 | T-018 | Sidebar menu fix to match Travis's GHL recording (v2.0.1) | P-002 | 1 | T-016 | doing | | Three levels, one Recents list, flat rows; verify-shell green; Travis confirms the look | PR #5. Release v2.0.1 is created automatically on merge (release workflow); apps on v2.0.0 re-run install-into-app.sh |
 | T-019 | Prepare repo for 21st.dev template listing (demo site workflow, previews, listing text) | P-002 | 2 | T-016 | review | | Template-21st/SUBMISSION.md has every field; Pages demo URL loads after owner steps | Adds CI workflow (Tier 2). Not submitted to 21st.dev; owner submits |
 | T-020 | Component library page in the showcase: every component by name with a live example, search, groups, light and dark | P-002 | 1 | T-016 | review | | Page opens at `#library`, shows 64 entries, no console errors | Optional later: publish to a 21st.dev team library (needs paid team plan and API key) |
+| T-021 | Private viewer: saved library folder, design systems list, check script | P-002 | 1 | T-020 | review | | `npm run viewer` shows 3 tabs; `npm run check:library` passes; public showcase build has no library code | Paid components must stay private; installing their packages is Tier 2 |
 
 ## Rules
 - Rows are in the order to work on them. `Depends on` is `none` or a comma-separated list of task IDs.

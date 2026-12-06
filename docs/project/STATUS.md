@@ -19,7 +19,7 @@ The design system (colors, type, 55 component files, a showcase) is imported und
 - **Preview link:** https://claude.ai/artifact/QmwGoEk5wrEtCghcLtdN4x (showcase, version 6)
 
 ## In progress
-- T-020 Component library page in the showcase (PR open, waiting for Travis to look)
+- T-020 Component library page and T-021 private viewer (PR #7 open, waiting for Travis to look)
 
 ## Blocked or waiting
 - T-003 waits on the owner approving the design-system spec

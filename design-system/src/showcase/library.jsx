@@ -62,6 +62,7 @@ import { Stepper } from '@/components/tfrs/stepper';
 import { TagInput } from '@/components/tfrs/tag-input';
 import { TreeBrowser } from '@/components/tfrs/tree-browser';
 import { ListPage, RecordPage, BoardPage } from '@/components/tfrs/templates';
+import { cn } from '@/lib/utils';
 import { SKUS, QUEUE } from './data';
 
 /* ---- sample data (demo only, no real customers) ---- */
@@ -193,39 +194,78 @@ export const ENTRIES = [
 
 const GROUP_ORDER = ['Actions and status', 'Forms', 'Overlays', 'Structure', 'Data and boards', 'Configurator'];
 
-export function LibraryView({ actions }) {
+class Guard extends React.Component {
+  state = { err: null };
+  static getDerivedStateFromError(err) { return { err }; }
+  render() {
+    if (this.state.err) return <Alert variant="danger" title="This component could not be shown">{String(this.state.err.message || this.state.err)}. Usually a package it needs is not installed yet; ask Claude to run the library check.</Alert>;
+    return this.props.children;
+  }
+}
+
+function ComponentCards({ entries, empty }) {
+  if (!entries.length) return empty;
+  return entries.map((e) => (
+    <Card key={e.id} id={e.id} className="scroll-mt-32">
+      <CardHeader className="pb-3">
+        <div className="flex flex-wrap items-center gap-2"><CardTitle as="h3" className="text-base">{e.name}</CardTitle>{e.badges}</div>
+        <CardDescription>{e.blurb}</CardDescription>
+        <code className="w-fit rounded bg-muted px-1.5 py-0.5 font-mono text-2xs text-muted-foreground">{e.path}</code>
+      </CardHeader>
+      <CardContent className={cn('flex flex-wrap items-start gap-3 overflow-x-auto', e.dark && 'dark rounded-b-lg bg-background text-foreground')}><Guard><React.Suspense fallback={<Skeleton className="h-24 w-full" />}>{e.demo()}</React.Suspense></Guard></CardContent>
+    </Card>
+  ));
+}
+
+/* saved: [{ source, folder, meta, Preview }] from the library/ folder; systems: [{ id, ...system.json }] */
+export function LibraryView({ actions, saved = [], systems = [] }) {
   const [q, setQ] = React.useState('');
+  const [tab, setTab] = React.useState('built-in');
   const [group, setGroup] = React.useState('All');
-  const list = ENTRIES.filter((e) => (group === 'All' || e.group === group) && (!q || `${e.name} ${e.blurb} ${e.path}`.toLowerCase().includes(q.toLowerCase())));
+  const [src, setSrc] = React.useState('All');
+  const has = (e, t) => `${e.name} ${e.blurb} ${e.path} ${t || ''}`.toLowerCase().includes(q.toLowerCase());
+  const list = ENTRIES.filter((e) => (group === 'All' || e.group === group) && (!q || has(e)));
+  const savedEntries = saved.map((c) => ({
+    id: `saved-${c.source}-${c.folder}`, name: c.meta.name || c.folder, path: `library/${c.source}/${c.folder}/`, dark: c.meta.bg === 'dark',
+    blurb: c.meta.notes || 'No notes yet.', tags: (c.meta.tags || []).join(' '), source: c.source,
+    badges: <>{c.meta.source && <Badge variant="neutral">{c.meta.source}</Badge>}{c.meta.license && <Badge variant={/paid|commercial/i.test(c.meta.license) ? 'warning' : 'success'}>{c.meta.license}</Badge>}{(c.meta.tags || []).map((t) => <Badge key={t} variant="neutral">{t}</Badge>)}</>,
+    demo: () => <c.Preview />,
+  }));
+  const sources = [...new Set(savedEntries.map((e) => e.source))];
+  const savedList = savedEntries.filter((e) => (src === 'All' || e.source === src) && (!q || has(e, e.tags)));
+  const tabs = [['built-in', `TFRS parts (${ENTRIES.length})`], ...(saved.length || systems.length ? [['saved', `Saved library (${saved.length})`], ['systems', `Design systems (${systems.length})`]] : [])];
   return (
     <div className="min-h-screen bg-background">
       <header className="sticky top-0 z-30 border-b bg-background/95 backdrop-blur">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-3 px-4 py-3 md:px-8">
-          <div className="mr-2"><p className="type-eyebrow">TFRS design system</p><h1 className="text-lg font-semibold">Component library <span className="font-normal text-muted-foreground">· {ENTRIES.length} entries</span></h1></div>
-          <div className="relative ml-auto w-full sm:w-64"><Search className="pointer-events-none absolute left-2.5 top-2.5 size-4 text-muted-foreground" aria-hidden /><Input aria-label="Search components" className="pl-8" placeholder="Search components" value={q} onChange={(e) => setQ(e.target.value)} /></div>
-          {actions}
+          <div className="mr-2"><p className="type-eyebrow">TFRS design systems and component library</p><h1 className="text-lg font-semibold">Component library</h1></div>
+          {tab !== 'systems' && <div className="relative ml-auto w-full sm:w-64"><Search className="pointer-events-none absolute left-2.5 top-2.5 size-4 text-muted-foreground" aria-hidden /><Input aria-label="Search components" className="pl-8" placeholder="Search components" value={q} onChange={(e) => setQ(e.target.value)} /></div>}
+          <div className={cn('flex items-center gap-2', tab === 'systems' && 'ml-auto')}>{actions}</div>
         </div>
-        <nav aria-label="Component groups" className="mx-auto flex max-w-6xl gap-1 overflow-x-auto px-4 pb-2 md:px-8">
-          {['All', ...GROUP_ORDER].map((g) => <Button key={g} size="sm" variant={group === g ? 'secondary' : 'ghost'} aria-pressed={group === g} onClick={() => setGroup(g)}>{g}</Button>)}
+        <nav aria-label="Library sections" className="mx-auto flex max-w-6xl gap-1 overflow-x-auto px-4 pb-2 md:px-8">
+          {tabs.length > 1 && tabs.map(([id, label]) => <Button key={id} size="sm" variant={tab === id ? 'default' : 'outline'} aria-pressed={tab === id} onClick={() => setTab(id)}>{label}</Button>)}
+          {tab === 'built-in' && ['All', ...GROUP_ORDER].map((g) => <Button key={g} size="sm" variant={group === g ? 'secondary' : 'ghost'} aria-pressed={group === g} onClick={() => setGroup(g)}>{g}</Button>)}
+          {tab === 'saved' && ['All', ...sources].map((g) => <Button key={g} size="sm" variant={src === g ? 'secondary' : 'ghost'} aria-pressed={src === g} onClick={() => setSrc(g)}>{g}</Button>)}
         </nav>
       </header>
       <main className="mx-auto grid max-w-6xl gap-6 px-4 py-6 md:px-8">
-        {list.length === 0 && <EmptyState icon={<Search />} title="No component matches" description="Try a shorter word, like “table” or “quote”." />}
-        {GROUP_ORDER.filter((g) => list.some((e) => e.group === g)).map((g) => (
+        {tab === 'built-in' && (list.length === 0 ? <EmptyState icon={<Search />} title="No component matches" description="Try a shorter word, like “table” or “quote”." /> : GROUP_ORDER.filter((g) => list.some((e) => e.group === g)).map((g) => (
           <section key={g} aria-labelledby={`g-${g}`} className="grid gap-4">
             <h2 id={`g-${g}`} className="type-h1">{g}</h2>
-            {list.filter((e) => e.group === g).map((e) => (
-              <Card key={e.id} id={e.id} className="scroll-mt-32">
-                <CardHeader className="pb-3">
-                  <CardTitle as="h3" className="text-base">{e.name}</CardTitle>
-                  <CardDescription>{e.blurb}</CardDescription>
-                  <code className="w-fit rounded bg-muted px-1.5 py-0.5 font-mono text-2xs text-muted-foreground">{e.path}</code>
-                </CardHeader>
-                <CardContent className="flex flex-wrap items-start gap-3 overflow-x-auto">{e.demo()}</CardContent>
-              </Card>
-            ))}
+            <ComponentCards entries={list.filter((e) => e.group === g)} />
           </section>
-        ))}
+        )))}
+        {tab === 'saved' && <ComponentCards entries={savedList} empty={<EmptyState icon={<Boxes />} title="Nothing saved here yet" description="Save a component under library/<where it came from>/<its name>/ and it shows up here after the next viewer update." />} />}
+        {tab === 'systems' && (systems.length === 0 ? <EmptyState icon={<Boxes />} title="No design systems listed" description="Add systems/<name>/system.json." /> : systems.map((sys) => (
+          <Card key={sys.id}>
+            <CardHeader><div className="flex flex-wrap items-center gap-2"><CardTitle as="h2">{sys.name}</CardTitle>{sys.status && <Badge variant="neutral">{sys.status}</Badge>}</div><CardDescription>{sys.description}</CardDescription><code className="w-fit rounded bg-muted px-1.5 py-0.5 font-mono text-2xs text-muted-foreground">{sys.path}</code></CardHeader>
+            <CardContent className="grid gap-4">
+              {sys.colors?.length > 0 && <div><p className="mb-2 text-sm font-medium">Colors</p><ul className="flex flex-wrap gap-3">{sys.colors.map((c) => <li key={c.name} className="w-24 text-xs"><div className="h-12 rounded-md border" style={{ background: c.value }} /><p className="mt-1 font-medium">{c.name}</p><p className="font-mono text-muted-foreground">{c.value}</p></li>)}</ul></div>}
+              {sys.fonts?.length > 0 && <div><p className="mb-1 text-sm font-medium">Type</p><p className="text-sm text-muted-foreground">{sys.fonts.join(' · ')}</p></div>}
+              {sys.uses?.length > 0 && <div><p className="mb-1 text-sm font-medium">Used by</p><p className="text-sm text-muted-foreground">{sys.uses.join(' · ')}</p></div>}
+            </CardContent>
+          </Card>
+        )))}
       </main>
     </div>
   );
