@@ -37,7 +37,7 @@
 | `oss-eldoraui/svg-ripple-effect` | Svg Ripple Effect | react | none | 7 |  | yes |  |  | MIT |
 | `oss-fancy/background-animated-gradient-with-svg` | Animated Gradient With Svg | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-fancy/background-pixel-trail` | Pixel Trail | react | none | 0 |  | yes |  | stand-ins | MIT |
-| `oss-fancy/physics-elastic-line` | Elastic Line | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-fancy/physics-elastic-line` | Elastic Line | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-hyperui/application-grids-1` | Application Grids 1 | html | none | 2 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/application-grids-10` | Application Grids 10 | html | none | 2 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/application-grids-2` | Application Grids 2 | html | none | 2 |  |  |  | tailwind-4 | MIT |
@@ -76,7 +76,7 @@
 | `oss-smoothui/shader-reveal-transition` | Shader Reveal Transition | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-smoothui/shader-reveal-wipe-transition` | Shader Reveal Wipe Transition | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-smoothui/shader-tint` | Shader Tint | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
-| `oss-smoothui/siri-orb` | Siri Orb | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/siri-orb` | Siri Orb | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-tailark/dusk-page-eight` | Dusk page eight | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-tailark/dusk-page-five` | Dusk page five | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-tailark/dusk-page-four` | Dusk page four | react | none | 0 |  |  |  | stand-ins | MIT |
@@ -118,12 +118,12 @@
 | `oss-cult-ui/svg-shapes` | Svg Shapes | react | shadcn | 0 | yes |  |  |  | MIT |
 | `oss-cult-ui/svg-shapes-animated` | Svg Shapes Animated | react | shadcn | 0 | yes | yes |  |  | MIT |
 | `oss-daisyui/swap-swap-volume-icons` | Swap: Swap volume icons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
-| `oss-fancy/blocks-element-along-svg-path` | Element Along Svg Path | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-fancy/blocks-marquee-along-svg-path` | Marquee Along Svg Path | react | none | 0 |  |  |  |  | MIT |
+| `oss-fancy/blocks-element-along-svg-path` | Element Along Svg Path | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-fancy/blocks-marquee-along-svg-path` | Marquee Along Svg Path | react | none | 0 |  | yes |  |  | MIT |
 | `oss-fancy/filter-gooey-svg-filter` | Gooey Svg Filter | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-fancy/filter-pixelate-svg-filter` | Pixelate Svg Filter | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-smoothui/morph-icon` | Morph Icon | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/squircle` | Squircle | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
-| `oss-smoothui/svg-clip-mask` | Svg Clip Mask | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-smoothui/svg-draw-on-scroll` | Svg Draw On Scroll | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/svg-clip-mask` | Svg Clip Mask | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-smoothui/svg-draw-on-scroll` | Svg Draw On Scroll | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-uilayouts/glassmorphism-mobile-icons` | Glassmorphism Mobile Icons | react | none | 0 |  |  |  | stand-ins | MIT |

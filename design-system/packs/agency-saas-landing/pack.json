@@ -1,0 +1,112 @@
+{
+  "id": "agency-saas-landing",
+  "name": "Agency SaaS landing page",
+  "for": "A marketing site for a software product or agency service: one long page from top bar to footer.",
+  "app": "base44",
+  "system": "neutral",
+  "rules": {
+    "colors": [
+      "shadcn"
+    ],
+    "fits": [
+      "ready",
+      "swap"
+    ],
+    "primitives": [
+      "Radix",
+      "cmdk",
+      "Vaul"
+    ]
+  },
+  "slots": [
+    {
+      "role": "Top bar",
+      "slot": "navbar",
+      "pick": "oss-smoothui/floating-navbar",
+      "alternates": [
+        "oss-launch-ui/ui-navigation-menu",
+        "21st-ln-dev7/dorpdown-navigation"
+      ]
+    },
+    {
+      "role": "Hero",
+      "slot": "hero",
+      "pick": "oss-launch-ui/sections-hero-default",
+      "alternates": [
+        "oss-shadcn-ui-blocks/hero-06"
+      ]
+    },
+    {
+      "role": "Client logos",
+      "slot": "logo-cloud",
+      "pick": "oss-shadcn-ui-blocks/logo-cloud-03",
+      "alternates": [
+        "oss-shadcn-ui-blocks/logo-cloud-07",
+        "oss-launch-ui/ui-logo"
+      ]
+    },
+    {
+      "role": "Features",
+      "slot": "features",
+      "pick": "oss-shadcn-ui-blocks/features-08",
+      "alternates": [
+        "oss-shadcn-ui-blocks/features-13",
+        "oss-tailark/mist-features-two",
+        "21st-emiralbayrak038/animated-bento-features"
+      ]
+    },
+    {
+      "role": "Numbers",
+      "slot": "stats-section",
+      "pick": "oss-shadcn-ui-blocks/stats-03",
+      "alternates": [
+        "oss-shadcn-ui-blocks/stats-06",
+        "oss-tailark/mist-stats-four"
+      ]
+    },
+    {
+      "role": "Testimonials",
+      "slot": "testimonials",
+      "pick": "oss-shadcn-ui-blocks/testimonials-05",
+      "alternates": [
+        "oss-shadcn-ui-blocks/testimonials-07",
+        "oss-tailark/mist-testimonials-one"
+      ]
+    },
+    {
+      "role": "Pricing",
+      "slot": "pricing",
+      "pick": "oss-launch-ui/sections-pricing-default",
+      "alternates": [
+        "oss-shadcn-ui-blocks/pricing-04",
+        "oss-shadcn-ui-blocks/pricing-06"
+      ]
+    },
+    {
+      "role": "FAQ",
+      "slot": "faq",
+      "pick": "oss-shadcn-ui-blocks/faq-01",
+      "alternates": [
+        "oss-shadcn-ui-blocks/faq-07",
+        "oss-shadcn-ui-blocks/faq-11"
+      ]
+    },
+    {
+      "role": "Call to action",
+      "slot": "cta",
+      "pick": "oss-shadcn-ui-blocks/cta-01",
+      "alternates": [
+        "oss-shadcn-ui-blocks/cta-04"
+      ]
+    },
+    {
+      "role": "Footer",
+      "slot": "footer",
+      "pick": "oss-launch-ui/sections-footer-default",
+      "alternates": [
+        "21st-mohammadshehadeh/rounded-top-footer",
+        "oss-launch-ui/ui-footer"
+      ]
+    }
+  ]
+}

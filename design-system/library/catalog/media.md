@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `21st-reacthive/arc-gallery` | Arc Gallery (WebGL swell carousel) | react | none | 2 |  |  |  |  | MIT |
 | `21st-ruixen.ui/coverflow-carousel` | Coverflow Carousel | react | shadcn | 0 | yes |  |  |  | MIT |
-| `oss-cult-ui/three-d-carousel` | Three D Carousel | react | none | 8 |  |  |  |  | MIT |
+| `oss-cult-ui/three-d-carousel` | Three D Carousel | react | none | 8 |  | yes |  |  | MIT |
 | `oss-daisyui/carousel-carousel-with-full-width-items` | Carousel: Carousel with full width items | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/carousel-carousel-with-half-width-items` | Carousel: Carousel with half width items | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/carousel-full-bleed-carousel` | Carousel: Full-bleed carousel | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
@@ -16,34 +16,34 @@
 | `oss-daisyui/carousel-snap-to-end` | Carousel: Snap to end | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/carousel-snap-to-start-default` | Carousel: Snap to start (default) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/carousel-vertical-carousel` | Carousel: Vertical carousel | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
-| `oss-diceui/angle-slider` | Angle Slider | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-diceui/angle-slider` | Angle Slider | react | none | 0 |  |  | Radix | stand-ins | MIT |
 | `oss-diceui/presentation` | Presentation | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-diceui/slider` | Slider | react | none | 0 |  |  | Radix |  | MIT |
 | `oss-eldoraui/multi-direction-slide-text` | Multi Direction Slide Text | react | none | 0 |  | yes |  |  | MIT |
 | `oss-eldoraui/testimonal-slider` | Testimonal Slider | react | none | 12 |  |  | Headless UI | nextjs, stand-ins | MIT |
-| `oss-fancy/blocks-simple-carousel` | Simple Carousel | react | none | 0 |  |  |  |  | MIT |
-| `oss-fancy/carousel-box-carousel` | Box Carousel | react | none | 4 |  |  |  | stand-ins | MIT |
+| `oss-fancy/blocks-simple-carousel` | Simple Carousel | react | none | 0 |  | yes |  |  | MIT |
+| `oss-fancy/carousel-box-carousel` | Box Carousel | react | none | 4 |  | yes |  | stand-ins | MIT |
 | `oss-flowbite-react/carousel` | Flowbite React: Carousel | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-intentui/components-ui-carousel` | Components Ui Carousel | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-intentui/components-ui-color-slider` | Components Ui Color Slider | react | shadcn | 1 |  |  |  | stand-ins | MIT |
-| `oss-intentui/components-ui-slider` | Components Ui Slider | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-intentui/components-ui-color-slider` | Components Ui Color Slider | react | shadcn | 1 |  |  | React Aria | stand-ins | MIT |
+| `oss-intentui/components-ui-slider` | Components Ui Slider | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
 | `oss-kokonutui/liquid-slider` | Liquid Slider | react | none | 22 |  |  |  |  | MIT |
-| `oss-kokonutui/slide-to-confirm` | Slide to Confirm | react | none | 24 |  |  |  |  | MIT |
+| `oss-kokonutui/slide-to-confirm` | Slide to Confirm | react | none | 24 |  | yes |  |  | MIT |
 | `oss-motion-primitives/carousel` | Carousel | react | none | 12 |  | yes |  |  | MIT |
 | `oss-motion-primitives/infinite-slider` | Infinite Slider | react | none | 0 |  | yes |  |  | MIT |
 | `oss-shadcn-ui-blocks/carousel-block-01` | Carousel Block 01 | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
 | `oss-shadcn-ui-blocks/carousel-block-02` | Carousel Block 02 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 | `oss-smoothui/apple-invites` | Apple Invites | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-smoothui/coverflow-carousel` | Coverflow Carousel | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
-| `oss-smoothui/exposure-slider` | Exposure Slider | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
-| `oss-smoothui/infinite-slider` | Infinite Slider | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/exposure-slider` | Exposure Slider | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
+| `oss-smoothui/infinite-slider` | Infinite Slider | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/line-by-line-slide` | Line By Line Slide | react | none | 0 |  | yes |  | stand-ins | MIT |
-| `oss-smoothui/power-off-slide` | Power Off Slide | react | shadcn | 1 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/power-off-slide` | Power Off Slide | react | shadcn | 1 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/short-slide-down` | Short Slide Down | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/short-slide-right` | Short Slide Right | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/slider` | Slider | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-tailgrids/carousel` | Carousel | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
-| `oss-tailgrids/slider` | Slider | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailgrids/slider` | Slider | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-tremor/slider` | Slider | react | none | 14 |  |  | Radix | stand-ins | Apache-2.0 |
 | `oss-uilayouts/carousel-align-slider` | Carousel Align Slider | react | none | 6 |  |  |  | nextjs, stand-ins | MIT |
 | `oss-uilayouts/carousel-autoscroll-slider` | Carousel Autoscroll Slider | react | none | 4 |  |  |  | stand-ins | MIT |
@@ -54,7 +54,7 @@
 | `oss-uilayouts/carousel-framer-framer-autoplay` | Carousel Framer Framer Autoplay | react | daisyui | 2 |  | yes |  |  | MIT |
 | `oss-uilayouts/carousel-framer-framer-drag-sliding-carousel` | Carousel Framer Framer Drag Sliding Carousel | react | none | 0 |  | yes |  | nextjs, stand-ins | MIT |
 | `oss-uilayouts/carousel-framer-framer-draggable-carousel` | Carousel Framer Framer Draggable Carousel | react | none | 0 |  | yes |  |  | MIT |
-| `oss-uilayouts/carousel-framer-framer-moveable-thumnbails` | Carousel Framer Framer Moveable Thumnbails | react | none | 0 |  |  |  |  | MIT |
+| `oss-uilayouts/carousel-framer-framer-moveable-thumnbails` | Carousel Framer Framer Moveable Thumnbails | react | none | 0 |  | yes |  |  | MIT |
 | `oss-uilayouts/carousel-framer-framer-multi-carousel` | Carousel Framer Framer Multi Carousel | react | daisyui | 2 |  | yes |  |  | MIT |
 | `oss-uilayouts/carousel-framer-framer-normal-carousel` | Carousel Framer Framer Normal Carousel | react | none | 0 |  | yes |  |  | MIT |
 | `oss-uilayouts/carousel-framer-framer-thumnbails` | Carousel Framer Framer Thumnbails | react | none | 0 |  | yes |  |  | MIT |
@@ -85,17 +85,17 @@
 | `oss-kibo/image-crop` | Image Crop | react | none | 0 |  |  | Radix | stand-ins | MIT |
 | `oss-kibo/image-zoom` | Image Zoom | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 | `oss-kokonutui/focal-point-picker` | Focal Point Picker | react | none | 24 |  |  |  | nextjs, stand-ins | MIT |
-| `oss-kokonutui/photo-straighten` | Photo Straighten | react | none | 37 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-kokonutui/photo-straighten` | Photo Straighten | react | none | 37 |  | yes |  | nextjs, stand-ins | MIT |
 | `oss-prompt-kit/prompt-kit-image` | Prompt Kit Image | react | none | 2 |  |  |  | stand-ins | MIT |
 | `oss-smoothui/cursor-image-trail` | Cursor Image Trail | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/dither-image` | Dither Image | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
-| `oss-smoothui/image-generation-panel` | Image Generation Panel | react | shadcn | 2 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/image-generation-panel` | Image Generation Panel | react | shadcn | 2 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/image-metadata-preview` | Image Metadata Preview | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-smoothui/interactive-image-selector` | Interactive Image Selector | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-smoothui/orbital-image-wheel` | Orbital Image Wheel | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/photo-stack` | Photo Stack | react | none | 3 |  | yes |  | stand-ins | MIT |
-| `oss-smoothui/phototab` | Phototab | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
-| `oss-smoothui/scroll-image-reveal` | Scroll Image Reveal | react | none | 2 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/phototab` | Phototab | react | shadcn | 0 | yes | yes | Radix | stand-ins | MIT |
+| `oss-smoothui/scroll-image-reveal` | Scroll Image Reveal | react | none | 2 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/shader-reveal-zoom-transition` | Shader Reveal Zoom Transition | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-uilayouts/image-reveal-image-reveal` | Image Reveal Image Reveal | react | shadcn | 0 | yes | yes |  |  | MIT |
 | `oss-uilayouts/image-reveal-index` | Image Reveal Index | react | shadcn | 1 |  |  |  | stand-ins | MIT |
@@ -110,7 +110,7 @@
 | `oss-cult-ui/bg-media` | Bg Media | react | none | 3 |  |  |  |  | MIT |
 | `oss-cult-ui/hover-video-player` | Hover Video Player | react | shadcn | 12 |  | yes | Radix | nextjs, stand-ins | MIT |
 | `oss-cult-ui/youtube-video-player` | Youtube Video Player | react | shadcn | 0 | yes | yes |  |  | MIT |
-| `oss-diceui/media-player` | Media Player | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-diceui/media-player` | Media Player | react | none | 0 |  |  | Radix | stand-ins | MIT |
 | `oss-fancy/blocks-media-between-text` | Media Between Text | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-hyperui/application-media-1` | Application Media 1 | html | none | 5 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/application-media-1-dark` | Application Media 1 Dark | html | none | 10 |  |  |  | tailwind-4 | MIT |
@@ -127,5 +127,5 @@
 | `oss-kibo/reel` | Reel | react | none | 0 |  | yes | Radix |  | MIT |
 | `oss-kibo/video-player` | Video Player | react | shadcn | 0 | yes |  |  |  | MIT |
 | `oss-kokonutui/synced-transcript` | Synced Transcript | react | none | 50 |  |  |  |  | MIT |
-| `oss-smoothui/breakable-vinyl` | Breakable Vinyl | react | shadcn | 17 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/breakable-vinyl` | Breakable Vinyl | react | shadcn | 17 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/video-ambient` | Video Ambient | react | none | 0 |  | yes |  | stand-ins | MIT |

@@ -20,6 +20,19 @@
 
 
 
+
+## 2026-12-06 — Packs, kits and the Packs tab (T-030 to T-032)
+**By:** claude session   **Tasks:** T-030, T-031, T-032   **PR:** this branch   **Tier:** 1 (catalog data, viewer, docs; the workflow edit only adds the pack rebuild to the step Travis approved in #29)
+**Skills used:** agent-skills:incremental-implementation, tfrs-core:tfrs-design-system
+**What happened (plain English):** Five packs of parts that work together (one pick and alternates per slot, one family rule each: color system, Base44 fit, headless library) and two kits (TFRS ops hub, restaurant client) that tie a design system, packs, templates and steps to one app. npm run packs checks them against the catalog and writes a readable summary per pack and kit. The viewer has a Packs tab. The auto-update workflow now also refreshes pack and kit summaries. Fixed the catalog missing imports written over several lines (motion parts were showing no packages); Base44 ratings now: ready 666, swap 379, packages 325, adapt 376, convert 1,479.
+**Verification:** check:packs passes on the real packs and failed as expected on a pack naming a part that does not exist; the first run also caught 6 real rule breaks (fixed). check:catalog and check:library pass. Viewer build and Packs tab: see the next entry or PR.
+**Rollback target:** not applicable
+**Decisions:** Packs list "import swaps" (motion to framer-motion) separately from packages to install.
+**Follow-ups / needs owner:** gaps logged in ds-gap-list.md (food menu, map, shadcn stat card). check-library.mjs has the same one-line import pattern; it may miss packages imported over several lines.
+**Session notes:** none
+
+---
+
 ## 2026-12-06 — Color switch: theme files and viewer switch (T-029)
 **By:** claude session   **Tasks:** T-029   **PR:** this branch   **Tier:** 1 (viewer and docs)
 **Skills used:** design-how-token-mapping, tfrs-core:tfrs-design-system

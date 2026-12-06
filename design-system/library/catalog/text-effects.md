@@ -47,9 +47,9 @@
 | `oss-eldoraui/word-pull-up-text` | Word Pull Up Text | react | none | 0 |  | yes |  |  | MIT |
 | `oss-expansions/ui-blockquote` | Ui Blockquote | react | none | 4 |  |  |  | stand-ins | MIT |
 | `oss-expansions/ui-typewriter` | Ui Typewriter | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-fancy/text-basic-number-ticker` | Basic Number Ticker | react | none | 0 |  |  |  |  | MIT |
+| `oss-fancy/text-basic-number-ticker` | Basic Number Ticker | react | none | 0 |  | yes |  |  | MIT |
 | `oss-fancy/text-breathing-text` | Breathing Text | react | none | 0 |  | yes |  |  | MIT |
-| `oss-fancy/text-letter-3d-swap` | Letter 3d Swap | react | none | 0 |  |  |  |  | MIT |
+| `oss-fancy/text-letter-3d-swap` | Letter 3d Swap | react | none | 0 |  | yes |  |  | MIT |
 | `oss-fancy/text-letter-swap-forward-anim` | Letter Swap Forward Anim | react | none | 0 |  | yes |  |  | MIT |
 | `oss-fancy/text-letter-swap-pingpong-anim` | Letter Swap Pingpong Anim | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-fancy/text-random-letter-swap-forward-anim` | Random Letter Swap Forward Anim | react | none | 0 |  | yes |  | stand-ins | MIT |
@@ -58,13 +58,13 @@
 | `oss-fancy/text-scramble-in` | Scramble In | react | none | 0 |  |  |  |  | MIT |
 | `oss-fancy/text-scroll-and-swap-text` | Scroll And Swap Text | react | none | 0 |  | yes |  |  | MIT |
 | `oss-fancy/text-text-along-path` | Text Along Path | react | none | 0 |  | yes |  |  | MIT |
-| `oss-fancy/text-text-cursor-proximity` | Text Cursor Proximity | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-fancy/text-text-cursor-proximity` | Text Cursor Proximity | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-fancy/text-text-highlighter` | Text Highlighter | react | none | 0 |  | yes |  |  | MIT |
-| `oss-fancy/text-text-rotate` | Text Rotate | react | none | 0 |  |  |  |  | MIT |
+| `oss-fancy/text-text-rotate` | Text Rotate | react | none | 0 |  | yes |  |  | MIT |
 | `oss-fancy/text-typewriter` | Typewriter | react | none | 0 |  | yes |  |  | MIT |
 | `oss-fancy/text-underline-center` | Underline Center | react | none | 0 |  | yes |  | stand-ins | MIT |
-| `oss-fancy/text-underline-comes-in-goes-out` | Underline Comes In Goes Out | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-fancy/text-underline-goes-out-comes-in` | Underline Goes Out Comes In | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-fancy/text-underline-comes-in-goes-out` | Underline Comes In Goes Out | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-fancy/text-underline-goes-out-comes-in` | Underline Goes Out Comes In | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-fancy/text-underline-to-background` | Underline To Background | react | none | 1 |  | yes |  |  | MIT |
 | `oss-fancy/text-variable-font-and-cursor` | Variable Font And Cursor | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-fancy/text-variable-font-cursor-proximity` | Variable Font Cursor Proximity | react | none | 0 |  | yes |  | stand-ins | MIT |
@@ -87,25 +87,25 @@
 | `oss-kokonutui/swoosh-text` | Extruded Text | react | none | 1 |  |  |  |  | MIT |
 | `oss-kokonutui/type-writer` | Typewriter | react | none | 2 |  | yes |  |  | MIT |
 | `oss-magicui/number-ticker` | Number Ticker | react | none | 0 |  | yes |  |  | MIT |
-| `oss-motion-primitives/sliding-number` | Sliding Number | react | none | 0 |  |  |  |  | MIT |
+| `oss-motion-primitives/sliding-number` | Sliding Number | react | none | 0 |  | yes |  |  | MIT |
 | `oss-motion-primitives/spinning-text` | Spinning Text | react | none | 0 |  | yes |  |  | MIT |
-| `oss-motion-primitives/text-effect` | Text Effect | react | none | 0 |  |  |  |  | MIT |
-| `oss-motion-primitives/text-loop` | Text Loop | react | none | 0 |  |  |  |  | MIT |
+| `oss-motion-primitives/text-effect` | Text Effect | react | none | 0 |  | yes |  |  | MIT |
+| `oss-motion-primitives/text-loop` | Text Loop | react | none | 0 |  | yes |  |  | MIT |
 | `oss-motion-primitives/text-morph` | Text Morph | react | none | 0 |  | yes |  |  | MIT |
-| `oss-motion-primitives/text-roll` | Text Roll | react | none | 0 |  |  |  |  | MIT |
+| `oss-motion-primitives/text-roll` | Text Roll | react | none | 0 |  | yes |  |  | MIT |
 | `oss-motion-primitives/text-scramble` | Text Scramble | react | none | 0 |  | yes |  |  | MIT |
 | `oss-smoothui/arcade-pixel` | Arcade Pixel | react | none | 17 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/bottom-up-letters` | Bottom Up Letters | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/depth-parallax-words` | Depth Parallax Words | react | none | 0 |  | yes |  | stand-ins | MIT |
-| `oss-smoothui/digit-roll` | Digit Roll | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
-| `oss-smoothui/fluid-hover-highlight` | Fluid Hover Highlight | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-smoothui/digit-roll` | Digit Roll | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
+| `oss-smoothui/fluid-hover-highlight` | Fluid Hover Highlight | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-smoothui/focus-blur-resolve` | Focus Blur Resolve | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/gravity-letters` | Gravity Letters | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/number-flow` | Number Flow | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 | `oss-smoothui/per-character-rise` | Per Character Rise | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/per-word-crossfade` | Per Word Crossfade | react | none | 0 |  | yes |  | stand-ins | MIT |
-| `oss-smoothui/perspective-text-3d` | Perspective Text 3d | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-smoothui/ransom-note` | Ransom Note | react | none | 7 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/perspective-text-3d` | Perspective Text 3d | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-smoothui/ransom-note` | Ransom Note | react | none | 7 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/reveal-text` | Reveal Text | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/rolling-text` | Rolling Text | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/scramble-hover` | Scramble Hover | react | none | 0 |  |  |  | stand-ins | MIT |

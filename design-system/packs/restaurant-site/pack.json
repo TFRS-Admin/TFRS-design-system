@@ -1,0 +1,91 @@
+{
+  "id": "restaurant-site",
+  "name": "Restaurant and food site",
+  "for": "A home restaurant or small food business: menu, photos, reviews, booking, where to find us.",
+  "app": "base44",
+  "system": "neutral",
+  "rules": {
+    "colors": [
+      "shadcn",
+      "none"
+    ],
+    "fits": [
+      "ready",
+      "swap"
+    ],
+    "primitives": [
+      "Radix",
+      "cmdk",
+      "Vaul"
+    ]
+  },
+  "slots": [
+    {
+      "role": "Top bar",
+      "slot": "navbar",
+      "pick": "oss-smoothui/floating-navbar",
+      "alternates": [
+        "oss-launch-ui/ui-navigation-menu"
+      ]
+    },
+    {
+      "role": "Hero",
+      "slot": "hero",
+      "pick": "oss-shadcn-ui-blocks/hero-06",
+      "alternates": [
+        "oss-launch-ui/sections-hero-default",
+        "21st-kedhareswer/pendulum-wipe-hero"
+      ]
+    },
+    {
+      "role": "Menu",
+      "slot": "food-menu",
+      "pick": null,
+      "alternates": [],
+      "gap": "No food menu part is saved yet. Until one is, build the menu from Card or List parts (oss-cult-ui/illustration-card-grid) and log a gap note."
+    },
+    {
+      "role": "Food photos",
+      "slot": "carousel",
+      "pick": "21st-ruixen.ui/coverflow-carousel",
+      "alternates": [
+        "oss-shadcn-ui-blocks/carousel-block-02"
+      ]
+    },
+    {
+      "role": "Reviews",
+      "slot": "testimonials",
+      "pick": "oss-shadcn-ui-blocks/testimonials-06",
+      "alternates": [
+        "oss-shadcn-ui-blocks/testimonials-05"
+      ]
+    },
+    {
+      "role": "Booking",
+      "slot": "booking",
+      "pick": "21st-olewandowski1/booking-split",
+      "alternates": []
+    },
+    {
+      "role": "Contact and hours",
+      "slot": "contact",
+      "pick": "oss-tailark/veil-contact-two",
+      "alternates": []
+    },
+    {
+      "role": "Map",
+      "slot": "map",
+      "pick": null,
+      "alternates": [],
+      "gap": "No map part is saved. Base44 apps already have react-leaflet, so a plain Leaflet map works without new packages."
+    },
+    {
+      "role": "Footer",
+      "slot": "footer",
+      "pick": "21st-mohammadshehadeh/rounded-top-footer",
+      "alternates": [
+        "oss-launch-ui/sections-footer-default"
+      ]
+    }
+  ]
+}

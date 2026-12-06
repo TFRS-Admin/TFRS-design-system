@@ -6,7 +6,7 @@
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `21st-wensity/data-table` | Data Table (search, sort, select, expand) | react | shadcn | 2 |  |  |  |  | MIT |
+| `21st-wensity/data-table` | Data Table (search, sort, select, expand) | react | shadcn | 2 |  | yes |  |  | MIT |
 | `oss-daisyui/table-table` | Table: Table | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/table-table-with-a-row-that-highlights-on-hover` | Table: Table with a row that highlights on hover | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/table-table-with-an-active-row` | Table: Table with an active row | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
@@ -44,7 +44,7 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `oss-cult-ui/circuit-board` | Circuit Board | react | shadcn | 77 |  | yes |  |  | MIT |
 | `oss-cult-ui/kanban-board` | Kanban Board | react | shadcn | 24 |  | yes |  | nextjs, stand-ins | MIT |
-| `oss-cult-ui/sortable-list` | Sortable List | react | shadcn | 17 |  |  |  | stand-ins | MIT |
+| `oss-cult-ui/sortable-list` | Sortable List | react | shadcn | 17 |  | yes |  | stand-ins | MIT |
 | `oss-diceui/kanban` | Kanban | react | none | 0 |  |  | Radix | stand-ins | MIT |
 | `oss-diceui/sortable` | Sortable | react | none | 0 |  |  | Radix | stand-ins | MIT |
 | `oss-kibo/kanban` | Kanban | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
@@ -61,7 +61,7 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `21st-aadixc0de/stat-card` | Stat Card and Stat Card Group | react | none | 0 |  |  |  | tailwind-4 | MIT |
 | `21st-louisstudios/warp-carousel` | Warp Carousel (3D ring of stat cards) | react | none | 195 |  |  |  |  | MIT |
-| `21st-systra-tools/spin-ring-stats` | Spin Ring Stats (3D ring of figure cards) | react | none | 44 |  |  |  |  | MIT |
+| `21st-systra-tools/spin-ring-stats` | Spin Ring Stats (3D ring of figure cards) | react | none | 44 |  | yes |  |  | MIT |
 | `oss-cult-ui/vote-tally` | Vote Tally | react | none | 0 |  |  | Radix |  | MIT |
 | `oss-daisyui/stat-centered-items` | Stat: Centered items | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/stat-responsive-vertical-on-small-screen-horizontal-on-large-scre` | Stat: Responsive (vertical on small screen, horizontal on large screen) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
@@ -108,7 +108,7 @@
 | `oss-daisyui/timeline-vertical-timeline-with-right-side-only` | Timeline: Vertical timeline with right side only | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/timeline-vertical-timeline-with-text-on-both-sides-and-icon` | Timeline: Vertical timeline with text on both sides and icon | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/timeline-vertical-timeline-without-icons` | Timeline: Vertical timeline without icons | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
-| `oss-diceui/timeline` | Timeline | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-diceui/timeline` | Timeline | react | shadcn | 0 | yes |  | Radix | stand-ins | MIT |
 | `oss-flowbite-react/timeline` | Flowbite React: Timeline | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-hyperui/application-timelines-1` | Application Timelines 1 | html | none | 13 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/application-timelines-1-dark` | Application Timelines 1 Dark | html | none | 21 |  |  |  | tailwind-4 | MIT |
@@ -117,17 +117,17 @@
 | `oss-hyperui/application-timelines-3` | Application Timelines 3 | html | none | 13 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/application-timelines-3-dark` | Application Timelines 3 Dark | html | none | 21 |  |  |  | tailwind-4 | MIT |
 | `oss-kokonutui/activity-terrain` | Activity Terrain | react | none | 35 |  |  |  |  | MIT |
-| `oss-kokonutui/apple-activity-card` | Apple Activity Card | react | shadcn | 16 |  |  |  | tailwind-4 | MIT |
+| `oss-kokonutui/apple-activity-card` | Apple Activity Card | react | shadcn | 16 |  | yes |  | tailwind-4 | MIT |
 | `oss-uilayouts/timeline-animation-index` | Timeline Animation Index | react | shadcn | 10 |  |  |  | nextjs, stand-ins | MIT |
 
 ## Accordion and collapsible (`accordion`, 65)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-cult-ui/expandable` | Expandable | react | shadcn | 0 | yes |  |  |  | MIT |
-| `oss-cult-ui/expandable-card` | Expandable Card | react | shadcn | 0 | yes |  |  |  | MIT |
+| `oss-cult-ui/expandable` | Expandable | react | shadcn | 0 | yes | yes |  |  | MIT |
+| `oss-cult-ui/expandable-card` | Expandable Card | react | shadcn | 0 | yes | yes |  |  | MIT |
 | `oss-cult-ui/expandable-screen` | Expandable Screen | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
-| `oss-cult-ui/intro-disclosure` | Intro Disclosure | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
+| `oss-cult-ui/intro-disclosure` | Intro Disclosure | react | shadcn | 0 | yes | yes |  | nextjs, stand-ins | MIT |
 | `oss-daisyui/accordion-accordion-using-details` | Accordion: Accordion using details | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/accordion-accordion-with-arrow-icon` | Accordion: Accordion with arrow icon | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/accordion-accordion-with-plus-minus-icon` | Accordion: Accordion with plus/minus icon | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
@@ -176,13 +176,13 @@
 | `oss-intentui/components-ui-disclosure-group` | Components Ui Disclosure Group | react | none | 0 |  |  | React Aria | stand-ins, tailwind-4 | MIT |
 | `oss-intentui/components-ui-show-more` | Components Ui Show More | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-launch-ui/ui-accordion` | Ui Accordion | react | shadcn | 0 | yes |  | Radix |  | MIT |
-| `oss-motion-primitives/accordion` | Accordion | react | none | 0 |  |  |  |  | MIT |
-| `oss-motion-primitives/disclosure` | Disclosure | react | none | 0 |  |  |  |  | MIT |
+| `oss-motion-primitives/accordion` | Accordion | react | none | 0 |  | yes |  |  | MIT |
+| `oss-motion-primitives/disclosure` | Disclosure | react | none | 0 |  | yes |  |  | MIT |
 | `oss-smoothui/accordion` | Accordion | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-smoothui/collapsible` | Collapsible | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-smoothui/expandable-cards` | Expandable Cards | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
-| `oss-tailgrids/accordion` | Accordion | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
-| `oss-tailgrids/collapsible` | Collapsible | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailgrids/accordion` | Accordion | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
+| `oss-tailgrids/collapsible` | Collapsible | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-tremor/accordion` | Accordion | react | none | 69 |  |  | Radix | stand-ins | Apache-2.0 |
 | `oss-uilayouts/accordion-gridlayout` | Accordion Gridlayout | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 | `oss-uilayouts/accordion-image-hover` | Accordion Image Hover | react | none | 2 |  | yes |  |  | MIT |
@@ -219,7 +219,7 @@
 | `oss-hyperui/application-avatars-4-dark` | Application Avatars 4 Dark | html | none | 13 |  |  |  | tailwind-4 | MIT |
 | `oss-intentui/components-ui-avatar` | Components Ui Avatar | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
 | `oss-kibo/avatar-stack` | Avatar Stack | react | none | 0 |  |  |  |  | MIT |
-| `oss-kokonutui/avatar-picker` | Avatar Picker | react | none | 49 |  |  |  |  | MIT |
+| `oss-kokonutui/avatar-picker` | Avatar Picker | react | none | 49 |  | yes |  |  | MIT |
 | `oss-meraki/avatars-activestatue` | Avatars Activestatue | html | none | 5 |  |  |  |  | MIT |
 | `oss-meraki/avatars-activestatuewithborder` | Avatars Activestatuewithborder | html | none | 15 |  |  |  |  | MIT |
 | `oss-meraki/avatars-border` | Avatars Border | html | none | 10 |  |  |  |  | MIT |
@@ -233,7 +233,7 @@
 | `oss-smoothui/agent-avatar` | Agent Avatar | react | none | 1 |  |  |  | stand-ins | MIT |
 | `oss-smoothui/animated-avatar-group` | Animated Avatar Group | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-smoothui/avatar` | Avatar | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-smoothui/user-account-avatar` | User Account Avatar | react | shadcn | 3 |  | yes |  | stand-ins | MIT |
+| `oss-smoothui/user-account-avatar` | User Account Avatar | react | shadcn | 3 |  | yes | Radix | stand-ins | MIT |
 | `oss-tailgrids/avatar` | Avatar | react | shadcn | 1 |  |  | Base UI | stand-ins | MIT |
 
 ## Badge, tag and status pill (`badge`, 55)
@@ -289,7 +289,7 @@
 | `oss-kibo/pill` | Pill | react | shadcn | 10 |  |  |  |  | MIT |
 | `oss-kibo/status` | Status | react | shadcn | 8 |  |  |  |  | MIT |
 | `oss-kokonutui/save-status` | Save Status | react | none | 56 |  | yes |  |  | MIT |
-| `oss-kokonutui/status-island` | Status Island | react | none | 18 |  |  |  |  | MIT |
+| `oss-kokonutui/status-island` | Status Island | react | none | 18 |  | yes |  |  | MIT |
 | `oss-launch-ui/ui-badge` | Ui Badge | react | shadcn | 0 | yes |  | Radix |  | MIT |
 | `oss-smoothui/badge` | Badge | react | shadcn | 6 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/count-badge` | Count Badge | react | none | 5 |  | yes |  | stand-ins | MIT |
@@ -336,7 +336,7 @@
 | `oss-kibo/qr-code` | Qr Code | react | none | 0 |  |  |  |  | MIT |
 | `oss-kibo/sandbox` | Sandbox | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 | `oss-kibo/snippet` | Snippet | react | shadcn | 0 | yes |  |  |  | MIT |
-| `oss-magicui/terminal` | Terminal | react | shadcn | 3 |  |  |  |  | MIT |
+| `oss-magicui/terminal` | Terminal | react | shadcn | 3 |  | yes |  |  | MIT |
 | `oss-prompt-kit/prompt-kit-code-block` | Prompt Kit Code Block | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 | `oss-shadcn-ui-blocks/code-block-01` | Code Block 01 | react | shadcn | 0 | yes |  |  |  | MIT |
 | `oss-shadcn-ui-blocks/code-block-02` | Code Block 02 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
@@ -369,8 +369,8 @@
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
 | `oss-cult-ui/apple-iphone-17-pro` | Apple Iphone 17 Pro | react | none | 91 |  | yes |  |  | MIT |
-| `oss-cult-ui/apple-pro-display-xdr` | Apple Pro Display Xdr | react | none | 176 |  |  |  | nextjs, stand-ins | MIT |
-| `oss-cult-ui/apple-watch-ultra` | Apple Watch Ultra | react | shadcn | 81 |  |  |  |  | MIT |
+| `oss-cult-ui/apple-pro-display-xdr` | Apple Pro Display Xdr | react | none | 176 |  | yes |  | nextjs, stand-ins | MIT |
+| `oss-cult-ui/apple-watch-ultra` | Apple Watch Ultra | react | shadcn | 81 |  | yes |  |  | MIT |
 | `oss-cult-ui/mac-screen` | Mac Screen | react | none | 0 |  |  |  |  | MIT |
 | `oss-cult-ui/mock-browser-window` | Mock Browser Window | react | shadcn | 25 |  |  |  |  | MIT |
 | `oss-daisyui/card-responsive-card-vertical-on-small-screen-horizontal-on-large` | Card: Responsive card (vertical on small screen, horizontal on large screen) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
@@ -392,7 +392,7 @@
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `21st-my/approval-queue` | Approval Queue (review requests, bulk actions, undo) | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `21st-my/approval-queue` | Approval Queue (review requests, bulk actions, undo) | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-daisyui/list-list-second-column-grows-default` | List: List (second column grows - default) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/list-list-third-column-grows` | List: List (third column grows) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/list-list-third-column-wraps-to-next-row` | List: List (third column wraps to next row) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
@@ -404,12 +404,12 @@
 | `oss-intentui/components-ui-grid-list` | Components Ui Grid List | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-intentui/components-ui-leaderboard` | Components Ui Leaderboard | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
 | `oss-intentui/components-ui-list-box` | Components Ui List Box | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
-| `oss-intentui/components-ui-progress-list` | Components Ui Progress List | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-intentui/components-ui-progress-list` | Components Ui Progress List | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-kibo/list` | List | react | shadcn | 0 | yes |  |  |  | MIT |
 | `oss-launch-ui/ui-item` | Ui Item | react | shadcn | 0 | yes |  |  |  | MIT |
 | `oss-magicui/animated-list` | Animated List | react | none | 0 |  | yes |  |  | MIT |
 | `oss-smoothui/animated-list` | Animated List | react | none | 0 |  | yes |  | stand-ins | MIT |
-| `oss-smoothui/hover-image-list` | Hover Image List | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-smoothui/hover-image-list` | Hover Image List | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-smoothui/pinned-list` | Pinned List | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-tailgrids/description` | Description | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-tailgrids/list` | List | react | shadcn | 1 |  |  |  | stand-ins | MIT |
@@ -424,7 +424,7 @@
 | `oss-cult-ui/agent-suggest-card-stack` | Agent Suggest Card Stack | react | shadcn | 6 |  |  |  |  | MIT |
 | `oss-cult-ui/cutout-card` | Cutout Card | react | shadcn | 0 | yes | yes | Radix | nextjs, stand-ins | MIT |
 | `oss-cult-ui/folded-card` | Folded Card | react | shadcn | 5 |  |  |  | nextjs, stand-ins | MIT |
-| `oss-cult-ui/halo-card` | Halo Card | react | shadcn | 69 |  |  | Base UI |  | MIT |
+| `oss-cult-ui/halo-card` | Halo Card | react | shadcn | 69 |  | yes | Base UI |  | MIT |
 | `oss-cult-ui/illustration-card-grid` | Illustration Card Grid | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 | `oss-cult-ui/minimal-card` | Minimal Card | react | none | 36 |  |  |  | nextjs, stand-ins | MIT |
 | `oss-cult-ui/organic-card` | Organic Card | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
@@ -456,9 +456,9 @@
 | `oss-easyui/beam-card` | Beam Card | react | none | 7 |  | yes |  |  | MIT |
 | `oss-easyui/pixel-card` | Pixel Card | react | shadcn | 29 |  | yes |  |  | MIT |
 | `oss-eldoraui/card-flip-hover` | Card Flip Hover | react | none | 1 |  |  |  |  | MIT |
-| `oss-eldoraui/holographic-card` | Holographic Card | react | none | 11 |  |  |  |  | MIT |
+| `oss-eldoraui/holographic-card` | Holographic Card | react | none | 11 |  | yes |  |  | MIT |
 | `oss-eldoraui/tweet-card` | Tweet Card | react | shadcn | 4 |  |  |  |  | MIT |
-| `oss-fancy/blocks-stacking-cards` | Stacking Cards | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-fancy/blocks-stacking-cards` | Stacking Cards | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-flowbite-react/card` | Flowbite React: Card | react | none | 3 |  |  |  | stand-ins | MIT |
 | `oss-hyperui/neobrutalism-cards-1` | Neobrutalism Cards 1 | html | none | 2 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/neobrutalism-cards-1-dark` | Neobrutalism Cards 1 Dark | html | none | 6 |  |  |  | tailwind-4 | MIT |
@@ -470,23 +470,23 @@
 | `oss-hyperui/neobrutalism-cards-4-dark` | Neobrutalism Cards 4 Dark | html | none | 6 |  |  |  | tailwind-4 | MIT |
 | `oss-intentui/components-ui-card` | Components Ui Card | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
 | `oss-intentui/components-ui-preview` | Components Ui Preview | react | none | 0 |  |  | React Aria | stand-ins | MIT |
-| `oss-kibo/deck` | Deck | react | shadcn | 0 | yes |  | Radix | stand-ins | MIT |
+| `oss-kibo/deck` | Deck | react | shadcn | 0 | yes | yes | Radix | stand-ins | MIT |
 | `oss-kokonutui/account-card` | Account Card | react | none | 26 |  |  |  |  | MIT |
 | `oss-kokonutui/boarding-pass` | Boarding Pass | react | none | 71 |  | yes |  |  | MIT |
 | `oss-kokonutui/card-flip` | Flick Card | react | none | 32 |  |  |  |  | MIT |
-| `oss-kokonutui/card-stack` | Throw Deck | react | none | 77 |  |  |  |  | MIT |
+| `oss-kokonutui/card-stack` | Throw Deck | react | none | 77 |  | yes |  |  | MIT |
 | `oss-kokonutui/carousel-cards` | Momentum Rail. A card rail you can flick with the mouse: the | react | none | 60 |  |  |  | tailwind-4 | MIT |
 | `oss-kokonutui/liquid-glass-card` | Now Playing - music card with a spinning, scrubbable disc | react | none | 67 |  |  |  | tailwind-4 | MIT |
 | `oss-kokonutui/uptime-card` | Uptime Card | react | none | 53 |  |  |  |  | MIT |
 | `oss-smoothui/book` | Book | react | none | 22 |  | yes |  | stand-ins | MIT |
-| `oss-smoothui/card-swipe-deck` | Card Swipe Deck | react | shadcn | 3 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/card-swipe-deck` | Card Swipe Deck | react | shadcn | 3 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/glass-card` | Glass Card | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/preview-card` | Preview Card | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-smoothui/scrollable-card-stack` | Scrollable Card Stack | react | shadcn | 3 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/switchboard-card` | Switchboard Card | react | shadcn | 1 |  |  |  | stand-ins | MIT |
-| `oss-smoothui/tilt-card` | Tilt Card | react | none | 1 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/tilt-card` | Tilt Card | react | none | 1 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/tweet-card` | Tweet Card | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
-| `oss-smoothui/wallet-card` | Wallet Card | react | shadcn | 16 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/wallet-card` | Wallet Card | react | shadcn | 16 |  | yes |  | stand-ins | MIT |
 | `oss-tremor/card` | Card | react | none | 23 |  |  | Radix | stand-ins | Apache-2.0 |
 | `oss-uilayouts/card-gradient-border` | Card Gradient Border | react | shadcn | 2 |  |  |  | nextjs, stand-ins | MIT |
 | `oss-uilayouts/card-hover-card1` | Card Hover Card1 | react | shadcn | 2 |  |  |  | nextjs, stand-ins | MIT |
@@ -525,5 +525,5 @@
 | `oss-hyperui/application-dividers-6-dark` | Application Dividers 6 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT |
 | `oss-intentui/components-ui-separator` | Components Ui Separator | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-smoothui/separator` | Separator | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-tailgrids/separator` | Separator | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailgrids/separator` | Separator | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-tremor/divider` | Divider | react | none | 14 |  |  |  | stand-ins | Apache-2.0 |

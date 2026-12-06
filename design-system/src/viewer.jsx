@@ -47,6 +47,8 @@ const themes = Object.entries(themeFiles).map(([file, css]) => {
   return { id, css: css.replace(/\/\*[\s\S]*?\*\//g, '').replace(/:root\s*\{/g, `${scope} {`).replace(/\.dark\s*\{/g, `${scope}.dark, ${scope} .dark {`) };
 });
 if (themes.length) { const tag = document.createElement('style'); tag.dataset.source = 'systems'; tag.textContent = themes.map((t) => t.css).join('\n'); document.head.appendChild(tag); }
+const packFiles = import.meta.glob('../packs/*/pack.json', { eager: true, import: 'default' });
+const packs = Object.values(packFiles).sort((a, b) => a.name.localeCompare(b.name));
 
 const saved = Object.keys(previews).map((file) => {
   const [, source, folder] = file.match(/library\/([^/]+)\/([^/]+)\//);
@@ -65,7 +67,7 @@ function Viewer() {
   return (
     <TooltipProvider delayDuration={200}>
       <Toaster />
-      <LibraryView saved={saved} systems={systems} actions={<>{themes.length > 1 && (
+      <LibraryView saved={saved} systems={systems} packs={packs} actions={<>{themes.length > 1 && (
         <label className="flex items-center gap-2 text-sm text-muted-foreground">Colors
           <select value={theme} onChange={(ev) => setTheme(ev.target.value)} className="h-8 rounded-md border border-input bg-background px-2 text-sm text-foreground" aria-label="Show theme-ready parts in this design system's colors">
             {themes.map((t) => <option key={t.id} value={t.id}>{themeName(t.id)}</option>)}

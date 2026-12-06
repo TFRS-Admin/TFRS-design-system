@@ -1,0 +1,109 @@
+{
+  "id": "creative-motion-portfolio",
+  "name": "Creative motion portfolio",
+  "for": "A showy portfolio or launch page where movement is the point: animated hero, moving type, hover and cursor effects.",
+  "app": "base44",
+  "system": "neutral",
+  "rules": {
+    "colors": [
+      "shadcn",
+      "none"
+    ],
+    "fits": [
+      "ready",
+      "swap"
+    ],
+    "primitives": [
+      "Radix"
+    ]
+  },
+  "slots": [
+    {
+      "role": "Top bar",
+      "slot": "navbar",
+      "pick": "oss-smoothui/expandable-navbar",
+      "alternates": [
+        "21st-ibelick/dock",
+        "21st-ln-dev7/dorpdown-navigation"
+      ]
+    },
+    {
+      "role": "Hero",
+      "slot": "hero",
+      "pick": "21st-kedhareswer/pendulum-wipe-hero",
+      "alternates": [
+        "oss-kokonutui/shape-hero",
+        "oss-uilayouts/scroll-animation-sticky-hero-scroll"
+      ]
+    },
+    {
+      "role": "Moving headline",
+      "slot": "text-effect",
+      "pick": "oss-eldoraui/text-animate",
+      "alternates": [
+        "oss-eldoraui/line-shadow-text",
+        "oss-smoothui/fluid-hover-highlight"
+      ]
+    },
+    {
+      "role": "Scroll reveal",
+      "slot": "scroll-effect",
+      "pick": "oss-eldoraui/blur-fade",
+      "alternates": [
+        "oss-smoothui/scroll-reveal-paragraph",
+        "oss-motion-primitives/in-view"
+      ]
+    },
+    {
+      "role": "Project cards",
+      "slot": "card",
+      "pick": "21st-maudbenaddi/notched-project-card",
+      "alternates": [
+        "21st-kedhareswer/reading-morph-card",
+        "21st-kedhareswer/frosted-folder-lookbook"
+      ]
+    },
+    {
+      "role": "Work gallery",
+      "slot": "carousel",
+      "pick": "21st-reacthive/arc-gallery",
+      "alternates": [
+        "oss-smoothui/coverflow-carousel",
+        "21st-reacthive/card-deal"
+      ]
+    },
+    {
+      "role": "Hover effect",
+      "slot": "hover-effect",
+      "pick": "oss-motion-primitives/tilt",
+      "alternates": [
+        "oss-motion-primitives/magnetic",
+        "oss-smoothui/holographic-foil"
+      ]
+    },
+    {
+      "role": "Cursor",
+      "slot": "cursor",
+      "pick": "oss-motion-primitives/cursor",
+      "alternates": [
+        "oss-smoothui/cursor-follow"
+      ]
+    },
+    {
+      "role": "Background",
+      "slot": "background",
+      "pick": "oss-cult-ui/grid-beam",
+      "alternates": [
+        "oss-smoothui/emboss-surface",
+        "oss-cult-ui/bg-animated-gradient"
+      ],
+      "note": "oss-cult-ui/bg-animated-gradient does not draw in the viewer yet (shows \"could not be shown\"); check it before use."
+    },
+    {
+      "role": "Footer",
+      "slot": "footer",
+      "pick": "21st-mohammadshehadeh/rounded-top-footer",
+      "alternates": []
+    }
+  ]
+}

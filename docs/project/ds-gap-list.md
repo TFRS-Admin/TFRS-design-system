@@ -18,3 +18,10 @@
 
 **Clash with the requirement:** v1.1 said the sidebar is a flat list. Travis wants a classic nested sidebar. Replaced by T-010.
 **Found and fixed while building T-010:** date-range calendar days outside the month failed contrast (2.13:1); lint-tokens did not scan subfolders (now recursive).
+
+## Library gaps found while building packs (P-003, 2026-12-06)
+| Gap | Needed by | Closest saved parts | Note |
+|---|---|---|---|
+| Food menu (sections, dishes, prices, dietary marks) | Restaurant client kit | `oss-cult-ui/illustration-card-grid`, any `data/list` part | Travis's food bookmarks are not in the library (likely set aside on licence); save or build one |
+| Map with location pin | Restaurant client kit | none (globe parts only) | Base44 already has react-leaflet, so a small Leaflet map part needs no new package |
+| Dashboard stat card in shadcn colors with trend and sparkline | TFRS ops dashboard pack | `oss-diceui/stat`, `21st-aadixc0de/stat-card` (Tailwind 4, own colors) | TFRS has its own stat-card.jsx; a library alternate would help client dashboards |

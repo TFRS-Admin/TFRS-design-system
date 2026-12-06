@@ -7,28 +7,28 @@
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
 | `21st-reacthive/card-deal` | Card Deal (scroll-dealt card grid) | react | none | 5 |  |  |  |  | MIT |
-| `oss-diceui/marquee` | Marquee | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
-| `oss-diceui/scroll-spy` | Scroll Spy | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-eldoraui/blur-fade` | Blur Fade | react | none | 0 |  |  |  |  | MIT |
+| `oss-diceui/marquee` | Marquee | react | shadcn | 0 | yes |  | Radix | stand-ins, tailwind-4 | MIT |
+| `oss-diceui/scroll-spy` | Scroll Spy | react | none | 0 |  |  | Radix | stand-ins | MIT |
+| `oss-eldoraui/blur-fade` | Blur Fade | react | none | 0 |  | yes |  |  | MIT |
 | `oss-eldoraui/marquee` | Marquee | react | none | 0 |  |  |  |  | MIT |
 | `oss-expansions/ui-infinite-scroll` | Ui Infinite Scroll | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-fancy/blocks-simple-marquee` | Simple Marquee | react | none | 0 |  |  |  |  | MIT |
+| `oss-fancy/blocks-simple-marquee` | Simple Marquee | react | none | 0 |  | yes |  |  | MIT |
 | `oss-kibo/marquee` | Marquee | react | shadcn | 0 | yes |  |  |  | MIT |
 | `oss-kokonutui/scroll-index` | Scroll Index | react | none | 26 |  |  |  |  | MIT |
 | `oss-magicui/marquee` | Marquee | react | none | 0 |  |  |  | tailwind-4 | MIT |
-| `oss-motion-primitives/in-view` | In View | react | none | 0 |  |  |  |  | MIT |
+| `oss-motion-primitives/in-view` | In View | react | none | 0 |  | yes |  |  | MIT |
 | `oss-motion-primitives/progressive-blur` | Progressive Blur | react | none | 1 |  | yes |  |  | MIT |
 | `oss-smoothui/folder-reveal` | Folder Reveal | react | shadcn | 6 |  | yes |  | stand-ins | MIT |
-| `oss-smoothui/kinetic-type-scroll` | Kinetic Type Scroll | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/kinetic-type-scroll` | Kinetic Type Scroll | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/mask-reveal-up` | Mask Reveal Up | react | none | 0 |  | yes |  | stand-ins | MIT |
-| `oss-smoothui/parallax-layers` | Parallax Layers | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/parallax-layers` | Parallax Layers | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/progressive-blur` | Progressive Blur | react | none | 2 |  | yes |  | stand-ins | MIT |
-| `oss-smoothui/scroll-reveal-paragraph` | Scroll Reveal Paragraph | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-smoothui/scroll-reveal-paragraph` | Scroll Reveal Paragraph | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-uilayouts/marquee-3d-marquee` | Marquee 3d Marquee | react | shadcn | 2 |  |  |  | stand-ins | MIT |
 | `oss-uilayouts/marquee-default-marquee` | Marquee Default Marquee | react | shadcn | 15 |  |  |  | stand-ins | MIT |
 | `oss-uilayouts/marquee-infinity-band-scroll` | Marquee Infinity Band Scroll | react | shadcn | 0 | yes |  |  |  | MIT |
 | `oss-uilayouts/marquee-verticle-marquee` | Marquee Verticle Marquee | react | shadcn | 12 |  |  |  | stand-ins | MIT |
-| `oss-uilayouts/scroll-animation-framer-horizontal-scroll` | Scroll Animation Framer Horizontal Scroll | react | shadcn | 4 |  |  |  |  | MIT |
+| `oss-uilayouts/scroll-animation-framer-horizontal-scroll` | Scroll Animation Framer Horizontal Scroll | react | shadcn | 4 |  | yes |  |  | MIT |
 | `oss-uilayouts/scroll-animation-repeat-scroll` | Scroll Animation Repeat Scroll | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-uilayouts/scroll-animation-scroll-element` | Scroll Animation Scroll Element | react | none | 0 |  |  |  | stand-ins | MIT |
 
@@ -39,9 +39,9 @@
 | `21st-mohammadshehadeh/feature-grid-spotlight` | Feature Grid Spotlight Cards | react | shadcn | 0 | yes |  |  |  | MIT |
 | `oss-easyui/tilt-motion` | Tilt Motion | react | none | 0 |  | yes |  |  | MIT |
 | `oss-fancy/blocks-css-box` | Css Box | react | none | 0 |  | yes |  |  | MIT |
-| `oss-motion-primitives/magnetic` | Magnetic | react | none | 0 |  |  |  |  | MIT |
-| `oss-motion-primitives/tilt` | Tilt | react | none | 0 |  |  |  |  | MIT |
-| `oss-smoothui/holographic-foil` | Holographic Foil | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-motion-primitives/magnetic` | Magnetic | react | none | 0 |  | yes |  |  | MIT |
+| `oss-motion-primitives/tilt` | Tilt | react | none | 0 |  | yes |  |  | MIT |
+| `oss-smoothui/holographic-foil` | Holographic Foil | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/hover-expand` | Hover Expand | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-smoothui/peelable-sticker` | Peelable Sticker | react | none | 10 |  | yes |  | stand-ins | MIT |
 | `oss-uilayouts/spotlight-cards-demo-spotlight-card2` | Spotlight Cards Demo Spotlight Card2 | react | shadcn | 1 |  |  |  | nextjs, stand-ins | MIT |
@@ -57,11 +57,11 @@
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-fancy/physics-cursor-attractor-and-gravity` | Cursor Attractor And Gravity | react | none | 6 |  |  |  | stand-ins | MIT |
+| `oss-fancy/physics-cursor-attractor-and-gravity` | Cursor Attractor And Gravity | react | none | 6 |  |  3D/canvas |  | stand-ins | MIT |
 | `oss-kibo/cursor` | Cursor | react | shadcn | 0 | yes |  |  |  | MIT |
 | `oss-motion-primitives/border-trail` | Border Trail | react | none | 3 |  | yes |  |  | MIT |
-| `oss-motion-primitives/cursor` | Cursor | react | none | 0 |  |  |  |  | MIT |
-| `oss-smoothui/cursor-follow` | Cursor Follow | react | none | 6 |  |  |  | stand-ins | MIT |
+| `oss-motion-primitives/cursor` | Cursor | react | none | 0 |  | yes |  |  | MIT |
+| `oss-smoothui/cursor-follow` | Cursor Follow | react | none | 6 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/drawing-cursor` | Drawing Cursor | react | none | 1 |  | yes |  | stand-ins | MIT |
 | `oss-uilayouts/mousetrail-trail-canvas` | Mousetrail Trail Canvas | react | none | 1 |  |  |  | stand-ins | MIT |
 | `oss-uilayouts/mousetrail-trail-explorer` | Mousetrail Trail Explorer | react | shadcn | 5 |  |  |  | stand-ins | MIT |
@@ -93,8 +93,8 @@
 | `oss-fancy/blocks-circling-elements` | Circling Elements | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-fancy/blocks-drag-elements` | Drag Elements | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-fancy/blocks-float` | Float | react | none | 0 |  | yes |  | stand-ins | MIT |
-| `oss-fancy/blocks-screensaver` | Screensaver | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-fancy/physics-gravity` | Gravity | react | none | 6 |  |  |  | stand-ins | MIT |
+| `oss-fancy/blocks-screensaver` | Screensaver | react | none | 0 |  | yes |  | stand-ins | MIT |
+| `oss-fancy/physics-gravity` | Gravity | react | none | 6 |  |  3D/canvas |  | stand-ins | MIT |
 | `oss-hyperui/application-filters-1` | Application Filters 1 | html | none | 28 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/application-filters-1-dark` | Application Filters 1 Dark | html | none | 63 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/application-filters-2` | Application Filters 2 | html | none | 26 |  |  |  | tailwind-4 | MIT |
@@ -103,7 +103,7 @@
 | `oss-hyperui/application-filters-3-dark` | Application Filters 3 Dark | html | none | 45 |  |  |  | tailwind-4 | MIT |
 | `oss-motion-primitives/animated-group` | Animated Group | react | none | 0 |  | yes |  |  | MIT |
 | `oss-motion-primitives/animated-number` | Animated Number | react | none | 0 |  | yes |  |  | MIT |
-| `oss-motion-primitives/transition-panel` | Transition Panel | react | none | 0 |  |  |  |  | MIT |
+| `oss-motion-primitives/transition-panel` | Transition Panel | react | none | 0 |  | yes |  |  | MIT |
 | `oss-smoothui/aperture-blur-transition` | Aperture Blur Transition | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-smoothui/blur-out-up` | Blur Out Up | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/chroma-blur-transition` | Chroma Blur Transition | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
@@ -126,7 +126,7 @@
 | `oss-smoothui/stagger-from-edges` | Stagger From Edges | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/swap-panel` | Swap Panel | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-smoothui/warped-circle-transition` | Warped Circle Transition | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-uilayouts/drag-drag-items` | Drag Drag Items | react | shadcn | 2 |  |  |  |  | MIT |
+| `oss-uilayouts/drag-drag-items` | Drag Drag Items | react | shadcn | 2 |  | yes |  |  | MIT |
 | `oss-uilayouts/motion-number-motion-number-upvotes` | Motion Number Motion Number Upvotes | react | shadcn | 8 |  | yes |  |  | MIT |
 | `oss-uilayouts/motion-number-number-flow-trading` | Motion Number Number Flow Trading | react | shadcn | 2 |  | yes |  |  | MIT |
 

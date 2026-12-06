@@ -42,7 +42,8 @@ const CANVAS = ['three', '@react-three/fiber', '@react-three/drei', 'ogl', 'cobe
 const PRIMITIVES = { '@radix-ui': 'Radix', 'radix-ui': 'Radix', '@base-ui/react': 'Base UI', 'react-aria-components': 'React Aria', '@react-aria': 'React Aria', '@react-stately': 'React Aria', '@headlessui/react': 'Headless UI', vaul: 'Vaul', cmdk: 'cmdk' };
 const ICONS = { 'lucide-react': 'Lucide', 'lucide-react-legacy': 'Lucide', '@tabler/icons-react': 'Tabler', '@heroicons/react': 'Heroicons', 'react-icons': 'react-icons', '@remixicon/react': 'Remix', '@hugeicons/react': 'Hugeicons', '@radix-ui/react-icons': 'Radix icons' };
 const SKIP_PKGS = new Set(['react', 'react-dom', 'cn']); // cn = the usual class-name helper (@/lib/utils), not a real package
-const IMPORT_RE = /(?:^\s*(?:import|export)\b[^'"\n;]*?\bfrom\s*|^\s*import\s*|\bimport\s*\(\s*)['"]([^'"]+)['"]/gm;
+// import x from 'p' (also across several lines), import 'p', import('p'), export ... from 'p'
+const IMPORT_RE = /(?:^\s*(?:import|export)\b[^'";]*?\bfrom\s*|^\s*import\s*|\bimport\s*\(\s*)['"]([^'"\n]+)['"]/gm;
 
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]));
 const licenceId = (l = '') => (l.match(/^(MIT-0|MIT|Apache-2\.0|Apache|BSD[-\w.]*|ISC|Ours)/i) || [l.split(/[ ,]/)[0]])[0];

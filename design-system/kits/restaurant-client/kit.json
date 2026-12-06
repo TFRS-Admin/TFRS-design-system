@@ -1,0 +1,18 @@
+{
+  "id": "restaurant-client",
+  "name": "Restaurant client kit",
+  "app": "base44",
+  "appRepo": null,
+  "system": "neutral",
+  "for": "A DSG client's home restaurant website built in Base44. Switch the system to the client's own once their colors and logo exist (copy systems/neutral to systems/<client> and change the numbers).",
+  "packs": ["restaurant-site"],
+  "systemParts": "No client design system yet; the neutral theme stands in.",
+  "templates": [],
+  "steps": [
+    "Paste design-system/systems/neutral/theme.css into the app's src/index.css, replacing its color block.",
+    "Build the one-page site in pack order (top bar, hero, menu, photos, reviews, booking, contact and hours, map, footer), copying each pick in by library/AGENT-GUIDE.md step 3.",
+    "Parts rated swap: change `motion/react` imports to `framer-motion` (Base44 has it). No packages to install.",
+    "Menu and map have no saved part yet: follow the gap notes in packs/restaurant-site/README.md and log a gap note here.",
+    "When the client's brand is ready, add systems/<client>/theme.css and point this kit at it."
+  ]
+}
