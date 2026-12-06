@@ -229,3 +229,8 @@
 **Skills used:** anthropic-skills:web-artifacts-builder (single-file artifact approach; the repo already had the same stack, so its init script was not needed)
 **What happened (plain English):** Saved library tab redone: filter chips by kind with counts, Gallery or Stacked layout, per-card Light/Gray/Dark backdrop, Copy path, and a Full screen view (Esc closes). Wide parts (dashboards, rows, carousels) take the full width via `"wide": true` in meta.json. Also added Tree View, Logo Cloud Marquee and Toast (18 saved parts) and fixed a bad svg height in the dashboard.
 **Verification:** viewer and public showcase both build; `npm run check:library` passes; opened in a browser: no page errors, filter, layout and full-screen buttons work. Not checked: dark backdrop on every part, phone width, axe on the new controls.
+
+## 2026-12-06 Sixth round of downloaded components
+**By:** claude session   **Tasks:** T-021   **PR:** #7   **Tier:** 1 (library folder only)
+**What happened (plain English):** Added Feature Grid Spotlight Cards, Activity Timeline and Data Table (21 saved parts). Skipped for now: Dashboard Shell (its download is missing a helper file it imports, so it cannot run), and the ones built on base-ui or react-aria (Sidebar, Form, Complex Data Table, Modal), which need a rewrite. Still to import by hand: Filter Token Bar, Spin Ring Stats, Reading Morph Card, Scroll Stacking Cards, Card Deal, Arc Gallery, Choice Cards, Stepper, Booking Split, Notification Popover, Approval Queue, File Viewer.
+**Verification:** `npm run check:library` passes (21 parts); viewer and public showcase build; opened in a browser, no page errors. Not checked: dark backdrop on each part, phone width.
