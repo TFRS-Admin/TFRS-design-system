@@ -19,6 +19,19 @@
 
 
 
+
+## 2026-12-06 — Catalog check in CI (T-026)
+**By:** claude session   **Tasks:** T-026   **PR:** this branch   **Tier:** 2 (CI change)
+**Skills used:** agent-skills:ci-cd-and-automation
+**What happened (plain English):** Adds one step to the validate workflow that fails a PR when a saved part has no category or the catalog files are out of date. The message tells the author to run npm run catalog.
+**Verification:** Ran the same command locally on main: passes; with a test part that has no category it fails with a plain message (logged under T-024).
+**Rollback target:** not applicable
+**Decisions:** none
+**Follow-ups / needs owner:** Travis's "approved" for this PR.
+**Session notes:** Library import PRs from other threads must run npm run catalog once this merges.
+
+---
+
 ## 2026-12-06 — Agent picking guide and part finder (T-027)
 **By:** claude session   **Tasks:** T-027   **PR:** #28   **Tier:** 1
 **Skills used:** agent-skills:documentation-and-adrs, agent-skills:context-engineering

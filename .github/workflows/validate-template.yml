@@ -62,6 +62,12 @@ jobs:
             fi
           done
 
+      - name: Check the library catalog is complete and current
+        run: |
+          # Every saved part needs a category and slot, and library/catalog/ must match the parts.
+          # Fix by running `npm run catalog` in design-system/ and committing the result.
+          node design-system/scripts/build-catalog.mjs --check
+
       - name: Keep always-loaded instruction files short
         run: |
           # CLAUDE.md is read on every message, so size is a running cost. See docs/SESSIONS.md.
