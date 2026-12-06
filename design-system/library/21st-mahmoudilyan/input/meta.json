@@ -1,0 +1,14 @@
+{
+  "name": "Input (validation states)",
+  "source": "21st.dev \u00b7 @mahmoudilyan (MarmoUI)",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "input",
+    "form",
+    "validation"
+  ],
+  "notes": "Text field in three sizes with normal, error, success and warning states and optional icons at either end.",
+  "url": "https://21st.dev/@mahmoudilyan/components/input",
+  "bg": "light",
+  "licenseChecked": "2026-12-06"
+}

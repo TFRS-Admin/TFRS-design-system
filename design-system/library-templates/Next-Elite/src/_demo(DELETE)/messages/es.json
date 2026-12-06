@@ -1,0 +1,138 @@
+{
+  "navigation": {
+    "uiComponents": "Componentes UI"
+  },
+  "auth": {
+    "login": {
+      "clickToFill": "Haz clic para completar las credenciales"
+    }
+  },
+  "home": {
+    "hero": {
+      "deployToVercel": "Desplegar en Vercel",
+      "starOnGithub": "Dar estrella en GitHub",
+      "components": {
+        "title": "Más de 50 componentes personalizados y reutilizables",
+        "seeAll": "ver todos",
+        "seeAllLabel": "Ver los más de 50 componentes personalizados y reutilizables",
+        "description": "Acelera tu flujo de trabajo con una amplia colección de componentes de Tailwind CSS y Radix UI accesibles y totalmente personalizables, diseñados para aplicaciones web modernas."
+      },
+      "demo": {
+        "primary": "Primario",
+        "success": "Éxito",
+        "outline": "Contorno",
+        "destructive": "Destructivo",
+        "loading": "Cargando",
+        "starLabel": "Botón de estrella de demostración",
+        "switchLabel": "Interruptor de demostración",
+        "checkboxLabel": "Casilla de demostración",
+        "pickDate": "Elegir fecha",
+        "pickDateLabel": "Botón de demostración para elegir fecha"
+      },
+      "deployment": {
+        "title": "Despliegue instantáneo",
+        "description": "Despliega Next-Elite directamente en la red edge global de Vercel con una integración fluida de un solo clic."
+      },
+      "speed": {
+        "title": "Velocidad ultrarrápida",
+        "description": "Rendimiento optimizado para la máxima eficiencia. Cargas de página instantáneas, recursos estáticos altamente optimizados y puntuaciones de Lighthouse de élite en accesibilidad, SEO y buenas prácticas.",
+        "lighthouse": {
+          "performance": "Rendimiento",
+          "accessibility": "Accesibilidad",
+          "bestPractices": "Buenas prácticas",
+          "seo": "SEO"
+        }
+      },
+      "auth": {
+        "title": "RBAC y Better Auth",
+        "description": "Autenticación de nivel empresarial con Better Auth: correo/contraseña, Google OAuth, gestión de sesiones y RBAC basado en permisos desde el primer momento."
+      },
+      "opensInNewTab": "(se abre en una pestaña nueva)"
+    },
+    "showcase": {
+      "title": "Construido con componentes",
+      "seeAll": "ver todos",
+      "seeAllLabel": "Ver todos los componentes usados para construir estas pantallas",
+      "tabs": {
+        "dashboard": "Panel",
+        "data": "Datos",
+        "profile": "Perfil"
+      }
+    },
+    "features": {
+      "title": "Más funcionalidades",
+      "dashboards": {
+        "title": "Paneles listos para construir",
+        "description": "Paneles de administrador y usuario con navegación, perfil y ajustes ya listos."
+      },
+      "auth": {
+        "title": "Inicio de sesión ya hecho",
+        "description": "Acceso con correo o Google, registro y restablecer contraseña. Solo entran usuarios con sesión."
+      },
+      "roles": {
+        "title": "El acceso correcto para cada rol",
+        "description": "Administradores y usuarios tienen su propio panel y menú. Un rol nuevo son pocas líneas."
+      },
+      "components": {
+        "title": "Más de 50 componentes a juego",
+        "description": "Formularios, tablas, gráficos, diálogos y más, con el mismo estilo en claro y oscuro."
+      },
+      "i18n": {
+        "title": "Seis idiomas, incluido el árabe",
+        "description": "Inglés, bengalí, árabe, francés, español y chino, con soporte completo de derecha a izquierda."
+      },
+      "a11y": {
+        "title": "Fácil de usar para todos",
+        "description": "Funciona con teclado y lectores de pantalla, con texto legible y movimiento reducido."
+      },
+      "performance": {
+        "title": "Páginas rápidas y fáciles de encontrar",
+        "description": "Páginas ligeras y rápidas, con sitemap y vistas previas para buscadores y redes."
+      },
+      "quality": {
+        "title": "Código que se mantiene limpio",
+        "description": "Tipos, lint y pruebas se ejecutan antes de cada push y en cada pull request."
+      },
+      "deploy": {
+        "title": "Listo para lanzar",
+        "description": "Despliega en Vercel con un clic o donde quieras con Docker. Quita la demo con un comando."
+      }
+    },
+    "footer": {
+      "title": "Empieza en minutos",
+      "description": "Clona el repositorio, copia el entorno local, instala las dependencias, inicia tu servidor de desarrollo, personaliza la aplicación a tu gusto y despliégala.",
+      "installTitle": "Instalar y ejecutar",
+      "copy": "Copiar",
+      "copied": "Copiado",
+      "copyLabel": "Copiar comandos",
+      "copiedToast": "Copiado al portapapeles",
+      "copyError": "No se pudieron copiar los comandos",
+      "opensInNewTab": "(se abre en una pestaña nueva)",
+      "installCommands": "Comandos de instalación",
+      "copiedStatus": "Comandos copiados"
+    }
+  },
+  "uiComponents": {
+    "title": "Componentes UI",
+    "description": "Explora más de 50 primitivos shadcn/ui y componentes personalizados con variantes, tamaños y estados interactivos.",
+    "onThisPage": "En esta página",
+    "sections": {
+      "actions": "Acciones",
+      "actionsDesc": "Botones, toggles y acciones agrupadas.",
+      "forms": "Formularios",
+      "formsDesc": "Campos, selectores y formularios con validación.",
+      "charts": "Datos y gráficos",
+      "chartsDesc": "Gráficos, tablas de datos y tarjetas de métricas.",
+      "dataDisplay": "Visualización de datos",
+      "dataDisplayDesc": "Tarjetas, avatares, insignias e indicadores de estado.",
+      "feedback": "Retroalimentación",
+      "feedbackDesc": "Alertas, notificaciones, progreso y estados de carga.",
+      "overlays": "Superposiciones",
+      "overlaysDesc": "Diálogos, paneles, popovers, menús y tooltips.",
+      "navigation": "Navegación",
+      "navigationDesc": "Menús, pestañas, rutas de navegación y enlaces.",
+      "layout": "Diseño",
+      "layoutDesc": "Acordeones, contenido plegable, carruseles y separadores."
+    }
+  }
+}

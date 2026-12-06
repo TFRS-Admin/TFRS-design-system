@@ -1,0 +1,16 @@
+{
+  "name": "Filter Token Bar (Linear-style filters)",
+  "source": "21st.dev \u00b7 @laziekiki",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "filter",
+    "toolbar",
+    "popover",
+    "keyboard",
+    "linear"
+  ],
+  "notes": "Filter chips made of field, operator and value, each editable in a small popup, with arrow-key navigation and async option loading. framer-motion only. Preview swaps the photo avatars for initials.",
+  "url": "https://21st.dev/r/laziekiki/filter-token-bar",
+  "bg": "light",
+  "licenseChecked": "2026-12-06"
+}

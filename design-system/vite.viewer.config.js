@@ -1,0 +1,29 @@
+// Builds the private viewer: one HTML file with the TFRS parts, everything saved under library/, and the design systems listed under systems/.
+// Never publish this file to a public page: saved components can be paid, licensed code.
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+import { viteSingleFile } from 'vite-plugin-singlefile';
+import path from 'node:path';
+import fs from 'node:fs';
+export default defineConfig({
+  plugins: [
+    // Stand-ins: when a downloaded part imports a helper the download left out (for example @/components/ui/modal-utils/cx or next/image),
+    // look in that part's own stand-ins/ folder first. Nothing outside the part changes. See library/STAND-INS.md.
+    { name: 'part-stand-ins', enforce: 'pre', resolveId(source, importer) {
+      if (!importer) return null;
+      const m = importer.replace(/\\/g, '/').match(/\/library\/([^/]+)\/([^/]+)\//);
+      if (!m) return null;
+      const src = source.replace(/\\/g, '/'); const root = path.resolve(__dirname, 'src').replace(/\\/g, '/'); // the @ alias may already have turned @/ into the src path
+      const spec = src.startsWith('@/components/') ? src.replace(/^@\/components\/[^/]+\//, '') : src.startsWith(root + '/components/') ? src.slice(root.length + 1).replace(/^components\/[^/]+\//, '') : (src === 'next/image' ? 'next/image' : null);
+      if (!spec) return null;
+      const base = path.resolve(__dirname, 'library', m[1], m[2], 'stand-ins', spec);
+      for (const ext of ['', '.tsx', '.ts', '.jsx', '.js', '/index.tsx', '/index.ts']) { if (fs.existsSync(base + ext) && fs.statSync(base + ext).isFile()) return base + ext; }
+      return null;
+    } },
+    react(), viteSingleFile(),
+  ],
+  resolve: { alias: [
+    { find: '@', replacement: path.resolve(__dirname, 'src') },
+  ] },
+  build: { outDir: 'dist-viewer', emptyOutDir: true, rollupOptions: { input: path.resolve(__dirname, 'viewer.html') } },
+});

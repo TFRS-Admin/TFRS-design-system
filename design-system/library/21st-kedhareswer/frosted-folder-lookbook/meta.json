@@ -1,0 +1,17 @@
+{
+  "name": "Frosted Folder Lookbook",
+  "source": "21st.dev \u00b7 @kedhareswer",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "card",
+    "lookbook",
+    "folder",
+    "animation",
+    "gallery",
+    "interactive"
+  ],
+  "notes": "Pictures load from kedhar-components.pages.dev, so it needs internet. Default height is the full screen.",
+  "url": "https://21st.dev/community/components/kedhareswer/frosted-folder-lookbook",
+  "wide": true,
+  "licenseChecked": "2026-12-06"
+}

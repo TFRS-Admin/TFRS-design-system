@@ -1,6 +1,6 @@
 # Status
 
-**Last updated:** 2026-12-04 by claude session (sidebar menu fix, v2.0.1 pending)
+**Last updated:** 2026-12-06 by claude session (component library page)
 **Project:** TFRS design system
 **Active plan:** P-002 (Stage 0: design system V2; P-001 still has T-003 open)
 **Phase:** Building (import merged)
@@ -19,7 +19,7 @@ The design system (colors, type, 55 component files, a showcase) is imported und
 - **Preview link:** https://claude.ai/artifact/QmwGoEk5wrEtCghcLtdN4x (showcase, version 6)
 
 ## In progress
-- none
+- T-020 Component library page and T-021 private viewer (PR #7 open, waiting for Travis to look)
 
 ## Blocked or waiting
 - T-003 waits on the owner approving the design-system spec

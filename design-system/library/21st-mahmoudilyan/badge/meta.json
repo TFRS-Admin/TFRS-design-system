@@ -1,0 +1,14 @@
+{
+  "name": "Badge (status variants)",
+  "source": "21st.dev \u00b7 @mahmoudilyan (MarmoUI)",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "badge",
+    "status",
+    "label"
+  ],
+  "notes": "Five status labels: normal, success, warning, info, destructive, in two sizes with optional icons. Uses class-variance-authority (installed).",
+  "url": "https://21st.dev/@mahmoudilyan/components/badge",
+  "bg": "light",
+  "licenseChecked": "2026-12-06"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Rounded Top Footer",
+  "source": "21st.dev \u00b7 @mohammadshehadeh (Hirael)",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "footer",
+    "navigation",
+    "links",
+    "section"
+  ],
+  "notes": "Brand block beside link columns; columns cap at five links and show View all. The soft glow behind the top edge uses a newer colour syntax and may not show here.",
+  "url": "https://21st.dev/community/components/mohammadshehadeh/footer-02",
+  "wide": true,
+  "licenseChecked": "2026-12-06"
+}

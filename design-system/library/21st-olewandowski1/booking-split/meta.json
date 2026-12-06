@@ -1,0 +1,16 @@
+{
+  "name": "Appointment Booking Split",
+  "source": "21st.dev \u00b7 @olewandowski1",
+  "license": "MIT-0, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "form",
+    "booking",
+    "section",
+    "two-column"
+  ],
+  "notes": "Reassurance points on the left, request form on the right (service, day, registration, phone, notes). Adapted to the repo's own Field, Select, RadioGroup, Input, Textarea and Button parts. Text is the original's UK garage sample, swap it.",
+  "url": "https://21st.dev/r/olewandowski1/booking-2",
+  "bg": "light",
+  "wide": true,
+  "licenseChecked": "2026-12-06"
+}

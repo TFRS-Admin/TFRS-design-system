@@ -1,0 +1,19 @@
+{
+  "name": "Arc Gallery (WebGL swell carousel)",
+  "source": "21st.dev \u00b7 @reacthive",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "gallery",
+    "carousel",
+    "webgl",
+    "scroll",
+    "drag",
+    "portfolio",
+    "animation"
+  ],
+  "notes": "Saved as downloaded; the author's own demo is the preview. It draws with WebGL, loads its pictures from reacthive.dev and its font from Google Fonts, so it needs internet; where those cannot load the strip stays empty. Scroll or drag over it to move it. Full-screen height piece.",
+  "url": "https://21st.dev/r/reacthive/arc-gallery",
+  "bg": "dark",
+  "wide": true,
+  "licenseChecked": "2026-12-06"
+}

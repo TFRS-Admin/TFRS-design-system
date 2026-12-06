@@ -1,0 +1,17 @@
+{
+  "name": "Pendulum Wipe Hero (swinging cord split hero)",
+  "source": "21st.dev \u00b7 @kedhareswer",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "hero",
+    "landing",
+    "animation",
+    "physics",
+    "fashion",
+    "interactive"
+  ],
+  "notes": "Saved as downloaded; the author's own demo is the preview. Grab and fling the charm. Self-contained (React only); may load a web font and pictures, so it is plainer without internet. Full-screen height piece.",
+  "url": "https://21st.dev/r/kedhareswer/pendulum-wipe-hero",
+  "wide": true,
+  "licenseChecked": "2026-12-06"
+}

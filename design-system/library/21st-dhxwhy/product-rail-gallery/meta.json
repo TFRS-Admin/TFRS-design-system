@@ -1,0 +1,18 @@
+{
+  "name": "Product Rail Gallery (clothing rail hero)",
+  "source": "21st.dev \u00b7 @dhxwhy",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "hero",
+    "ecommerce",
+    "gallery",
+    "physics",
+    "fashion",
+    "product-showcase",
+    "interactive"
+  ],
+  "notes": "Saved as downloaded; the author's own demo is the preview. Drag the hangers; hover to turn a piece. Self-contained (React only).",
+  "url": "https://21st.dev/r/dhxwhy/product-rail-gallery",
+  "wide": true,
+  "licenseChecked": "2026-12-06"
+}

@@ -1,0 +1,33 @@
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import './index.css';
+import { Moon, Sun } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { Toaster } from '@/components/ui/sonner';
+import { TooltipProvider } from '@/components/ui/tooltip';
+import { LibraryView } from './showcase/library';
+
+// Anything saved as library/<source>/<name>/{meta.json, preview.jsx} and systems/<name>/system.json shows up here on the next build.
+const previews = import.meta.glob('../library/*/*/preview.jsx');
+const metas = import.meta.glob('../library/*/*/meta.json', { eager: true, import: 'default' });
+const sysFiles = import.meta.glob('../systems/*/system.json', { eager: true, import: 'default' });
+
+const saved = Object.keys(previews).map((file) => {
+  const [, source, folder] = file.match(/library\/([^/]+)\/([^/]+)\//);
+  const meta = metas[`../library/${source}/${folder}/meta.json`] || {};
+  const Preview = React.lazy(() => previews[file]());
+  return { source, folder, meta, Preview };
+}).sort((a, b) => `${a.source}/${a.folder}`.localeCompare(`${b.source}/${b.folder}`));
+const systems = Object.entries(sysFiles).map(([file, s]) => ({ id: file.split('/')[2], ...s }));
+
+function Viewer() {
+  const [dark, setDark] = React.useState(() => !!window.matchMedia?.('(prefers-color-scheme: dark)').matches);
+  React.useEffect(() => { document.documentElement.classList.toggle('dark', dark); }, [dark]);
+  return (
+    <TooltipProvider delayDuration={200}>
+      <Toaster />
+      <LibraryView saved={saved} systems={systems} actions={<Button variant="ghost" size="icon" onClick={() => setDark((d) => !d)} aria-label={dark ? 'Switch to light mode' : 'Switch to dark mode'}>{dark ? <Sun className="size-4" /> : <Moon className="size-4" />}</Button>} />
+    </TooltipProvider>
+  );
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<Viewer />);

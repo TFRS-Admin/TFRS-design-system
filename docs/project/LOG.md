@@ -182,3 +182,115 @@
 - Verified: `vite build` of the showcase passes with the Pages base; served locally and captured all five screenshots with no page errors. Not verified: the Pages deploy itself (needs Travis to turn Pages on), the full verify scripts (not re-run, only one image path changed).
 - Nothing submitted to 21st.dev. Tier 2 (CI change), needs Travis's approval.
 - Follow-up (Travis): replaced company name, phone, emails, contract number and user name in the showcase with generic demo data and retook the five previews.
+
+## 2026-12-06 Component library view in the showcase (Travis: "I want to build a component library and I need to be able to see the components")
+**By:** claude session   **Tasks:** T-020   **PR:** this PR   **Tier:** 1 (showcase page only, no CI or dependency change)
+**Skills used:** agent-skills:incremental-implementation, 21st:21st-ui (research on what a 21st.dev library needs)
+**What happened (plain English):** Added a "Component library" page to the showcase: 64 entries across 6 groups, each with its name, where it is imported from, one plain line, and the live component you can click. Search box, group tabs, light and dark. The earlier idea of publishing to 21st.dev as a team library is parked (needs a paid team plan and an API key); Travis wants to see the parts first.
+**Verification:** `vite build` of the showcase passes. Opened the page in a browser with no console errors; looked at screenshots of the quote editor, board, approval queue, sign-in cards and choice cards in light and dark. Not checked: the full verify scripts (axe, 390 px, keyboard) were not re-run on the new page; the 21st.dev publishing was not attempted.
+**Decisions:** None needed. 21st.dev library kept as an option for later.
+
+## 2026-12-06 Private viewer for saved components and design systems (Travis)
+**By:** claude session   **Tasks:** T-021   **PR:** #7   **Tier:** 1 (new folders and a build config; no dependency, CI or live-app change)
+**Skills used:** agent-skills:incremental-implementation
+**What happened (plain English):** Travis will save high-end components from paid libraries here and wants to look at them, across several design systems. Added `design-system/library/<source>/<name>/` (drop-in folders with a preview file and a meta file that must state the license) and `design-system/systems/<name>/system.json`. A new private viewer build (`npm run viewer`) shows three tabs: TFRS parts, Saved library, Design systems. A check script (`npm run check:library`) reports in plain words what is missing, such as a package a downloaded component needs. The public GitHub Pages showcase does not include `library/` (verified: 0 matches in its build), so paid code cannot leak there.
+**Verification:** Built the viewer and the public showcase; opened the viewer in a browser with no console errors; looked at the Saved library and Design systems tabs; check script passes on the example entry; token lint 0. Not checked: a real paid component (none saved yet), phone size and axe on the new tabs.
+**Follow-ups / needs owner:** Installing any package a paid component needs is a dependency change (Tier 2) and needs Travis's OK. Keep the repo private. Republish the viewer artifact after saving new components.
+
+## 2026-12-06 First downloaded components in the saved library (Travis: "a library should have more than one of things")
+**By:** claude session   **Tasks:** T-021   **PR:** #7   **Tier:** 1 (library folder, viewer, a names-only addition to the Tailwind config)
+**What happened (plain English):** Travis wants variety (several tables, several sidebars), so duplicates of parts we already have are welcome. Downloaded three 21st.dev components with the connector into `design-system/library/`: File Dropzone, Stat Card group, Marquee Logo Scroller. Added `library-compat.cjs`: extra color and shadow names so parts from other libraries render in TFRS colors in the viewer (adds names only; no TFRS color changes). Fixed the check script so it no longer mistakes code for package names.
+**Verification:** Built viewer; opened in a browser, no console errors; uploaded a real file and a blocked file type into the dropzone and saw progress and the reject message; stat cards render. Not checked: the marquee logos (the test browser could not load 21st's image links), dark mode on the new parts, the other ~45 bookmarks (not imported yet), and none of these three needed new packages.
+**Follow-ups:** Parts that need new packages (framer-motion, base-ui, tabler icons, gsap) need Travis's OK before install (Tier 2). Parts using other libraries' own token names need a small mapping each.
+
+## 2026-12-06 Second round of downloaded components (Travis: "continue", one at a time, no helpers)
+**By:** claude session   **Tasks:** T-021   **PR:** #7   **Tier:** 1 (library folder only)
+**What happened (plain English):** Downloaded three more 21st.dev components by hand with the connector: Dashboard with Collapsible Sidebar, Hover Reveal Cards, Notched Project Card. All need only lucide-react, which is already installed. In the dashboard I replaced random prices with fixed ones and merged repeated tiles into one helper; behavior is the same.
+**Verification:** `npm run check:library` passes (7 parts); viewer built and opened in a browser; dashboard and sidebar render; card photos did not load in the test browser (21st's image links are blocked there), so photo look is unchecked. Not checked: dark mode, phone size.
+**Follow-ups:** About 40 bookmarks remain; those needing new packages wait on Travis's OK.
+
+## 2026-12-06 Installed animation and icon packages (Travis: "I already gave you my okay")
+**By:** claude session   **Tasks:** T-021   **PR:** #7   **Tier:** 2 (dependency change; Travis approved in chat)
+**What happened (plain English):** Added framer-motion, @tabler/icons-react, @remixicon/react and gsap so saved components that use them can render in the viewer. The public showcase only bundles what it imports, so its size does not change. Still not installed: base-ui, react-aria, next.
+**Verification:** `npm run check:library` passes. Not yet re-built the public showcase after the install.
+
+## 2026-12-06 Third round of downloaded components
+**By:** claude session   **Tasks:** T-021   **PR:** #7   **Tier:** 1 (library folder only)
+**What happened (plain English):** Downloaded Coverflow Carousel (drag-able 3D photo rack) and Filesystem Item (folder tree, plain and animated, uses the newly installed framer-motion). Reading Morph Card is long and measurement-heavy, so it is queued for its own pass.
+**Verification:** `npm run check:library` passes (9 parts); viewer builds. Not looked at in a browser this round; not checked: photo loading, dark mode.
+
+## 2026-12-06 Fourth round of downloaded components
+**By:** claude session   **Tasks:** T-021   **PR:** #7   **Tier:** 1 (library folder, names-only additions to the compat file)
+**What happened (plain English):** Added Badge, Input, Empty State, Tags Input, Combobox and Dock (15 saved parts). Extended the compat names (ink, panel, border-input, spacing names) so parts from other kits render in TFRS colors.
+**Verification:** `npm run check:library` passes; viewer builds. Not looked at in a browser this round.
+
+## 2026-12-06 Viewer overhaul and fifth round of components (Travis: use web-artifacts-builder to overhaul the library)
+**By:** claude session   **Tasks:** T-021   **PR:** #7   **Tier:** 1 (viewer page and library folder only)
+**Skills used:** anthropic-skills:web-artifacts-builder (single-file artifact approach; the repo already had the same stack, so its init script was not needed)
+**What happened (plain English):** Saved library tab redone: filter chips by kind with counts, Gallery or Stacked layout, per-card Light/Gray/Dark backdrop, Copy path, and a Full screen view (Esc closes). Wide parts (dashboards, rows, carousels) take the full width via `"wide": true` in meta.json. Also added Tree View, Logo Cloud Marquee and Toast (18 saved parts) and fixed a bad svg height in the dashboard.
+**Verification:** viewer and public showcase both build; `npm run check:library` passes; opened in a browser: no page errors, filter, layout and full-screen buttons work. Not checked: dark backdrop on every part, phone width, axe on the new controls.
+
+## 2026-12-06 Sixth round of downloaded components
+**By:** claude session   **Tasks:** T-021   **PR:** #7   **Tier:** 1 (library folder only)
+**What happened (plain English):** Added Feature Grid Spotlight Cards, Activity Timeline and Data Table (21 saved parts). Skipped for now: Dashboard Shell (its download is missing a helper file it imports, so it cannot run), and the ones built on base-ui or react-aria (Sidebar, Form, Complex Data Table, Modal), which need a rewrite. Still to import by hand: Filter Token Bar, Spin Ring Stats, Reading Morph Card, Scroll Stacking Cards, Card Deal, Arc Gallery, Choice Cards, Stepper, Booking Split, Notification Popover, Approval Queue, File Viewer.
+**Verification:** `npm run check:library` passes (21 parts); viewer and public showcase build; opened in a browser, no page errors. Not checked: dark backdrop on each part, phone width.
+
+## 2026-12-06 — Library round 7: Filter Token Bar, Spin Ring Stats
+- Added `21st-laziekiki/filter-token-bar` and `21st-systra-tools/spin-ring-stats` (framer-motion and lucide only). 23 saved parts.
+- Checked: `check:library` passes, viewer builds, no page errors in a headless browser. Photos and web fonts could not load in the sandbox. Dark mode and phone widths not checked.
+
+## 2026-12-06 — Library round 8: Booking Split, Notification Popover
+- Added `21st-olewandowski1/booking-split` and `21st-ruixen.ui/notification-inbox-popover`, both rewritten onto the repo's own Field, Select, RadioGroup, Popover, Tabs, Badge and Button. 25 saved parts.
+- Checked: `check:library` passes, viewer builds, opened the notification popup in a headless browser with no page errors. Booking Split built and loaded without errors but I did not look at it closely.
+
+## 2026-12-06 — Packages for unchanged imports
+- Installed `@base-ui/react`, `react-aria-components` and `motion` (viewer dependencies, Travis's package OK) so downloaded parts that use them can be saved unchanged instead of rewritten.
+
+## 2026-12-06 — Library round 9: Sidebar (as downloaded)
+- Added `21st-wensity/sidebar` unchanged, using the newly installed `@base-ui/react`. 26 saved parts. Builds and loads with no page errors; not looked at closely in dark mode or on a phone.
+
+## 2026-12-06 — Library round 10: Form Layout (as downloaded)
+- Added `21st-clevision/form-layout` unchanged (base-ui). 27 saved parts. Loads with no page errors. It was written for Tailwind 4 and the viewer runs Tailwind 3, so some state styles may look plainer; noted in its meta.json.
+
+## 2026-12-06 — Library round 11: Modal Dialog (as downloaded)
+- Added `21st-boardui/modal` unchanged (react-aria). Its download left out six helper files, so plain stand-ins sit in `modal-utils/` beside it, wired by one extra alias in `vite.viewer.config.js`; `library-compat.cjs` gained some color names. 28 saved parts. Opens and closes with no page errors. The Tailwind 4 backdrop height does not apply here (noted in meta).
+
+## 2026-12-06 — Library round 12: Complex Data Table (as downloaded)
+- Added `21st-felipemenezes098/complex-data-table` unchanged. Its download left out six helper files, so stand-ins (base-ui menu and checkbox, plain table, button, badge, input) sit in `table-20-utils/`, wired by another alias in `vite.viewer.config.js`. 29 saved parts. Loads and a sort click ran with no page errors; menus and paging not clicked through.
+
+## 2026-12-06 — Library round 13: Card Deal (as downloaded)
+- Added `21st-reacthive/card-deal` unchanged. 30 saved parts. It is a full-page scroll piece, so its motion may not play right in the small preview box; noted in meta. Loads with no page errors. Note from Travis: this library is for his agency DSG's client work, not TFRS only.
+
+## 2026-12-06 — Library round 14: Configuration Stepper (as downloaded)
+- Added `21st-shadcnspace/configuration-stepper` unchanged (uses `motion/react`). 31 saved parts. Loads with no page errors.
+
+## 2026-12-06 — Library rounds 15-16: Scroll Stacking Cards, Choice Cards (as downloaded)
+- Added `21st-aakashmehra/scroll-stacking-cards` (the author's own demo is its preview) and `21st-felipemenezes098/choice-cards`. Choice Cards needed shadcn field sub-parts the download left out: a stand-in sits beside it and a small rule in `vite.viewer.config.js` gives it only to that part. 33 saved parts. Both load with no page errors.
+
+## 2026-12-06 — Library rounds 17-18: Arc Gallery, Approval Queue (as downloaded)
+- Added `21st-reacthive/arc-gallery` (WebGL; needs internet for its pictures and font) and `21st-my/approval-queue` unchanged. Approval Queue's download left out nine helper files; stand-ins sit in `approval-queue-utils/` with one more alias. 35 saved parts. Clicked approve and reject in the queue: the toast and the reject dialog appeared, no page errors.
+
+## 2026-12-06 — Library rounds 19-20: Reading Morph Card, File Viewer (as downloaded)
+- Added `21st-kedhareswer/reading-morph-card` unchanged (needs internet for its pictures and font) and `21st-bankkroll/file-viewer` unchanged. File Viewer needed two more common packages (`next-themes`, `react-resizable-panels`, installed) plus a standard shadcn `resizable` stand-in beside it. The author ships the colour-highlighting line switched off, so code shows plain; noted in meta. The part-checker now lets a part list import lines that only appear inside sample text (`sampleTextImports`). 37 saved parts. Clicking a file in the viewer worked, no page errors.
+
+## 2026-12-06 — Library round 21: Dashboard Shell (as downloaded)
+- Added `21st-isaiahbjork/app-dashboard-shell` unchanged. Its download left out one helper file (buttons, drawer, colours, avatar and small hooks); a stand-in sits in `app-dashboard-shell-utils/` and its colours are a best guess. The viewer gained the container-queries Tailwind plugin and one font name. 38 saved parts, no page errors on load. Travis confirmed every bookmark is intentional (ideas to remake, and food parts for a client site); nothing in the library is labelled low value.
+
+## 2026-12-06 — Library round 22: Warp Carousel, Pendulum Wipe Hero, Product Rail Gallery, Frosted Folder Lookbook (as downloaded)
+- Added four self-contained parts unchanged: `21st-louisstudios/warp-carousel`, `21st-kedhareswer/pendulum-wipe-hero`, `21st-dhxwhy/product-rail-gallery`, `21st-kedhareswer/frosted-folder-lookbook` (pictures need internet). 42 saved parts, no page errors on load.
+
+## 2026-12-06 — Library round 23: six more parts (as downloaded)
+- Added unchanged: Dropdown Navigation, What's New Changelog Timeline, File Card Collections, Not Found Page, Dual Column FAQ, Rounded Top Footer (MIT), Pagination. Dual Column FAQ's download left out three helper files; plain stand-ins sit beside it with sample question text. 49 saved parts, no page errors on load.
+
+## 2026-12-06 — Library round 24: last bookmarks (as downloaded)
+- Added unchanged: Liquid Glass Expandable Sidebar (MIT; installed `@gsap/react` and `@fontsource-variable/manrope`), Animated Bento Features, Feature Section with Hover Effects (Aceternity, check terms before client use), Hero Section. Hero Section's download left out its Glow part and uses `next/image`: small stand-ins sit in `hero-section-utils/` with aliases in the viewer config; the author's mockup and icons files are used as they came. The viewer's Tailwind gained the `appear` animations and `max-w-container` name. 53 saved parts, no page errors on load. Every bookmarked part that is a single component is now in; the full-app templates are not component parts.
+
+## 2026-12-06 — Library licence clean-up, stand-ins rule, picture slots
+- Checked all 53 parts against their 21st.dev pages. Kept 42 shown as MIT or MIT-0. Removed 11: ten show no licence and Complex Data Table is AGPL-3.0. Their names and reasons are in `design-system/library/THIRD-PARTY.md`. The part-checker now refuses any licence that is not MIT, MIT-0, Apache, BSD, ISC or Ours.
+- Missing helper files: one rule in `library/STAND-INS.md`; the viewer build looks in each part's `stand-ins/` folder automatically, so per-part aliases are gone.
+- Picture slots listed in `library/_media/MANIFEST.md`. No photos saved: this session cannot download images.
+
+## 2026-12-06: Parked parts, bookmarked templates
+- Parts with unclear licences are labelled "parked" in library/THIRD-PARTY.md for a later recreate workflow.
+- Checked the 11 bookmarked templates: 7 MIT, 3 no licence shown (parked), listed in library/TEMPLATES.md.
+- Saved the 6 MIT templates with public repos as full copies in design-system/library-templates/ (LICENSE kept). The link checker skips that folder. Settle needs the paid download.

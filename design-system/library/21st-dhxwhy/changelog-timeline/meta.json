@@ -1,0 +1,16 @@
+{
+  "name": "What's New Changelog Timeline",
+  "source": "21st.dev \u00b7 @dhxwhy",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "changelog",
+    "timeline",
+    "release-notes",
+    "accordion",
+    "interactive"
+  ],
+  "notes": "Hover a row to expand it, click to pin. The author's demo plays itself, then stops when you move the mouse. Uses Tailwind chart colours.",
+  "url": "https://21st.dev/community/components/dhxwhy/changelog-timeline",
+  "wide": true,
+  "licenseChecked": "2026-12-06"
+}

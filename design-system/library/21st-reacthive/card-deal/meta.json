@@ -1,0 +1,18 @@
+{
+  "name": "Card Deal (scroll-dealt card grid)",
+  "source": "21st.dev \u00b7 @reacthive",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "scroll",
+    "cards",
+    "3d",
+    "animation",
+    "section",
+    "hero"
+  ],
+  "notes": "Saved as downloaded. It is a full-screen scroll piece: cards fly into a grid as the page scrolls, so it needs a whole page of scrolling and may not play correctly inside the small preview box here. Treat the preview as a static look and judge the motion on a real page.",
+  "url": "https://21st.dev/r/reacthive/card-deal",
+  "bg": "dark",
+  "wide": true,
+  "licenseChecked": "2026-12-06"
+}

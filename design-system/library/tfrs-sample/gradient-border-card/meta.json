@@ -1,0 +1,8 @@
+{
+  "name": "Gradient border card",
+  "source": "TFRS (written in-house, example)",
+  "license": "Ours, free to use",
+  "tags": ["card", "example"],
+  "notes": "Example entry so you can see how a saved component looks. Delete this folder any time.",
+  "bg": "light"
+}

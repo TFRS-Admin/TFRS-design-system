@@ -1,0 +1,16 @@
+{
+  "name": "Data Table (search, sort, select, expand)",
+  "source": "21st.dev \u00b7 @wensity (Wensity UI)",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "table",
+    "data-table",
+    "admin",
+    "pagination"
+  ],
+  "notes": "Complete table: search, sortable columns, filters, row selection, pagination, expandable detail rows, three densities, animated re-sorting. Uses framer-motion and tabler icons (installed). Good base for quotes, catalog and vendor lists.",
+  "url": "https://21st.dev/@wensity/components/data-table",
+  "bg": "light",
+  "wide": true,
+  "licenseChecked": "2026-12-06"
+}

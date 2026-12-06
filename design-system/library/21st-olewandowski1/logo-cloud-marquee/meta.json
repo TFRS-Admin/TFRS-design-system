@@ -1,0 +1,16 @@
+{
+  "name": "Logo Cloud Marquee (trusted by)",
+  "source": "21st.dev \u00b7 @olewandowski1 (7Ovr)",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "logos",
+    "marquee",
+    "website",
+    "trusted-by"
+  ],
+  "notes": "Self-scrolling row of brand icons and names with faded edges, pauses on hover, respects reduced motion. Icons come from remixicon (now installed). Swap in TFRS customer logos.",
+  "url": "https://21st.dev/@olewandowski1/components/logo-cloud-3",
+  "bg": "light",
+  "wide": true,
+  "licenseChecked": "2026-12-06"
+}

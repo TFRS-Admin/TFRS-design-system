@@ -1,0 +1,16 @@
+{
+  "name": "Coverflow Carousel",
+  "source": "21st.dev \u00b7 @ruixen.ui (Ruixen UI)",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "carousel",
+    "gallery",
+    "drag",
+    "3d"
+  ],
+  "notes": "Square covers in a 3D rack. Drag, flick, use arrow keys, or turn on arrows and dots. Caption follows the center card. Good for product or vehicle photos. Lucide only. Demo photos load from Unsplash.",
+  "url": "https://21st.dev/@ruixen.ui/components/coverflow-carousel",
+  "bg": "light",
+  "wide": true,
+  "licenseChecked": "2026-12-06"
+}

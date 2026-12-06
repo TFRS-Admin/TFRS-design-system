@@ -1,0 +1,15 @@
+{
+  "name": "Combobox (searchable select)",
+  "source": "21st.dev \u00b7 @halaska-studio",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "select",
+    "combobox",
+    "form",
+    "keyboard"
+  ],
+  "notes": "Type to filter, arrow keys and Enter to pick. Styled with its own inline colors (gray with a purple check), not TFRS. No packages.",
+  "url": "https://21st.dev/@halaska-studio/components/combobox",
+  "bg": "light",
+  "licenseChecked": "2026-12-06"
+}

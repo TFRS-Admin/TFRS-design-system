@@ -1,0 +1,15 @@
+{
+  "name": "Stat Card and Stat Card Group",
+  "source": "21st.dev \u00b7 @aadixc0de (chatcn)",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "dashboard",
+    "kpi",
+    "sparkline"
+  ],
+  "notes": "Figures with a green or red change that depends on which direction is good, plus a sparkline. Brings its own colors (they stay chatcn's gray and blue, not TFRS navy and gold). No extra packages.",
+  "url": "https://21st.dev/@aadixc0de/components/stat-card",
+  "bg": "light",
+  "wide": true,
+  "licenseChecked": "2026-12-06"
+}
