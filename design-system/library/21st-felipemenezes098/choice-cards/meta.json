@@ -1,0 +1,8 @@
+{
+  "name": "Choice Cards (add-on checkbox cards)",
+  "source": "21st.dev · @felipemenezes098",
+  "license": "Free on 21st.dev; author's terms apply, check before client use",
+  "tags": ["form", "checkbox", "cards", "pricing", "selection"],
+  "notes": "Saved as downloaded. The download imports a shadcn 'field' part (FieldGroup, FieldLabel, FieldTitle and so on) that was not included, so a plain stand-in sits in field-stand-in/ and is used for this part only. The checked highlight depends on that stand-in.",
+  "url": "https://21st.dev/r/felipemenezes098/checkbox-08"
+}

@@ -263,3 +263,6 @@
 
 ## 2026-12-06 — Library round 14: Configuration Stepper (as downloaded)
 - Added `21st-shadcnspace/configuration-stepper` unchanged (uses `motion/react`). 31 saved parts. Loads with no page errors.
+
+## 2026-12-06 — Library rounds 15-16: Scroll Stacking Cards, Choice Cards (as downloaded)
+- Added `21st-aakashmehra/scroll-stacking-cards` (the author's own demo is its preview) and `21st-felipemenezes098/choice-cards`. Choice Cards needed shadcn field sub-parts the download left out: a stand-in sits beside it and a small rule in `vite.viewer.config.js` gives it only to that part. 33 saved parts. Both load with no page errors.

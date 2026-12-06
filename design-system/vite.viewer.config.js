@@ -5,7 +5,14 @@ import react from '@vitejs/plugin-react';
 import { viteSingleFile } from 'vite-plugin-singlefile';
 import path from 'node:path';
 export default defineConfig({
-  plugins: [react(), viteSingleFile()],
+  plugins: [
+    // The Choice Cards download imports shadcn field sub-parts that were not included; give it a stand-in without touching the repo's own Field.
+    { name: 'choice-cards-field', enforce: 'pre', resolveId(source, importer) {
+      if (/components\/ui\/field$/.test(source) && importer && importer.includes('21st-felipemenezes098/choice-cards')) return path.resolve(__dirname, 'library/21st-felipemenezes098/choice-cards/field-stand-in/field.tsx');
+      return null;
+    } },
+    react(), viteSingleFile(),
+  ],
   resolve: { alias: [
     // Helper files that came with a downloaded part but live beside it, not in src/.
     { find: '@/components/ui/modal-utils', replacement: path.resolve(__dirname, 'library/21st-boardui/modal/modal-utils') },
