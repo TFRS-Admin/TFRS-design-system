@@ -59,13 +59,14 @@ import { DocumentGrid } from '@/components/tfrs/document-grid';
 import { MediaGrid } from '@/components/tfrs/media-grid';
 import { RequestInspector } from '@/components/tfrs/request-inspector';
 import { VendorProfileView } from './vendor-profile-view';
+import { LibraryView } from './library';
 import { SKUS, QUEUE } from './data';
 import { cn } from '@/lib/utils';
 const SHOTS = import.meta.glob('./review/*.jpg', { eager: true, import: 'default' });
 import tokens from '../../tokens/tokens.json';
 import contrast from '../../reports/contrast.json';
 
-const VIEWS = [['system', 'System'], ['shell', 'Sidebar'], ['portal', 'Portal'], ['kit', 'Boards, quotes, sign-in'], ['polish', 'Before / after'], ['hub', 'Hub dashboard'], ['catalog', 'SKU catalog'], ['review', 'Price review'], ['record', 'SKU record'], ['documents', 'Documents'], ['reports', 'Reports'], ['integrations', 'Integrations'], ['states', 'States & inputs'], ['batch1', 'Inbox, timeline, tags, tree'], ['vendor', 'Vendor profile'], ['configurator', 'Configurator'], ['website', 'example.com']];
+const VIEWS = [['library', 'Component library'], ['system', 'System'], ['shell', 'Sidebar'], ['portal', 'Portal'], ['kit', 'Boards, quotes, sign-in'], ['polish', 'Before / after'], ['hub', 'Hub dashboard'], ['catalog', 'SKU catalog'], ['review', 'Price review'], ['record', 'SKU record'], ['documents', 'Documents'], ['reports', 'Reports'], ['integrations', 'Integrations'], ['states', 'States & inputs'], ['batch1', 'Inbox, timeline, tags, tree'], ['vendor', 'Vendor profile'], ['configurator', 'Configurator'], ['website', 'example.com']];
 const getView = () => (typeof location !== 'undefined' && location.hash.slice(1)) || 'system';
 
 export default function App() {
@@ -99,7 +100,7 @@ export default function App() {
   return (
     <TooltipProvider delayDuration={200}>
       <Toaster />
-      {view === 'kit' ? <KitDemo switcher={switcher} /> : view === 'shell' ? <ShellDemo variant="hub" actions={viewControls} /> : view === 'portal' ? <PortalQuotes actions={viewControls} /> : view === 'configurator' ? <ConfiguratorView actions={viewControls} /> : view === 'website' ? <Website switcher={switcher} /> : view === 'system' ? <SystemDocs switcher={switcher} /> : view === 'polish' ? <Polish switcher={switcher} /> : <HubApp view={view} go={go} actions={viewControls} />}
+      {view === 'library' ? <LibraryView actions={viewControls} /> : view === 'kit' ? <KitDemo switcher={switcher} /> : view === 'shell' ? <ShellDemo variant="hub" actions={viewControls} /> : view === 'portal' ? <PortalQuotes actions={viewControls} /> : view === 'configurator' ? <ConfiguratorView actions={viewControls} /> : view === 'website' ? <Website switcher={switcher} /> : view === 'system' ? <SystemDocs switcher={switcher} /> : view === 'polish' ? <Polish switcher={switcher} /> : <HubApp view={view} go={go} actions={viewControls} />}
     </TooltipProvider>
   );
 }

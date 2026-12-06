@@ -182,3 +182,10 @@
 - Verified: `vite build` of the showcase passes with the Pages base; served locally and captured all five screenshots with no page errors. Not verified: the Pages deploy itself (needs Travis to turn Pages on), the full verify scripts (not re-run, only one image path changed).
 - Nothing submitted to 21st.dev. Tier 2 (CI change), needs Travis's approval.
 - Follow-up (Travis): replaced company name, phone, emails, contract number and user name in the showcase with generic demo data and retook the five previews.
+
+## 2026-12-06 Component library view in the showcase (Travis: "I want to build a component library and I need to be able to see the components")
+**By:** claude session   **Tasks:** T-020   **PR:** this PR   **Tier:** 1 (showcase page only, no CI or dependency change)
+**Skills used:** agent-skills:incremental-implementation, 21st:21st-ui (research on what a 21st.dev library needs)
+**What happened (plain English):** Added a "Component library" page to the showcase: 64 entries across 6 groups, each with its name, where it is imported from, one plain line, and the live component you can click. Search box, group tabs, light and dark. The earlier idea of publishing to 21st.dev as a team library is parked (needs a paid team plan and an API key); Travis wants to see the parts first.
+**Verification:** `vite build` of the showcase passes. Opened the page in a browser with no console errors; looked at screenshots of the quote editor, board, approval queue, sign-in cards and choice cards in light and dark. Not checked: the full verify scripts (axe, 390 px, keyboard) were not re-run on the new page; the 21st.dev publishing was not attempted.
+**Decisions:** None needed. 21st.dev library kept as an option for later.
