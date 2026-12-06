@@ -101,13 +101,13 @@
 | `oss-hyperui/neobrutalism-buttons-4-dark` | Neobrutalism Buttons 4 Dark | html | none | 5 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/neobrutalism-buttons-5` | Neobrutalism Buttons 5 | html | none | 2 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/neobrutalism-buttons-5-dark` | Neobrutalism Buttons 5 Dark | html | none | 6 |  |  |  | tailwind-4 | MIT |
-| `oss-intentui/components-ui-button` | Components Ui Button | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-intentui/components-ui-button` | Components Ui Button | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
 | `oss-intentui/components-ui-button-group` | Components Ui Button Group | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 | `oss-kokonutui/attract-button` | Attract Button | react | none | 11 |  |  |  |  | MIT |
 | `oss-kokonutui/bell-button` | Bell Button | react | none | 25 |  |  |  |  | MIT |
 | `oss-kokonutui/gradient-button` | Gradient Button | react | none | 117 |  |  |  |  | MIT |
-| `oss-kokonutui/hold-button` | Hold Button | react | none | 58 |  |  |  |  | MIT |
-| `oss-kokonutui/particle-button` | Particle Button | react | none | 5 |  |  |  |  | MIT |
+| `oss-kokonutui/hold-button` | Hold Button | react | none | 58 |  | yes |  |  | MIT |
+| `oss-kokonutui/particle-button` | Particle Button | react | none | 5 |  | yes |  |  | MIT |
 | `oss-kokonutui/save-button` | Save Button | react | none | 61 |  | yes |  |  | MIT |
 | `oss-kokonutui/slide-text-button` | Slide Text Button with animated vertical text transition | react | none | 0 |  |  |  | nextjs, stand-ins | MIT |
 | `oss-kokonutui/switch-button` | Switch Button | react | none | 13 |  |  |  |  | MIT |
@@ -129,10 +129,10 @@
 | `oss-smoothui/button-copy` | Button Copy | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-smoothui/clip-corners-button` | Clip Corners Button | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-smoothui/dot-morph-button` | Dot Morph Button | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
-| `oss-smoothui/emoji-reaction` | Emoji Reaction | react | shadcn | 3 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/emoji-reaction` | Emoji Reaction | react | shadcn | 3 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/magnetic-button` | Magnetic Button | react | shadcn | 0 | yes | yes | Radix | stand-ins | MIT |
 | `oss-smoothui/smooth-button` | Smooth Button | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-tailgrids/button` | Button | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailgrids/button` | Button | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-tailgrids/button-group` | Button Group | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 | `oss-tailgrids/social-button` | Social Button | react | shadcn | 21 |  |  |  | stand-ins | MIT |
 | `oss-tremor/button` | Button | react | none | 39 |  |  | Radix | stand-ins | Apache-2.0 |

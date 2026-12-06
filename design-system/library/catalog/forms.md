@@ -26,26 +26,26 @@
 | `oss-intentui/components-ui-date-picker` | Components Ui Date Picker | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-intentui/components-ui-date-range-picker` | Components Ui Date Range Picker | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-intentui/components-ui-range-calendar` | Components Ui Range Calendar | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
-| `oss-intentui/components-ui-time-field` | Components Ui Time Field | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-intentui/components-ui-time-field` | Components Ui Time Field | react | none | 0 |  |  | React Aria | stand-ins | MIT |
 | `oss-kibo/calendar` | Calendar | react | shadcn | 0 | yes |  |  |  | MIT |
 | `oss-kibo/mini-calendar` | Mini Calendar | react | shadcn | 0 | yes |  | Radix |  | MIT |
 | `oss-kibo/relative-time` | Relative Time | react | shadcn | 0 | yes |  | Radix |  | MIT |
-| `oss-kokonutui/slot-picker` | Slot Picker | react | none | 82 |  |  |  |  | MIT |
+| `oss-kokonutui/slot-picker` | Slot Picker | react | none | 82 |  | yes |  |  | MIT |
 | `oss-kokonutui/stay-picker` | Stay Picker | react | none | 96 |  | yes |  |  | MIT |
-| `oss-kokonutui/timezone-planner` | Timezone Planner | react | none | 83 |  |  |  |  | MIT |
-| `oss-kokonutui/wheel-picker` | Wheel Picker | react | none | 16 |  |  |  |  | MIT |
+| `oss-kokonutui/timezone-planner` | Timezone Planner | react | none | 83 |  | yes |  |  | MIT |
+| `oss-kokonutui/wheel-picker` | Wheel Picker | react | none | 16 |  | yes |  |  | MIT |
 | `oss-meraki/inputs-date` | Inputs Date | html | none | 12 |  |  |  |  | MIT |
 | `oss-smoothui/calendar` | Calendar | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
 | `oss-smoothui/duration-picker` | Duration Picker | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
-| `oss-smoothui/time-machine-stack` | Time Machine Stack | react | shadcn | 1 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/time-machine-stack` | Time Machine Stack | react | shadcn | 1 |  | yes |  | stand-ins | MIT |
 | `oss-tailgrids/calendar` | Calendar | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-tailgrids/date-field` | Date Field | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-tailgrids/date-picker` | Date Picker | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-tailgrids/range-calendar` | Range Calendar | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
-| `oss-tailgrids/time-field` | Time Field | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-tailgrids/time-picker` | Time Picker | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailgrids/time-field` | Time Field | react | none | 0 |  |  | React Aria | stand-ins | MIT |
+| `oss-tailgrids/time-picker` | Time Picker | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-tremor/calendar` | Calendar | react | none | 51 |  |  |  | stand-ins | Apache-2.0 |
-| `oss-tremor/datepicker` | DatePicker | react | none | 78 |  |  | Radix | stand-ins | Apache-2.0 |
+| `oss-tremor/datepicker` | DatePicker | react | none | 78 |  |  | Radix, React Aria | stand-ins | Apache-2.0 |
 | `oss-uilayouts/form-datetime-picker-date-picker` | Form Datetime Picker Date Picker | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-uilayouts/form-datetime-picker-index` | Form Datetime Picker Index | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-uilayouts/form-datetime-picker-time-picker` | Form Datetime Picker Time Picker | react | none | 0 |  |  |  | stand-ins | MIT |
@@ -56,14 +56,14 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `21st-minidev/file-dropzone` | File Dropzone | react | shadcn | 0 | yes |  |  |  | MIT |
 | `oss-cult-ui/file-icons` | File Icons | react | shadcn | 0 | yes |  |  |  | MIT |
-| `oss-cult-ui/halo-dropzone` | Halo Dropzone | react | shadcn | 239 |  |  |  |  | MIT |
+| `oss-cult-ui/halo-dropzone` | Halo Dropzone | react | shadcn | 239 |  | yes |  |  | MIT |
 | `oss-daisyui/file-input-disabled` | File-Input: Disabled | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/file-input-file-input` | File-Input: File input | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/file-input-file-input-ghost` | File-Input: File input ghost | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/file-input-primary-color` | File-Input: Primary color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/file-input-sizes` | File-Input: Sizes | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/file-input-with-fieldset-and-label` | File-Input: With fieldset and label | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
-| `oss-diceui/file-upload` | File Upload | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-diceui/file-upload` | File Upload | react | none | 0 |  |  | Radix | stand-ins | MIT |
 | `oss-easyui/file-upload-card` | File Upload Card | react | none | 26 |  | yes |  |  | MIT |
 | `oss-flowbite-react/fileinput` | Flowbite React: FileInput | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-hyperui/application-file-uploaders-1` | Application File Uploaders 1 | html | none | 2 |  |  |  | tailwind-4 | MIT |
@@ -71,7 +71,7 @@
 | `oss-hyperui/application-file-uploaders-2` | Application File Uploaders 2 | html | none | 6 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/application-file-uploaders-2-dark` | Application File Uploaders 2 Dark | html | none | 13 |  |  |  | tailwind-4 | MIT |
 | `oss-intentui/components-ui-drop-zone` | Components Ui Drop Zone | react | shadcn | 0 | yes |  | React Aria |  | MIT |
-| `oss-intentui/components-ui-file-trigger` | Components Ui File Trigger | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-intentui/components-ui-file-trigger` | Components Ui File Trigger | react | none | 0 |  |  | React Aria | stand-ins | MIT |
 | `oss-kibo/dropzone` | Dropzone | react | shadcn | 0 | yes |  |  |  | MIT |
 | `oss-kokonutui/file-upload` | File Upload | react | none | 99 |  | yes |  |  | MIT |
 | `oss-meraki/inputs-file` | Inputs File | html | none | 16 |  |  |  |  | MIT |
@@ -116,14 +116,14 @@
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
 | `oss-cult-ui/color-picker` | Color Picker | react | none | 16 |  | yes |  |  | MIT |
-| `oss-diceui/color-picker` | Color Picker | react | shadcn | 11 |  |  |  | stand-ins | MIT |
+| `oss-diceui/color-picker` | Color Picker | react | shadcn | 11 |  |  | Radix | stand-ins | MIT |
 | `oss-diceui/color-swatch` | Color Swatch | react | shadcn | 2 |  |  | Radix | stand-ins | MIT |
-| `oss-intentui/components-ui-color-area` | Components Ui Color Area | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-intentui/components-ui-color-area` | Components Ui Color Area | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-intentui/components-ui-color-picker` | Components Ui Color Picker | react | none | 0 |  |  | React Aria | stand-ins | MIT |
-| `oss-intentui/components-ui-color-swatch` | Components Ui Color Swatch | react | none | 0 |  |  |  | stand-ins, tailwind-4 | MIT |
-| `oss-intentui/components-ui-color-swatch-picker` | Components Ui Color Swatch Picker | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
-| `oss-intentui/components-ui-color-thumb` | Components Ui Color Thumb | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
-| `oss-intentui/components-ui-color-wheel` | Components Ui Color Wheel | react | shadcn | 1 |  |  |  | stand-ins | MIT |
+| `oss-intentui/components-ui-color-swatch` | Components Ui Color Swatch | react | none | 0 |  |  | React Aria | stand-ins, tailwind-4 | MIT |
+| `oss-intentui/components-ui-color-swatch-picker` | Components Ui Color Swatch Picker | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
+| `oss-intentui/components-ui-color-thumb` | Components Ui Color Thumb | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
+| `oss-intentui/components-ui-color-wheel` | Components Ui Color Wheel | react | shadcn | 1 |  |  | React Aria | stand-ins | MIT |
 | `oss-kibo/color-picker` | Color Picker | react | shadcn | 13 |  |  | Radix |  | MIT |
 | `oss-uilayouts/color-picker-index` | Color Picker Index | react | none | 2 |  |  |  | stand-ins | MIT |
 | `oss-uilayouts/color-picker-raws-color-picker` | Color Picker Raws Color Picker | react | shadcn | 10 |  |  |  | stand-ins | MIT |
@@ -141,7 +141,7 @@
 | `oss-daisyui/rating-read-only-rating` | Rating: Read-only Rating | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/rating-sizes` | Rating: Sizes | html | daisyui | 25 |  |  |  | tailwind-4 | MIT |
 | `oss-daisyui/rating-with-rating-hidden` | Rating: with `rating-hidden` | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
-| `oss-diceui/rating` | Rating | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-diceui/rating` | Rating | react | none | 0 |  |  | Radix | stand-ins | MIT |
 | `oss-flowbite-react/rating` | Flowbite React: Rating | react | none | 10 |  |  |  | stand-ins | MIT |
 | `oss-kibo/rating` | Rating | react | shadcn | 0 | yes |  | Radix |  | MIT |
 | `oss-kokonutui/helpful-rating` | Helpful Rating | react | none | 49 |  | yes |  |  | MIT |
@@ -155,7 +155,7 @@
 | `21st-halaska-studio/combobox` | Combobox (searchable select) | react | none | 10 |  |  |  |  | MIT |
 | `21st-laziekiki/filter-token-bar` | Filter Token Bar (Linear-style filters) | react | none | 72 |  | yes |  |  | MIT |
 | `oss-cult-ui/base-select` | Base Select | react | shadcn | 0 | yes |  | Base UI | tailwind-4 | MIT |
-| `oss-cult-ui/halo-select` | Halo Select | react | shadcn | 50 |  | yes |  | stand-ins, tailwind-4 | MIT |
+| `oss-cult-ui/halo-select` | Halo Select | react | shadcn | 50 |  | yes | Base UI | stand-ins, tailwind-4 | MIT |
 | `oss-daisyui/label-label-for-select` | Label: Label for select | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/select-accent-color` | Select: Accent color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/select-disabled` | Select: Disabled | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
@@ -242,7 +242,7 @@
 | `oss-intentui/components-ui-checkbox` | Components Ui Checkbox | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
 | `oss-smoothui/checkbox` | Checkbox | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-smoothui/checkbox-group` | Checkbox Group | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-tailgrids/checkbox` | Checkbox | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailgrids/checkbox` | Checkbox | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-tremor/checkbox` | Checkbox | react | none | 12 |  |  | Radix | stand-ins | Apache-2.0 |
 
 ## Radio buttons (`radio`, 31)
@@ -279,7 +279,7 @@
 | `oss-intentui/components-ui-radio` | Components Ui Radio | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
 | `oss-kibo/choicebox` | Choicebox | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 | `oss-smoothui/radio-group` | Radio Group | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-tailgrids/radio-input` | Radio Input | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailgrids/radio-input` | Radio Input | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 
 ## Switch and toggle (`switch`, 37)
 
@@ -311,15 +311,15 @@
 | `oss-hyperui/application-toggles-3-dark` | Application Toggles 3 Dark | html | none | 7 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/application-toggles-4` | Application Toggles 4 | html | none | 3 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/application-toggles-4-dark` | Application Toggles 4 Dark | html | none | 9 |  |  |  | tailwind-4 | MIT |
-| `oss-intentui/components-ui-switch` | Components Ui Switch | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-intentui/components-ui-switch` | Components Ui Switch | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
 | `oss-intentui/components-ui-toggle` | Components Ui Toggle | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
 | `oss-intentui/components-ui-toggle-group` | Components Ui Toggle Group | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
 | `oss-smoothui/morph-toggle` | Morph Toggle | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
-| `oss-smoothui/music-toggle` | Music Toggle | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-smoothui/music-toggle` | Music Toggle | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-smoothui/switch` | Switch | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-smoothui/toggle` | Toggle | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-smoothui/toggle-group` | Toggle Group | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-tailgrids/switch` | Switch | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailgrids/switch` | Switch | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-tremor/switch` | Switch | react | none | 19 |  |  | Radix | stand-ins | Apache-2.0 |
 | `oss-tremor/toggle` | Toggle | react | none | 14 |  |  | Radix | stand-ins | Apache-2.0 |
 
@@ -341,7 +341,7 @@
 | `oss-daisyui/range-warning-color` | Range: Warning color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-expansions/ui-dual-range-slider` | Ui Dual Range Slider | react | shadcn | 0 | yes |  | Radix | stand-ins | MIT |
 | `oss-flowbite-react/rangeslider` | Flowbite React: RangeSlider | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-kokonutui/detent-dial` | Detent Dial | react | none | 24 |  |  |  |  | MIT |
+| `oss-kokonutui/detent-dial` | Detent Dial | react | none | 24 |  | yes |  |  | MIT |
 | `oss-smoothui/scrubber` | Scrubber | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-uilayouts/form-slider-dual-range-slider` | Form Slider Dual Range Slider | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-uilayouts/form-slider-position-range-slider` | Form Slider Position Range Slider | react | none | 0 |  |  |  | stand-ins | MIT |
@@ -368,7 +368,7 @@
 | `oss-daisyui/input-telephone-number-input-with-icon-and-validator` | Input: Telephone number input with icon and validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/validator-number-input-requirement-validator` | Validator: Number input requirement validator | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-intentui/components-ui-number-field` | Components Ui Number Field | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
-| `oss-kokonutui/amount-pad` | Amount Pad | react | none | 57 |  |  |  |  | MIT |
+| `oss-kokonutui/amount-pad` | Amount Pad | react | none | 57 |  | yes |  |  | MIT |
 | `oss-smoothui/number-field` | Number Field | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-tailgrids/number-field` | Number Field | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-uilayouts/motion-number-motion-number-input` | Motion Number Motion Number Input | react | shadcn | 0 | yes |  |  |  | MIT |
@@ -377,13 +377,13 @@
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-cult-ui/halo-search` | Halo Search | react | shadcn | 42 |  |  3D/canvas |  |  | MIT |
+| `oss-cult-ui/halo-search` | Halo Search | react | shadcn | 42 |  | yes 3D/canvas |  |  | MIT |
 | `oss-daisyui/input-search-input-with-icon` | Input: Search input with icon | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/navbar-navbar-with-search-input-and-dropdown` | Navbar: Navbar with search input and dropdown | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-intentui/components-ui-search-field` | Components Ui Search Field | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-meraki/forms-search` | Forms Search | html | none | 14 |  |  |  |  | MIT |
 | `oss-smoothui/favicon-search` | Favicon Search | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
-| `oss-tailgrids/search-field` | Search Field | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-tailgrids/search-field` | Search Field | react | none | 0 |  |  | React Aria | stand-ins | MIT |
 
 ## Textarea (`textarea`, 16)
 
@@ -400,7 +400,7 @@
 | `oss-expansions/ui-autosize-textarea` | Ui Autosize Textarea | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 | `oss-expansions/ui-textarea` | Ui Textarea | react | shadcn | 0 | yes |  |  |  | MIT |
 | `oss-flowbite-react/textarea` | Flowbite React: Textarea | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-intentui/components-ui-textarea` | Components Ui Textarea | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-intentui/components-ui-textarea` | Components Ui Textarea | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
 | `oss-meraki/inputs-textarea` | Inputs Textarea | html | none | 12 |  |  |  |  | MIT |
 | `oss-smoothui/textarea` | Textarea | react | shadcn | 0 | yes |  | Base UI | stand-ins | MIT |
 | `oss-tailgrids/text-area` | Text Area | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
@@ -472,7 +472,7 @@
 | `oss-daisyui/label-responsive-size-floating-label` | Label: Responsive Size Floating Label | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/mockup-phone-iphone-mockup` | Mockup-Phone: iPhone mockup | html | daisyui | 1 |  |  |  | tailwind-4 | MIT |
 | `oss-daisyui/mockup-phone-with-color-and-wallpaper` | Mockup-Phone: With color and wallpaper | html | daisyui | 1 |  |  |  | tailwind-4 | MIT |
-| `oss-diceui/editable` | Editable | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-diceui/editable` | Editable | react | none | 0 |  |  | Radix | stand-ins | MIT |
 | `oss-diceui/input` | Input | react | shadcn | 0 | yes |  |  |  | MIT |
 | `oss-diceui/input-group` | Input Group | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-diceui/label` | Label | react | none | 0 |  |  | Radix |  | MIT |
@@ -524,11 +524,11 @@
 | `oss-hyperui/neobrutalism-inputs-5-dark` | Neobrutalism Inputs 5 Dark | html | none | 16 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/neobrutalism-inputs-6` | Neobrutalism Inputs 6 | html | none | 7 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/neobrutalism-inputs-6-dark` | Neobrutalism Inputs 6 Dark | html | none | 16 |  |  |  | tailwind-4 | MIT |
-| `oss-intentui/components-ui-color-field` | Components Ui Color Field | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-intentui/components-ui-color-field` | Components Ui Color Field | react | none | 0 |  |  | React Aria | stand-ins | MIT |
 | `oss-intentui/components-ui-field` | Components Ui Field | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-intentui/components-ui-input` | Components Ui Input | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
-| `oss-intentui/components-ui-text-field` | Components Ui Text Field | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-kokonutui/card-field` | Card Field | react | none | 83 |  |  |  |  | MIT |
+| `oss-intentui/components-ui-text-field` | Components Ui Text Field | react | none | 0 |  |  | React Aria | stand-ins | MIT |
+| `oss-kokonutui/card-field` | Card Field | react | none | 83 |  | yes |  |  | MIT |
 | `oss-kokonutui/dot-field` | Dot Field | react | none | 8 |  |  |  |  | MIT |
 | `oss-kokonutui/flow-field` | Wind. Streamlines that part around the cursor, swirl in its  | react | none | 1 |  |  |  |  | MIT |
 | `oss-kokonutui/signature-pad` | Signature Pad | react | none | 30 |  |  |  |  | MIT |
@@ -546,13 +546,13 @@
 | `oss-smoothui/float-input` | Float Input | react | shadcn | 2 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/input` | Input | react | shadcn | 0 | yes |  | Base UI | stand-ins | MIT |
 | `oss-smoothui/input-group` | Input Group | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
-| `oss-smoothui/magnetic-field` | Magnetic Field | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/magnetic-field` | Magnetic Field | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/pixel-flow-field` | Pixel Flow Field | react | none | 2 |  | yes |  | stand-ins | MIT |
 | `oss-tailgrids/field` | Field | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
-| `oss-tailgrids/input` | Input | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
-| `oss-tailgrids/input-group` | Input Group | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
-| `oss-tailgrids/label` | Label | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
-| `oss-tailgrids/text-field` | Text Field | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-tailgrids/input` | Input | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
+| `oss-tailgrids/input-group` | Input Group | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
+| `oss-tailgrids/label` | Label | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
+| `oss-tailgrids/text-field` | Text Field | react | none | 0 |  |  | React Aria | stand-ins | MIT |
 | `oss-tremor/input` | Input | react | none | 35 |  |  |  | stand-ins | Apache-2.0 |
 | `oss-tremor/label` | Label | react | none | 4 |  |  | Radix | stand-ins | Apache-2.0 |
 | `oss-uilayouts/animated-beam-multiple-input` | Animated Beam Multiple Input | react | shadcn | 8 |  |  |  | stand-ins | MIT |

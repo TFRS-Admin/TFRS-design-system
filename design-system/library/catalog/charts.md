@@ -66,7 +66,7 @@
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-cult-ui/globe` | Globe | react | shadcn | 12 |  |  3D/canvas |  |  | MIT |
+| `oss-cult-ui/globe` | Globe | react | shadcn | 12 |  | yes 3D/canvas |  |  | MIT |
 | `oss-cult-ui/illustration-globe-vercel` | Illustration Globe Vercel | react | shadcn | 39 |  |  |  |  | MIT |
 | `oss-eldoraui/cobe-globe` | Cobe Globe | react | shadcn | 3 |  | yes 3D/canvas |  |  | MIT |
 | `oss-eldoraui/map` | Map | react | none | 2 |  | yes |  |  | MIT |

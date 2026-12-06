@@ -9,7 +9,7 @@
 | `oss-cult-ui/ai-blob-warp` | Ai Blob Warp | react | shadcn | 4 |  | yes 3D/canvas |  |  | MIT |
 | `oss-cult-ui/ai-instructions` | Ai Instructions | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 | `oss-cult-ui/fluid-ai-workloads` | Fluid Ai Workloads | react | shadcn | 4 |  |  |  |  | MIT |
-| `oss-cult-ui/prompt-composer` | Prompt Composer | react | shadcn | 44 |  |  3D/canvas | Base UI |  | MIT |
+| `oss-cult-ui/prompt-composer` | Prompt Composer | react | shadcn | 44 |  | yes 3D/canvas | Base UI |  | MIT |
 | `oss-cult-ui/prompt-library` | Prompt Library | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 | `oss-cult-ui/speech-bubble` | Speech Bubble | react | shadcn | 0 | yes |  |  |  | MIT |
 | `oss-daisyui/chat-chat-bubble-with-colors` | Chat: Chat Bubble with colors | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
@@ -18,30 +18,30 @@
 | `oss-daisyui/chat-chat-with-image` | Chat: Chat with image | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/chat-chat-with-image-header-and-footer` | Chat: Chat with image, header and footer | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-kokonutui/ai-agent-lanes` | AI Agent Lanes | react | none | 69 |  | yes |  |  | MIT |
-| `oss-kokonutui/ai-attachment` | AI Attachment | react | none | 59 |  |  |  |  | MIT |
+| `oss-kokonutui/ai-attachment` | AI Attachment | react | none | 59 |  | yes |  |  | MIT |
 | `oss-kokonutui/ai-autocomplete` | AI Autocomplete | react | none | 41 |  |  |  |  | MIT |
-| `oss-kokonutui/ai-branches` | AI Conversation Branches | react | none | 69 |  |  |  |  | MIT |
+| `oss-kokonutui/ai-branches` | AI Conversation Branches | react | none | 69 |  | yes |  |  | MIT |
 | `oss-kokonutui/ai-checkout` | AI Checkout | react | none | 78 |  | yes |  |  | MIT |
 | `oss-kokonutui/ai-citations` | AI Inline Citations | react | none | 58 |  | yes |  |  | MIT |
 | `oss-kokonutui/ai-code-run` | AI Code Run | react | none | 67 |  | yes |  |  | MIT |
 | `oss-kokonutui/ai-connect` | AI Connect | react | none | 72 |  | yes |  |  | MIT |
 | `oss-kokonutui/ai-context-meter` | AI Context Meter | react | none | 74 |  | yes |  |  | MIT |
-| `oss-kokonutui/ai-diff-review` | AI Diff Review | react | none | 82 |  |  |  |  | MIT |
+| `oss-kokonutui/ai-diff-review` | AI Diff Review | react | none | 82 |  | yes |  |  | MIT |
 | `oss-kokonutui/ai-handoff` | AI Handoff | react | none | 56 |  | yes |  |  | MIT |
-| `oss-kokonutui/ai-inline-edit` | AI Inline Edit | react | none | 79 |  |  |  |  | MIT |
+| `oss-kokonutui/ai-inline-edit` | AI Inline Edit | react | none | 79 |  | yes |  |  | MIT |
 | `oss-kokonutui/ai-input-search` | AI Input Search | react | none | 35 |  | yes |  | stand-ins, tailwind-4 | MIT |
 | `oss-kokonutui/ai-loading` | AI Loading State | react | none | 39 |  | yes |  |  | MIT |
-| `oss-kokonutui/ai-memory` | AI Memory | react | none | 79 |  |  |  |  | MIT |
-| `oss-kokonutui/ai-message-queue` | AI Message Queue | react | none | 79 |  |  |  |  | MIT |
+| `oss-kokonutui/ai-memory` | AI Memory | react | none | 79 |  | yes |  |  | MIT |
+| `oss-kokonutui/ai-message-queue` | AI Message Queue | react | none | 79 |  | yes |  |  | MIT |
 | `oss-kokonutui/ai-model-selector` | AI Model Selector | react | none | 37 |  | yes |  |  | MIT |
-| `oss-kokonutui/ai-order-status` | AI Order Status | react | none | 60 |  |  |  |  | MIT |
+| `oss-kokonutui/ai-order-status` | AI Order Status | react | none | 60 |  | yes |  |  | MIT |
 | `oss-kokonutui/ai-post` | AI Post | react | none | 60 |  | yes |  |  | MIT |
 | `oss-kokonutui/ai-prompt` | AI Prompt Input | react | none | 26 |  | yes |  | stand-ins, tailwind-4 | MIT |
-| `oss-kokonutui/ai-redact` | AI Redact | react | none | 70 |  |  |  |  | MIT |
+| `oss-kokonutui/ai-redact` | AI Redact | react | none | 70 |  | yes |  |  | MIT |
 | `oss-kokonutui/ai-schedule` | AI Schedule | react | none | 74 |  | yes |  |  | MIT |
 | `oss-kokonutui/ai-send` | AI Send | react | none | 50 |  | yes |  |  | MIT |
-| `oss-kokonutui/ai-text-loading` | AI Text Loading | react | none | 3 |  |  |  |  | MIT |
-| `oss-kokonutui/ai-token-alternatives` | AI Token Alternatives | react | none | 65 |  |  |  |  | MIT |
+| `oss-kokonutui/ai-text-loading` | AI Text Loading | react | none | 3 |  | yes |  |  | MIT |
+| `oss-kokonutui/ai-token-alternatives` | AI Token Alternatives | react | none | 65 |  | yes |  |  | MIT |
 | `oss-kokonutui/ai-tool-approval` | AI Tool Approval | react | none | 96 |  | yes |  |  | MIT |
 | `oss-kokonutui/ai-tool-calls` | AI Tool Calls | react | none | 67 |  | yes |  |  | MIT |
 | `oss-kokonutui/ai-upload` | AI Upload | react | none | 59 |  | yes |  |  | MIT |
@@ -65,13 +65,13 @@
 | `oss-smoothui/ai-citation` | Ai Citation | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-smoothui/ai-context-meter` | Ai Context Meter | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-smoothui/ai-conversation` | Ai Conversation | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
-| `oss-smoothui/ai-core` | Ai Core | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-smoothui/ai-core` | Ai Core | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/ai-diff` | Ai Diff | react | shadcn | 1 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/ai-input` | Ai Input | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-smoothui/ai-loader` | Ai Loader | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-smoothui/ai-message` | Ai Message | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 | `oss-smoothui/ai-orb-face` | Ai Orb Face | react | none | 0 |  | yes |  | stand-ins | MIT |
-| `oss-smoothui/ai-prompt-input` | Ai Prompt Input | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-smoothui/ai-prompt-input` | Ai Prompt Input | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-smoothui/ai-reasoning` | Ai Reasoning | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-smoothui/ai-response` | Ai Response | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-smoothui/ai-sources` | Ai Sources | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |

@@ -11,6 +11,9 @@ on:
     paths:
       - 'design-system/library/**'
       - 'design-system/scripts/build-catalog.mjs'
+      - 'design-system/packs/**'
+      - 'design-system/kits/**'
+      - 'design-system/scripts/packs.mjs'
 
 permissions:
   contents: write
@@ -38,9 +41,13 @@ jobs:
       - name: Rebuild the catalog
         run: node design-system/scripts/build-catalog.mjs
 
+      - name: Rebuild the pack and kit summaries
+        # A pack problem (say, a part it names was removed) is printed here but does not block the PR.
+        run: node design-system/scripts/packs.mjs || echo "::warning::A pack or kit needs attention, see the log above."
+
       - name: Save it to the PR if it changed
         run: |
-          git add design-system/library/catalog design-system/library/TAXONOMY.md
+          git add design-system/library/catalog design-system/library/TAXONOMY.md design-system/packs design-system/kits
           if git diff --cached --quiet; then
             echo "Catalog already up to date."
             exit 0

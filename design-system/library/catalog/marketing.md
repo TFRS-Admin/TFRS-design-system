@@ -59,7 +59,7 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `21st-aceternity/feature-section-hover-effects` | Feature Section with Hover Effects | react | none | 16 |  |  |  |  | MIT (check before client use) |
 | `21st-emiralbayrak038/animated-bento-features` | Animated Bento Features | react | shadcn | 61 |  |  |  |  | MIT |
-| `oss-cult-ui/feature-carousel` | Feature Carousel | react | shadcn | 22 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-cult-ui/feature-carousel` | Feature Carousel | react | shadcn | 22 |  | yes |  | nextjs, stand-ins | MIT |
 | `oss-cult-ui/feature-poll` | Feature Poll | react | shadcn | 0 | yes |  | Radix |  | MIT |
 | `oss-cult-ui/feature-sticky-section` | Feature Sticky Section | react | shadcn | 13 |  |  | Radix | nextjs, stand-ins | MIT |
 | `oss-cult-ui/feature-voting` | Feature Voting | react | none | 0 |  |  | Radix |  | MIT |
@@ -382,7 +382,7 @@
 | `oss-hyperui/marketing-contact-forms-5` | Marketing Contact Forms 5 | html | none | 19 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/marketing-contact-forms-5-dark` | Marketing Contact Forms 5 Dark | html | none | 33 |  |  |  | tailwind-4 | MIT |
 | `oss-kokonutui/contact-sheet` | Contact Sheet | react | none | 44 |  | yes |  |  | MIT |
-| `oss-kokonutui/location-picker` | Location Picker | react | none | 56 |  |  |  |  | MIT |
+| `oss-kokonutui/location-picker` | Location Picker | react | none | 56 |  | yes |  |  | MIT |
 | `oss-meraki/contact-bggradient` | Contact Bggradient | html | none | 48 |  |  |  |  | MIT |
 | `oss-meraki/contact-bgimage` | Contact Bgimage | html | none | 47 |  |  |  |  | MIT |
 | `oss-meraki/contact-card` | Contact Card | html | none | 70 |  |  |  |  | MIT |
@@ -415,7 +415,7 @@
 | `oss-hyperui/marketing-team-sections-3-dark` | Marketing Team Sections 3 Dark | html | none | 20 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/marketing-team-sections-4` | Marketing Team Sections 4 | html | none | 42 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/marketing-team-sections-4-dark` | Marketing Team Sections 4 Dark | html | none | 67 |  |  |  | tailwind-4 | MIT |
-| `oss-kokonutui/team-selector` | Team Selector | react | none | 52 |  |  |  |  | MIT |
+| `oss-kokonutui/team-selector` | Team Selector | react | none | 52 |  | yes |  |  | MIT |
 | `oss-meraki/teams-background` | Teams Background | html | none | 57 |  |  |  |  | MIT |
 | `oss-meraki/teams-cards` | Teams Cards | html | none | 80 |  |  |  |  | MIT |
 | `oss-meraki/teams-cards2x2` | Teams Cards2x2 | html | none | 93 |  |  |  |  | MIT |
@@ -660,7 +660,7 @@
 | `oss-hyperui/marketing-sections-5-dark` | Marketing Sections 5 Dark | html | none | 13 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/marketing-sections-6` | Marketing Sections 6 | html | none | 70 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/marketing-sections-6-dark` | Marketing Sections 6 Dark | html | none | 82 |  |  |  | tailwind-4 | MIT |
-| `oss-kibo/comparison` | Comparison | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-kibo/comparison` | Comparison | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-kibo/stories` | Stories | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 | `oss-launch-ui/sections-items-default` | Sections Items Default | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-launch-ui/sections-navbar-default` | Sections Navbar Default | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
@@ -679,7 +679,7 @@
 | `oss-meraki/portfolio-hovereffect` | Portfolio Hovereffect | html | none | 10 |  |  |  |  | MIT |
 | `oss-meraki/portfolio-sidelinks` | Portfolio Sidelinks | html | none | 20 |  |  |  |  | MIT |
 | `oss-meraki/skeleton-card` | Skeleton Card | html | none | 21 |  |  |  |  | MIT |
-| `oss-motion-primitives/image-comparison` | Image Comparison | react | none | 0 |  |  |  |  | MIT |
+| `oss-motion-primitives/image-comparison` | Image Comparison | react | none | 0 |  | yes |  |  | MIT |
 | `oss-shadcn-ui-blocks/changelog-01` | Changelog 01 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 | `oss-shadcn-ui-blocks/changelog-02` | Changelog 02 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 | `oss-shadcn-ui-blocks/changelog-03` | Changelog 03 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |

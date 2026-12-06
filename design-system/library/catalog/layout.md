@@ -26,8 +26,8 @@
 | `oss-diceui/stack` | Stack | react | none | 0 |  |  | Radix | stand-ins | MIT |
 | `oss-intentui/components-ui-container` | Components Ui Container | react | none | 0 |  |  |  | tailwind-4 | MIT |
 | `oss-intentui/components-ui-scroll-area` | Components Ui Scroll Area | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-kokonutui/stack-panel` | Stack Panel | react | none | 46 |  |  |  |  | MIT |
-| `oss-smoothui/app-download-stack` | App Download Stack | react | shadcn | 8 |  |  |  | stand-ins | MIT |
+| `oss-kokonutui/stack-panel` | Stack Panel | react | none | 46 |  | yes |  |  | MIT |
+| `oss-smoothui/app-download-stack` | App Download Stack | react | shadcn | 8 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/kinetic-center-build` | Kinetic Center Build | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/scroll-area` | Scroll Area | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-tailgrids/aspect-ratio` | Aspect Ratio | react | shadcn | 0 | yes |  |  | nextjs, stand-ins, tailwind-4 | MIT |
@@ -37,7 +37,7 @@
 | `oss-uilayouts/blurvignette-blurvignetteimg` | Blurvignette Blurvignetteimg | react | none | 0 |  |  |  | nextjs, stand-ins | MIT |
 | `oss-uilayouts/blurvignette-blurvignettevideo` | Blurvignette Blurvignettevideo | react | none | 0 |  |  |  | nextjs, stand-ins | MIT |
 | `oss-uilayouts/glassmorphism-weather` | Glassmorphism Weather | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-uilayouts/mac-genie-effect` | Mac Genie Effect | react | shadcn | 132 |  |  |  | stand-ins | MIT |
+| `oss-uilayouts/mac-genie-effect` | Mac Genie Effect | react | shadcn | 132 |  | yes |  | stand-ins | MIT |
 | `oss-uilayouts/mousetrail-default-mousetrail` | Mousetrail Default Mousetrail | react | none | 3 |  |  |  | stand-ins | MIT |
 | `oss-uilayouts/mousetrail-without-component-mousetrail` | Mousetrail Without Component Mousetrail | react | none | 3 |  |  |  | stand-ins | MIT |
 | `oss-uilayouts/swapy-default-swapy` | Swapy Default Swapy | react | shadcn | 36 |  |  |  | stand-ins | MIT |

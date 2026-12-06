@@ -1,0 +1,95 @@
+{
+  "id": "ai-chat-app",
+  "name": "AI chat app",
+  "for": "An assistant or chatbot screen: conversation list, messages, prompt box, sources and feedback.",
+  "app": "base44",
+  "system": "neutral",
+  "rules": {
+    "colors": [
+      "shadcn"
+    ],
+    "fits": [
+      "ready",
+      "swap"
+    ],
+    "primitives": [
+      "Radix",
+      "cmdk",
+      "Vaul"
+    ]
+  },
+  "slots": [
+    {
+      "role": "Conversation list",
+      "slot": "sidebar",
+      "pick": "oss-uilayouts/glassmorphism-sidebar-menu",
+      "alternates": [
+        "oss-smoothui/sidebar"
+      ]
+    },
+    {
+      "role": "Message",
+      "slot": "chat",
+      "pick": "oss-prompt-kit/prompt-kit-message",
+      "alternates": [
+        "oss-cult-ui/speech-bubble"
+      ]
+    },
+    {
+      "role": "Prompt box",
+      "slot": "chat",
+      "pick": "oss-prompt-kit/prompt-kit-prompt-input",
+      "alternates": [
+        "oss-smoothui/ai-prompt-input"
+      ]
+    },
+    {
+      "role": "Reasoning steps",
+      "slot": "chat",
+      "pick": "oss-prompt-kit/prompt-kit-chain-of-thought",
+      "alternates": []
+    },
+    {
+      "role": "Sources",
+      "slot": "chat",
+      "pick": "oss-prompt-kit/prompt-kit-source",
+      "alternates": []
+    },
+    {
+      "role": "Thumbs up and down",
+      "slot": "chat",
+      "pick": "oss-prompt-kit/prompt-kit-feedback-bar",
+      "alternates": []
+    },
+    {
+      "role": "Thinking indicator",
+      "slot": "loader",
+      "pick": "oss-prompt-kit/prompt-kit-loader",
+      "alternates": [
+        "oss-kibo/spinner"
+      ]
+    },
+    {
+      "role": "Code in answers",
+      "slot": "code",
+      "pick": "oss-kibo/snippet",
+      "alternates": [
+        "oss-expansions/ui-inline-code"
+      ]
+    },
+    {
+      "role": "Empty chat",
+      "slot": "empty-state",
+      "pick": "oss-smoothui/empty",
+      "alternates": [
+        "oss-shadcn-ui-blocks/empty-state-02"
+      ]
+    },
+    {
+      "role": "Light and dark switch",
+      "slot": "theme-toggle",
+      "pick": "oss-kibo/theme-switcher",
+      "alternates": []
+    }
+  ]
+}

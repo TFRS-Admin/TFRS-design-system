@@ -122,7 +122,7 @@ None yet.
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
 | `oss-cult-ui/onboarding` | Onboarding | react | shadcn | 0 | yes |  | Radix | stand-ins | MIT |
-| `oss-diceui/tour` | Tour | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-diceui/tour` | Tour | react | none | 0 |  |  | Radix | stand-ins | MIT |
 | `oss-shadcn-ui-blocks/setup-guide-01` | Setup Guide 01 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 | `oss-shadcn-ui-blocks/setup-guide-02` | Setup Guide 02 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 | `oss-shadcn-ui-blocks/setup-guide-03` | Setup Guide 03 | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |

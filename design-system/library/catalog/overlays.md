@@ -36,17 +36,17 @@
 | `oss-hyperui/application-modals-6-dark` | Application Modals 6 Dark | html | none | 39 |  |  |  | tailwind-4 | MIT |
 | `oss-intentui/components-ui-dialog` | Components Ui Dialog | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
 | `oss-kibo/dialog-stack` | Dialog Stack | react | shadcn | 0 | yes |  | Radix | stand-ins | MIT |
-| `oss-kokonutui/lightbox-grid` | Lightbox Grid | react | none | 4 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-kokonutui/lightbox-grid` | Lightbox Grid | react | none | 4 |  | yes |  | nextjs, stand-ins | MIT |
 | `oss-meraki/modals-archive` | Modals Archive | html | none | 20 |  |  |  |  | MIT |
 | `oss-meraki/modals-confirm` | Modals Confirm | html | none | 35 |  |  |  |  | MIT |
 | `oss-meraki/modals-invite` | Modals Invite | html | none | 31 |  |  |  |  | MIT |
 | `oss-meraki/modals-multiinvites` | Modals Multiinvites | html | none | 47 |  |  |  |  | MIT |
 | `oss-motion-primitives/dialog` | Dialog | react | none | 4 |  | yes |  | stand-ins | MIT |
-| `oss-motion-primitives/morphing-dialog` | Morphing Dialog | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-motion-primitives/morphing-dialog` | Morphing Dialog | react | none | 0 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/dialog` | Dialog | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-smoothui/video-modal` | Video Modal | react | shadcn | 4 |  | yes |  | stand-ins | MIT |
-| `oss-tailgrids/alert-dialog` | Alert Dialog | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
-| `oss-tailgrids/dialog` | Dialog | react | shadcn | 10 |  |  |  | stand-ins | MIT |
+| `oss-tailgrids/alert-dialog` | Alert Dialog | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
+| `oss-tailgrids/dialog` | Dialog | react | shadcn | 10 |  |  | React Aria | stand-ins | MIT |
 | `oss-tremor/dialog` | Dialog | react | none | 7 |  |  | Radix | stand-ins | Apache-2.0 |
 | `oss-uilayouts/linear-modal-index` | Linear Modal Index | react | shadcn | 1 |  |  |  | stand-ins | MIT |
 | `oss-uilayouts/linear-modal-standalone-version` | Linear Modal Standalone Version | react | shadcn | 0 | yes | yes |  |  | MIT |
@@ -67,11 +67,11 @@
 | `oss-expansions/ui-sheet` | Ui Sheet | react | shadcn | 0 | yes |  | Radix |  | MIT |
 | `oss-flowbite-react/drawer` | Flowbite React: Drawer | react | none | 20 |  |  |  | stand-ins | MIT |
 | `oss-intentui/components-ui-sheet` | Components Ui Sheet | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
-| `oss-kokonutui/smooth-drawer` | Smooth Drawer | react | none | 75 |  |  |  | stand-ins | MIT |
+| `oss-kokonutui/smooth-drawer` | Smooth Drawer | react | none | 75 |  | yes |  | stand-ins | MIT |
 | `oss-launch-ui/ui-sheet` | Ui Sheet | react | shadcn | 0 | yes |  | Radix |  | MIT |
 | `oss-smoothui/drawer` | Drawer | react | shadcn | 0 | yes | yes | Base UI | stand-ins | MIT |
-| `oss-tailgrids/drawer` | Drawer | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
-| `oss-tailgrids/sheet` | Sheet | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailgrids/drawer` | Drawer | react | shadcn | 0 | yes | yes | React Aria | stand-ins | MIT |
+| `oss-tailgrids/sheet` | Sheet | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-tremor/drawer` | Drawer | react | none | 13 |  |  | Radix | stand-ins | Apache-2.0 |
 | `oss-uilayouts/drawer-bottom-directional-drawer` | Drawer Bottom Directional Drawer | react | shadcn | 0 | yes | yes | Vaul | nextjs, stand-ins | MIT |
 | `oss-uilayouts/drawer-directional-drawer-default` | Drawer Directional Drawer Default | react | shadcn | 0 | yes | yes |  | nextjs, stand-ins | MIT |
@@ -91,17 +91,17 @@
 | `oss-diceui/popover` | Popover | react | none | 0 |  |  | Radix | tailwind-4 | MIT |
 | `oss-expansions/ui-popover` | Ui Popover | react | shadcn | 0 | yes |  | Radix |  | MIT |
 | `oss-flowbite-react/popover` | Flowbite React: Popover | react | none | 14 |  |  |  | stand-ins | MIT |
-| `oss-intentui/components-ui-popover` | Components Ui Popover | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-intentui/components-ui-popover` | Components Ui Popover | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
 | `oss-kibo/glimpse` | Glimpse | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
-| `oss-kokonutui/morph-popover` | Morph Popover | react | none | 44 |  |  |  |  | MIT |
-| `oss-motion-primitives/morphing-popover` | Morphing Popover | react | none | 5 |  |  |  | stand-ins | MIT |
+| `oss-kokonutui/morph-popover` | Morph Popover | react | none | 44 |  | yes |  |  | MIT |
+| `oss-motion-primitives/morphing-popover` | Morphing Popover | react | none | 5 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/glow-hover-card` | Glow Hover Card | react | none | 2 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/gooey-popover` | Gooey Popover | react | none | 1 |  | yes |  | stand-ins | MIT |
 | `oss-smoothui/popover` | Popover | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-smoothui/rich-popover` | Rich Popover | react | shadcn | 1 |  | yes |  | stand-ins | MIT |
+| `oss-smoothui/rich-popover` | Rich Popover | react | shadcn | 1 |  | yes | Radix | stand-ins | MIT |
 | `oss-smoothui/social-hover-card` | Social Hover Card | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
-| `oss-tailgrids/hover-card` | Hover Card | react | shadcn | 3 |  | yes |  | nextjs, stand-ins | MIT |
-| `oss-tailgrids/popover` | Popover | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailgrids/hover-card` | Hover Card | react | shadcn | 3 |  | yes | React Aria | nextjs, stand-ins | MIT |
+| `oss-tailgrids/popover` | Popover | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-tremor/popover` | Popover | react | none | 9 |  |  | Radix | stand-ins | Apache-2.0 |
 | `oss-uilayouts/card-creative-hover-card` | Card Creative Hover Card | react | shadcn | 23 |  |  |  | nextjs, stand-ins | MIT |
 
@@ -137,5 +137,5 @@
 | `oss-meraki/tooltip-topleft` | Tooltip Topleft | html | none | 8 |  |  |  |  | MIT |
 | `oss-meraki/tooltip-topright` | Tooltip Topright | html | none | 8 |  |  |  |  | MIT |
 | `oss-smoothui/tooltip` | Tooltip | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-tailgrids/tooltip` | Tooltip | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailgrids/tooltip` | Tooltip | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-tremor/tooltip` | Tooltip | react | none | 35 |  |  | Radix | stand-ins | Apache-2.0 |

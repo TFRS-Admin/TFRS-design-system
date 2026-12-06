@@ -58,7 +58,7 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `oss-kibo/credit-card` | Credit Card | react | shadcn | 4 |  |  |  |  | MIT |
 | `oss-kokonutui/currency-transfer` | Currency Transfer | react | none | 73 |  |  |  |  | MIT |
-| `oss-kokonutui/tip-selector` | Tip Selector | react | none | 62 |  |  |  |  | MIT |
+| `oss-kokonutui/tip-selector` | Tip Selector | react | none | 62 |  | yes |  |  | MIT |
 | `oss-uilayouts/buy-me-coffee` | Buy Me Coffee | react | shadcn | 16 |  |  |  |  | MIT |
 
 ## Orders, invoices, receipts (`order`, 5)

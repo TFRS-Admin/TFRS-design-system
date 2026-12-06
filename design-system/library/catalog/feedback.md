@@ -7,8 +7,8 @@
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
 | `21st-ghaerdi/toast` | Toast Notification (sonner) | react | shadcn | 0 | yes |  |  |  | MIT |
-| `oss-cult-ui/halo-notification` | Halo Notification | react | shadcn | 98 |  |  | Base UI |  | MIT |
-| `oss-cult-ui/halo-toast` | Halo Toast | react | shadcn | 98 |  |  |  |  | MIT |
+| `oss-cult-ui/halo-notification` | Halo Notification | react | shadcn | 98 |  | yes | Base UI |  | MIT |
+| `oss-cult-ui/halo-toast` | Halo Toast | react | shadcn | 98 |  | yes |  |  | MIT |
 | `oss-daisyui/toast-toast-center-toast-bottom-default` | Toast: toast-center toast-bottom (default) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/toast-toast-center-toast-middle` | Toast: toast-center toast-middle | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/toast-toast-end-default-toast-bottom-default` | Toast: toast-end (default) toast-bottom (default) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
@@ -37,7 +37,7 @@
 | `oss-hyperui/application-toasts-6-dark` | Application Toasts 6 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT |
 | `oss-intentui/components-ui-toast` | Components Ui Toast | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-kokonutui/notification-stack` | Notification Stack | react | none | 36 |  |  |  |  | MIT |
-| `oss-kokonutui/promise-toast` | Promise Toast | react | none | 48 |  |  |  |  | MIT |
+| `oss-kokonutui/promise-toast` | Promise Toast | react | none | 48 |  | yes |  |  | MIT |
 | `oss-smoothui/toast` | Toast | react | shadcn | 0 | yes | yes | Base UI | stand-ins | MIT |
 | `oss-tailgrids/toast` | Toast | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 | `oss-tremor/toast` | Toast | react | none | 34 |  |  | Radix | stand-ins | Apache-2.0 |
@@ -117,20 +117,20 @@
 | `oss-hyperui/neobrutalism-progress-bars-2-dark` | Neobrutalism Progress Bars 2 Dark | html | none | 6 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/neobrutalism-progress-bars-3` | Neobrutalism Progress Bars 3 | html | none | 1 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/neobrutalism-progress-bars-3-dark` | Neobrutalism Progress Bars 3 Dark | html | none | 4 |  |  |  | tailwind-4 | MIT |
-| `oss-intentui/components-ui-meter` | Components Ui Meter | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
-| `oss-intentui/components-ui-progress-bar` | Components Ui Progress Bar | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-intentui/components-ui-meter` | Components Ui Meter | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
+| `oss-intentui/components-ui-progress-bar` | Components Ui Progress Bar | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
 | `oss-intentui/components-ui-progress-circle` | Components Ui Progress Circle | react | none | 0 |  |  | React Aria | stand-ins | MIT |
 | `oss-motion-primitives/scroll-progress` | Scroll Progress | react | none | 0 |  | yes |  |  | MIT |
 | `oss-smoothui/meter` | Meter | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-smoothui/progress` | Progress | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-smoothui/scroll-progress` | Scroll Progress | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
-| `oss-tailgrids/progress` | Progress | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-smoothui/scroll-progress` | Scroll Progress | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
+| `oss-tailgrids/progress` | Progress | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 
 ## Loader and spinner (`loader`, 33)
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-cult-ui/loading-carousel` | Loading Carousel | react | shadcn | 3 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-cult-ui/loading-carousel` | Loading Carousel | react | shadcn | 3 |  | yes |  | nextjs, stand-ins | MIT |
 | `oss-daisyui/loading-loading-ball` | Loading: Loading ball | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/loading-loading-bars` | Loading: Loading bars | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/loading-loading-dots` | Loading: Loading dots | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
@@ -208,7 +208,7 @@
 | `oss-hyperui/application-empty-states-8-dark` | Application Empty States 8 Dark | html | none | 31 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/application-empty-states-9` | Application Empty States 9 | html | none | 16 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/application-empty-states-9-dark` | Application Empty States 9 Dark | html | none | 33 |  |  |  | tailwind-4 | MIT |
-| `oss-kokonutui/empty-state` | Empty State | react | none | 56 |  |  |  |  | MIT |
+| `oss-kokonutui/empty-state` | Empty State | react | none | 56 |  | yes |  |  | MIT |
 | `oss-kokonutui/stacked-empty-state` | Stacked Empty State | react | none | 27 |  |  |  |  | MIT |
 | `oss-shadcn-ui-blocks/empty-state-01` | Empty State 01 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 | `oss-shadcn-ui-blocks/empty-state-02` | Empty State 02 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |

@@ -35,7 +35,7 @@
 | `oss-hyperui/marketing-headers-4` | Marketing Headers 4 | html | none | 43 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/marketing-headers-4-dark` | Marketing Headers 4 Dark | html | none | 74 |  |  |  | tailwind-4 | MIT |
 | `oss-intentui/components-ui-navbar` | Components Ui Navbar | react | shadcn | 0 | yes | yes |  | stand-ins, tailwind-4 | MIT |
-| `oss-kokonutui/morphic-navbar` | Split Nav | react | none | 13 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-kokonutui/morphic-navbar` | Split Nav | react | none | 13 |  | yes |  | nextjs, stand-ins | MIT |
 | `oss-launch-ui/ui-navbar` | Ui Navbar | react | none | 0 |  |  |  |  | MIT |
 | `oss-launch-ui/ui-navigation` | Ui Navigation | react | shadcn | 0 | yes |  |  | nextjs, stand-ins | MIT |
 | `oss-launch-ui/ui-navigation-menu` | Ui Navigation Menu | react | shadcn | 0 | yes |  | Radix |  | MIT |
@@ -51,7 +51,7 @@
 | `oss-shadcn-ui-blocks/navbar-04` | Navbar 04 | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
 | `oss-shadcn-ui-blocks/navbar-05` | Navbar 05 | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
 | `oss-smoothui/expandable-navbar` | Expandable Navbar | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
-| `oss-smoothui/floating-navbar` | Floating Navbar | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-smoothui/floating-navbar` | Floating Navbar | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 | `oss-smoothui/navigation-menu` | Navigation Menu | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-tailgrids/navigation-menu` | Navigation Menu | react | shadcn | 3 |  |  | Base UI | nextjs, stand-ins, tailwind-4 | MIT |
 | `oss-uilayouts/drawer-responsive-header` | Drawer Responsive Header | react | shadcn | 6 |  |  |  | nextjs, stand-ins | MIT |
@@ -96,7 +96,7 @@
 | `oss-kokonutui/action-search-bar` | Command Palette with ⌘K, nested pages, fuzzy matching and in | react | none | 50 |  | yes |  |  | MIT |
 | `oss-kokonutui/command-button` | Command Button | react | none | 14 |  |  |  |  | MIT |
 | `oss-smoothui/command` | Command | react | shadcn | 0 | yes |  | cmdk | stand-ins | MIT |
-| `oss-tailgrids/command` | Command | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailgrids/command` | Command | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 
 ## Breadcrumb (`breadcrumb`, 22)
 
@@ -123,7 +123,7 @@
 | `oss-meraki/breadcrumbs-icons` | Breadcrumbs Icons | html | none | 14 |  |  |  |  | MIT |
 | `oss-meraki/breadcrumbs-simple` | Breadcrumbs Simple | html | none | 14 |  |  |  |  | MIT |
 | `oss-smoothui/breadcrumb` | Breadcrumb | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
-| `oss-tailgrids/breadcrumbs` | Breadcrumbs | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailgrids/breadcrumbs` | Breadcrumbs | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 
 ## Pagination (`pagination`, 20)
 
@@ -167,7 +167,7 @@
 | `oss-daisyui/tab-tabs-box-with-a-horizontal-scroll-when-there-s-no-space` | Tab: tabs-box with a horizontal scroll when there's no space | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/tab-tabs-lift` | Tab: tabs-lift | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/tab-tabs-with-custom-color` | Tab: Tabs with custom color | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
-| `oss-diceui/segmented-input` | Segmented Input | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-diceui/segmented-input` | Segmented Input | react | none | 0 |  |  | Radix | stand-ins | MIT |
 | `oss-diceui/tabs` | Tabs | react | shadcn | 0 | yes |  | Radix |  | MIT |
 | `oss-expansions/ui-tabs` | Ui Tabs | react | shadcn | 0 | yes |  | Radix |  | MIT |
 | `oss-flowbite-react/tabs` | Flowbite React: Tabs | react | none | 1 |  |  |  | stand-ins | MIT |
@@ -184,20 +184,20 @@
 | `oss-hyperui/application-tabs-6` | Application Tabs 6 | html | none | 15 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/application-tabs-6-dark` | Application Tabs 6 Dark | html | none | 27 |  |  |  | tailwind-4 | MIT |
 | `oss-intentui/components-ui-tabs` | Components Ui Tabs | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
-| `oss-kokonutui/smooth-tab` | Swipe Tabs | react | none | 50 |  |  |  |  | MIT |
+| `oss-kokonutui/smooth-tab` | Swipe Tabs | react | none | 50 |  | yes |  |  | MIT |
 | `oss-meraki/tabs-endclosed` | Tabs Endclosed | html | none | 13 |  |  |  |  | MIT |
 | `oss-meraki/tabs-endclosedwithicons` | Tabs Endclosedwithicons | html | none | 13 |  |  |  |  | MIT |
 | `oss-meraki/tabs-line` | Tabs Line | html | none | 10 |  |  |  |  | MIT |
 | `oss-meraki/tabs-linewithicons` | Tabs Linewithicons | html | none | 10 |  |  |  |  | MIT |
 | `oss-smoothui/tabs` | Tabs | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-tailgrids/tabs` | Tabs | react | shadcn | 10 |  |  |  | stand-ins | MIT |
+| `oss-tailgrids/tabs` | Tabs | react | shadcn | 10 |  |  | React Aria | stand-ins | MIT |
 | `oss-tremor/tabs` | Tabs | react | none | 65 |  |  | Radix | stand-ins | Apache-2.0 |
 | `oss-uilayouts/code-code-tabs` | Code Code Tabs | react | shadcn | 4 |  |  |  | stand-ins | MIT |
 | `oss-uilayouts/tabs-home-tab` | Tabs Home Tab | react | shadcn | 1 |  |  |  | nextjs, stand-ins | MIT |
 | `oss-uilayouts/tabs-img-tabs-standalone` | Tabs Img Tabs Standalone | react | shadcn | 11 |  | yes |  | stand-ins | MIT |
 | `oss-uilayouts/tabs-img-tabs1` | Tabs Img Tabs1 | react | shadcn | 1 |  |  |  | stand-ins | MIT |
 | `oss-uilayouts/tabs-img-tabs2` | Tabs Img Tabs2 | react | shadcn | 1 |  |  |  | stand-ins | MIT |
-| `oss-uilayouts/tabs-magnified-tabs` | Tabs Magnified Tabs | react | shadcn | 2 |  |  |  | nextjs, stand-ins | MIT |
+| `oss-uilayouts/tabs-magnified-tabs` | Tabs Magnified Tabs | react | shadcn | 2 |  | yes |  | nextjs, stand-ins | MIT |
 | `oss-uilayouts/tabs-preview-tab` | Tabs Preview Tab | react | shadcn | 1 |  | yes |  | nextjs, stand-ins | MIT |
 | `oss-uilayouts/tabs-tools-tab` | Tabs Tools Tab | react | shadcn | 1 |  |  |  | nextjs, stand-ins | MIT |
 
@@ -206,14 +206,14 @@
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
 | `21st-shadcnspace/configuration-stepper` | Configuration Stepper (3-step wizard) | react | shadcn | 1 |  | yes |  |  | MIT |
-| `oss-cult-ui/wizard-expandable` | Wizard Expandable | react | shadcn | 13 |  |  | Base UI, Radix | tailwind-4 | MIT |
+| `oss-cult-ui/wizard-expandable` | Wizard Expandable | react | shadcn | 13 |  | yes | Base UI, Radix | tailwind-4 | MIT |
 | `oss-daisyui/range-with-steps-and-measure` | Range: With steps and measure | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/steps-custom-colors` | Steps: Custom colors | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/steps-horizontal` | Steps: Horizontal | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/steps-responsive-vertical-on-small-screen-horizontal-on-large-scre` | Steps: responsive (vertical on small screen, horizontal on large screen) | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/steps-vertical` | Steps: Vertical | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/steps-with-scrollable-wrapper` | Steps: With scrollable wrapper | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
-| `oss-diceui/stepper` | Stepper | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-diceui/stepper` | Stepper | react | none | 0 |  |  | Radix | stand-ins | MIT |
 | `oss-expansions/ui-interactive-stepper` | Ui Interactive Stepper | react | shadcn | 3 |  |  |  | stand-ins | MIT |
 | `oss-hyperui/application-steps-1` | Application Steps 1 | html | none | 5 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/application-steps-1-dark` | Application Steps 1 Dark | html | none | 8 |  |  |  | tailwind-4 | MIT |
@@ -234,7 +234,7 @@
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
 | `21st-ibelick/dock` | Dock (magnifying icon bar) | react | none | 7 |  | yes |  |  | MIT |
-| `oss-cult-ui/dock` | Dock | react | none | 21 |  |  |  |  | MIT |
+| `oss-cult-ui/dock` | Dock | react | none | 21 |  | yes |  |  | MIT |
 | `oss-daisyui/dock-dock` | Dock: Dock | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/dock-dock-extra-large-size` | Dock: Dock Extra Large size | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/dock-dock-extra-small-size` | Dock: Dock Extra Small size | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
@@ -244,9 +244,9 @@
 | `oss-daisyui/dock-dock-with-custom-colors` | Dock: Dock with custom colors | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-easyui/launchpad` | Launchpad | react | shadcn | 8 |  | yes |  |  | MIT |
 | `oss-eldoraui/dock-text` | Dock Text | react | none | 1 |  | yes |  |  | MIT |
-| `oss-kokonutui/toolbar` | Tool Dock | react | none | 50 |  |  |  |  | MIT |
-| `oss-motion-primitives/dock` | Dock | react | none | 7 |  |  |  |  | MIT |
-| `oss-smoothui/dock` | Dock | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-kokonutui/toolbar` | Tool Dock | react | none | 50 |  | yes |  |  | MIT |
+| `oss-motion-primitives/dock` | Dock | react | none | 7 |  | yes |  |  | MIT |
+| `oss-smoothui/dock` | Dock | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 
 ## Dropdown and context menus (`menu`, 100)
 
@@ -301,10 +301,10 @@
 | `oss-daisyui/select-select-with-custom-dropdown-height` | Select: Select with custom dropdown height | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/select-using-os-native-style-for-the-options-dropdown` | Select: Using OS native style for the options dropdown | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-daisyui/theme-controller-theme-controller-using-a-dropdown` | Theme-Controller: Theme Controller using a dropdown | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
-| `oss-diceui/action-bar` | Action Bar | react | none | 0 |  |  |  | stand-ins | MIT |
+| `oss-diceui/action-bar` | Action Bar | react | none | 0 |  |  | Radix | stand-ins | MIT |
 | `oss-diceui/dropdown-menu` | Dropdown Menu | react | none | 0 |  |  | Radix | stand-ins, tailwind-4 | MIT |
-| `oss-diceui/selection-toolbar` | Selection Toolbar | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-easyui/create-new` | Create New | react | none | 22 |  |  |  |  | MIT |
+| `oss-diceui/selection-toolbar` | Selection Toolbar | react | none | 0 |  |  | Radix | stand-ins | MIT |
+| `oss-easyui/create-new` | Create New | react | none | 22 |  | yes |  |  | MIT |
 | `oss-expansions/ui-dropdown-menu` | Ui Dropdown Menu | react | shadcn | 0 | yes |  | Radix |  | MIT |
 | `oss-flowbite-react/dropdown` | Flowbite React: Dropdown | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-hyperui/application-dropdown-1` | Application Dropdown 1 | html | none | 20 |  |  |  | tailwind-4 | MIT |
@@ -333,7 +333,7 @@
 | `oss-intentui/components-ui-menu` | Components Ui Menu | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-intentui/components-ui-toolbar` | Components Ui Toolbar | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-kokonutui/marking-menu` | Marking Menu | react | none | 44 |  | yes |  |  | MIT |
-| `oss-kokonutui/profile-dropdown` | Account Menu | react | none | 94 |  |  |  |  | MIT |
+| `oss-kokonutui/profile-dropdown` | Account Menu | react | none | 94 |  | yes |  |  | MIT |
 | `oss-launch-ui/ui-dropdown-menu` | Ui Dropdown Menu | react | shadcn | 0 | yes |  | Radix | tailwind-4 | MIT |
 | `oss-meraki/buttons-menu` | Buttons Menu | html | none | 27 |  |  |  |  | MIT |
 | `oss-meraki/dropdowns-multilevel` | Dropdowns Multilevel | html | none | 42 |  |  |  |  | MIT |
@@ -349,9 +349,9 @@
 | `oss-smoothui/menubar` | Menubar | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-smoothui/toolbar` | Toolbar | react | none | 0 |  |  |  | stand-ins | MIT |
 | `oss-smoothui/vector-editor-toolbar` | Vector Editor Toolbar | react | shadcn | 3 |  | yes |  | stand-ins | MIT |
-| `oss-tailgrids/context-menu` | Context Menu | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-tailgrids/context-menu` | Context Menu | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
 | `oss-tailgrids/dropdown` | Dropdown | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
-| `oss-tailgrids/menubar` | Menubar | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-tailgrids/menubar` | Menubar | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
 
 ## Links (`link`, 22)
 
@@ -376,6 +376,6 @@
 | `oss-hyperui/application-skip-links-2-dark` | Application Skip Links 2 Dark | html | none | 23 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/application-skip-links-3` | Application Skip Links 3 | html | none | 11 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/application-skip-links-3-dark` | Application Skip Links 3 Dark | html | none | 23 |  |  |  | tailwind-4 | MIT |
-| `oss-intentui/components-ui-link` | Components Ui Link | react | shadcn | 0 | yes |  |  | stand-ins, tailwind-4 | MIT |
+| `oss-intentui/components-ui-link` | Components Ui Link | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
 | `oss-launch-ui/ui-link-button` | Ui Link Button | react | none | 0 |  |  |  | stand-ins | MIT |
-| `oss-tailgrids/link` | Link | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
+| `oss-tailgrids/link` | Link | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |

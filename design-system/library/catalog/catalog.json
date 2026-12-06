@@ -63,16 +63,22 @@
     "text-neutral-400",
     "bg-neutral-300"
    ],
-   "packages": [],
+   "packages": [
+    "@tabler/icons-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Tabler"
+   ],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "@tabler/icons-react"
+     ]
     }
    },
    "bg": null,
@@ -154,6 +160,7 @@
    ],
    "packages": [
     "@radix-ui/react-accordion",
+    "lucide-react",
     "next-themes",
     "sonner"
    ],
@@ -162,7 +169,9 @@
    "primitives": [
     "Radix"
    ],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins"
    ],
@@ -663,11 +672,15 @@
     "rgba(2",
     "rgba(0"
    ],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins"
    ],
@@ -1297,18 +1310,25 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "lucide-react",
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -1698,9 +1718,10 @@
     "#5384ad"
    ],
    "packages": [
+    "framer-motion",
     "lucide-react"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -1787,18 +1808,24 @@
     "rgba(0"
    ],
    "packages": [
+    "@tabler/icons-react",
     "clsx",
+    "framer-motion",
     "tailwind-merge"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Tabler"
+   ],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "@tabler/icons-react"
+     ]
     }
    },
    "bg": "light",
@@ -1972,6 +1999,7 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
+    "@hugeicons/core-free-icons",
     "@hugeicons/react"
    ],
    "motion": false,
@@ -1987,6 +2015,7 @@
     "base44": {
      "fit": "packages",
      "missing": [
+      "@hugeicons/core-free-icons",
       "@hugeicons/react"
      ]
     }
@@ -2066,12 +2095,15 @@
     "#3b3b3f"
    ],
    "packages": [
+    "lucide-react",
     "motion"
    ],
    "motion": true,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [],
    "targets": {
     "base44": {
@@ -2112,16 +2144,22 @@
     "rgba(0",
     "#f0f0f2"
    ],
-   "packages": [],
+   "packages": [
+    "@tabler/icons-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Tabler"
+   ],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "@tabler/icons-react"
+     ]
     }
    },
    "bg": null,
@@ -2157,9 +2195,10 @@
    ],
    "packages": [
     "@tabler/icons-react",
+    "motion",
     "next"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -2173,7 +2212,8 @@
     "base44": {
      "fit": "adapt",
      "missing": [
-      "@tabler/icons-react"
+      "@tabler/icons-react",
+      "motion"
      ],
      "blockers": [
       "nextjs"
@@ -2212,9 +2252,10 @@
     "#b5b0a8"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -2223,8 +2264,10 @@
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -2253,6 +2296,7 @@
    "fixedColorSamples": [],
    "packages": [
     "@base-ui/react",
+    "@hugeicons/core-free-icons",
     "@hugeicons/react"
    ],
    "motion": false,
@@ -2271,6 +2315,7 @@
      "fit": "adapt",
      "missing": [
       "@base-ui/react",
+      "@hugeicons/core-free-icons",
       "@hugeicons/react"
      ],
      "blockers": [
@@ -2562,7 +2607,9 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "border-beam"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
@@ -2570,8 +2617,10 @@
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "border-beam"
+     ]
     }
    },
    "bg": null,
@@ -2601,7 +2650,9 @@
     "rgba(2",
     "rgba(0"
    ],
-   "packages": [],
+   "packages": [
+    "border-beam"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
@@ -2611,8 +2662,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "border-beam"
+     ]
     }
    },
    "bg": null,
@@ -2640,7 +2693,8 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "@base-ui/react"
+    "@base-ui/react",
+    "border-beam"
    ],
    "motion": false,
    "canvas": false,
@@ -2655,7 +2709,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@base-ui/react"
+      "@base-ui/react",
+      "border-beam"
      ]
     }
    },
@@ -3296,16 +3351,20 @@
     "rgba(0",
     "rgba(2"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -3411,9 +3470,10 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
+    "motion",
     "react-use-measure"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -3422,6 +3482,7 @@
     "base44": {
      "fit": "packages",
      "missing": [
+      "motion",
       "react-use-measure"
      ]
     }
@@ -3451,9 +3512,10 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
+    "motion",
     "react-use-measure"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -3462,6 +3524,7 @@
     "base44": {
      "fit": "packages",
      "missing": [
+      "motion",
       "react-use-measure"
      ]
     }
@@ -3643,10 +3706,11 @@
    ],
    "packages": [
     "clsx",
+    "motion",
     "next",
     "react-wrap-balancer"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -3658,6 +3722,7 @@
     "base44": {
      "fit": "adapt",
      "missing": [
+      "motion",
       "react-wrap-balancer"
      ],
      "blockers": [
@@ -4189,9 +4254,10 @@
    ],
    "packages": [
     "cobe",
+    "motion",
     "next-themes"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": true,
    "primitives": [],
    "icons": [],
@@ -4200,7 +4266,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "cobe"
+      "cobe",
+      "motion"
      ]
     }
    },
@@ -4510,9 +4577,10 @@
     "#7928ca"
    ],
    "packages": [
-    "@base-ui/react"
+    "@base-ui/react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [
     "Base UI"
@@ -4523,7 +4591,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@base-ui/react"
+      "@base-ui/react",
+      "motion"
      ]
     }
    },
@@ -4559,9 +4628,10 @@
     "#4eb43b"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -4570,8 +4640,10 @@
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -4696,9 +4768,10 @@
    ],
    "packages": [
     "@base-ui/react",
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [
     "Base UI"
@@ -4711,7 +4784,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@base-ui/react"
+      "@base-ui/react",
+      "motion"
      ]
     }
    },
@@ -4798,9 +4872,10 @@
     "#fda4af"
    ],
    "packages": [
-    "@paper-design/shaders-react"
+    "@paper-design/shaders-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": true,
    "primitives": [],
    "icons": [],
@@ -4809,7 +4884,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@paper-design/shaders-react"
+      "@paper-design/shaders-react",
+      "motion"
      ]
     }
    },
@@ -4896,12 +4972,15 @@
     "#00d4ff"
    ],
    "packages": [
+    "@base-ui/react",
     "lucide-react",
     "motion"
    ],
    "motion": true,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "Base UI"
+   ],
    "icons": [
     "Lucide"
    ],
@@ -4913,6 +4992,7 @@
     "base44": {
      "fit": "adapt",
      "missing": [
+      "@base-ui/react",
       "motion"
      ],
      "blockers": [
@@ -5055,9 +5135,10 @@
    ],
    "packages": [
     "lucide-react",
+    "motion",
     "sonner"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -5066,8 +5147,10 @@
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -5677,9 +5760,10 @@
    "fixedColorSamples": [],
    "packages": [
     "lucide-react",
+    "motion",
     "next"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -5692,7 +5776,9 @@
    "targets": {
     "base44": {
      "fit": "adapt",
-     "missing": [],
+     "missing": [
+      "motion"
+     ],
      "blockers": [
       "nextjs"
      ]
@@ -5822,9 +5908,10 @@
    "packages": [
     "embla-carousel-autoplay",
     "lucide-react",
+    "motion",
     "next"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -5838,7 +5925,8 @@
     "base44": {
      "fit": "adapt",
      "missing": [
-      "embla-carousel-autoplay"
+      "embla-carousel-autoplay",
+      "motion"
      ],
      "blockers": [
       "nextjs"
@@ -5962,11 +6050,15 @@
     "text-green-700",
     "text-green-500"
    ],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [],
    "targets": {
     "base44": {
@@ -6869,9 +6961,10 @@
    "packages": [
     "@base-ui/react",
     "@paper-design/shaders-react",
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": true,
    "primitives": [
     "Base UI"
@@ -6885,7 +6978,8 @@
      "fit": "packages",
      "missing": [
       "@base-ui/react",
-      "@paper-design/shaders-react"
+      "@paper-design/shaders-react",
+      "motion"
      ]
     }
    },
@@ -7291,9 +7385,10 @@
    ],
    "packages": [
     "lucide-react",
+    "motion",
     "react-use-measure"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -7306,6 +7401,7 @@
     "base44": {
      "fit": "packages",
      "missing": [
+      "motion",
       "react-use-measure"
      ]
     }
@@ -7874,16 +7970,20 @@
    "fixedColorSamples": [
     "rgba(0"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -8191,9 +8291,10 @@
    ],
    "packages": [
     "@base-ui/react",
-    "@radix-ui/react-use-controllable-state"
+    "@radix-ui/react-use-controllable-state",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [
     "Base UI",
@@ -8207,7 +8308,8 @@
     "base44": {
      "fit": "adapt",
      "missing": [
-      "@base-ui/react"
+      "@base-ui/react",
+      "motion"
      ],
      "blockers": [
       "tailwind-4"
@@ -30809,11 +30911,14 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "@base-ui/utils"
+    "@base-ui/utils",
+    "radix-ui"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "Radix"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -30822,7 +30927,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@base-ui/utils"
+      "@base-ui/utils",
+      "radix-ui"
      ]
     }
    },
@@ -30933,11 +31039,14 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "@base-ui/utils"
+    "@base-ui/utils",
+    "radix-ui"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "Radix"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -30946,7 +31055,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@base-ui/utils"
+      "@base-ui/utils",
+      "radix-ui"
      ]
     }
    },
@@ -31285,7 +31395,9 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "react-day-picker"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
@@ -31542,11 +31654,14 @@
    ],
    "packages": [
     "@base-ui/utils",
-    "class-variance-authority"
+    "class-variance-authority",
+    "radix-ui"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "Radix"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -31555,7 +31670,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@base-ui/utils"
+      "@base-ui/utils",
+      "radix-ui"
      ]
     }
    },
@@ -32028,11 +32144,14 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "@base-ui/utils"
+    "@base-ui/utils",
+    "radix-ui"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "Radix"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -32041,7 +32160,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@base-ui/utils"
+      "@base-ui/utils",
+      "radix-ui"
      ]
     }
    },
@@ -32118,11 +32238,14 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "@base-ui/utils"
+    "@base-ui/utils",
+    "radix-ui"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "Radix"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -32131,7 +32254,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@base-ui/utils"
+      "@base-ui/utils",
+      "radix-ui"
      ]
     }
    },
@@ -32160,7 +32284,8 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "radix-ui"
+    "radix-ui",
+    "react-hook-form"
    ],
    "motion": false,
    "canvas": false,
@@ -32415,6 +32540,8 @@
    "fixedColorSamples": [],
    "packages": [
     "@base-ui/utils",
+    "@dnd-kit/core",
+    "@dnd-kit/sortable",
     "@dnd-kit/utilities",
     "radix-ui"
    ],
@@ -32432,6 +32559,8 @@
      "fit": "packages",
      "missing": [
       "@base-ui/utils",
+      "@dnd-kit/core",
+      "@dnd-kit/sortable",
       "@dnd-kit/utilities",
       "radix-ui"
      ]
@@ -32629,11 +32758,14 @@
    "fixedColorSamples": [],
    "packages": [
     "@base-ui/utils",
-    "class-variance-authority"
+    "class-variance-authority",
+    "radix-ui"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "Radix"
+   ],
    "icons": [],
    "needs": [
     "stand-ins",
@@ -32643,7 +32775,8 @@
     "base44": {
      "fit": "adapt",
      "missing": [
-      "@base-ui/utils"
+      "@base-ui/utils",
+      "radix-ui"
      ],
      "blockers": [
       "tailwind-4"
@@ -32766,11 +32899,14 @@
    "fixedColorSamples": [],
    "packages": [
     "@base-ui/utils",
-    "@videojs/react"
+    "@videojs/react",
+    "radix-ui"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "Radix"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -32780,7 +32916,8 @@
      "fit": "packages",
      "missing": [
       "@base-ui/utils",
-      "@videojs/react"
+      "@videojs/react",
+      "radix-ui"
      ]
     }
    },
@@ -33167,11 +33304,14 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "@base-ui/utils"
+    "@base-ui/utils",
+    "radix-ui"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "Radix"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -33180,7 +33320,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@base-ui/utils"
+      "@base-ui/utils",
+      "radix-ui"
      ]
     }
    },
@@ -33340,11 +33481,14 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "@base-ui/utils"
+    "@base-ui/utils",
+    "radix-ui"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "Radix"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -33353,7 +33497,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@base-ui/utils"
+      "@base-ui/utils",
+      "radix-ui"
      ]
     }
    },
@@ -33431,19 +33576,24 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "class-variance-authority"
+    "class-variance-authority",
+    "radix-ui"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "Radix"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "radix-ui"
+     ]
     }
    },
    "bg": null,
@@ -33519,11 +33669,15 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "@base-ui/utils"
+    "@base-ui/utils",
+    "@floating-ui/react-dom",
+    "radix-ui"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "Radix"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -33532,7 +33686,9 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@base-ui/utils"
+      "@base-ui/utils",
+      "@floating-ui/react-dom",
+      "radix-ui"
      ]
     }
    },
@@ -33723,6 +33879,9 @@
    "fixedColorSamples": [],
    "packages": [
     "@base-ui/utils",
+    "@dnd-kit/core",
+    "@dnd-kit/modifiers",
+    "@dnd-kit/sortable",
     "@dnd-kit/utilities",
     "radix-ui"
    ],
@@ -33740,6 +33899,9 @@
      "fit": "packages",
      "missing": [
       "@base-ui/utils",
+      "@dnd-kit/core",
+      "@dnd-kit/modifiers",
+      "@dnd-kit/sortable",
       "@dnd-kit/utilities",
       "radix-ui"
      ]
@@ -33952,11 +34114,14 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "@base-ui/utils"
+    "@base-ui/utils",
+    "radix-ui"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "Radix"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -33965,7 +34130,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@base-ui/utils"
+      "@base-ui/utils",
+      "radix-ui"
      ]
     }
    },
@@ -34286,11 +34452,14 @@
    "fixedColorSamples": [],
    "packages": [
     "@base-ui/utils",
-    "class-variance-authority"
+    "class-variance-authority",
+    "radix-ui"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "Radix"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -34299,7 +34468,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@base-ui/utils"
+      "@base-ui/utils",
+      "radix-ui"
      ]
     }
    },
@@ -34375,11 +34545,15 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "@base-ui/utils"
+    "@base-ui/utils",
+    "@floating-ui/react-dom",
+    "radix-ui"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "Radix"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -34388,7 +34562,9 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@base-ui/utils"
+      "@base-ui/utils",
+      "@floating-ui/react-dom",
+      "radix-ui"
      ]
     }
    },
@@ -34698,9 +34874,10 @@
     "#fafafa"
    ],
    "packages": [
+    "framer-motion",
     "lucide-react"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -35268,12 +35445,15 @@
     "text-gray-400"
    ],
    "packages": [
-    "framer-motion"
+    "framer-motion",
+    "lucide-react"
    ],
    "motion": true,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [],
    "targets": {
     "base44": {
@@ -35312,11 +35492,15 @@
     "#4B0082",
     "#ffffff"
    ],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [],
    "targets": {
     "base44": {
@@ -35789,16 +35973,20 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -35874,12 +36062,15 @@
     "text-yellow-400"
    ],
    "packages": [
+    "lucide-react",
     "next"
    ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "nextjs",
     "stand-ins"
@@ -36335,16 +36526,20 @@
     "#000",
     "rgba(0"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -36379,12 +36574,15 @@
     "to-indigo-500"
    ],
    "packages": [
+    "lucide-react",
     "motion"
    ],
    "motion": true,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins"
    ],
@@ -36874,18 +37072,24 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "react-icons"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "react-icons"
+   ],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "react-icons"
+     ]
     }
    },
    "bg": null,
@@ -37897,7 +38101,8 @@
    "fixedColorSamples": [],
    "packages": [
     "@radix-ui/react-label",
-    "@radix-ui/react-slot"
+    "@radix-ui/react-slot",
+    "react-hook-form"
    ],
    "motion": false,
    "canvas": false,
@@ -39067,8 +39272,10 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -39077,8 +39284,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -39147,16 +39356,20 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -39225,8 +39438,10 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -39235,8 +39450,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -39263,16 +39480,20 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -39299,16 +39520,20 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -39335,8 +39560,10 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -39345,8 +39572,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -39378,8 +39607,10 @@
     "#9999ff",
     "#ffff99"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -39388,8 +39619,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -39580,10 +39813,11 @@
     "#333333"
    ],
    "packages": [
-    "lodash"
+    "lodash",
+    "matter-js"
    ],
    "motion": false,
-   "canvas": false,
+   "canvas": true,
    "primitives": [],
    "icons": [],
    "needs": [
@@ -39591,8 +39825,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "matter-js"
+     ]
     }
    },
    "bg": null,
@@ -39619,8 +39855,10 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -39629,8 +39867,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -39661,10 +39901,11 @@
     "#333333"
    ],
    "packages": [
-    "lodash"
+    "lodash",
+    "matter-js"
    ],
    "motion": false,
-   "canvas": false,
+   "canvas": true,
    "primitives": [],
    "icons": [],
    "needs": [
@@ -39672,8 +39913,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "matter-js"
+     ]
     }
    },
    "bg": null,
@@ -39700,16 +39943,20 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -39776,16 +40023,20 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -40137,8 +40388,10 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -40147,8 +40400,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -40215,16 +40470,20 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -40334,9 +40593,10 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "clsx"
+    "clsx",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -40345,8 +40605,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -40374,9 +40636,10 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "clsx"
+    "clsx",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -40385,8 +40648,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -41589,6 +41854,7 @@
    ],
    "packages": [
     "@storybook/react-vite",
+    "flowbite-react",
     "react-icons"
    ],
    "motion": false,
@@ -41604,6 +41870,7 @@
     "base44": {
      "fit": "packages",
      "missing": [
+      "flowbite-react",
       "react-icons"
      ]
     }
@@ -41971,7 +42238,8 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "@storybook/react-vite"
+    "@storybook/react-vite",
+    "flowbite-react"
    ],
    "motion": false,
    "canvas": false,
@@ -41982,8 +42250,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "flowbite-react"
+     ]
     }
    },
    "bg": null,
@@ -42342,6 +42612,7 @@
    ],
    "packages": [
     "@storybook/react-vite",
+    "flowbite-react",
     "react-icons"
    ],
    "motion": false,
@@ -42357,6 +42628,7 @@
     "base44": {
      "fit": "packages",
      "missing": [
+      "flowbite-react",
       "react-icons"
      ]
     }
@@ -72633,11 +72905,14 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
+    "react-aria-components",
     "tailwind-variants"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins",
@@ -72647,6 +72922,7 @@
     "base44": {
      "fit": "adapt",
      "missing": [
+      "react-aria-components",
       "tailwind-variants"
      ],
      "blockers": [
@@ -73009,18 +73285,24 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "react-aria-components"
+   ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "react-aria-components"
+     ]
     }
    },
    "bg": null,
@@ -73047,18 +73329,24 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "react-aria-components"
+   ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "react-aria-components"
+     ]
     }
    },
    "bg": null,
@@ -73087,7 +73375,8 @@
    "fixedColorSamples": [],
    "packages": [
     "@heroicons/react",
-    "@react-stately/color"
+    "@react-stately/color",
+    "react-aria-components"
    ],
    "motion": false,
    "canvas": false,
@@ -73105,7 +73394,8 @@
      "fit": "packages",
      "missing": [
       "@heroicons/react",
-      "@react-stately/color"
+      "@react-stately/color",
+      "react-aria-components"
      ]
     }
    },
@@ -73135,18 +73425,24 @@
    "fixedColorSamples": [
     "#CCC"
    ],
-   "packages": [],
+   "packages": [
+    "react-aria-components"
+   ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "react-aria-components"
+     ]
     }
    },
    "bg": null,
@@ -73173,10 +73469,14 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "react-aria-components"
+   ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins",
@@ -73185,7 +73485,9 @@
    "targets": {
     "base44": {
      "fit": "adapt",
-     "missing": [],
+     "missing": [
+      "react-aria-components"
+     ],
      "blockers": [
       "tailwind-4"
      ]
@@ -73215,10 +73517,14 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "react-aria-components"
+   ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins",
@@ -73227,7 +73533,9 @@
    "targets": {
     "base44": {
      "fit": "adapt",
-     "missing": [],
+     "missing": [
+      "react-aria-components"
+     ],
      "blockers": [
       "tailwind-4"
      ]
@@ -73257,18 +73565,24 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "react-aria-components"
+   ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "react-aria-components"
+     ]
     }
    },
    "bg": null,
@@ -73297,18 +73611,24 @@
    "fixedColorSamples": [
     "#CCC"
    ],
-   "packages": [],
+   "packages": [
+    "react-aria-components"
+   ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "react-aria-components"
+     ]
     }
    },
    "bg": null,
@@ -73906,11 +74226,14 @@
    "fixedColorSamples": [],
    "packages": [
     "@heroicons/react",
+    "react-aria-components",
     "tailwind-variants"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [
     "Heroicons"
    ],
@@ -73922,6 +74245,7 @@
      "fit": "packages",
      "missing": [
       "@heroicons/react",
+      "react-aria-components",
       "tailwind-variants"
      ]
     }
@@ -74261,10 +74585,14 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "react-aria-components"
+   ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins",
@@ -74273,7 +74601,9 @@
    "targets": {
     "base44": {
      "fit": "adapt",
-     "missing": [],
+     "missing": [
+      "react-aria-components"
+     ],
      "blockers": [
       "tailwind-4"
      ]
@@ -74445,10 +74775,14 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "react-aria-components"
+   ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins",
@@ -74457,7 +74791,9 @@
    "targets": {
     "base44": {
      "fit": "adapt",
-     "missing": [],
+     "missing": [
+      "react-aria-components"
+     ],
      "blockers": [
       "tailwind-4"
      ]
@@ -74633,18 +74969,24 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "@heroicons/react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Heroicons"
+   ],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "@heroicons/react"
+     ]
     }
    },
    "bg": null,
@@ -74801,10 +75143,14 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "react-aria-components"
+   ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins",
@@ -74813,7 +75159,9 @@
    "targets": {
     "base44": {
      "fit": "adapt",
-     "missing": [],
+     "missing": [
+      "react-aria-components"
+     ],
      "blockers": [
       "tailwind-4"
      ]
@@ -74887,10 +75235,14 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "react-aria-components"
+   ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins",
@@ -74899,7 +75251,9 @@
    "targets": {
     "base44": {
      "fit": "adapt",
-     "missing": [],
+     "missing": [
+      "react-aria-components"
+     ],
      "blockers": [
       "tailwind-4"
      ]
@@ -74974,11 +75328,14 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "@heroicons/react"
+    "@heroicons/react",
+    "react-aria-components"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [
     "Heroicons"
    ],
@@ -74989,7 +75346,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@heroicons/react"
+      "@heroicons/react",
+      "react-aria-components"
      ]
     }
    },
@@ -75017,7 +75375,9 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "recharts"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
@@ -75553,10 +75913,14 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "react-aria-components"
+   ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins",
@@ -75565,7 +75929,9 @@
    "targets": {
     "base44": {
      "fit": "adapt",
-     "missing": [],
+     "missing": [
+      "react-aria-components"
+     ],
      "blockers": [
       "tailwind-4"
      ]
@@ -75643,10 +76009,14 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "react-aria-components"
+   ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins",
@@ -75655,7 +76025,9 @@
    "targets": {
     "base44": {
      "fit": "adapt",
-     "missing": [],
+     "missing": [
+      "react-aria-components"
+     ],
      "blockers": [
       "tailwind-4"
      ]
@@ -75919,18 +76291,24 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "react-aria-components"
+   ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "react-aria-components"
+     ]
     }
    },
    "bg": null,
@@ -75957,10 +76335,14 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "react-aria-components"
+   ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins",
@@ -75969,7 +76351,9 @@
    "targets": {
     "base44": {
      "fit": "adapt",
-     "missing": [],
+     "missing": [
+      "react-aria-components"
+     ],
      "blockers": [
       "tailwind-4"
      ]
@@ -75999,18 +76383,24 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "react-aria-components"
+   ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "react-aria-components"
+     ]
     }
    },
    "bg": null,
@@ -76484,12 +76874,15 @@
    "fixedColorSamples": [],
    "packages": [
     "date-fns",
-    "jotai"
+    "jotai",
+    "lucide-react"
    ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [],
    "targets": {
     "base44": {
@@ -76570,6 +76963,7 @@
    ],
    "packages": [
     "@radix-ui/react-use-controllable-state",
+    "@shikijs/transformers",
     "lucide-react",
     "react-icons",
     "shiki"
@@ -76588,6 +76982,7 @@
     "base44": {
      "fit": "packages",
      "missing": [
+      "@shikijs/transformers",
       "react-icons",
       "shiki"
      ]
@@ -76715,9 +77110,10 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -76728,8 +77124,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -76876,9 +77274,10 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "@radix-ui/react-use-controllable-state"
+    "@radix-ui/react-use-controllable-state",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [
     "Radix"
@@ -76889,8 +77288,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -77018,6 +77419,7 @@
     "@tiptap/extension-list",
     "@tiptap/extension-subscript",
     "@tiptap/extension-superscript",
+    "@tiptap/extension-table",
     "@tiptap/extension-text-style",
     "@tiptap/extension-typography",
     "@tiptap/extensions",
@@ -77027,12 +77429,15 @@
     "@tiptap/suggestion",
     "fuse.js",
     "lowlight",
+    "lucide-react",
     "tippy.js"
    ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [],
    "targets": {
     "base44": {
@@ -77043,6 +77448,7 @@
       "@tiptap/extension-list",
       "@tiptap/extension-subscript",
       "@tiptap/extension-superscript",
+      "@tiptap/extension-table",
       "@tiptap/extension-text-style",
       "@tiptap/extension-typography",
       "@tiptap/extensions",
@@ -77081,8 +77487,10 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
+    "@dnd-kit/core",
     "@dnd-kit/modifiers",
     "@uidotdev/usehooks",
+    "date-fns",
     "jotai",
     "lodash.throttle",
     "lucide-react"
@@ -77100,6 +77508,7 @@
     "base44": {
      "fit": "packages",
      "missing": [
+      "@dnd-kit/core",
       "@dnd-kit/modifiers",
       "@uidotdev/usehooks",
       "jotai",
@@ -77218,7 +77627,9 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "react-medium-image-zoom"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
@@ -77228,8 +77639,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "react-medium-image-zoom"
+     ]
     }
    },
    "bg": null,
@@ -77567,6 +77980,7 @@
    "fixedColorSamples": [],
    "packages": [
     "@radix-ui/react-use-controllable-state",
+    "lucide-react",
     "motion"
    ],
    "motion": true,
@@ -77574,7 +77988,9 @@
    "primitives": [
     "Radix"
    ],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [],
    "targets": {
     "base44": {
@@ -77648,7 +78064,9 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "@codesandbox/sandpack-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
@@ -77658,8 +78076,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "@codesandbox/sandpack-react"
+     ]
     }
    },
    "bg": null,
@@ -77726,11 +78146,15 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins"
    ],
@@ -78062,7 +78486,9 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "media-chrome"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
@@ -78070,8 +78496,10 @@
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "media-chrome"
+     ]
     }
    },
    "bg": null,
@@ -78153,12 +78581,15 @@
     "bg-zinc-900"
    ],
    "packages": [
+    "lucide-react",
     "motion"
    ],
    "motion": true,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [],
    "targets": {
     "base44": {
@@ -78292,16 +78723,20 @@
     "bg-rose-500",
     "text-emerald-600"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -78379,9 +78814,10 @@
     "text-zinc-600"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -78390,8 +78826,10 @@
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -78673,9 +79111,10 @@
     "text-emerald-200"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -78684,8 +79123,10 @@
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -78769,16 +79210,23 @@
     "bg-zinc-900",
     "text-zinc-400"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "lucide-react",
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -78813,12 +79261,15 @@
     "#18181b"
    ],
    "packages": [
+    "lucide-react",
     "motion"
    ],
    "motion": true,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins",
     "tailwind-4"
@@ -78916,9 +79367,10 @@
     "bg-zinc-800"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -78927,8 +79379,10 @@
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -78962,16 +79416,23 @@
     "text-blue-600",
     "text-blue-400"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "lucide-react",
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -79056,9 +79517,10 @@
     "text-zinc-500"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -79067,8 +79529,10 @@
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -79153,12 +79617,15 @@
     "text-blue-600"
    ],
    "packages": [
+    "lucide-react",
     "motion"
    ],
    "motion": true,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins",
     "tailwind-4"
@@ -79205,16 +79672,23 @@
     "text-zinc-100",
     "bg-zinc-100"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "lucide-react",
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -79345,16 +79819,20 @@
     "text-neutral-400",
     "text-neutral-500"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -79389,9 +79867,10 @@
     "text-zinc-800"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -79400,8 +79879,10 @@
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -79436,12 +79917,15 @@
     "text-sky-400"
    ],
    "packages": [
+    "lucide-react",
     "motion"
    ],
    "motion": true,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [],
    "targets": {
     "base44": {
@@ -79483,12 +79967,15 @@
     "ring-sky-400"
    ],
    "packages": [
+    "lucide-react",
     "motion"
    ],
    "motion": true,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [],
    "targets": {
     "base44": {
@@ -79628,9 +80115,10 @@
     "bg-emerald-500"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -79639,8 +80127,10 @@
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -79674,8 +80164,10 @@
     "#04C7DD",
     "#4DDFED"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -79685,7 +80177,9 @@
    "targets": {
     "base44": {
      "fit": "adapt",
-     "missing": [],
+     "missing": [
+      "motion"
+     ],
      "blockers": [
       "tailwind-4"
      ]
@@ -79770,9 +80264,10 @@
     "border-zinc-800"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -79781,8 +80276,10 @@
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -79903,12 +80400,15 @@
     "border-zinc-800"
    ],
    "packages": [
+    "lucide-react",
     "motion"
    ],
    "motion": true,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "tailwind-4"
    ],
@@ -80005,9 +80505,10 @@
     "fill-zinc-600"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -80016,8 +80517,10 @@
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -80095,9 +80598,10 @@
     "bg-zinc-900"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -80106,8 +80610,10 @@
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -80194,12 +80700,15 @@
     "ring-zinc-200"
    ],
    "packages": [
+    "lucide-react",
     "motion"
    ],
    "motion": true,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [],
    "targets": {
     "base44": {
@@ -80519,16 +81028,20 @@
     "stroke-zinc-300",
     "stroke-zinc-700"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -80690,9 +81203,10 @@
     "bg-zinc-950"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -80701,8 +81215,10 @@
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -81051,17 +81567,23 @@
     "bg-red-500"
    ],
    "packages": [
-    "class-variance-authority"
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -81139,12 +81661,15 @@
     "border-rose-200"
    ],
    "packages": [
+    "lucide-react",
     "motion"
    ],
    "motion": true,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [],
    "targets": {
     "base44": {
@@ -81184,9 +81709,10 @@
     "bg-zinc-800"
    ],
    "packages": [
+    "motion",
     "next"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -81197,7 +81723,9 @@
    "targets": {
     "base44": {
      "fit": "adapt",
-     "missing": [],
+     "missing": [
+      "motion"
+     ],
      "blockers": [
       "nextjs"
      ]
@@ -81410,9 +81938,10 @@
     "stroke-zinc-950"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -81421,8 +81950,10 @@
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -81504,12 +82035,15 @@
     "text-zinc-100"
    ],
    "packages": [
+    "lucide-react",
     "motion"
    ],
    "motion": true,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [],
    "targets": {
     "base44": {
@@ -81593,16 +82127,20 @@
     "text-zinc-100",
     "shadow-zinc-950"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -81637,9 +82175,10 @@
     "text-zinc-100"
    ],
    "packages": [
+    "motion",
     "next"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -81650,7 +82189,9 @@
    "targets": {
     "base44": {
      "fit": "adapt",
-     "missing": [],
+     "missing": [
+      "motion"
+     ],
      "blockers": [
       "nextjs"
      ]
@@ -81780,9 +82321,10 @@
    ],
    "packages": [
     "class-variance-authority",
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -81791,8 +82333,10 @@
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -81828,9 +82372,10 @@
    ],
    "packages": [
     "lucide-react",
+    "motion",
     "next"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -81843,7 +82388,9 @@
    "targets": {
     "base44": {
      "fit": "adapt",
-     "missing": [],
+     "missing": [
+      "motion"
+     ],
      "blockers": [
       "nextjs"
      ]
@@ -81973,16 +82520,23 @@
     "bg-zinc-100",
     "text-zinc-900"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "lucide-react",
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -82017,9 +82571,10 @@
     "text-zinc-500"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -82028,8 +82583,10 @@
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -82559,9 +83116,10 @@
     "text-zinc-400"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -82570,8 +83128,10 @@
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -82606,9 +83166,10 @@
     "text-zinc-500"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -82617,8 +83178,10 @@
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -82653,9 +83216,10 @@
     "text-zinc-900"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -82666,8 +83230,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -82702,9 +83268,10 @@
     "text-zinc-100"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -82713,8 +83280,10 @@
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -82875,9 +83444,10 @@
     "bg-zinc-50"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -82886,8 +83456,10 @@
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -82968,16 +83540,20 @@
     "bg-zinc-900",
     "border-zinc-200"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -83190,9 +83766,10 @@
     "bg-zinc-900"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -83201,8 +83778,10 @@
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -83279,16 +83858,20 @@
     "fill-emerald-500",
     "fill-emerald-400"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -83323,9 +83906,10 @@
     "bg-orange-500"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -83334,8 +83918,10 @@
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -83369,16 +83955,23 @@
     "bg-zinc-900",
     "bg-zinc-100"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "lucide-react",
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -83634,16 +84227,20 @@
     "bg-zinc-800",
     "bg-zinc-400"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -84084,11 +84681,15 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins"
    ],
@@ -85395,16 +85996,20 @@
     "bg-yellow-500",
     "bg-green-500"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -95143,16 +95748,20 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -95392,16 +96001,20 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -95478,16 +96091,20 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -95521,16 +96138,20 @@
     "text-neutral-700",
     "border-neutral-900"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -95602,16 +96223,20 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -95638,16 +96263,20 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -95716,16 +96345,20 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -95753,9 +96386,10 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -95766,8 +96400,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -95800,8 +96436,10 @@
     "bg-zinc-700",
     "text-zinc-50"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -95810,8 +96448,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -95921,9 +96561,10 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
+    "motion",
     "react-use-measure"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -95932,6 +96573,7 @@
     "base44": {
      "fit": "packages",
      "missing": [
+      "motion",
       "react-use-measure"
      ]
     }
@@ -96047,16 +96689,20 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -96083,16 +96729,20 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -96159,16 +96809,20 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -96325,16 +96979,20 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -96467,16 +97125,20 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -97336,11 +97998,15 @@
     "bg-blue-100",
     "text-blue-700"
    ],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins"
    ],
@@ -97640,12 +98306,15 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
+    "lucide-react",
     "next"
    ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "nextjs",
     "stand-ins",
@@ -98518,11 +99187,15 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins"
    ],
@@ -98687,11 +99360,15 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "tailwind-4"
    ],
@@ -98728,11 +99405,15 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "tailwind-4"
    ],
@@ -98863,11 +99544,15 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins"
    ],
@@ -98901,11 +99586,15 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins"
    ],
@@ -98941,11 +99630,15 @@
    "fixedColorSamples": [
     "#000"
    ],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [],
    "targets": {
     "base44": {
@@ -99018,11 +99711,15 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins"
    ],
@@ -99056,11 +99753,15 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "tailwind-4"
    ],
@@ -99188,12 +99889,15 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
+    "lucide-react",
     "next"
    ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "nextjs",
     "stand-ins",
@@ -99233,11 +99937,15 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins",
     "tailwind-4"
@@ -99322,12 +100030,15 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
+    "lucide-react",
     "next"
    ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "nextjs",
     "stand-ins",
@@ -99367,11 +100078,15 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins"
    ],
@@ -99406,12 +100121,15 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
+    "lucide-react",
     "next"
    ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "nextjs",
     "stand-ins"
@@ -99450,12 +100168,15 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
+    "lucide-react",
     "next"
    ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "nextjs",
     "stand-ins"
@@ -99495,11 +100216,15 @@
    "fixedColorSamples": [
     "#000"
    ],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [],
    "targets": {
     "base44": {
@@ -99533,11 +100258,15 @@
    "fixedColorSamples": [
     "#000"
    ],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins",
     "tailwind-4"
@@ -99611,11 +100340,15 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins",
     "tailwind-4"
@@ -99653,11 +100386,15 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins",
     "tailwind-4"
@@ -99742,12 +100479,15 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
+    "lucide-react",
     "next"
    ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "nextjs",
     "stand-ins",
@@ -99788,12 +100528,15 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
+    "lucide-react",
     "next"
    ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "nextjs",
     "stand-ins",
@@ -99834,12 +100577,15 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
+    "lucide-react",
     "next"
    ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "nextjs",
     "stand-ins",
@@ -99880,12 +100626,15 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
+    "lucide-react",
     "next"
    ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "nextjs",
     "stand-ins",
@@ -102014,12 +102763,15 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
+    "lucide-react",
     "next"
    ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "nextjs",
     "stand-ins"
@@ -102667,11 +103419,15 @@
     "#feffff",
     "#f9fcfc"
    ],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins"
    ],
@@ -102705,11 +103461,15 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins"
    ],
@@ -102743,11 +103503,15 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins"
    ],
@@ -103222,11 +103986,15 @@
     "text-blue-500",
     "border-green-600"
    ],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [],
    "targets": {
     "base44": {
@@ -105069,8 +105837,10 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -105079,8 +105849,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -105316,9 +106088,10 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -105329,8 +106102,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -105924,9 +106699,10 @@
     "text-green-500"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -105937,8 +106713,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -106503,8 +107281,10 @@
     "#0d0d0d",
     "rgb(2"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -106513,8 +107293,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -106629,7 +107411,8 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "react-day-picker"
    ],
    "motion": false,
    "canvas": false,
@@ -106676,8 +107459,10 @@
    "fixedColorSamples": [
     "rgba(0"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -106686,8 +107471,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -106959,6 +107746,7 @@
    "fixedColorSamples": [],
    "packages": [
     "cmdk",
+    "lucide-react",
     "motion",
     "radix-ui"
    ],
@@ -106968,7 +107756,9 @@
     "Radix",
     "cmdk"
    ],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins",
     "tailwind-4"
@@ -107326,8 +108116,10 @@
     "#fff",
     "rgba(0"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -107336,8 +108128,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -107487,9 +108281,10 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -107500,8 +108295,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -107614,8 +108411,10 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -107624,8 +108423,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -107865,12 +108666,15 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
+    "lucide-react",
     "motion"
    ],
    "motion": true,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins"
    ],
@@ -107951,9 +108755,10 @@
     "rgb(0"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -107964,8 +108769,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -108117,8 +108924,10 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -108127,8 +108936,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -108424,8 +109235,10 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -108434,8 +109247,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -108462,8 +109277,10 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -108472,8 +109289,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -108980,8 +109799,10 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -108990,8 +109811,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -109061,9 +109884,10 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -109074,8 +109898,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -109105,18 +109931,25 @@
     "bg-emerald-500",
     "bg-amber-500"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "lucide-react",
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -109191,9 +110024,10 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
+    "motion",
     "react-use-measure"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -109204,6 +110038,7 @@
     "base44": {
      "fit": "packages",
      "missing": [
+      "motion",
       "react-use-measure"
      ]
     }
@@ -109536,8 +110371,10 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -109546,8 +110383,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -109760,8 +110599,10 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -109770,8 +110611,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -110128,9 +110971,10 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -110141,8 +110985,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -110580,8 +111426,10 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -110590,8 +111438,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -110749,8 +111599,10 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -110759,8 +111611,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -110833,11 +111687,14 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
+    "@radix-ui/react-tabs",
     "motion"
    ],
    "motion": true,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "Radix"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -111054,9 +111911,10 @@
     "text-red-600"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -111067,8 +111925,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -111428,8 +112288,10 @@
     "#fbeee0",
     "#eee2cf"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -111438,8 +112300,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -111556,12 +112420,15 @@
     "fill-red-600"
    ],
    "packages": [
+    "@radix-ui/react-popover",
     "lucide-react",
     "motion"
    ],
    "motion": true,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "Radix"
+   ],
    "icons": [
     "Lucide"
    ],
@@ -111762,8 +112629,10 @@
    "fixedColorSamples": [
     "#000"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -111772,8 +112641,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -111800,8 +112671,10 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -111810,8 +112683,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -111838,8 +112713,10 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -111848,8 +112725,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -112851,8 +113730,10 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -112861,8 +113742,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -113342,8 +114225,10 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -113352,8 +114237,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -113380,8 +114267,10 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -113390,8 +114279,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -113719,8 +114610,10 @@
    "fixedColorSamples": [
     "rgba(2"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -113729,8 +114622,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -113759,8 +114654,10 @@
    "fixedColorSamples": [
     "rgba(0"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -113769,8 +114666,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -113799,6 +114698,7 @@
    "fixedColorSamples": [],
    "packages": [
     "@base-ui/react",
+    "lucide-react",
     "motion"
    ],
    "motion": true,
@@ -113806,7 +114706,9 @@
    "primitives": [
     "Base UI"
    ],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins"
    ],
@@ -114168,12 +115070,15 @@
     "bg-emerald-500"
    ],
    "packages": [
+    "@radix-ui/react-popover",
     "lucide-react",
     "motion"
    ],
    "motion": true,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "Radix"
+   ],
    "icons": [
     "Lucide"
    ],
@@ -114302,12 +115207,15 @@
     "rgb(0"
    ],
    "packages": [
+    "lucide-react",
     "motion"
    ],
    "motion": true,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins"
    ],
@@ -114351,9 +115259,10 @@
     "#f79e1b"
    ],
    "packages": [
-    "lucide-react"
+    "lucide-react",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [
@@ -114364,8 +115273,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -114869,11 +115780,15 @@
     "text-gray-700",
     "text-gray-300"
    ],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins"
    ],
@@ -117000,12 +117915,15 @@
     "outline-red-500"
    ],
    "packages": [
-    "framer-motion"
+    "framer-motion",
+    "lucide-react"
    ],
    "motion": true,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [],
    "targets": {
     "base44": {
@@ -124854,11 +125772,14 @@
    "fixedColorSamples": [],
    "packages": [
     "@tailgrids/icons",
-    "class-variance-authority"
+    "class-variance-authority",
+    "react-aria-components"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -124867,7 +125788,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@tailgrids/icons"
+      "@tailgrids/icons",
+      "react-aria-components"
      ]
     }
    },
@@ -124942,18 +125864,24 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "react-aria-components"
+   ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "react-aria-components"
+     ]
     }
    },
    "bg": null,
@@ -125116,11 +126044,14 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "@tailgrids/icons"
+    "@tailgrids/icons",
+    "react-aria-components"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -125129,7 +126060,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@tailgrids/icons"
+      "@tailgrids/icons",
+      "react-aria-components"
      ]
     }
    },
@@ -125159,11 +126091,14 @@
    "fixedColorSamples": [],
    "packages": [
     "@tailgrids/icons",
-    "class-variance-authority"
+    "class-variance-authority",
+    "react-aria-components"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -125172,7 +126107,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@tailgrids/icons"
+      "@tailgrids/icons",
+      "react-aria-components"
      ]
     }
    },
@@ -125344,7 +126280,8 @@
    "fixedColorSamples": [],
    "packages": [
     "@tailgrids/icons",
-    "embla-carousel-autoplay"
+    "embla-carousel-autoplay",
+    "embla-carousel-react"
    ],
    "motion": false,
    "canvas": false,
@@ -125436,11 +126373,14 @@
    "fixedColorSamples": [],
    "packages": [
     "@tailgrids/icons",
-    "class-variance-authority"
+    "class-variance-authority",
+    "react-aria-components"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -125449,7 +126389,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@tailgrids/icons"
+      "@tailgrids/icons",
+      "react-aria-components"
      ]
     }
    },
@@ -125478,11 +126419,14 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "@tailgrids/icons"
+    "@tailgrids/icons",
+    "react-aria-components"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -125491,7 +126435,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@tailgrids/icons"
+      "@tailgrids/icons",
+      "react-aria-components"
      ]
     }
    },
@@ -125570,11 +126515,14 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "@tailgrids/icons"
+    "@tailgrids/icons",
+    "react-aria-components"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -125583,7 +126531,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@tailgrids/icons"
+      "@tailgrids/icons",
+      "react-aria-components"
      ]
     }
    },
@@ -125614,11 +126563,14 @@
    "packages": [
     "@tailgrids/icons",
     "class-variance-authority",
-    "react-aria"
+    "react-aria",
+    "react-aria-components"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins",
@@ -125629,7 +126581,8 @@
      "fit": "adapt",
      "missing": [
       "@tailgrids/icons",
-      "react-aria"
+      "react-aria",
+      "react-aria-components"
      ],
      "blockers": [
       "tailwind-4"
@@ -125809,11 +126762,14 @@
     "via-purple-600"
    ],
    "packages": [
-    "@tailgrids/icons"
+    "@tailgrids/icons",
+    "react-aria-components"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -125822,7 +126778,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@tailgrids/icons"
+      "@tailgrids/icons",
+      "react-aria-components"
      ]
     }
    },
@@ -125852,11 +126809,15 @@
    "fixedColorSamples": [],
    "packages": [
     "@tailgrids/icons",
-    "class-variance-authority"
+    "class-variance-authority",
+    "framer-motion",
+    "react-aria-components"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -125865,7 +126826,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@tailgrids/icons"
+      "@tailgrids/icons",
+      "react-aria-components"
      ]
     }
    },
@@ -125995,11 +126957,14 @@
    ],
    "packages": [
     "framer-motion",
-    "next"
+    "next",
+    "react-aria-components"
    ],
    "motion": true,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "nextjs",
@@ -126008,7 +126973,9 @@
    "targets": {
     "base44": {
      "fit": "adapt",
-     "missing": [],
+     "missing": [
+      "react-aria-components"
+     ],
      "blockers": [
       "nextjs"
      ]
@@ -126039,19 +127006,24 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "class-variance-authority"
+    "class-variance-authority",
+    "react-aria-components"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "react-aria-components"
+     ]
     }
    },
    "bg": null,
@@ -126079,11 +127051,14 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "@tailgrids/icons"
+    "@tailgrids/icons",
+    "react-aria-components"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -126092,7 +127067,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@tailgrids/icons"
+      "@tailgrids/icons",
+      "react-aria-components"
      ]
     }
    },
@@ -126120,18 +127096,24 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "react-aria-components"
+   ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "react-aria-components"
+     ]
     }
    },
    "bg": null,
@@ -126160,11 +127142,14 @@
    "fixedColorSamples": [],
    "packages": [
     "@tailgrids/icons",
-    "class-variance-authority"
+    "class-variance-authority",
+    "react-aria-components"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -126173,7 +127158,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@tailgrids/icons"
+      "@tailgrids/icons",
+      "react-aria-components"
      ]
     }
    },
@@ -126247,11 +127233,14 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "@tailgrids/icons"
+    "@tailgrids/icons",
+    "react-aria-components"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins",
@@ -126261,7 +127250,8 @@
     "base44": {
      "fit": "adapt",
      "missing": [
-      "@tailgrids/icons"
+      "@tailgrids/icons",
+      "react-aria-components"
      ],
      "blockers": [
       "tailwind-4"
@@ -126533,11 +127523,14 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "@tailgrids/icons"
+    "@tailgrids/icons",
+    "react-aria-components"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -126546,7 +127539,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@tailgrids/icons"
+      "@tailgrids/icons",
+      "react-aria-components"
      ]
     }
    },
@@ -126574,18 +127568,24 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "react-aria-components"
+   ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "react-aria-components"
+     ]
     }
    },
    "bg": null,
@@ -126613,19 +127613,24 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "class-variance-authority"
+    "class-variance-authority",
+    "react-aria-components"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "react-aria-components"
+     ]
     }
    },
    "bg": null,
@@ -126786,18 +127791,24 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "react-aria-components"
+   ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "react-aria-components"
+     ]
     }
    },
    "bg": null,
@@ -126875,19 +127886,24 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "class-variance-authority"
+    "class-variance-authority",
+    "react-aria-components"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "react-aria-components"
+     ]
     }
    },
    "bg": null,
@@ -126916,11 +127932,14 @@
    "fixedColorSamples": [],
    "packages": [
     "@tailgrids/icons",
-    "class-variance-authority"
+    "class-variance-authority",
+    "react-aria-components"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -126929,7 +127948,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@tailgrids/icons"
+      "@tailgrids/icons",
+      "react-aria-components"
      ]
     }
    },
@@ -126964,6 +127984,7 @@
     "to-fuchsia-600"
    ],
    "packages": [
+    "@tailgrids/icons",
     "class-variance-authority",
     "react-aria-components"
    ],
@@ -126981,6 +128002,7 @@
     "base44": {
      "fit": "adapt",
      "missing": [
+      "@tailgrids/icons",
       "react-aria-components"
      ],
      "blockers": [
@@ -127050,18 +128072,24 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "react-aria-components"
+   ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "react-aria-components"
+     ]
     }
    },
    "bg": null,
@@ -127134,19 +128162,24 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "class-variance-authority"
+    "class-variance-authority",
+    "react-aria-components"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "react-aria-components"
+     ]
     }
    },
    "bg": null,
@@ -127241,11 +128274,14 @@
    ],
    "packages": [
     "@tailgrids/icons",
-    "class-variance-authority"
+    "class-variance-authority",
+    "react-aria-components"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -127254,7 +128290,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@tailgrids/icons"
+      "@tailgrids/icons",
+      "react-aria-components"
      ]
     }
    },
@@ -127327,18 +128364,24 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "react-aria-components"
+   ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "react-aria-components"
+     ]
     }
    },
    "bg": null,
@@ -127367,11 +128410,14 @@
    "fixedColorSamples": [],
    "packages": [
     "@internationalized/date",
-    "class-variance-authority"
+    "class-variance-authority",
+    "react-aria-components"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -127380,7 +128426,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "@internationalized/date"
+      "@internationalized/date",
+      "react-aria-components"
      ]
     }
    },
@@ -127411,11 +128458,14 @@
    "packages": [
     "@tailgrids/icons",
     "class-variance-authority",
-    "react-aria"
+    "react-aria",
+    "react-aria-components"
    ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
@@ -127425,7 +128475,8 @@
      "fit": "packages",
      "missing": [
       "@tailgrids/icons",
-      "react-aria"
+      "react-aria",
+      "react-aria-components"
      ]
     }
    },
@@ -127454,7 +128505,9 @@
    "hardCodedColors": 0,
    "fixedColorSamples": [],
    "packages": [
-    "class-variance-authority"
+    "@tailgrids/icons",
+    "class-variance-authority",
+    "sonner"
    ],
    "motion": false,
    "canvas": false,
@@ -127465,8 +128518,10 @@
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "@tailgrids/icons"
+     ]
     }
    },
    "bg": null,
@@ -127493,18 +128548,24 @@
    "themeReady": true,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "react-aria-components"
+   ],
    "motion": false,
    "canvas": false,
-   "primitives": [],
+   "primitives": [
+    "React Aria"
+   ],
    "icons": [],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "react-aria-components"
+     ]
     }
    },
    "bg": null,
@@ -127854,6 +128915,7 @@
     "border-gray-800"
    ],
    "packages": [
+    "@remixicon/react",
     "@storybook/react",
     "date-fns",
     "react-day-picker"
@@ -127861,14 +128923,18 @@
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Remix"
+   ],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "@remixicon/react"
+     ]
     }
    },
    "bg": null,
@@ -128156,6 +129222,8 @@
    "packages": [
     "@internationalized/date",
     "@radix-ui/react-popover",
+    "@react-aria/datepicker",
+    "@react-stately/datepicker",
     "@remixicon/react",
     "@storybook/react",
     "date-fns",
@@ -128164,7 +129232,8 @@
    "motion": false,
    "canvas": false,
    "primitives": [
-    "Radix"
+    "Radix",
+    "React Aria"
    ],
    "icons": [
     "Remix"
@@ -128177,6 +129246,8 @@
      "fit": "packages",
      "missing": [
       "@internationalized/date",
+      "@react-aria/datepicker",
+      "@react-stately/datepicker",
       "@remixicon/react",
       "tailwind-variants"
      ]
@@ -128315,7 +129386,8 @@
     "text-gray-900"
    ],
    "packages": [
-    "@storybook/react"
+    "@storybook/react",
+    "recharts"
    ],
    "motion": false,
    "canvas": false,
@@ -128418,6 +129490,7 @@
    ],
    "packages": [
     "@radix-ui/react-dropdown-menu",
+    "@remixicon/react",
     "@storybook/react"
    ],
    "motion": false,
@@ -128425,14 +129498,18 @@
    "primitives": [
     "Radix"
    ],
-   "icons": [],
+   "icons": [
+    "Remix"
+   ],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "@remixicon/react"
+     ]
     }
    },
    "bg": null,
@@ -128873,6 +129950,7 @@
    ],
    "packages": [
     "@radix-ui/react-select",
+    "@remixicon/react",
     "@storybook/react"
    ],
    "motion": false,
@@ -128880,7 +129958,9 @@
    "primitives": [
     "Radix"
    ],
-   "icons": [],
+   "icons": [
+    "Remix"
+   ],
    "needs": [
     "stand-ins",
     "tailwind-4"
@@ -128888,7 +129968,9 @@
    "targets": {
     "base44": {
      "fit": "adapt",
-     "missing": [],
+     "missing": [
+      "@remixicon/react"
+     ],
      "blockers": [
       "tailwind-4"
      ]
@@ -129173,6 +130255,7 @@
    ],
    "packages": [
     "@radix-ui/react-navigation-menu",
+    "@remixicon/react",
     "@storybook/react"
    ],
    "motion": false,
@@ -129180,14 +130263,18 @@
    "primitives": [
     "Radix"
    ],
-   "icons": [],
+   "icons": [
+    "Remix"
+   ],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "@remixicon/react"
+     ]
     }
    },
    "bg": null,
@@ -129325,6 +130412,7 @@
    ],
    "packages": [
     "@radix-ui/react-toast",
+    "@remixicon/react",
     "@storybook/react"
    ],
    "motion": false,
@@ -129332,14 +130420,18 @@
    "primitives": [
     "Radix"
    ],
-   "icons": [],
+   "icons": [
+    "Remix"
+   ],
    "needs": [
     "stand-ins"
    ],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "packages",
+     "missing": [
+      "@remixicon/react"
+     ]
     }
    },
    "bg": null,
@@ -132216,16 +133308,20 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -133625,16 +134721,20 @@
    "fixedColorSamples": [
     "rgba(0"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -134956,11 +136056,15 @@
    "themeReady": false,
    "hardCodedColors": 0,
    "fixedColorSamples": [],
-   "packages": [],
+   "packages": [
+    "lucide-react"
+   ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins"
    ],
@@ -135954,9 +137058,10 @@
     "#0DB8EC"
    ],
    "packages": [
-    "html-to-image"
+    "html-to-image",
+    "motion"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -135967,7 +137072,8 @@
     "base44": {
      "fit": "packages",
      "missing": [
-      "html-to-image"
+      "html-to-image",
+      "motion"
      ]
     }
    },
@@ -137007,16 +138113,20 @@
     "from-neutral-400",
     "to-neutral-800"
    ],
-   "packages": [],
-   "motion": false,
+   "packages": [
+    "motion"
+   ],
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
    "needs": [],
    "targets": {
     "base44": {
-     "fit": "ready",
-     "missing": []
+     "fit": "swap",
+     "missing": [
+      "motion"
+     ]
     }
    },
    "bg": null,
@@ -137721,12 +138831,15 @@
     "bg-green-50"
    ],
    "packages": [
+    "lucide-react",
     "swapy"
    ],
    "motion": false,
    "canvas": false,
    "primitives": [],
-   "icons": [],
+   "icons": [
+    "Lucide"
+   ],
    "needs": [
     "stand-ins"
    ],
@@ -137987,9 +139100,10 @@
     "bg-neutral-800"
    ],
    "packages": [
+    "motion",
     "next"
    ],
-   "motion": false,
+   "motion": true,
    "canvas": false,
    "primitives": [],
    "icons": [],
@@ -138000,7 +139114,9 @@
    "targets": {
     "base44": {
      "fit": "adapt",
-     "missing": [],
+     "missing": [
+      "motion"
+     ],
      "blockers": [
       "nextjs"
      ]
