@@ -1,7 +1,7 @@
 {
   "name": "Liquid Glass Expandable Sidebar",
   "source": "21st.dev \u00b7 @automate_flows (Troy Lorents)",
-  "license": "MIT (Troy Lorents / Automate Flows), per the header in the file",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
   "tags": [
     "sidebar",
     "navigation",
@@ -12,5 +12,6 @@
   ],
   "notes": "Glass sidebar that collapses to an icon rail, with search and nested links. The author's demo sits it over a photo from cdn.21st.dev, so it needs internet to look right. Click a link or the collapse arrow to try it.",
   "url": "https://21st.dev/community/components/automate_flows/liquid-glass-expandable-sidebar",
-  "wide": true
+  "wide": true,
+  "licenseChecked": "2026-12-06"
 }

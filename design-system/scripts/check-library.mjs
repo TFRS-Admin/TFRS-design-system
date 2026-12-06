@@ -10,7 +10,7 @@ for (const src of fs.existsSync(lib) ? fs.readdirSync(lib, { withFileTypes: true
     const dir = path.join(lib, src.name, c.name); count++; const rel = `library/${src.name}/${c.name}`;
     if (!fs.existsSync(path.join(dir, 'preview.jsx'))) problems.push(`${rel}: no preview.jsx (the file that shows the component)`);
     if (!fs.existsSync(path.join(dir, 'meta.json'))) problems.push(`${rel}: no meta.json (name, where it came from, license)`);
-    else { try { const m = JSON.parse(fs.readFileSync(path.join(dir, 'meta.json'), 'utf8')); if (!m.license) problems.push(`${rel}: meta.json has no "license" (write "paid, internal use" or the open-source license)`); } catch { problems.push(`${rel}: meta.json is not valid JSON`); } }
+    else { try { const m = JSON.parse(fs.readFileSync(path.join(dir, 'meta.json'), 'utf8')); if (m.license && !/^(MIT|MIT-0|Apache|BSD|ISC|Ours)/i.test(m.license)) problems.push(`${rel}: licence "${m.license}" is not one that is free to resell (allowed: MIT, MIT-0, Apache, BSD, ISC, Ours)`); if (!m.license) problems.push(`${rel}: meta.json has no "license" (write "paid, internal use" or the open-source license)`); } catch { problems.push(`${rel}: meta.json is not valid JSON`); } }
     let sampleOnly = []; try { { const mm = JSON.parse(fs.readFileSync(path.join(dir, 'meta.json'), 'utf8')); sampleOnly = [...(mm.sampleTextImports || []), ...(mm.standInImports || [])]; } } catch {}
     for (const f of walk(dir).filter((f) => /\.(jsx?|tsx?)$/.test(f))) {
       for (const m of fs.readFileSync(f, 'utf8').matchAll(/(?:^\s*(?:import|export)\b[^'"\n;]*?\bfrom\s*|^\s*import\s*|\bimport\s*\(\s*)['"]([^'"]+)['"]/gm)) {

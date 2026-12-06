@@ -1,7 +1,7 @@
 {
   "name": "Warp Carousel (3D ring of stat cards)",
   "source": "21st.dev \u00b7 @louisstudios",
-  "license": "Free on 21st.dev; author's terms apply, check before client use",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
   "tags": [
     "carousel",
     "3d",
@@ -12,5 +12,6 @@
   ],
   "notes": "Saved as downloaded; the author's own demo is the preview. Drag, click or use arrow keys. Self-contained (React only).",
   "url": "https://21st.dev/r/louisstudios/warp-carousel",
-  "wide": true
+  "wide": true,
+  "licenseChecked": "2026-12-06"
 }

@@ -1,1 +1,15 @@
-{ "name": "Dock (magnifying icon bar)", "source": "21st.dev · @ibelick (Motion Primitives)", "license": "Free on 21st.dev; author's terms apply, check before client use", "tags": ["dock", "navigation", "hover", "animation"], "notes": "Mac-style icon bar: icons grow as the pointer nears, with a label above. framer-motion and lucide only. The original used a full-page demo, so the preview just centers it.", "url": "https://21st.dev/@ibelick/components/dock", "bg": "light" }
+{
+  "name": "Dock (magnifying icon bar)",
+  "source": "21st.dev \u00b7 @ibelick (Motion Primitives)",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "dock",
+    "navigation",
+    "hover",
+    "animation"
+  ],
+  "notes": "Mac-style icon bar: icons grow as the pointer nears, with a label above. framer-motion and lucide only. The original used a full-page demo, so the preview just centers it.",
+  "url": "https://21st.dev/@ibelick/components/dock",
+  "bg": "light",
+  "licenseChecked": "2026-12-06"
+}

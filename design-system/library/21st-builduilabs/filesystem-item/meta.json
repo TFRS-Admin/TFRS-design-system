@@ -1,15 +1,16 @@
 {
- "name": "Filesystem Item (file tree)",
- "source": "21st.dev \u00b7 @builduilabs (Build UI)",
- "license": "Free on 21st.dev; author's terms apply, check before client use",
- "tags": [
-  "tree",
-  "folders",
-  "list",
-  "animation"
- ],
- "notes": "Folder and file tree of any depth from one recursive part, with an optional smooth open and close (uses framer-motion, now installed). Shown plain and animated side by side. Could hold vendor folders or price-list files.",
- "url": "https://21st.dev/@builduilabs/components/filesystem-item",
- "bg": "light",
- "wide": true
+  "name": "Filesystem Item (file tree)",
+  "source": "21st.dev \u00b7 @builduilabs (Build UI)",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "tree",
+    "folders",
+    "list",
+    "animation"
+  ],
+  "notes": "Folder and file tree of any depth from one recursive part, with an optional smooth open and close (uses framer-motion, now installed). Shown plain and animated side by side. Could hold vendor folders or price-list files.",
+  "url": "https://21st.dev/@builduilabs/components/filesystem-item",
+  "bg": "light",
+  "wide": true,
+  "licenseChecked": "2026-12-06"
 }

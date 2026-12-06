@@ -1,1 +1,15 @@
-{ "name": "Toast Notification (sonner)", "source": "21st.dev · @ghaerdi", "license": "Free on 21st.dev; author's terms apply, check before client use", "tags": ["toast", "notification", "feedback", "sonner"], "notes": "Frosted-glass toasts on the sonner library (installed). Click the buttons to fire one. It relies on glass-* color names from its original theme, so the look is plain here.", "url": "https://21st.dev/@ghaerdi/components/toast", "bg": "light" }
+{
+  "name": "Toast Notification (sonner)",
+  "source": "21st.dev \u00b7 @ghaerdi",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "toast",
+    "notification",
+    "feedback",
+    "sonner"
+  ],
+  "notes": "Frosted-glass toasts on the sonner library (installed). Click the buttons to fire one. It relies on glass-* color names from its original theme, so the look is plain here.",
+  "url": "https://21st.dev/@ghaerdi/components/toast",
+  "bg": "light",
+  "licenseChecked": "2026-12-06"
+}

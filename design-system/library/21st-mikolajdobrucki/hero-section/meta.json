@@ -1,7 +1,7 @@
 {
   "name": "Hero Section (with app mockup)",
   "source": "21st.dev \u00b7 @mikolajdobrucki",
-  "license": "Free on 21st.dev; author's terms apply, check before client use",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
   "tags": [
     "hero",
     "landing",
@@ -14,5 +14,6 @@
   "wide": true,
   "standInImports": [
     "next"
-  ]
+  ],
+  "licenseChecked": "2026-12-06"
 }

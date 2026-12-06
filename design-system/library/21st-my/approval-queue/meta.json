@@ -1,8 +1,17 @@
 {
   "name": "Approval Queue (review requests, bulk actions, undo)",
-  "source": "21st.dev · @my (karaui)",
-  "license": "Free on 21st.dev; author's terms apply, check before client use",
-  "tags": ["dashboard", "approvals", "list", "bulk-actions", "toast", "keyboard", "admin"],
+  "source": "21st.dev \u00b7 @my (karaui)",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "dashboard",
+    "approvals",
+    "list",
+    "bulk-actions",
+    "toast",
+    "keyboard",
+    "admin"
+  ],
   "notes": "Saved as downloaded (the author's own demo is the preview). The download imports nine helper files that were not included (button, checkbox, dialog, tabs, toast stack, number ticker, empty state, kbd, ease), so plain stand-ins sit in approval-queue-utils/: the number ticker eases instead of rolling digits, and the toast stack is simpler than the author's. It reads colour names like --success and --chart-1 that this viewer does not define, so the priority chips and approve/reject hover tints look plainer here.",
-  "url": "https://21st.dev/r/my/approval-queue"
+  "url": "https://21st.dev/r/my/approval-queue",
+  "licenseChecked": "2026-12-06"
 }

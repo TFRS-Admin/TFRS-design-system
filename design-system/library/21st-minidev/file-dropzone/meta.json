@@ -1,9 +1,13 @@
 {
   "name": "File Dropzone",
-  "source": "21st.dev · @amankaushik481 (minidev)",
-  "license": "Free on 21st.dev; author's terms apply, check before client use",
-  "tags": ["upload", "form"],
+  "source": "21st.dev \u00b7 @amankaushik481 (minidev)",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "upload",
+    "form"
+  ],
   "notes": "Drag accept/reject states, type and size checks, image previews, per-file progress, retry, screen-reader messages. Uses its own color names, mapped to TFRS colors here.",
   "url": "https://21st.dev/@amankaushik481/components/file-dropzone",
-  "bg": "light"
+  "bg": "light",
+  "licenseChecked": "2026-12-06"
 }

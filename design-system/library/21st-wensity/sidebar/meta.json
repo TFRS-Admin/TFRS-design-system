@@ -1,1 +1,17 @@
-{ "name": "Sidebar (collapsible, icon rail, floating, resizable)", "source": "21st.dev · @wensity", "license": "Free on 21st.dev; author's terms apply, check before client use", "tags": ["sidebar", "navigation", "collapsible", "app-shell", "base-ui"], "notes": "Saved as downloaded. Uses @base-ui/react (installed for the viewer), framer-motion and tabler icons. Variants: default, collapsible, icon-rail, floating, resizable. The preview shows the collapsible one; click the toggle in its header.", "url": "https://21st.dev/r/wensity/sidebar", "bg": "light", "wide": true }
+{
+  "name": "Sidebar (collapsible, icon rail, floating, resizable)",
+  "source": "21st.dev \u00b7 @wensity",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "sidebar",
+    "navigation",
+    "collapsible",
+    "app-shell",
+    "base-ui"
+  ],
+  "notes": "Saved as downloaded. Uses @base-ui/react (installed for the viewer), framer-motion and tabler icons. Variants: default, collapsible, icon-rail, floating, resizable. The preview shows the collapsible one; click the toggle in its header.",
+  "url": "https://21st.dev/r/wensity/sidebar",
+  "bg": "light",
+  "wide": true,
+  "licenseChecked": "2026-12-06"
+}

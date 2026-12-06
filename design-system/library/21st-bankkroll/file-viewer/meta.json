@@ -1,7 +1,7 @@
 {
   "name": "File Viewer (file tree + code pane)",
   "source": "21st.dev \u00b7 @bankkroll",
-  "license": "Free on 21st.dev; author's terms apply, check before client use",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
   "tags": [
     "code",
     "file-tree",
@@ -17,5 +17,6 @@
     "utils",
     "ui",
     "shiki"
-  ]
+  ],
+  "licenseChecked": "2026-12-06"
 }

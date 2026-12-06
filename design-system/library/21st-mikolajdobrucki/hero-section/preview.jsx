@@ -1,4 +1,4 @@
-import './hero-section-utils/delays.css';
+import './stand-ins/delays.css';
 import { HeroSectionDemo } from './Demo';
 
 export default function Preview() {

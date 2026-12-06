@@ -1,7 +1,7 @@
 {
   "name": "Not Found Page",
   "source": "21st.dev \u00b7 @nevsky118",
-  "license": "Free on 21st.dev; author's terms apply, check before client use",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
   "tags": [
     "404",
     "error",
@@ -11,5 +11,6 @@
   ],
   "notes": "Full 404 page with a faint giant 404 behind it.",
   "url": "https://21st.dev/community/components/nevsky118/not-found",
-  "wide": true
+  "wide": true,
+  "licenseChecked": "2026-12-06"
 }

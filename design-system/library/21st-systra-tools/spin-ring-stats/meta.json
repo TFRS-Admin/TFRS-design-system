@@ -1,1 +1,18 @@
-{ "name": "Spin Ring Stats (3D ring of figure cards)", "source": "21st.dev · @systra-tools (Systra Tools)", "license": "Free on 21st.dev; author's terms apply, check before client use", "tags": ["stats", "carousel", "3d", "animation", "section", "marketing"], "notes": "Five stat cards on a turning 3D ring with drag, arrow keys and little charts that play on the front card. framer-motion and lucide only. Brand and figures in the demo are invented, so swap the STATS list. Uses Albert Sans and Manrope if the page loads them, otherwise system fonts.", "url": "https://21st.dev/r/systra-tools/spin-ring-stats", "bg": "light", "wide": true }
+{
+  "name": "Spin Ring Stats (3D ring of figure cards)",
+  "source": "21st.dev \u00b7 @systra-tools (Systra Tools)",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "stats",
+    "carousel",
+    "3d",
+    "animation",
+    "section",
+    "marketing"
+  ],
+  "notes": "Five stat cards on a turning 3D ring with drag, arrow keys and little charts that play on the front card. framer-motion and lucide only. Brand and figures in the demo are invented, so swap the STATS list. Uses Albert Sans and Manrope if the page loads them, otherwise system fonts.",
+  "url": "https://21st.dev/r/systra-tools/spin-ring-stats",
+  "bg": "light",
+  "wide": true,
+  "licenseChecked": "2026-12-06"
+}

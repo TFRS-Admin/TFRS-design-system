@@ -1,7 +1,7 @@
 {
   "name": "Feature Section with Hover Effects",
   "source": "21st.dev \u00b7 @aceternity",
-  "license": "Free on 21st.dev; author's terms apply, check before client use",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
   "tags": [
     "features",
     "section",
@@ -10,5 +10,6 @@
   ],
   "notes": "Eight feature cells with a gradient and accent bar on hover. The author's demo is positioned absolutely, so it may sit at the very top of its preview box. Aceternity UI terms: check before client use.",
   "url": "https://21st.dev/community/components/manuarora700/feature-section-with-hover-effects",
-  "wide": true
+  "wide": true,
+  "licenseChecked": "2026-12-06"
 }

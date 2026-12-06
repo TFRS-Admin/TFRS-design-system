@@ -1,1 +1,15 @@
-{ "name": "Activity Timeline", "source": "21st.dev · @olewandowski1 (7Ovr)", "license": "Free on 21st.dev; author's terms apply, check before client use", "tags": ["timeline", "activity", "feed", "dashboard"], "notes": "Activity feed grouped by day with avatar, action, target and time on a rail. The original leaned on two helper files that were not in the download (a day-separator and an icon switcher), so I replaced them with a plain separator and lucide icons. Uses the repo's Avatar.", "url": "https://21st.dev/@olewandowski1/components/timeline-3", "bg": "light" }
+{
+  "name": "Activity Timeline",
+  "source": "21st.dev \u00b7 @olewandowski1 (7Ovr)",
+  "license": "MIT-0, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "timeline",
+    "activity",
+    "feed",
+    "dashboard"
+  ],
+  "notes": "Activity feed grouped by day with avatar, action, target and time on a rail. The original leaned on two helper files that were not in the download (a day-separator and an icon switcher), so I replaced them with a plain separator and lucide icons. Uses the repo's Avatar.",
+  "url": "https://21st.dev/@olewandowski1/components/timeline-3",
+  "bg": "light",
+  "licenseChecked": "2026-12-06"
+}

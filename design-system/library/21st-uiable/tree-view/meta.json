@@ -1,1 +1,15 @@
-{ "name": "Tree View", "source": "21st.dev · @uiable", "license": "Free on 21st.dev; author's terms apply, check before client use", "tags": ["tree", "hierarchy", "file-explorer", "keyboard"], "notes": "Full tree with select (single or multi), expand and collapse by keyboard, optional guide lines, badges, actions and search highlight. Built from small parts you compose. The original imported 'cn' from a package; changed to this repo's own helper.", "url": "https://21st.dev/@uiable/components/tree-view", "bg": "light" }
+{
+  "name": "Tree View",
+  "source": "21st.dev \u00b7 @uiable",
+  "license": "MIT, as shown on its 21st.dev page (checked 2026-12-06)",
+  "tags": [
+    "tree",
+    "hierarchy",
+    "file-explorer",
+    "keyboard"
+  ],
+  "notes": "Full tree with select (single or multi), expand and collapse by keyboard, optional guide lines, badges, actions and search highlight. Built from small parts you compose. The original imported 'cn' from a package; changed to this repo's own helper.",
+  "url": "https://21st.dev/@uiable/components/tree-view",
+  "bg": "light",
+  "licenseChecked": "2026-12-06"
+}
