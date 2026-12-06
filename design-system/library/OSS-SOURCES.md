@@ -97,3 +97,8 @@ Parked (no LICENSE file): agmmnn/tauri-ui, gluestack/gluestack-ui.
 | vercel/ai-chatbot | Apache-2.0 | LICENSE |
 | vercel/commerce | MIT | license.md |
 | vercel/nextjs-postgres-nextauth-tailwindcss-template | MIT | LICENSE.md |
+
+## Set aside for now (not a licence issue)
+
+- Base UI `password-field`: its demos import `@base-ui/react/password-field`, which exists in the repo's master branch but not in the released 1.9.0 package. The untouched demos are in the private `dsg-library-sources` copy. Add the part when the next Base UI release includes it.
+- Base UI `select` filter demos: they use Select.Clear, Select.Empty, Select.FilterProvider and Select.Input, which are not in the released 1.9.0 package. Untouched copies are in `dsg-library-sources`. Add them back with the next Base UI release.

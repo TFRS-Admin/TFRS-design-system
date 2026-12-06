@@ -447,3 +447,6 @@ Added library/_media/STOCK-PHOTOS.md. Photos stay in the private sources repo.
 
 ## 2026-12-06: Radix Themes imported
 50 Radix Themes playground pages (apps/playground sink/*, one per component, untouched) shown with the installed @radix-ui/themes 3.3.0 package and its styles.css. 12 HeroUI/Radix parts placed by hand in the catalog. Library now 3,348 parts.
+
+## 2026-12-06: Base UI imported
+37 Base UI components: the repo's own docs demos (CSS-modules and Tailwind versions, untouched) with the installed @base-ui/react 1.9.0. password-field and the select filter demos wait for the next Base UI release (listed in OSS-SOURCES.md). react-use.js gets a useActionState stand-in. Library now 3,385 parts.

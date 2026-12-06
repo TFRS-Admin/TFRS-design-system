@@ -1,0 +1,12 @@
+{
+  "name": "Base UI: radio-group",
+  "source": "mui/base-ui (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of mui/base-ui (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "base-ui",
+    "radio-group"
+  ],
+  "notes": "demos/ holds the repo's own docs demos exactly (docs/src/app/(docs)/react/components/radio-group/demos), 2 of them, each in a CSS-modules and a Tailwind version with their style files. The docs-only index.ts files that import the docs site's helpers are left out. Uses the installed @base-ui/react package.",
+  "url": "https://github.com/mui/base-ui/tree/master/docs/src/app/(docs)/react/components/radio-group/demos"
+}

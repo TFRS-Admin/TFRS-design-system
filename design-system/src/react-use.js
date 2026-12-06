@@ -21,3 +21,11 @@ export function createContext(v) {
   try { c._context = c; c.$$typeof = P; } catch (e) { /* ignore */ }
   return c;
 }
+
+// React 19's useActionState, for React 18: runs the action, keeps the last result and a pending flag.
+export const useActionState = R.useActionState || ((action, initial) => {
+  const [state, setState] = R.useState(initial);
+  const [pending, setPending] = R.useState(false);
+  const run = R.useCallback(async (payload) => { setPending(true); try { setState(await action(state, payload)); } finally { setPending(false); } }, [action, state]);
+  return [state, run, pending];
+});
