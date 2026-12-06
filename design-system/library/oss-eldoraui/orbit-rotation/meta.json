@@ -8,5 +8,9 @@
     "orbit"
   ],
   "notes": "Component.tsx exactly as in the repo. Demo.tsx is the repo's own basic example with its import pointed at ./Component. Author's own helper files kept in stand-ins/: @/components/og-logo.",
-  "url": "https://github.com/karthikmudunuri/eldoraui"
+  "url": "https://github.com/karthikmudunuri/eldoraui",
+  "catalog": {
+    "category": "motion",
+    "slot": "transition"
+  }
 }

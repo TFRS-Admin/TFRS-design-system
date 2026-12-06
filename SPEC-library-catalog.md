@@ -1,6 +1,6 @@
 # Spec: DSG component library catalog, picking guide, packs and kits
 
-Status: DRAFT 2026-12-06, waiting for Travis's yes. Spec stage only (agent-skills:spec-driven-development). Plan P-003, tasks T-023 to T-032 in `docs/project/TASKS.md`.
+Status: APPROVED by Travis 2026-12-06 ("build it as written"). Spec stage only (agent-skills:spec-driven-development). Plan P-003, tasks T-023 to T-032 in `docs/project/TASKS.md`.
 
 ## Why this exists
 Travis, 2026-12-06: "I'm gonna have all these components but I still need some instructions for my coding agents on how to pick and use them, we should have everything indexed and catalogued in the repo. Maybe assembling our own potential packs and kits based on tokens or compatible assets."
@@ -93,7 +93,7 @@ shadcn's CLI supports private, signed-in registries and an MCP server that lets 
 ## Commands
 ```
 cd design-system
-npm run catalog          # build library/catalog.json and library/CATALOG.md
+npm run catalog          # build library/catalog/ (catalog.json + one table per category) and TAXONOMY.md
 npm run check:catalog    # fails if a part lacks a category, slot or fit facts
 npm run check:packs      # fails if a pack member is missing, not cleared, or breaks the family rule
 npm run check:library    # existing: previews, meta.json, packages installed
@@ -102,10 +102,12 @@ npm run viewer:multi     # existing: private viewer, gains the system switch and
 
 ## Project structure
 ```
-design-system/library/TAXONOMY.md        categories, slots, fit facts (hand-written)
+design-system/library/taxonomy.json      categories, slots and keywords (edit this)
+design-system/library/TAXONOMY.md        generated from taxonomy.json
+design-system/library/targets/<app>.json what a kind of app already has (base44.json first)
 design-system/library/AGENT-GUIDE.md     picking and use rules for agents
-design-system/library/catalog.json       generated, never hand-edited
-design-system/library/CATALOG.md         generated, one table per category
+design-system/library/catalog/catalog.json   generated, never hand-edited
+design-system/library/catalog/<category>.md  generated, one table per category, README.md is the index
 design-system/library/<source>/<part>/meta.json   gains a "catalog": {category, slot} block
 design-system/systems/<name>/theme.css   token values per design system
 design-system/packs/<id>/pack.json

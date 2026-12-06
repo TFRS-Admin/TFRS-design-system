@@ -14,5 +14,9 @@
   "url": "https://21st.dev/r/reacthive/card-deal",
   "bg": "dark",
   "wide": true,
-  "licenseChecked": "2026-12-06"
+  "licenseChecked": "2026-12-06",
+  "catalog": {
+    "category": "motion",
+    "slot": "scroll-effect"
+  }
 }

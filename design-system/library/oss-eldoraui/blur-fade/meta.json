@@ -8,5 +8,9 @@
     "blur"
   ],
   "notes": "Component.tsx exactly as in the repo. It is its own demo.",
-  "url": "https://github.com/karthikmudunuri/eldoraui"
+  "url": "https://github.com/karthikmudunuri/eldoraui",
+  "catalog": {
+    "category": "motion",
+    "slot": "scroll-effect"
+  }
 }

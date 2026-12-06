@@ -17,6 +17,19 @@
 ```
 
 
+
+## 2026-12-06 — Library catalog built (T-023 to T-025, T-026 script)
+**By:** claude session   **Tasks:** T-023, T-024, T-025, T-026   **PR:** this branch   **Tier:** 1
+**Skills used:** agent-skills:incremental-implementation, tfrs-core:tfrs-component-intake
+**What happened (plain English):** Every part in the library now has a category, a slot and fit facts in one generated catalog (design-system/library/catalog/: catalog.json plus one table per category). Categories and slots live in library/taxonomy.json; TAXONOMY.md is generated from it. Each part also gets a Base44 rating (ready, one-line swap, needs packages, needs adapting, plain HTML to convert) from library/targets/base44.json, built from Base44's own list of installed packages. No part code was changed; 123 meta.json files gained a "catalog" block where the name did not say what the part is.
+**Verification:** npm run catalog (3,225 parts, 0 unplaced); npm run check:catalog passes, and fails as expected with a test part that has no category (also reports stale files); npm run check:library passes. Hand spot-check of 20 parts' fit facts against their code: color names and fixed colors right in all 20 after one fix (daisyUI parts follow the daisyUI theme even without color classes). NOT checked: Base44 ratings inside a real Base44 app; CI does not run check:catalog yet (separate Tier 2 PR).
+**Rollback target:** not applicable
+**Decisions:** Catalog files live in library/catalog/ (one file per category so agents read only what they need), not a single CATALOG.md.
+**Follow-ups / needs owner:** approve the small CI PR that adds the catalog check.
+**Session notes:** Another thread imports kits in parallel; new parts need npm run catalog before merge.
+
+---
+
 ## 2026-12-06 — Spec for the library catalog, picking guide, packs and kits (P-003)
 **By:** claude session   **Tasks:** T-023 to T-032 (planned)   **PR:** draft, this branch   **Tier:** 1 (docs only)
 **Skills used:** agent-skills:spec-driven-development (Phase 0 capability map, then the spec), planning-and-task-breakdown

@@ -1,0 +1,1368 @@
+{
+  "about": "The fixed list of categories and slots for the DSG library. The catalog builder (npm run catalog) places every part into one slot by matching these keywords against the part's name, folder and tags, first match wins in the order below. A part's meta.json can override with \"catalog\": {\"category\": \"...\", \"slot\": \"...\"}. Edit this file to add a slot; never remove one that parts use.",
+  "categories": [
+    {
+      "id": "ai-chat",
+      "name": "AI and chat",
+      "slots": [
+        {
+          "id": "chat",
+          "name": "Chat window, messages, prompt input",
+          "keywords": [
+            "chat",
+            "prompt",
+            "prompt input",
+            "message",
+            "messages",
+            "conversation",
+            "assistant",
+            "ai input",
+            "ai chat",
+            "chatbot",
+            "reasoning",
+            "response stream",
+            "markdown stream",
+            "model selector",
+            "chain of thought",
+            "ai",
+            "ai send",
+            "ai suggestions",
+            "ai attachment",
+            "ai diff"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pages",
+      "name": "Whole pages and screens",
+      "slots": [
+        {
+          "id": "sign-in",
+          "name": "Sign in, sign up, password reset",
+          "keywords": [
+            "login",
+            "log in",
+            "signin",
+            "sign in",
+            "signup",
+            "sign up",
+            "register",
+            "registration",
+            "auth",
+            "forgot password",
+            "reset password",
+            "authentication",
+            "face id",
+            "unlock"
+          ]
+        },
+        {
+          "id": "not-found",
+          "name": "404 and error pages",
+          "keywords": [
+            "404",
+            "not found",
+            "notfound",
+            "error page",
+            "500"
+          ]
+        },
+        {
+          "id": "dashboard",
+          "name": "Dashboard screen",
+          "keywords": [
+            "dashboard",
+            "admin",
+            "analytics page",
+            "app shell",
+            "app shells",
+            "support inbox",
+            "inbox",
+            "templates"
+          ]
+        },
+        {
+          "id": "coming-soon",
+          "name": "Coming soon and maintenance",
+          "keywords": [
+            "coming soon",
+            "maintenance",
+            "waitlist"
+          ]
+        },
+        {
+          "id": "onboarding",
+          "name": "Onboarding, product tours and setup guides",
+          "keywords": [
+            "onboarding",
+            "tour",
+            "setup guide",
+            "welcome"
+          ]
+        },
+        {
+          "id": "landing",
+          "name": "Full landing page",
+          "keywords": [
+            "landing",
+            "landing page",
+            "homepage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "name": "Shop and payments",
+      "slots": [
+        {
+          "id": "product",
+          "name": "Product card, product page, quick view",
+          "keywords": [
+            "product",
+            "products",
+            "product card",
+            "quick view",
+            "product list",
+            "shop",
+            "storefront",
+            "store"
+          ]
+        },
+        {
+          "id": "cart",
+          "name": "Cart",
+          "keywords": [
+            "cart",
+            "shopping cart",
+            "bag"
+          ]
+        },
+        {
+          "id": "checkout",
+          "name": "Checkout and payment",
+          "keywords": [
+            "checkout",
+            "payment",
+            "credit card",
+            "card payment",
+            "billing"
+          ]
+        },
+        {
+          "id": "order",
+          "name": "Orders, invoices, receipts",
+          "keywords": [
+            "order",
+            "orders",
+            "invoice",
+            "receipt",
+            "order summary"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "name": "Food and hospitality",
+      "slots": [
+        {
+          "id": "food-menu",
+          "name": "Food menu, dish card, recipe",
+          "keywords": [
+            "food",
+            "restaurant",
+            "dish",
+            "recipe",
+            "meal",
+            "pizza",
+            "burger",
+            "coffee",
+            "cafe",
+            "bakery",
+            "food menu"
+          ]
+        },
+        {
+          "id": "booking",
+          "name": "Booking and reservations",
+          "keywords": [
+            "booking",
+            "reservation",
+            "reserve",
+            "appointment",
+            "table booking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marketing",
+      "name": "Website sections",
+      "slots": [
+        {
+          "id": "hero",
+          "name": "Hero (top of page)",
+          "keywords": [
+            "hero",
+            "heroes",
+            "heros",
+            "hero section",
+            "page header"
+          ]
+        },
+        {
+          "id": "features",
+          "name": "Features and bento grids",
+          "keywords": [
+            "feature",
+            "features",
+            "bento",
+            "benefits",
+            "how it works",
+            "services"
+          ]
+        },
+        {
+          "id": "pricing",
+          "name": "Pricing",
+          "keywords": [
+            "pricing",
+            "price",
+            "plans",
+            "plan"
+          ]
+        },
+        {
+          "id": "testimonials",
+          "name": "Testimonials and reviews",
+          "keywords": [
+            "testimonial",
+            "testimonials",
+            "review",
+            "reviews",
+            "quote",
+            "wall of love"
+          ]
+        },
+        {
+          "id": "logo-cloud",
+          "name": "Logo cloud and client logos",
+          "keywords": [
+            "logo cloud",
+            "logo-cloud",
+            "logos",
+            "clients",
+            "brands",
+            "sponsors",
+            "trusted by"
+          ]
+        },
+        {
+          "id": "integrations",
+          "name": "Integrations",
+          "keywords": [
+            "integration",
+            "integrations"
+          ]
+        },
+        {
+          "id": "faq",
+          "name": "FAQ",
+          "keywords": [
+            "faq",
+            "faqs",
+            "questions"
+          ]
+        },
+        {
+          "id": "cta",
+          "name": "Call to action",
+          "keywords": [
+            "cta",
+            "ctas",
+            "call to action",
+            "call-to-action"
+          ]
+        },
+        {
+          "id": "newsletter",
+          "name": "Newsletter and email sign-up",
+          "keywords": [
+            "newsletter",
+            "subscribe",
+            "email signup"
+          ]
+        },
+        {
+          "id": "contact",
+          "name": "Contact section",
+          "keywords": [
+            "contact",
+            "contact us",
+            "get in touch",
+            "location"
+          ]
+        },
+        {
+          "id": "team",
+          "name": "Team",
+          "keywords": [
+            "team",
+            "people",
+            "members",
+            "about us"
+          ]
+        },
+        {
+          "id": "stats-section",
+          "name": "Stats section",
+          "keywords": [
+            "stats section",
+            "numbers section",
+            "achievements"
+          ]
+        },
+        {
+          "id": "blog",
+          "name": "Blog list and article",
+          "keywords": [
+            "blog",
+            "article",
+            "articles",
+            "posts",
+            "post"
+          ]
+        },
+        {
+          "id": "banner",
+          "name": "Banner and announcement bar",
+          "keywords": [
+            "banner",
+            "banners",
+            "announcement",
+            "announcements",
+            "promo",
+            "cookie",
+            "cookies",
+            "cookie consent"
+          ]
+        },
+        {
+          "id": "footer",
+          "name": "Footer",
+          "keywords": [
+            "footer",
+            "footers"
+          ]
+        },
+        {
+          "id": "email-template",
+          "name": "Email templates",
+          "keywords": [
+            "email template",
+            "email templates",
+            "email"
+          ]
+        },
+        {
+          "id": "content",
+          "name": "Content and about sections",
+          "keywords": [
+            "content",
+            "about",
+            "section",
+            "sections",
+            "showcase",
+            "story",
+            "portfolio",
+            "career",
+            "careers",
+            "jobs",
+            "comparison",
+            "compare",
+            "profile page"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "navigation",
+      "name": "Navigation",
+      "slots": [
+        {
+          "id": "navbar",
+          "name": "Top navigation bar",
+          "keywords": [
+            "navbar",
+            "navbars",
+            "nav bar",
+            "navigation",
+            "header",
+            "headers",
+            "topbar",
+            "top bar",
+            "mega menu",
+            "megamenu",
+            "nav"
+          ]
+        },
+        {
+          "id": "sidebar",
+          "name": "Sidebar",
+          "keywords": [
+            "sidebar",
+            "sidebars",
+            "side nav",
+            "sidenav",
+            "side menu",
+            "vertical navigation"
+          ]
+        },
+        {
+          "id": "command-menu",
+          "name": "Command menu and search palette",
+          "keywords": [
+            "command",
+            "command menu",
+            "command palette",
+            "cmdk",
+            "search palette"
+          ]
+        },
+        {
+          "id": "breadcrumb",
+          "name": "Breadcrumb",
+          "keywords": [
+            "breadcrumb",
+            "breadcrumbs"
+          ]
+        },
+        {
+          "id": "pagination",
+          "name": "Pagination",
+          "keywords": [
+            "pagination",
+            "pager"
+          ]
+        },
+        {
+          "id": "tabs",
+          "name": "Tabs and segmented control",
+          "keywords": [
+            "tab",
+            "tabs",
+            "segmented",
+            "segmented control"
+          ]
+        },
+        {
+          "id": "steps",
+          "name": "Steps and wizard",
+          "keywords": [
+            "steps",
+            "stepper",
+            "wizard",
+            "step"
+          ]
+        },
+        {
+          "id": "dock",
+          "name": "Dock and bottom navigation",
+          "keywords": [
+            "dock",
+            "bottom navigation",
+            "bottom nav",
+            "tab bar"
+          ]
+        },
+        {
+          "id": "menu",
+          "name": "Dropdown and context menus",
+          "keywords": [
+            "dropdown",
+            "dropdowns",
+            "menu",
+            "menus",
+            "context menu",
+            "menubar",
+            "submenu",
+            "action menu",
+            "toolbar"
+          ]
+        },
+        {
+          "id": "link",
+          "name": "Links",
+          "keywords": [
+            "link",
+            "links",
+            "anchor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "overlays",
+      "name": "Pop-ups and overlays",
+      "slots": [
+        {
+          "id": "dialog",
+          "name": "Dialog and modal",
+          "keywords": [
+            "modal",
+            "modals",
+            "dialog",
+            "dialogs",
+            "alert dialog",
+            "lightbox",
+            "popup"
+          ]
+        },
+        {
+          "id": "drawer",
+          "name": "Drawer and side sheet",
+          "keywords": [
+            "drawer",
+            "drawers",
+            "sheet",
+            "slide over",
+            "slideover",
+            "offcanvas"
+          ]
+        },
+        {
+          "id": "popover",
+          "name": "Popover and hover card",
+          "keywords": [
+            "popover",
+            "popovers",
+            "hover card",
+            "hovercard"
+          ]
+        },
+        {
+          "id": "tooltip",
+          "name": "Tooltip",
+          "keywords": [
+            "tooltip",
+            "tooltips"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buttons",
+      "name": "Buttons",
+      "slots": [
+        {
+          "id": "button",
+          "name": "Button",
+          "keywords": [
+            "button",
+            "buttons",
+            "btn",
+            "fab",
+            "copy button",
+            "icon button",
+            "button group"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forms",
+      "name": "Forms and inputs",
+      "slots": [
+        {
+          "id": "date-picker",
+          "name": "Date and time pickers, calendars",
+          "keywords": [
+            "date picker",
+            "datepicker",
+            "date",
+            "calendar",
+            "calendars",
+            "time picker",
+            "timepicker",
+            "date range",
+            "datetime",
+            "timezone",
+            "time zone",
+            "slot picker",
+            "wheel picker",
+            "relative time",
+            "time"
+          ]
+        },
+        {
+          "id": "file-upload",
+          "name": "File upload and dropzone",
+          "keywords": [
+            "file upload",
+            "file input",
+            "upload",
+            "uploader",
+            "dropzone",
+            "file",
+            "attachment"
+          ]
+        },
+        {
+          "id": "otp",
+          "name": "One-time code input",
+          "keywords": [
+            "otp",
+            "pin input",
+            "one time",
+            "verification code",
+            "input otp"
+          ]
+        },
+        {
+          "id": "password",
+          "name": "Password input and strength",
+          "keywords": [
+            "password",
+            "password strength"
+          ]
+        },
+        {
+          "id": "color-picker",
+          "name": "Color picker",
+          "keywords": [
+            "color picker",
+            "colour picker",
+            "color input",
+            "colorpicker"
+          ]
+        },
+        {
+          "id": "rating",
+          "name": "Rating",
+          "keywords": [
+            "rating",
+            "ratings",
+            "stars"
+          ]
+        },
+        {
+          "id": "select",
+          "name": "Select, combobox, multi-select",
+          "keywords": [
+            "select",
+            "selects",
+            "combobox",
+            "listbox",
+            "autocomplete",
+            "multiselect",
+            "multi select",
+            "multiple selector"
+          ]
+        },
+        {
+          "id": "checkbox",
+          "name": "Checkbox",
+          "keywords": [
+            "checkbox",
+            "checkboxes",
+            "check box"
+          ]
+        },
+        {
+          "id": "radio",
+          "name": "Radio buttons",
+          "keywords": [
+            "radio",
+            "radio group",
+            "radios",
+            "choice",
+            "radio button"
+          ]
+        },
+        {
+          "id": "switch",
+          "name": "Switch and toggle",
+          "keywords": [
+            "switch",
+            "switches",
+            "toggle",
+            "toggles",
+            "toggle group",
+            "toggleswitch",
+            "toggle switch"
+          ]
+        },
+        {
+          "id": "slider",
+          "name": "Slider and range",
+          "keywords": [
+            "range",
+            "range slider",
+            "slider input"
+          ]
+        },
+        {
+          "id": "tags-input",
+          "name": "Tags input",
+          "keywords": [
+            "tags input",
+            "tag input",
+            "tags"
+          ]
+        },
+        {
+          "id": "number-input",
+          "name": "Number and quantity input",
+          "keywords": [
+            "number input",
+            "number field",
+            "quantity",
+            "stepper input",
+            "counter input"
+          ]
+        },
+        {
+          "id": "search",
+          "name": "Search box",
+          "keywords": [
+            "search",
+            "search bar",
+            "search input"
+          ]
+        },
+        {
+          "id": "textarea",
+          "name": "Textarea",
+          "keywords": [
+            "textarea",
+            "text area"
+          ]
+        },
+        {
+          "id": "form",
+          "name": "Whole forms and form layouts",
+          "keywords": [
+            "form",
+            "forms",
+            "fieldset",
+            "validator",
+            "form layout",
+            "survey"
+          ]
+        },
+        {
+          "id": "input",
+          "name": "Text input and label",
+          "keywords": [
+            "input",
+            "inputs",
+            "text input",
+            "text field",
+            "field",
+            "label",
+            "input group",
+            "phone",
+            "join"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "charts",
+      "name": "Charts and maps",
+      "slots": [
+        {
+          "id": "chart",
+          "name": "Chart",
+          "keywords": [
+            "chart",
+            "charts",
+            "graph",
+            "sparkline",
+            "bar chart",
+            "area chart",
+            "line chart",
+            "pie",
+            "donut",
+            "tracker",
+            "gauge",
+            "bar list",
+            "category bar",
+            "funnel",
+            "heatmap"
+          ]
+        },
+        {
+          "id": "map",
+          "name": "Map and globe",
+          "keywords": [
+            "map",
+            "maps",
+            "globe",
+            "world"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "name": "Data display",
+      "slots": [
+        {
+          "id": "table",
+          "name": "Table and data grid",
+          "keywords": [
+            "table",
+            "tables",
+            "data table",
+            "datatable",
+            "data grid",
+            "datagrid",
+            "spreadsheet"
+          ]
+        },
+        {
+          "id": "kanban",
+          "name": "Kanban board",
+          "keywords": [
+            "kanban",
+            "board",
+            "sortable"
+          ]
+        },
+        {
+          "id": "gantt",
+          "name": "Gantt and schedule",
+          "keywords": [
+            "gantt",
+            "schedule",
+            "roadmap"
+          ]
+        },
+        {
+          "id": "stat",
+          "name": "Stat and KPI card",
+          "keywords": [
+            "stat",
+            "stats",
+            "kpi",
+            "metric",
+            "metrics",
+            "statistics"
+          ]
+        },
+        {
+          "id": "timeline",
+          "name": "Timeline and activity feed",
+          "keywords": [
+            "timeline",
+            "timelines",
+            "activity",
+            "feed",
+            "changelog",
+            "history"
+          ]
+        },
+        {
+          "id": "accordion",
+          "name": "Accordion and collapsible",
+          "keywords": [
+            "accordion",
+            "accordions",
+            "collapse",
+            "collapsible",
+            "details",
+            "disclosure",
+            "expandable",
+            "show more",
+            "read more"
+          ]
+        },
+        {
+          "id": "avatar",
+          "name": "Avatar",
+          "keywords": [
+            "avatar",
+            "avatars",
+            "avatar group"
+          ]
+        },
+        {
+          "id": "badge",
+          "name": "Badge, tag and status pill",
+          "keywords": [
+            "badge",
+            "badges",
+            "chip",
+            "chips",
+            "pill",
+            "status",
+            "label badge"
+          ]
+        },
+        {
+          "id": "code",
+          "name": "Code block, terminal, keyboard key",
+          "keywords": [
+            "code",
+            "code block",
+            "snippet",
+            "terminal",
+            "kbd",
+            "keyboard",
+            "json",
+            "diff",
+            "github"
+          ]
+        },
+        {
+          "id": "tree",
+          "name": "Tree view",
+          "keywords": [
+            "tree",
+            "tree view",
+            "file tree"
+          ]
+        },
+        {
+          "id": "mockup",
+          "name": "Device mockups and frames",
+          "keywords": [
+            "mockup",
+            "mockups",
+            "device",
+            "phone mockup",
+            "browser",
+            "window",
+            "iphone",
+            "safari",
+            "screenshot",
+            "mac screen",
+            "screen"
+          ]
+        },
+        {
+          "id": "list",
+          "name": "List",
+          "keywords": [
+            "list",
+            "lists",
+            "list group",
+            "description list",
+            "grid list"
+          ]
+        },
+        {
+          "id": "card",
+          "name": "Card",
+          "keywords": [
+            "card",
+            "cards",
+            "tile",
+            "tiles",
+            "profile",
+            "profile card"
+          ]
+        },
+        {
+          "id": "divider",
+          "name": "Divider",
+          "keywords": [
+            "divider",
+            "dividers",
+            "separator"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feedback",
+      "name": "Feedback and status",
+      "slots": [
+        {
+          "id": "toast",
+          "name": "Toast and notification",
+          "keywords": [
+            "toast",
+            "toasts",
+            "sonner",
+            "notification",
+            "notifications",
+            "snackbar"
+          ]
+        },
+        {
+          "id": "alert",
+          "name": "Alert and callout",
+          "keywords": [
+            "alert",
+            "alerts",
+            "callout",
+            "notice"
+          ]
+        },
+        {
+          "id": "progress",
+          "name": "Progress bar and ring",
+          "keywords": [
+            "progress",
+            "progress bar",
+            "radial progress",
+            "meter"
+          ]
+        },
+        {
+          "id": "loader",
+          "name": "Loader and spinner",
+          "keywords": [
+            "loader",
+            "loaders",
+            "loading",
+            "spinner",
+            "spinners"
+          ]
+        },
+        {
+          "id": "skeleton",
+          "name": "Skeleton placeholder",
+          "keywords": [
+            "skeleton",
+            "skeletons",
+            "placeholder",
+            "shimmer"
+          ]
+        },
+        {
+          "id": "empty-state",
+          "name": "Empty state",
+          "keywords": [
+            "empty",
+            "empty state",
+            "no results",
+            "blank"
+          ]
+        },
+        {
+          "id": "indicator",
+          "name": "Indicator dot and live status",
+          "keywords": [
+            "indicator",
+            "indicators",
+            "dot",
+            "online"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "name": "Images, video and carousels",
+      "slots": [
+        {
+          "id": "carousel",
+          "name": "Carousel and slider",
+          "keywords": [
+            "carousel",
+            "carousels",
+            "slider",
+            "sliders",
+            "slideshow",
+            "swiper",
+            "slides"
+          ]
+        },
+        {
+          "id": "gallery",
+          "name": "Image gallery and image grid",
+          "keywords": [
+            "gallery",
+            "image",
+            "images",
+            "photo",
+            "photos",
+            "image grid",
+            "masonry",
+            "image compare",
+            "zoom",
+            "comparison slider"
+          ]
+        },
+        {
+          "id": "video",
+          "name": "Video and audio player",
+          "keywords": [
+            "video",
+            "videos",
+            "player",
+            "audio",
+            "music",
+            "media"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "text-effects",
+      "name": "Text effects",
+      "slots": [
+        {
+          "id": "text-effect",
+          "name": "Animated and styled text",
+          "keywords": [
+            "text",
+            "typewriter",
+            "typing",
+            "letter",
+            "letters",
+            "word",
+            "words",
+            "headline",
+            "heading",
+            "number ticker",
+            "ticker",
+            "counter",
+            "countdown",
+            "scramble",
+            "gradient text",
+            "shiny text",
+            "flip",
+            "rotate",
+            "typography",
+            "font",
+            "letter swap",
+            "text swap",
+            "highlighter",
+            "highlight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "backgrounds",
+      "name": "Backgrounds and shaders",
+      "slots": [
+        {
+          "id": "background",
+          "name": "Animated or patterned background",
+          "keywords": [
+            "background",
+            "backgrounds",
+            "bg",
+            "shader",
+            "shaders",
+            "aurora",
+            "particles",
+            "noise",
+            "mesh",
+            "stars",
+            "waves",
+            "grid pattern",
+            "dot pattern",
+            "dots",
+            "grid",
+            "beams",
+            "gradient",
+            "glow",
+            "lines",
+            "meteors",
+            "ripple",
+            "vortex",
+            "spotlight",
+            "halo",
+            "liquid",
+            "veil",
+            "mist",
+            "dusk",
+            "aura",
+            "pattern",
+            "lightboard",
+            "ascii"
+          ]
+        },
+        {
+          "id": "decoration",
+          "name": "Shapes, arrows, doodles and illustrations",
+          "keywords": [
+            "svg",
+            "shape",
+            "shapes",
+            "arrow",
+            "arrows",
+            "doodle",
+            "squiggle",
+            "illustration",
+            "illustrations",
+            "icon",
+            "icons",
+            "logo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "name": "Motion and interaction effects",
+      "slots": [
+        {
+          "id": "scroll-effect",
+          "name": "Scroll and reveal effects",
+          "keywords": [
+            "scroll",
+            "parallax",
+            "reveal",
+            "sticky",
+            "in view",
+            "inview",
+            "progressive",
+            "marquee"
+          ]
+        },
+        {
+          "id": "hover-effect",
+          "name": "Hover, tilt and magnetic effects",
+          "keywords": [
+            "hover",
+            "tilt",
+            "magnetic",
+            "3d",
+            "spotlight card",
+            "glare"
+          ]
+        },
+        {
+          "id": "cursor",
+          "name": "Cursor effects",
+          "keywords": [
+            "cursor",
+            "pointer",
+            "trail"
+          ]
+        },
+        {
+          "id": "border-effect",
+          "name": "Border and beam effects",
+          "keywords": [
+            "border",
+            "beam",
+            "border beam",
+            "shine",
+            "outline"
+          ]
+        },
+        {
+          "id": "transition",
+          "name": "Transitions, morphs and layout animation",
+          "keywords": [
+            "transition",
+            "transitions",
+            "morph",
+            "morphing",
+            "animate",
+            "animated",
+            "animation",
+            "motion",
+            "framer",
+            "spring",
+            "stagger",
+            "physics",
+            "drag",
+            "draggable",
+            "swap",
+            "confetti",
+            "shared axis",
+            "filter",
+            "gooey"
+          ]
+        },
+        {
+          "id": "mask",
+          "name": "Masks and clip paths",
+          "keywords": [
+            "mask",
+            "masking",
+            "clip",
+            "clip path",
+            "clip-path"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "editors",
+      "name": "Editors",
+      "slots": [
+        {
+          "id": "rich-text",
+          "name": "Rich text and markdown editor",
+          "keywords": [
+            "editor",
+            "rich text",
+            "tiptap",
+            "wysiwyg",
+            "markdown"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "name": "Layout and theming",
+      "slots": [
+        {
+          "id": "theme-toggle",
+          "name": "Theme and dark-mode switch",
+          "keywords": [
+            "theme",
+            "theme toggle",
+            "dark mode",
+            "mode toggle",
+            "theme switcher"
+          ]
+        },
+        {
+          "id": "layout",
+          "name": "Grid, stack, container, resizable panels",
+          "keywords": [
+            "layout",
+            "container",
+            "stack",
+            "resizable",
+            "panels",
+            "split",
+            "masonry layout",
+            "join",
+            "center",
+            "aspect ratio",
+            "scroll area"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "name": "Not yet placed",
+      "slots": [
+        {
+          "id": "unplaced",
+          "name": "Waiting for a category (an agent places these)",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "sourceDefaults": {
+    "oss-prompt-kit": {
+      "category": "ai-chat",
+      "slot": "chat"
+    },
+    "oss-tremor": {
+      "category": "charts",
+      "slot": "chart"
+    }
+  },
+  "colorSystemBySource": {
+    "oss-daisyui": "daisyui"
+  }
+}

@@ -8,5 +8,9 @@
     "components"
   ],
   "notes": "Component.tsx is the repo's own file exactly (components/ui/item.tsx).",
-  "url": "https://github.com/launch-ui/launch-ui"
+  "url": "https://github.com/launch-ui/launch-ui",
+  "catalog": {
+    "category": "data",
+    "slot": "list"
+  }
 }

@@ -8,5 +8,9 @@
     "registry"
   ],
   "notes": "Component.tsx is the repo's own file exactly (registry/bases/radix/ui/direction.tsx). Its cn-* style hooks are expanded into Tailwind classes by library/_shared/diceui-style.js (from the repo's style-new-york.css).",
-  "url": "https://github.com/sadmann7/diceui"
+  "url": "https://github.com/sadmann7/diceui",
+  "catalog": {
+    "category": "layout",
+    "slot": "layout"
+  }
 }

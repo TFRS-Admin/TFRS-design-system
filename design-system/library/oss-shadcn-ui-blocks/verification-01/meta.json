@@ -14,5 +14,9 @@
     "@/components/logos",
     "@/components/magicui",
     "next"
-  ]
+  ],
+  "catalog": {
+    "category": "pages",
+    "slot": "sign-in"
+  }
 }

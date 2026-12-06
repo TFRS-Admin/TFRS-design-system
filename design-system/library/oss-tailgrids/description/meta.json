@@ -15,5 +15,9 @@
     "@/hooks",
     "@/lib",
     "next"
-  ]
+  ],
+  "catalog": {
+    "category": "data",
+    "slot": "list"
+  }
 }

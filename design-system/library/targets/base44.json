@@ -1,0 +1,11 @@
+{
+  "name": "Base44 app (Vite SPA)",
+  "checked": "2026-12-06",
+  "sourceUrl": "https://docs.base44.com/developers/skills/base44-platform-frontend/references/web-spa",
+  "notes": "Base44's docs list only these frontend packages as installed, plus all shadcn/ui components in @/components/ui (which bring their Radix and helper packages). Other packages are installed only when the owner names them. Apps use tailwind.config.js (Tailwind 3 style) and .jsx files; no Next.js.",
+  "installed": ["react", "react-dom", "tailwindcss", "lucide-react", "moment", "recharts", "react-quill-new", "react-hook-form", "react-router-dom", "date-fns", "lodash", "react-markdown", "framer-motion", "three", "react-leaflet", "leaflet", "@hello-pangea/dnd", "@tanstack/react-query"],
+  "installedWithShadcn": ["@radix-ui/*", "class-variance-authority", "clsx", "tailwind-merge", "tailwindcss-animate", "cmdk", "vaul", "sonner", "input-otp", "react-day-picker", "embla-carousel-react", "react-resizable-panels", "next-themes", "zod", "@hookform/resolvers"],
+  "swaps": { "motion": "framer-motion (same API: change `motion/react` to `framer-motion`)" },
+  "ignore": ["cn", "@storybook/*"],
+  "blockers": { "nextjs": "uses next/* (swap next/link for react-router Link, next/image for img)", "tailwind-4": "uses Tailwind 4-only syntax" }
+}

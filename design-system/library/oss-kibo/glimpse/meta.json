@@ -8,5 +8,9 @@
     "glimpse"
   ],
   "notes": "Component.tsx exactly as in the repo (packages/glimpse/index.tsx). Demo.tsx is the repo's own example with its import pointed at ./Component. Author's own helper files kept in stand-ins/: @repo/glimpse/server. Its hover-card helper is the author's own components/ui/hover-card.tsx from the repo, kept in stand-ins/. Demo.tsx is the repo's example with the live web lookup (an async server component) replaced by fixed sample text, because the viewer runs in the browser only.",
-  "url": "https://github.com/haydenbleasel/kibo"
+  "url": "https://github.com/haydenbleasel/kibo",
+  "catalog": {
+    "category": "overlays",
+    "slot": "popover"
+  }
 }

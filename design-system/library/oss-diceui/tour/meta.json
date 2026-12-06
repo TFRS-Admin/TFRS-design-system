@@ -14,5 +14,9 @@
     "@/hooks",
     "@/registry",
     "next"
-  ]
+  ],
+  "catalog": {
+    "category": "pages",
+    "slot": "onboarding"
+  }
 }

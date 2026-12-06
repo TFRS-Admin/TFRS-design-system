@@ -1,6 +1,6 @@
 # Status
 
-**Last updated:** 2026-12-06 by claude session (library catalog spec)
+**Last updated:** 2026-12-06 by claude session (library catalog built)
 **Project:** TFRS design system
 **Active plan:** P-002 (Stage 0: design system V2; P-001 still has T-003 open)
 **Phase:** Building (import merged)
@@ -19,6 +19,7 @@ The design system (colors, type, 55 component files, a showcase) is imported und
 - **Preview link:** https://claude.ai/artifact/QmwGoEk5wrEtCghcLtdN4x (showcase, version 6)
 
 ## In progress
+- P-003 library catalog: catalog built (T-023 to T-025). Next: T-027 agent picking guide, then theme switch, packs, kits. Run `npm run catalog` after adding parts.
 - T-022 Open-source list: source copies done; parts in the viewer so far: Magic UI 7, Kokonut UI 121, Motion Primitives 33, Cult UI 141, Kibo UI 40. Next: load parts lazily (file is 22 MB), then fancy, uilayouts, tablecn, the rest.
 - Resume here: T-022 part 2 (next kits: HyperUI, Flowbite, HeroUI and the rest of the list; tablecn needs its own newer table package). Done so far: Magic UI, Cult UI, Motion Primitives, Kokonut UI, Kibo, UI Layouts, Fancy, Eldora UI, Easy UI, Smooth UI, Shadcn UI Blocks, Tailark, Launch UI, Shadcn UI Expansions, Prompt Kit, Syntax UI, Intent UI, Tremor, Dice UI, HyperUI, TailGrids, Meraki UI, daisyUI, Flowbite React (3225 parts).
 
@@ -26,7 +27,6 @@ The design system (colors, type, 55 component files, a showcase) is imported und
 - T-003 waits on the owner approving the design-system spec
 
 ## Needs the owner
-- [ ] Say yes to `SPEC-library-catalog.md` (plan P-003: catalog, agent picking guide, packs and kits). Then T-023 starts.
 - [ ] 21st.dev template: approve the PR, turn on GitHub Pages (Source: GitHub Actions), then submit using `template-21st/SUBMISSION.md`. Also decide a license.
 - [ ] Review the sidebar menu fix PR (side-by-side pictures in the thread), then merge. The v2.0.1 release is created automatically on merge (new release workflow, Tier 2 so it needs his approval).
 
