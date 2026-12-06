@@ -1,0 +1,15 @@
+{
+  "name": "Circling Elements",
+  "source": "danielpetho/fancy (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of danielpetho/fancy (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "fancy",
+    "blocks"
+  ],
+  "notes": "Component.tsx exactly as in the repo. Demo.tsx is the repo's own example with its import pointed at ./Component. Author's own helper files kept in stand-ins/: @/hooks/use-screen-size, @/utils/demo-images. Uses next/image, next/link or next/navigation, so plain stand-ins sit in its stand-ins/ folder (see library/STAND-INS.md).",
+  "url": "https://github.com/danielpetho/fancy",
+  "standInImports": [
+    "next"
+  ]
+}
