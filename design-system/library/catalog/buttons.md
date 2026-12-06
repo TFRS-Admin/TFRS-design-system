@@ -111,13 +111,13 @@
 | `oss-kokonutui/attract-button` | Attract Button | react | none | 11 |  |  |  |  | MIT |
 | `oss-kokonutui/bell-button` | Bell Button | react | none | 25 |  |  |  |  | MIT |
 | `oss-kokonutui/gradient-button` | Gradient Button | react | none | 117 |  |  |  |  | MIT |
-| `oss-kokonutui/hold-button` | Hold Button | react | none | 58 |  | yes |  | stand-ins | MIT |
+| `oss-kokonutui/hold-button` | Hold Button | react | none | 58 |  | yes |  |  | MIT |
 | `oss-kokonutui/particle-button` | Particle Button | react | none | 5 |  | yes |  |  | MIT |
 | `oss-kokonutui/save-button` | Save Button | react | none | 61 |  | yes |  |  | MIT |
 | `oss-kokonutui/slide-text-button` | Slide Text Button with animated vertical text transition | react | none | 0 |  |  |  | nextjs, stand-ins | MIT |
 | `oss-kokonutui/switch-button` | Switch Button | react | none | 13 |  |  |  |  | MIT |
 | `oss-kokonutui/tear-button` | Tear Button | react | none | 27 |  |  |  |  | MIT |
-| `oss-kokonutui/undo-button` | Undo Button | react | none | 28 |  | yes |  | stand-ins | MIT |
+| `oss-kokonutui/undo-button` | Undo Button | react | none | 28 |  | yes |  |  | MIT |
 | `oss-kokonutui/v0-button` | V0 Button | react | none | 2 |  |  |  |  | MIT |
 | `oss-launch-ui/ui-button` | Ui Button | react | shadcn | 0 | yes |  | Radix |  | MIT |
 | `oss-magicui/shimmer-button` | Shimmer Button | react | none | 2 |  |  |  | tailwind-4 | MIT |

@@ -216,7 +216,7 @@
 | `oss-hyperui/application-empty-states-9` | Application Empty States 9 | html | none | 16 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/application-empty-states-9-dark` | Application Empty States 9 Dark | html | none | 33 |  |  |  | tailwind-4 | MIT |
 | `oss-kokonutui/empty-state` | Empty State | react | none | 56 |  | yes |  |  | MIT |
-| `oss-kokonutui/stacked-empty-state` | Stacked Empty State | react | none | 27 |  |  |  | stand-ins | MIT |
+| `oss-kokonutui/stacked-empty-state` | Stacked Empty State | react | none | 27 |  |  |  |  | MIT |
 | `oss-shadcn-ui-blocks/empty-state-01` | Empty State 01 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 | `oss-shadcn-ui-blocks/empty-state-02` | Empty State 02 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
 | `oss-shadcn-ui-blocks/empty-state-03` | Empty State 03 | react | shadcn | 0 | yes |  |  | stand-ins | MIT |
