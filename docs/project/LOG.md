@@ -275,3 +275,6 @@
 
 ## 2026-12-06 — Library round 21: Dashboard Shell (as downloaded)
 - Added `21st-isaiahbjork/app-dashboard-shell` unchanged. Its download left out one helper file (buttons, drawer, colours, avatar and small hooks); a stand-in sits in `app-dashboard-shell-utils/` and its colours are a best guess. The viewer gained the container-queries Tailwind plugin and one font name. 38 saved parts, no page errors on load. Travis confirmed every bookmark is intentional (ideas to remake, and food parts for a client site); nothing in the library is labelled low value.
+
+## 2026-12-06 — Library round 22: Warp Carousel, Pendulum Wipe Hero, Product Rail Gallery, Frosted Folder Lookbook (as downloaded)
+- Added four self-contained parts unchanged: `21st-louisstudios/warp-carousel`, `21st-kedhareswer/pendulum-wipe-hero`, `21st-dhxwhy/product-rail-gallery`, `21st-kedhareswer/frosted-folder-lookbook` (pictures need internet). 42 saved parts, no page errors on load.
