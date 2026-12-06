@@ -337,3 +337,6 @@
 
 ## 2026-12-06: Expansions 34, Prompt Kit 20, Syntax UI 96; files untouched.
 - Added Shadcn UI Expansions (34), Prompt Kit (20) and Syntax UI (96); 1430 parts in the viewer. Files untouched with the repo's own examples where they exist; helpers in stand-ins/. Left out of the viewer (kept in the private source copy): Expansions' steppers file, which is a server-side docs helper that reads files and cannot run in a browser. Parts that are only building blocks with no example show a plain note listing what they provide.
+
+## 2026-12-06: Intent UI (88 parts) and React 19 patterns
+Added 88 Intent UI parts. The viewer now lets React 19 style code (a context used as its own provider, and use()) run on React 18, which fixed 11 failing parts. Sidebar and navbar have small written demos; chart, color thumb and dropdown show their building blocks. Smoke test: 1518 parts, only the Cult UI animated gradient fails (its example file is missing upstream).

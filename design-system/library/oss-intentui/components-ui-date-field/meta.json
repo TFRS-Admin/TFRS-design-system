@@ -1,0 +1,18 @@
+{
+  "name": "Components Ui Date Field",
+  "source": "intentui/intentui (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of intentui/intentui (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "intentui",
+    "src"
+  ],
+  "notes": "Component.tsx is the repo's own file exactly (src/components/ui/date-field.tsx). Demo.tsx is the repo's own example (src/components/examples/date-and-time/date-field/date-field-controlled-example.tsx) with its import pointed at ./Component. Author's own helper files kept in stand-ins/.",
+  "url": "https://github.com/intentui/intentui",
+  "standInImports": [
+    "@/components",
+    "@/hooks",
+    "@/registry",
+    "next"
+  ]
+}

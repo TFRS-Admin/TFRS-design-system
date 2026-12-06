@@ -22,6 +22,18 @@ if (!React.use) {
   };
 }
 
+import * as RAC from 'react-aria-components';
+// React 19 lets a context be rendered as its own provider (<Ctx value={...}>). Make every context created after this point do the same on React 18.
+{
+  const P = React.createContext(null).Provider.$$typeof;
+  const orig = React.createContext;
+  React.createContext = (v) => { const c = orig(v); try { c._context = c; c.$$typeof = P; } catch (e) { /* ignore */ } return c; };
+  // contexts that react-aria-components created before this point (TabsContext, ButtonContext, ...)
+  for (const v of Object.values(RAC)) {
+    if (v && typeof v === 'object' && v.Provider && v.Consumer && v.$$typeof !== P) { try { v._context = v; v.$$typeof = P; } catch (e) { /* ignore */ } }
+  }
+}
+
 // Anything saved as library/<source>/<name>/{meta.json, preview.jsx} and systems/<name>/system.json shows up here on the next build.
 const previews = import.meta.glob('../library/*/*/preview.jsx');
 const metas = import.meta.glob('../library/*/*/meta.json', { eager: true, import: 'default' });

@@ -17,6 +17,7 @@ export default defineConfig({
       if (!importer) return null;
       const m = importer.replace(/\\/g, '/').match(/\/library\/([^/]+)\/([^/]+)\//);
       if (!m) return null;
+      if (source === 'react' && !importer.includes('react-use.js')) return path.resolve(__dirname, 'src/react-use.js');
       const src = source.replace(/\\/g, '/'); const root = path.resolve(__dirname, 'src').replace(/\\/g, '/'); // the @ alias may already have turned @/ into the src path
       const spec = src.startsWith('@repo/shadcn-ui/components/ui/') ? src.split('/').pop() : src.startsWith('@/hooks/') ? src.slice(2) : src.startsWith(root + '/hooks/') ? src.slice(root.length + 1) : src.startsWith('@/components/') ? src.replace(/^@\/components\/[^/]+\//, '') : src.startsWith(root + '/components/') ? src.slice(root.length + 1).replace(/^components\/[^/]+\//, '') : (['next/image','next/link','next/navigation'].includes(src) ? src : null);
       // a helper kept under its full path (for example @/registry/default/ui/other-part) is found by that path
