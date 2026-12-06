@@ -197,6 +197,7 @@ const GROUP_ORDER = ['Actions and status', 'Forms', 'Overlays', 'Structure', 'Da
 class Guard extends React.Component {
   state = { err: null };
   static getDerivedStateFromError(err) { return { err }; }
+  componentDidCatch(err) { console.error('PARTERR', err && err.stack); }
   render() {
     if (this.state.err) return <Alert variant="danger" title="This component could not be shown">{String(this.state.err.message || this.state.err)}. Usually a package it needs is not installed yet; ask Claude to run the library check.</Alert>;
     return this.props.children;
