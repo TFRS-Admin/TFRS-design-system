@@ -1,6 +1,6 @@
 # Status
 
-**Last updated:** 2026-12-06 by claude session (component library page)
+**Last updated:** 2026-12-06 by claude session (library catalog spec)
 **Project:** TFRS design system
 **Active plan:** P-002 (Stage 0: design system V2; P-001 still has T-003 open)
 **Phase:** Building (import merged)
@@ -26,6 +26,7 @@ The design system (colors, type, 55 component files, a showcase) is imported und
 - T-003 waits on the owner approving the design-system spec
 
 ## Needs the owner
+- [ ] Say yes to `SPEC-library-catalog.md` (plan P-003: catalog, agent picking guide, packs and kits). Then T-023 starts.
 - [ ] 21st.dev template: approve the PR, turn on GitHub Pages (Source: GitHub Actions), then submit using `template-21st/SUBMISSION.md`. Also decide a license.
 - [ ] Review the sidebar menu fix PR (side-by-side pictures in the thread), then merge. The v2.0.1 release is created automatically on merge (new release workflow, Tier 2 so it needs his approval).
 

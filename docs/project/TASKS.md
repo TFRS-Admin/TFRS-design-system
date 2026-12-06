@@ -35,3 +35,13 @@
 - Found something unplanned? Add a new row. Do not hide it in a PR.
 - Every `TODO(T-xxx)` code comment must match a row here that is not `done`.
 | T-022 | Open-source list: untouched source copies and a curated first batch of parts in the viewer | P-002 | 1 | T-021 | review | | 86 licence-checked repos in the private sources repo; index merged; first batch of parts shows in the viewer | Copies done; parts in the viewer: Magic UI 7, Kokonut UI 121, Motion Primitives 33, Cult UI 141, Kibo UI 40, UI Layouts 203, Fancy 45, Eldora UI 46, Easy UI 24, Smooth UI 231, Expansions 34, Prompt Kit 20, Syntax UI 96, Intent UI 88, Tremor 39 (1557 parts); multi-file viewer published; the rest of the list next. Parked: tauri-ui, gluestack-ui (no LICENSE file) |
+| T-023 | Taxonomy: categories, slots and fit facts written down (TAXONOMY.md) | P-003 | 1 | T-022 | todo | | TAXONOMY.md lists every category and slot and defines each fit fact | Spec module taxonomy |
+| T-024 | Catalog builder: npm run catalog writes catalog.json and CATALOG.md with scanned fit facts | P-003 | 1 | T-023 | todo | | Both files cover all parts; 30-part spot-check logged | Spec module catalog |
+| T-025 | Categorise every part (scripted pass, then agent review of the rest) into meta.json "catalog" | P-003 | 1 | T-024 | todo | | No part without category and slot | Never grade or drop a part |
+| T-026 | check:catalog script (and add to CI) | P-003 | 2 | T-025 | todo | | Fails on a broken test part, passes on the real library | CI part is Tier 2 |
+| T-027 | AGENT-GUIDE.md picking and use rules | P-003 | 1 | T-025 | todo | | Guide exists; 5-brief agent test passes and is logged | Spec module agent-guide |
+| T-028 | dsg-library-picker skill in tfrs-ai-os, linked from tfrs-design-workflow, tfrs-component-intake and SKILLS.md | P-003 | 2 | T-027 | todo | | Skill in tfrs-core plugin; plugin rebuilt | Lives in the tfrs-ai-os repo |
+| T-029 | Theme bridge: tfrs and neutral theme.css, system switch in the viewer | P-003 | 1 | T-024 | todo | | Viewer re-colors theme-ready parts in both systems, no console errors | Spec module theme-bridge |
+| T-030 | Packs format and check:packs | P-003 | 1 | T-025, T-029 | todo | | check:packs fails on a broken test pack and passes on real ones | Spec module packs |
+| T-031 | First five packs plus Packs tab in the viewer | P-003 | 1 | T-030 | todo | | Five packs pass check:packs and show in the viewer | Packs from the spec's open question 1 |
+| T-032 | First two kits (TFRS ops hub, Restaurant client) | P-003 | 1 | T-031 | todo | | kit.json files with copy-in steps; checked by check:packs | Registry is a later, separate plan |
