@@ -223,3 +223,9 @@
 **By:** claude session   **Tasks:** T-021   **PR:** #7   **Tier:** 1 (library folder, names-only additions to the compat file)
 **What happened (plain English):** Added Badge, Input, Empty State, Tags Input, Combobox and Dock (15 saved parts). Extended the compat names (ink, panel, border-input, spacing names) so parts from other kits render in TFRS colors.
 **Verification:** `npm run check:library` passes; viewer builds. Not looked at in a browser this round.
+
+## 2026-12-06 Viewer overhaul and fifth round of components (Travis: use web-artifacts-builder to overhaul the library)
+**By:** claude session   **Tasks:** T-021   **PR:** #7   **Tier:** 1 (viewer page and library folder only)
+**Skills used:** anthropic-skills:web-artifacts-builder (single-file artifact approach; the repo already had the same stack, so its init script was not needed)
+**What happened (plain English):** Saved library tab redone: filter chips by kind with counts, Gallery or Stacked layout, per-card Light/Gray/Dark backdrop, Copy path, and a Full screen view (Esc closes). Wide parts (dashboards, rows, carousels) take the full width via `"wide": true` in meta.json. Also added Tree View, Logo Cloud Marquee and Toast (18 saved parts) and fixed a bad svg height in the dashboard.
+**Verification:** viewer and public showcase both build; `npm run check:library` passes; opened in a browser: no page errors, filter, layout and full-screen buttons work. Not checked: dark backdrop on every part, phone width, axe on the new controls.

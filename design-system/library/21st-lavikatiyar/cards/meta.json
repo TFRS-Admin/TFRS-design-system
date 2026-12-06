@@ -1,1 +1,15 @@
-{ "name": "Hover Reveal Cards", "source": "21st.dev · @lavikatiyar", "license": "Free on 21st.dev; author's terms apply, check before client use", "tags": ["card", "grid", "hover", "image"], "notes": "Row of photo cards. Hover or tab to one and it grows while the others blur and fade back. Keyboard friendly. No extra packages. Demo photos load from the 21st CDN.", "url": "https://21st.dev/@lavikatiyar/components/cards", "bg": "light" }
+{
+ "name": "Hover Reveal Cards",
+ "source": "21st.dev \u00b7 @lavikatiyar",
+ "license": "Free on 21st.dev; author's terms apply, check before client use",
+ "tags": [
+  "card",
+  "grid",
+  "hover",
+  "image"
+ ],
+ "notes": "Row of photo cards. Hover or tab to one and it grows while the others blur and fade back. Keyboard friendly. No extra packages. Demo photos load from the 21st CDN.",
+ "url": "https://21st.dev/@lavikatiyar/components/cards",
+ "bg": "light",
+ "wide": true
+}

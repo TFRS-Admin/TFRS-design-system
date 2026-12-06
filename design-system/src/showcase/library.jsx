@@ -217,22 +217,68 @@ function ComponentCards({ entries, empty }) {
   ));
 }
 
+
+const BACKDROPS = [['light', 'Light', 'bg-background text-foreground'], ['gray', 'Gray', 'bg-muted text-foreground'], ['dark', 'Dark', 'dark bg-background text-foreground']];
+
+function SavedCard({ e, layout, onOpen }) {
+  const [bd, setBd] = React.useState(e.dark ? 'dark' : 'light');
+  const [copied, setCopied] = React.useState(false);
+  const copy = () => { navigator.clipboard?.writeText(e.path).then(() => { setCopied(true); setTimeout(() => setCopied(false), 1500); }).catch(() => {}); };
+  const cls = BACKDROPS.find((b) => b[0] === bd)[2];
+  return (
+    <Card id={e.id} className={cn('scroll-mt-32 flex flex-col', (layout === 'stacked' || e.wide) && 'md:col-span-2')}>
+      <CardHeader className="pb-3">
+        <div className="flex flex-wrap items-center gap-2"><CardTitle as="h3" className="text-base">{e.name}</CardTitle>{e.badges}</div>
+        <CardDescription>{e.blurb}</CardDescription>
+        <div className="flex flex-wrap items-center gap-2">
+          <code className="w-fit rounded bg-muted px-1.5 py-0.5 font-mono text-2xs text-muted-foreground">{e.path}</code>
+          <Button size="sm" variant="ghost" onClick={copy}>{copied ? 'Copied' : 'Copy path'}</Button>
+          <div role="group" aria-label="Backdrop" className="ml-auto flex gap-1">{BACKDROPS.map(([id, label]) => <Button key={id} size="sm" variant={bd === id ? 'secondary' : 'ghost'} aria-pressed={bd === id} onClick={() => setBd(id)}>{label}</Button>)}</div>
+          <Button size="sm" variant="outline" onClick={() => onOpen(e)}>Full screen</Button>
+        </div>
+      </CardHeader>
+      <CardContent className={cn('flex flex-wrap items-start gap-3 overflow-auto rounded-b-lg', cls, layout === 'grid' && 'max-h-[26rem]')}><Guard><React.Suspense fallback={<Skeleton className="h-24 w-full" />}>{e.demo()}</React.Suspense></Guard></CardContent>
+    </Card>
+  );
+}
+
+function FullScreen({ e, onClose }) {
+  const [bd, setBd] = React.useState(e.dark ? 'dark' : 'light');
+  React.useEffect(() => { const k = (ev) => ev.key === 'Escape' && onClose(); window.addEventListener('keydown', k); return () => window.removeEventListener('keydown', k); }, [onClose]);
+  const cls = BACKDROPS.find((b) => b[0] === bd)[2];
+  return (
+    <div role="dialog" aria-modal="true" aria-label={e.name} className="fixed inset-0 z-50 flex flex-col bg-background">
+      <div className="flex flex-wrap items-center gap-2 border-b px-4 py-2">
+        <h2 className="text-base font-semibold">{e.name}</h2>
+        <div role="group" aria-label="Backdrop" className="ml-auto flex gap-1">{BACKDROPS.map(([id, label]) => <Button key={id} size="sm" variant={bd === id ? 'secondary' : 'ghost'} aria-pressed={bd === id} onClick={() => setBd(id)}>{label}</Button>)}</div>
+        <Button size="sm" onClick={onClose}>Close (Esc)</Button>
+      </div>
+      <div className={cn('flex-1 overflow-auto p-6', cls)}><Guard><React.Suspense fallback={<Skeleton className="h-24 w-full" />}>{e.demo()}</React.Suspense></Guard></div>
+    </div>
+  );
+}
+
 /* saved: [{ source, folder, meta, Preview }] from the library/ folder; systems: [{ id, ...system.json }] */
 export function LibraryView({ actions, saved = [], systems = [] }) {
   const [q, setQ] = React.useState('');
   const [tab, setTab] = React.useState('built-in');
   const [group, setGroup] = React.useState('All');
   const [src, setSrc] = React.useState('All');
+  const [tag, setTag] = React.useState('All');
+  const [layout, setLayout] = React.useState('grid');
+  const [open, setOpen] = React.useState(null);
   const has = (e, t) => `${e.name} ${e.blurb} ${e.path} ${t || ''}`.toLowerCase().includes(q.toLowerCase());
   const list = ENTRIES.filter((e) => (group === 'All' || e.group === group) && (!q || has(e)));
   const savedEntries = saved.map((c) => ({
     id: `saved-${c.source}-${c.folder}`, name: c.meta.name || c.folder, path: `library/${c.source}/${c.folder}/`, dark: c.meta.bg === 'dark',
-    blurb: c.meta.notes || 'No notes yet.', tags: (c.meta.tags || []).join(' '), source: c.source,
+    blurb: c.meta.notes || 'No notes yet.', tags: (c.meta.tags || []).join(' '), tagList: c.meta.tags || [], source: c.source, wide: !!c.meta.wide,
     badges: <>{c.meta.source && <Badge variant="neutral">{c.meta.source}</Badge>}{c.meta.license && <Badge variant={/paid|commercial/i.test(c.meta.license) ? 'warning' : 'success'}>{c.meta.license}</Badge>}{(c.meta.tags || []).map((t) => <Badge key={t} variant="neutral">{t}</Badge>)}</>,
     demo: () => <c.Preview />,
   }));
   const sources = [...new Set(savedEntries.map((e) => e.source))];
-  const savedList = savedEntries.filter((e) => (src === 'All' || e.source === src) && (!q || has(e, e.tags)));
+  const tagCounts = savedEntries.flatMap((e) => e.tagList).reduce((m, t) => ({ ...m, [t]: (m[t] || 0) + 1 }), {});
+  const allTags = Object.keys(tagCounts).filter((t) => tagCounts[t] >= 2).sort((a, b) => tagCounts[b] - tagCounts[a] || a.localeCompare(b));
+  const savedList = savedEntries.filter((e) => (src === 'All' || e.source === src) && (tag === 'All' || e.tagList.includes(tag)) && (!q || has(e, e.tags)));
   const tabs = [['built-in', `TFRS parts (${ENTRIES.length})`], ...(saved.length || systems.length ? [['saved', `Saved library (${saved.length})`], ['systems', `Design systems (${systems.length})`]] : [])];
   return (
     <div className="min-h-screen bg-background">
@@ -255,7 +301,17 @@ export function LibraryView({ actions, saved = [], systems = [] }) {
             <ComponentCards entries={list.filter((e) => e.group === g)} />
           </section>
         )))}
-        {tab === 'saved' && <ComponentCards entries={savedList} empty={<EmptyState icon={<Boxes />} title="Nothing saved here yet" description="Save a component under library/<where it came from>/<its name>/ and it shows up here after the next viewer update." />} />}
+        {tab === 'saved' && (
+          <>
+            <div className="flex flex-wrap items-center gap-2">
+              <p className="text-sm text-muted-foreground" aria-live="polite">Showing {savedList.length} of {savedEntries.length}</p>
+              <div role="group" aria-label="Layout" className="ml-auto flex gap-1">{[['grid', 'Gallery'], ['stacked', 'Stacked']].map(([id, label]) => <Button key={id} size="sm" variant={layout === id ? 'secondary' : 'ghost'} aria-pressed={layout === id} onClick={() => setLayout(id)}>{label}</Button>)}</div>
+            </div>
+            <div role="group" aria-label="Filter by kind" className="flex flex-wrap gap-1.5">{['All', ...allTags].map((t) => <Button key={t} size="sm" variant={tag === t ? 'default' : 'outline'} aria-pressed={tag === t} onClick={() => setTag(t)}>{t}{t !== 'All' && <span className="ml-1 text-muted-foreground">{tagCounts[t]}</span>}</Button>)}</div>
+            {savedList.length === 0 ? <EmptyState icon={<Boxes />} title="Nothing matches" description="Try another kind or clear the search." /> : <div className="grid gap-4 md:grid-cols-2">{savedList.map((e) => <SavedCard key={e.id} e={e} layout={layout} onOpen={setOpen} />)}</div>}
+            {open && <FullScreen e={open} onClose={() => setOpen(null)} />}
+          </>
+        )}
         {tab === 'systems' && (systems.length === 0 ? <EmptyState icon={<Boxes />} title="No design systems listed" description="Add systems/<name>/system.json." /> : systems.map((sys) => (
           <Card key={sys.id}>
             <CardHeader><div className="flex flex-wrap items-center gap-2"><CardTitle as="h2">{sys.name}</CardTitle>{sys.status && <Badge variant="neutral">{sys.status}</Badge>}</div><CardDescription>{sys.description}</CardDescription><code className="w-fit rounded bg-muted px-1.5 py-0.5 font-mono text-2xs text-muted-foreground">{sys.path}</code></CardHeader>
