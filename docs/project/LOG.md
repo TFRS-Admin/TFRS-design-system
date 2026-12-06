@@ -444,3 +444,6 @@ Added library/_media/STOCK-PHOTOS.md: where the 107 private stock photos live an
 
 ## 2026-12-06: Stock photo note
 Added library/_media/STOCK-PHOTOS.md. Photos stay in the private sources repo.
+
+## 2026-12-06: Radix Themes imported
+50 Radix Themes playground pages (apps/playground sink/*, one per component, untouched) shown with the installed @radix-ui/themes 3.3.0 package and its styles.css. 12 HeroUI/Radix parts placed by hand in the catalog. Library now 3,348 parts.

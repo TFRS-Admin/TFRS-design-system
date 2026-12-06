@@ -11,5 +11,9 @@
   ],
   "sandbox": true,
   "notes": "demos/ holds the repo's own demo files exactly (apps/docs/src/demos/en/combo-box/*.tsx), 24 of them; the docs-only index.ts is left out. HeroUI v3 needs React 19 and Tailwind 4, so the part is shown by the separate sandbox build (design-system/sandbox) inside an isolated frame, with the installed @heroui/react 3.2.8 package.",
-  "url": "https://github.com/heroui-inc/heroui/tree/main/apps/docs/src/demos/en/combo-box"
+  "url": "https://github.com/heroui-inc/heroui/tree/main/apps/docs/src/demos/en/combo-box",
+  "catalog": {
+    "category": "forms",
+    "slot": "select"
+  }
 }
