@@ -316,3 +316,7 @@
 ## 2026-12-06: UI Layouts parts and the multi-file viewer
 - Added all 203 UI Layouts parts (587 in the viewer). Components untouched; helpers are the authors' own files in each part's stand-ins/ folder.
 - One 25 MB file broke at runtime, so the viewer now also builds as many small files (npm run viewer:multi, one file per kit, loaded only when you open it). The private artifact is published this way and shows all 587 parts. Known gaps: repo pictures not bundled, and the Kibo gantt example has a date error.
+
+## 2026-12-06: Fancy parts
+- Added all 45 Fancy parts (632 in the viewer). Components untouched; each uses the repo's own example. Installed lenis, lodash, matter-js, svg-path-commander and uuid; next/image has a plain stand-in. Viewer builds; only the known Kibo gantt date error remains.
+- Fixed the public demo deploy: its install step (npm ci) failed because the lock file was out of step after installing kit packages. Added design-system/.npmrc (legacy-peer-deps) and refreshed the lock file.
