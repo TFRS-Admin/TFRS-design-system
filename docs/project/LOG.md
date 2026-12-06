@@ -19,6 +19,19 @@
 
 
 
+
+## 2026-12-06 — Catalog check in CI (T-026)
+**By:** claude session   **Tasks:** T-026   **PR:** this branch   **Tier:** 2 (CI change)
+**Skills used:** agent-skills:ci-cd-and-automation
+**What happened (plain English):** Travis turned down a blocking check (and leaving it manual), and approved an automatic update instead: a new workflow (update-catalog.yml) rebuilds the catalog on every PR that touches the library and saves it to that PR. It never blocks; parts it cannot place show under "Not yet placed" for an agent to sort. `--check` no longer fails on unplaced parts.
+**Verification:** Ran the same command locally on main: passes; with a test part that has no category it fails with a plain message (logged under T-024).
+**Rollback target:** not applicable
+**Decisions:** none
+**Follow-ups / needs owner:** none (Travis approved the auto-update on the decision card, 2026-12-06 10:23 CT).
+**Session notes:** Library import PRs from other threads must run npm run catalog once this merges.
+
+---
+
 ## 2026-12-06 — Agent picking guide and part finder (T-027)
 **By:** claude session   **Tasks:** T-027   **PR:** #28   **Tier:** 1
 **Skills used:** agent-skills:documentation-and-adrs, agent-skills:context-engineering
