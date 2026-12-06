@@ -1,0 +1,12 @@
+{
+  "name": "Code Tree Code Viewer",
+  "source": "ui-layouts/uilayouts (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of ui-layouts/uilayouts (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "UI Layouts",
+    "code"
+  ],
+  "notes": "Component.tsx exactly as in the repo (apps/ui-layout/registry/components/code/tree-code-viewer.tsx); it is its own demo. Its tree-view-code helper is the author's own components/ui/tree-view-code.tsx from the repo, kept in stand-ins/. Its lib/transform-code-files helper is the author's own file from the repo, kept in stand-ins/lib/. Its docs-site helper files (client-pre-code, copy-button) are the author's own, kept beside the part in website/code-components/. Its tree helper is the author's own components/ui/tree.tsx from the repo, kept in stand-ins/. Its lib/shiki-highlighter helper is the author's own file from the repo, kept in stand-ins/lib/. Its lib/tree-structure helper is the author's own file from the repo, kept in stand-ins/lib/.",
+  "url": "https://github.com/ui-layouts/uilayouts"
+}

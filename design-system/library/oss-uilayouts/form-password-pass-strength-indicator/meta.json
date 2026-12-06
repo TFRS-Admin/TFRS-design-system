@@ -1,0 +1,12 @@
+{
+  "name": "Form Password Pass Strength Indicator",
+  "source": "ui-layouts/uilayouts (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of ui-layouts/uilayouts (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "UI Layouts",
+    "form"
+  ],
+  "notes": "Component.tsx exactly as in the repo (apps/ui-layout/registry/components/form/password/pass-strength-indicator.tsx); it is its own demo.",
+  "url": "https://github.com/ui-layouts/uilayouts"
+}
