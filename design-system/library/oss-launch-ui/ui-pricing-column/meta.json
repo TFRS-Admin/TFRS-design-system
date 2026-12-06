@@ -1,0 +1,18 @@
+{
+  "name": "Ui Pricing Column",
+  "source": "launch-ui/launch-ui (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE.md file of launch-ui/launch-ui (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "launch-ui",
+    "components"
+  ],
+  "notes": "Component.tsx is the repo's own file exactly (components/ui/pricing-column.tsx). Author's own helper files kept in stand-ins/. Demo.tsx is a small example written for the viewer because the component needs props and the repo has no example file.",
+  "url": "https://github.com/launch-ui/launch-ui",
+  "standInImports": [
+    "@/components",
+    "@/hooks",
+    "@/registry",
+    "next"
+  ]
+}

@@ -331,3 +331,6 @@
 
 ## 2026-12-06: 169 blocks, entry files untouched; also a React 18 stand-in for use().
 - Added all 169 Shadcn UI Blocks (1102 parts in the viewer). Each block's entry file is untouched and its own helper files sit in stand-ins/. Added a small React 18 stand-in for use() (some parts are written for React 19) and older lucide icons for parts that use brand icons. All 1102 parts open in a real browser except one Cult UI part whose example file is missing.
+
+## 2026-12-06: Tailark 140 blocks and landing pages (radix version, three themes) and Launch UI 37 parts, all untouched.
+- Added Tailark (140 blocks and landing pages in its three themes, the radix version) and Launch UI (37 sections, ui parts and logos); 1242 parts in the viewer. Files untouched, helpers in stand-ins/. Three Launch UI ui parts needed props, so they have small examples written for the viewer (marked in notes). All parts open in a real browser except one Cult UI part whose example file is missing.
