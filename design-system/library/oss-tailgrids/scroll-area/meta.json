@@ -1,0 +1,19 @@
+{
+  "name": "Scroll Area",
+  "source": "TailGrids/tailgrids (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE.md file of TailGrids/tailgrids (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "tailgrids",
+    "react-aria"
+  ],
+  "notes": "Component.tsx is the repo's own file exactly (apps/docs/src/registry/ui/scroll-area.tsx). Demo files are the repo's own 3 documentation example(s) with their import pointed at ./Component; the preview shows all of them. Its helper files are kept in stand-ins/.",
+  "url": "https://github.com/TailGrids/tailgrids/blob/main/apps/docs/src/registry/ui/scroll-area.tsx",
+  "standInImports": [
+    "@/components",
+    "@/utils",
+    "@/hooks",
+    "@/lib",
+    "next"
+  ]
+}

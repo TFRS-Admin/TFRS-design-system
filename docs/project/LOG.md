@@ -349,3 +349,6 @@ Added 83 Dice UI parts (MIT, Radix version) with the repo's own examples. Dice U
 
 ## 2026-12-06: HyperUI (660 examples) and dialog fix
 Added all 660 HyperUI examples (MIT): each is the repo's own HTML file, shown in an isolated frame with the repo's own stylesheet so it cannot affect the rest of the library. Fixed four Shadcn UI Blocks parts (invite-member 1 and 2, login 05, signup 05) whose examples open a dialog on load and covered the whole library page; their helper dialog file now starts closed. Smoke test: 3273 cards, only the known Cult UI gradient fails.
+
+## 2026-12-06: TailGrids (60) and Meraki UI (228)
+Added 60 TailGrids components with all their documentation examples, and 228 Meraki UI examples (both MIT). Meraki pages are shown in isolated frames with a Tailwind stylesheet generated ahead of time. The part stand-in finder now prefers a relative file that really exists next to the importing file. Added react-resizable-panels 4 beside 2, plus @tailgrids/icons and react-aria. Smoke test: 3600 cards, only the known Cult UI gradient fails.
