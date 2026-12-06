@@ -1,0 +1,15 @@
+{
+  "name": "RadioCardGroup",
+  "source": "tremorlabs/tremor (open source, untouched copy in dsg-library-sources)",
+  "license": "Apache-2.0, from the LICENSE file of tremorlabs/tremor (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "tremor",
+    "ui"
+  ],
+  "notes": "Component.tsx is the repo's own file exactly (src/components/RadioCardGroup/RadioCardGroup.tsx). Stories.tsx is the repo's own Storybook file with its import pointed at ./Component; the preview shows every story. The repo's helper files are kept in stand-ins/.",
+  "url": "https://github.com/tremorlabs/tremor/tree/main/src/components/RadioCardGroup",
+  "standInImports": [
+    "@storybook/react"
+  ]
+}
