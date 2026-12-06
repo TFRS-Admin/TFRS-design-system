@@ -1,0 +1,12 @@
+{
+  "name": "Carousel: Snap to end",
+  "source": "saadeghi/daisyui (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of saadeghi/daisyui (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "daisyui",
+    "carousel"
+  ],
+  "notes": "Component.html is the code example from the repo's own docs page for this component (packages/docs/src/routes/(routes)/components/carousel/+page.md), with the docs-only '$$' class prefix marker removed. It uses daisyUI 5 on Tailwind 4, so it is shown in an isolated frame with the stylesheet generated ahead of time (library/_shared/daisyui.css.txt).",
+  "url": "https://github.com/saadeghi/daisyui/blob/master/packages/docs/src/routes/(routes)/components/carousel/+page.md"
+}
