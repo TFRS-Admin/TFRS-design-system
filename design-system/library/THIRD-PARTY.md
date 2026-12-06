@@ -47,7 +47,7 @@ Checked 2026-12-06 against each part's 21st.dev page. Only parts shown as MIT or
 | Sidebar (collapsible, icon rail, floating, resizable) | MIT | `https://21st.dev/r/wensity/sidebar` |
 | Gradient border card | Ours |  |
 
-## Removed because the licence is not clearly free to resell
+## Parked: licence unclear or not free to resell (candidates for the reverse-engineer and recreate workflow)
 
 | Part | Why | Page |
 |---|---|---|
@@ -63,4 +63,4 @@ Checked 2026-12-06 against each part's 21st.dev page. Only parts shown as MIT or
 | Empty State | no licence shown | `https://21st.dev/@wensity/components/empty-state` |
 | Complex Data Table (sort, filter, select, pages) | AGPL-3.0 (forces anything built with it to be open-sourced) | `https://21st.dev/r/felipemenezes098/table-20` |
 
-To bring one back: get the author's written OK or find the licence text, then re-import it.
+To bring one back: get the author's written OK or find the licence text, then re-import it. Or recreate it from scratch as our own part (planned workflow, not built yet).
