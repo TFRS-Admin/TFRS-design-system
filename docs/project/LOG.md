@@ -308,3 +308,7 @@
 ## 2026-12-06: Second batch of open-source parts
 - Added all 33 Motion Primitives and all 141 Cult UI parts (344 parts in the viewer). Components untouched; helpers are the authors' own files in each part's stand-ins/ folder; five parts have a small viewer example written because the repo has none (marked in their notes). Two Cult UI parts show the component alone because their example needs a file the repo does not contain.
 - Installed packages the parts need (hugeicons, paper-design shaders-react, three, jotai, cobe, react-player 2, embla, radix extras, next-themes and others). Viewer builds; only missing repo pictures show errors (listed in library/_media/MANIFEST.md).
+
+## 2026-12-06: Third batch of open-source parts (Kibo UI)
+- Added all 40 Kibo UI parts (384 in the viewer). Kibo is a monorepo, so its own shared files (button, field, scroll area and others) sit in each part's stand-ins/ folder, and its shared cn helper is aliased to the viewer's own. Pinned react-icons 5.5.0 (newer versions dropped an icon Kibo uses). Installed tiptap, dnd-kit, shiki, sandpack and the other packages Kibo needs.
+- Viewer file is now about 22 MB. Next: load parts one at a time so it stays fast.

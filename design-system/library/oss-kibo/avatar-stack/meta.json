@@ -1,0 +1,12 @@
+{
+  "name": "Avatar Stack",
+  "source": "haydenbleasel/kibo (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of haydenbleasel/kibo (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "Kibo UI",
+    "avatar"
+  ],
+  "notes": "Component.tsx exactly as in the repo (packages/avatar-stack/index.tsx). Demo.tsx is the repo's own example with its import pointed at ./Component.",
+  "url": "https://github.com/haydenbleasel/kibo"
+}
