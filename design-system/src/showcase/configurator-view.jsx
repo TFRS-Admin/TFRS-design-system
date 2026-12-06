@@ -55,7 +55,7 @@ export function ConfiguratorView({ actions }) {
             </div>
           </div>
           <figure className="relative h-64 min-h-0 flex-1 overflow-hidden rounded-xl sm:h-80 lg:h-auto bg-stage text-stage-foreground shadow-card">
-            <img src={`/stage/tahoe-${view}-${paint}.webp`} alt={`2027 Chevrolet Tahoe PPV, ${view} view, ${swatches.find((s) => s[0] === paint)[1]}`} className="absolute inset-0 size-full scale-[1.3] object-contain" />
+            <img src={`${import.meta.env.BASE_URL}stage/tahoe-${view}-${paint}.webp`} alt={`2027 Chevrolet Tahoe PPV, ${view} view, ${swatches.find((s) => s[0] === paint)[1]}`} className="absolute inset-0 size-full scale-[1.3] object-contain" />
             <button type="button" className="absolute left-3 top-3 rounded-md bg-card/95 px-3 py-1.5 text-xs font-semibold text-foreground shadow-card">Lighting: red / blue · <span className="underline">Change</span></button>
             <span className="absolute right-4 top-14 hidden rounded-md sm:top-4 sm:block bg-card/95 px-3 py-1.5 text-xs font-semibold text-foreground shadow-card">2027 Chevrolet Tahoe PPV / SSV · {swatches.find((s) => s[0] === paint)[1]}</span>
           </figure>

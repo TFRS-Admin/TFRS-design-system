@@ -175,3 +175,9 @@
 - Reworked the vendor profile around the supplier we deal with (Travis: Whelen comes through GT Distributors, call for every price). Profile is GT Distributors with "How to order", "Waiting on GT", who to call, a Price requests log and Whelen under Brands and parts. Gates green.
 - Vendor profile rebuilt from the "TFRS Vendor Profiles (from Gmail)" Drive sheet (Travis): sections follow its columns (how we order, contacts, terms to confirm, lead time, open items, payment-change warning, gaps, recent activity). Price data (discounts, dealer pricing, amounts) is admin-only; the preview has Vendor and Viewing-as switches (GT Distributors, MS Distribution, Metra). Contacts shown as placeholders. Gates green.
 - Fixed a real bug found by adding lint to the apps: CompactCheckRow in configurator-kit called a React hook conditionally. Now always called. Copied into the three apps.
+
+## 2026-12-06 Prepare repo for a 21st.dev template listing (Travis)
+- Checked 21st.dev docs: a template is a listing (name, live demo URL, cover image, description, tags), saved as a draft for moderation. No config file is needed in the repo.
+- Added `template-21st/` (listing text, step list, five 2880x1800 preview images) and `.github/workflows/pages.yml` (publishes the showcase to GitHub Pages). Configurator image path now uses the build base so it works under the Pages sub-path.
+- Verified: `vite build` of the showcase passes with the Pages base; served locally and captured all five screenshots with no page errors. Not verified: the Pages deploy itself (needs Travis to turn Pages on), the full verify scripts (not re-run, only one image path changed).
+- Nothing submitted to 21st.dev. Tier 2 (CI change), needs Travis's approval.
