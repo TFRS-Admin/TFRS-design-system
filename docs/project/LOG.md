@@ -346,3 +346,6 @@ Added 39 Tremor components (Apache-2.0), each with the repo's own Storybook exam
 
 ## 2026-12-06: Dice UI (83 parts)
 Added 83 Dice UI parts (MIT, Radix version) with the repo's own examples. Dice UI marks its parts with cn-* style hooks that its own build expands; library/_shared/diceui-style.js does the same expansion in the browser (from its style-new-york.css). Installed @base-ui/utils, the @diceui packages and @videojs/react. Smoke test: 1640 parts, only the known Cult UI gradient fails.
+
+## 2026-12-06: HyperUI (660 examples) and dialog fix
+Added all 660 HyperUI examples (MIT): each is the repo's own HTML file, shown in an isolated frame with the repo's own stylesheet so it cannot affect the rest of the library. Fixed four Shadcn UI Blocks parts (invite-member 1 and 2, login 05, signup 05) whose examples open a dialog on load and covered the whole library page; their helper dialog file now starts closed. Smoke test: 3273 cards, only the known Cult UI gradient fails.
