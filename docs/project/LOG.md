@@ -208,3 +208,8 @@
 **What happened (plain English):** Downloaded three more 21st.dev components by hand with the connector: Dashboard with Collapsible Sidebar, Hover Reveal Cards, Notched Project Card. All need only lucide-react, which is already installed. In the dashboard I replaced random prices with fixed ones and merged repeated tiles into one helper; behavior is the same.
 **Verification:** `npm run check:library` passes (7 parts); viewer built and opened in a browser; dashboard and sidebar render; card photos did not load in the test browser (21st's image links are blocked there), so photo look is unchecked. Not checked: dark mode, phone size.
 **Follow-ups:** About 40 bookmarks remain; those needing new packages wait on Travis's OK.
+
+## 2026-12-06 Installed animation and icon packages (Travis: "I already gave you my okay")
+**By:** claude session   **Tasks:** T-021   **PR:** #7   **Tier:** 2 (dependency change; Travis approved in chat)
+**What happened (plain English):** Added framer-motion, @tabler/icons-react, @remixicon/react and gsap so saved components that use them can render in the viewer. The public showcase only bundles what it imports, so its size does not change. Still not installed: base-ui, react-aria, next.
+**Verification:** `npm run check:library` passes. Not yet re-built the public showcase after the install.
