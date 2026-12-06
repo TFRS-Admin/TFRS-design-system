@@ -7,6 +7,21 @@ import { Toaster } from '@/components/ui/sonner';
 import { TooltipProvider } from '@/components/ui/tooltip';
 import { LibraryView } from './showcase/library';
 
+// React 18 has no use(); some parts (written for React 19) call it with a promise or a context. This stand-in covers both.
+if (!React.use) {
+  const settled = new WeakMap();
+  React.use = (x) => {
+    if (x && typeof x.then === 'function') {
+      const s = settled.get(x);
+      if (s) { if (s.error) throw s.error; return s.value; }
+      const rec = {}; settled.set(x, rec);
+      x.then((v) => { rec.value = v; rec.done = true; }, (e) => { rec.error = e; rec.done = true; });
+      throw x;
+    }
+    return React.useContext(x);
+  };
+}
+
 // Anything saved as library/<source>/<name>/{meta.json, preview.jsx} and systems/<name>/system.json shows up here on the next build.
 const previews = import.meta.glob('../library/*/*/preview.jsx');
 const metas = import.meta.glob('../library/*/*/meta.json', { eager: true, import: 'default' });

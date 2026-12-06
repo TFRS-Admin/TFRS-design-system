@@ -1,0 +1,16 @@
+{
+  "name": "Footer 06",
+  "source": "akash3444/shadcn-ui-blocks (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of akash3444/shadcn-ui-blocks (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "shadcn-ui-blocks",
+    "footer"
+  ],
+  "notes": "Component.tsx is the block's own entry file exactly (components/footer.tsx); A simple footer block. Uses next/image, next/link or next/navigation, so plain stand-ins sit in its stand-ins/ folder (see library/STAND-INS.md). Uses icons (Dribbble, Github, Twitter) that the current lucide-react dropped, so a stand-in points lucide-react at the older 0.468 release (installed as lucide-react-legacy).",
+  "url": "https://github.com/akash3444/shadcn-ui-blocks",
+  "standInImports": [
+    "lucide-react-legacy",
+    "next"
+  ]
+}
