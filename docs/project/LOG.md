@@ -272,3 +272,6 @@
 
 ## 2026-12-06 — Library rounds 19-20: Reading Morph Card, File Viewer (as downloaded)
 - Added `21st-kedhareswer/reading-morph-card` unchanged (needs internet for its pictures and font) and `21st-bankkroll/file-viewer` unchanged. File Viewer needed two more common packages (`next-themes`, `react-resizable-panels`, installed) plus a standard shadcn `resizable` stand-in beside it. The author ships the colour-highlighting line switched off, so code shows plain; noted in meta. The part-checker now lets a part list import lines that only appear inside sample text (`sampleTextImports`). 37 saved parts. Clicking a file in the viewer worked, no page errors.
+
+## 2026-12-06 — Library round 21: Dashboard Shell (as downloaded)
+- Added `21st-isaiahbjork/app-dashboard-shell` unchanged. Its download left out one helper file (buttons, drawer, colours, avatar and small hooks); a stand-in sits in `app-dashboard-shell-utils/` and its colours are a best guess. The viewer gained the container-queries Tailwind plugin and one font name. 38 saved parts, no page errors on load. Travis confirmed every bookmark is intentional (ideas to remake, and food parts for a client site); nothing in the library is labelled low value.

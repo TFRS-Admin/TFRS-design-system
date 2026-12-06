@@ -28,6 +28,7 @@ module.exports = {
       borderRadius: { lg: 'calc(var(--radius) + 2px)', md: 'var(--radius)', sm: 'calc(var(--radius) - 2px)' },
       height: { control: 'var(--control-height)', 'control-sm': 'var(--control-height-sm)', row: 'var(--row-height)', 'row-compact': 'var(--row-height-compact)' },
       fontFamily: {
+        ...compat.fontFamily,
         sans: ['Archivo', 'ui-sans-serif', 'system-ui', 'sans-serif'],
         display: ['"Archivo Narrow"', 'Archivo', 'ui-sans-serif', 'sans-serif'],
         serif: ['Vollkorn', 'Georgia', 'serif'],
@@ -49,5 +50,5 @@ module.exports = {
       animation: { 'accordion-down': 'accordion-down 0.2s ease-out', 'accordion-up': 'accordion-up 0.2s ease-out', marquee: 'marquee var(--marquee-duration, 40s) linear infinite' },
     },
   },
-  plugins: [require('tailwindcss-animate')],
+  plugins: [require('tailwindcss-animate'), require('@tailwindcss/container-queries')],
 };
