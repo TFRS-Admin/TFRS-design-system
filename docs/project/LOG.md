@@ -242,3 +242,6 @@
 ## 2026-12-06 — Library round 8: Booking Split, Notification Popover
 - Added `21st-olewandowski1/booking-split` and `21st-ruixen.ui/notification-inbox-popover`, both rewritten onto the repo's own Field, Select, RadioGroup, Popover, Tabs, Badge and Button. 25 saved parts.
 - Checked: `check:library` passes, viewer builds, opened the notification popup in a headless browser with no page errors. Booking Split built and loaded without errors but I did not look at it closely.
+
+## 2026-12-06 — Packages for unchanged imports
+- Installed `@base-ui/react`, `react-aria-components` and `motion` (viewer dependencies, Travis's package OK) so downloaded parts that use them can be saved unchanged instead of rewritten.
