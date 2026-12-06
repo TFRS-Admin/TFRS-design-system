@@ -1,0 +1,15 @@
+{
+  "name": "Showcase Blocks Features Featuresgrid",
+  "source": "Ansub/SyntaxUI (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of Ansub/SyntaxUI (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "syntaxui",
+    "src"
+  ],
+  "notes": "Component.tsx is the repo's own file exactly (src/showcase/blocks/features/FeaturesGrid.tsx). Uses icons (Facebook) that the current lucide-react dropped, so a stand-in points lucide-react at the older 0.468 release (installed as lucide-react-legacy).",
+  "url": "https://github.com/Ansub/SyntaxUI",
+  "standInImports": [
+    "lucide-react-legacy"
+  ]
+}
