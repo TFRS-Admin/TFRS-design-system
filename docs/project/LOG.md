@@ -299,3 +299,8 @@
 - Read every LICENSE file for the 88 repos on Travis's list: 86 MIT, Apache-2.0 or ISC; 2 parked (tauri-ui, gluestack-ui have no LICENSE file). Trimmed GPL and CC BY-NC sub-folders from two kits.
 - Untouched copies pushed to private repo TFRS-Admin/dsg-library-sources (branch claude/project-thread-izsd56). Index and licence record: design-system/library/OSS-SOURCES.md.
 - Next: curated first batch of parts from the major kits into the viewer.
+
+## 2026-12-06: First batch of open-source parts in the viewer
+- 7 Magic UI parts (marquee, shimmer button, animated list, number ticker, terminal, orbiting circles, border beam) and all 121 Kokonut UI parts added under design-system/library/oss-*. Component files are exactly as in the repos; each is its own example or uses the repo's own example.
+- Stand-ins now also cover next/link, next/navigation and @/hooks/*; author-supplied helper files (drawer, dropdown menu, textarea hook) sit in the part's stand-ins/ folder. Magic UI's animation CSS is in library/_shared/magicui.css.
+- Installed vaul. Check passes, viewer builds, no page errors.
