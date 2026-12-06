@@ -319,3 +319,4 @@
 
 ## 2026-12-06: Fancy parts
 - Added all 45 Fancy parts (632 in the viewer). Components untouched; each uses the repo's own example. Installed lenis, lodash, matter-js, svg-path-commander and uuid; next/image has a plain stand-in. Viewer builds; only the known Kibo gantt date error remains.
+- Fixed the public demo deploy: its install step (npm ci) failed because the lock file was out of step after installing kit packages. Added design-system/.npmrc (legacy-peer-deps) and refreshed the lock file.
