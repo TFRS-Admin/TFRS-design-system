@@ -1,0 +1,19 @@
+{
+  "name": "Team 05",
+  "source": "akash3444/shadcn-ui-blocks (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of akash3444/shadcn-ui-blocks (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "shadcn-ui-blocks",
+    "team"
+  ],
+  "notes": "Component.tsx is the block's own entry file exactly (components/team.tsx); A simple team block. Author's own helper files kept in stand-ins/. Uses icons (DribbbleIcon, TwitchIcon, TwitterIcon) that the current lucide-react dropped, so a stand-in points lucide-react at the older 0.468 release (installed as lucide-react-legacy).",
+  "url": "https://github.com/akash3444/shadcn-ui-blocks",
+  "standInImports": [
+    "@/components/logos",
+    "@/components/magicui",
+    "@/registry",
+    "lucide-react-legacy",
+    "next"
+  ]
+}

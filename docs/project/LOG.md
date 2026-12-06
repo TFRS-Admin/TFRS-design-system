@@ -328,3 +328,6 @@
 - Added all 24 Easy UI and 231 Smooth UI parts (933 in the viewer). Smooth UI is a monorepo, so its own shared files sit in each part's stand-ins/ folder; relative imports and a few extra package names are now resolved from there too. Parts that need props and have no repo example got a small example written for the viewer (marked in their notes).
 - Found and fixed a real problem: the faker package (fake data in five Kibo examples) was too new and threw an error on load, which blanked the whole library page. Pinned @faker-js/faker 10.3.0. Also added a plain fix for one Fancy part that calls require, and an older lucide-react (installed as lucide-react-legacy) for parts that use icons the new one dropped.
 - Smoke test: opened all 933 saved parts in a real browser; every one shows except one Cult UI part whose example file is missing from the repo.
+
+## 2026-12-06: 169 blocks, entry files untouched; also a React 18 stand-in for use().
+- Added all 169 Shadcn UI Blocks (1102 parts in the viewer). Each block's entry file is untouched and its own helper files sit in stand-ins/. Added a small React 18 stand-in for use() (some parts are written for React 19) and older lucide icons for parts that use brand icons. All 1102 parts open in a real browser except one Cult UI part whose example file is missing.
