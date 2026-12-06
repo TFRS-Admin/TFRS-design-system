@@ -238,3 +238,7 @@
 ## 2026-12-06 — Library round 7: Filter Token Bar, Spin Ring Stats
 - Added `21st-laziekiki/filter-token-bar` and `21st-systra-tools/spin-ring-stats` (framer-motion and lucide only). 23 saved parts.
 - Checked: `check:library` passes, viewer builds, no page errors in a headless browser. Photos and web fonts could not load in the sandbox. Dark mode and phone widths not checked.
+
+## 2026-12-06 — Library round 8: Booking Split, Notification Popover
+- Added `21st-olewandowski1/booking-split` and `21st-ruixen.ui/notification-inbox-popover`, both rewritten onto the repo's own Field, Select, RadioGroup, Popover, Tabs, Badge and Button. 25 saved parts.
+- Checked: `check:library` passes, viewer builds, opened the notification popup in a headless browser with no page errors. Booking Split built and loaded without errors but I did not look at it closely.
