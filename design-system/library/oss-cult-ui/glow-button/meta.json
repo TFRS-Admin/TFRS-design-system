@@ -1,0 +1,12 @@
+{
+  "name": "Glow Button",
+  "source": "nolly-studio/cult-ui (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of nolly-studio/cult-ui (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "Cult UI",
+    "glow"
+  ],
+  "notes": "Component.tsx exactly as in the repo.  The repo has no example for this part, so Demo.tsx is a small one written for the viewer.",
+  "url": "https://github.com/nolly-studio/cult-ui"
+}

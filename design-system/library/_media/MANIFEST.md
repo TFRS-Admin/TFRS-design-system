@@ -29,3 +29,7 @@ Not picture-dependent: all other parts draw their own graphics or use plain colo
 ## Open point
 
 I cannot download pictures from this session (the network blocks image sites), so no photos are saved yet and the swap step is not built. To finish: either upload a zip of chosen photos named as above, or I search and list candidate pages for you to pick from, and you save the files. Then I wire `map.json` and rebuild.
+
+## Open-source parts that point at pictures in their own repo (added 2026-12-06)
+
+Some Motion Primitives, Cult UI and Kokonut UI examples load pictures from their repo's `public/` folder (about 44 distinct picture paths, for example cutout-card, dither-image, feature-carousel, onboarding, shift-card, mac-screen). The pictures are in the private `dsg-library-sources` copies but are not bundled into the viewer, so those spots show empty. Same plan as the table above: map each slot to a licence-clean stock photo of the same shape. Parts affected: apple-pro-display-xdr, cutout-card, dither-image, expandable-screen, feature-carousel, feature-sticky-section, floating-panel, mac-screen, minimal-card, onboarding, popover, shift-card.

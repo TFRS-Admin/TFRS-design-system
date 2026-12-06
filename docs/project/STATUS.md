@@ -19,7 +19,7 @@ The design system (colors, type, 55 component files, a showcase) is imported und
 - **Preview link:** https://claude.ai/artifact/QmwGoEk5wrEtCghcLtdN4x (showcase, version 6)
 
 ## In progress
-- T-022 Open-source list: source copies done; first batch of parts (Magic UI 7, Kokonut UI 121) in the viewer. Next: motion-primitives, cult-ui, fancy, uilayouts, tablecn, kibo.
+- T-022 Open-source list: source copies done; parts in the viewer so far: Magic UI 7, Kokonut UI 121, Motion Primitives 33, Cult UI 141. Next: fancy, uilayouts, tablecn, kibo, the rest.
 - Resume here: T-022 part 2 (pick and import parts from magicui, cult-ui, motion-primitives, kokonutui, fancy, uilayouts, tablecn, kibo).
 
 ## Blocked or waiting
