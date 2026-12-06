@@ -8,5 +8,9 @@
     "buy-me-coffee"
   ],
   "notes": "Component.tsx exactly as in the repo (apps/ui-layout/registry/components/buy-me-coffee.tsx); it is its own demo.",
-  "url": "https://github.com/ui-layouts/uilayouts"
+  "url": "https://github.com/ui-layouts/uilayouts",
+  "catalog": {
+    "category": "commerce",
+    "slot": "checkout"
+  }
 }

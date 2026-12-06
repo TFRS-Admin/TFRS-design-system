@@ -1,0 +1,18 @@
+{
+  "id": "tfrs-ops-hub",
+  "name": "TFRS ops hub kit",
+  "app": "base44",
+  "appRepo": "TFRS-Admin/tfrs-ops-hub",
+  "system": "tfrs",
+  "for": "The TFRS ops hub (vendors, catalog, orders, approvals) built in Base44.",
+  "packs": ["tfrs-ops-dashboard"],
+  "systemParts": "The TFRS design system v2 parts come first: app shell v2, DataTable, StatusBadge, PageHeader, board, quote lines, sign-in (design-system/src/components, listed in design-system/DESIGN-COMPONENTS.md).",
+  "templates": ["design-system/src/components/tfrs/templates.jsx"],
+  "steps": [
+    "Install the TFRS design system into the app with design-system/scripts/install-into-app.sh (the v2 recipe; it brings the tokens, so theme.css is already covered).",
+    "Build each screen from the page templates (ListPage, RecordPage, BoardPage) and the system's own parts.",
+    "For anything the system does not have, take the pick from the TFRS ops dashboard pack, copied in by library/AGENT-GUIDE.md step 3.",
+    "Packages the pack needs that Base44 does not have are listed in packs/tfrs-ops-dashboard/README.md. Ask the owner once, naming them; only install what the screens being built actually use.",
+    "Still missing? Write a gap note in this repo (tfrs-component-intake), never a look-alike in the app."
+  ]
+}

@@ -8,5 +8,9 @@
     "blocks"
   ],
   "notes": "Component.tsx exactly as in the repo. Demo.tsx is the repo's own example with its import pointed at ./Component. Author's own helper files kept in stand-ins/: @/utils/demo-images.",
-  "url": "https://github.com/danielpetho/fancy"
+  "url": "https://github.com/danielpetho/fancy",
+  "catalog": {
+    "category": "motion",
+    "slot": "transition"
+  }
 }

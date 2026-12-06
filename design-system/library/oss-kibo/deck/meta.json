@@ -11,5 +11,9 @@
   "url": "https://github.com/haydenbleasel/kibo",
   "standInImports": [
     "next"
-  ]
+  ],
+  "catalog": {
+    "category": "data",
+    "slot": "card"
+  }
 }

@@ -11,5 +11,9 @@
   "url": "https://github.com/themesberg/flowbite-react/blob/main/apps/storybook/src/FloatingLabel.stories.tsx",
   "standInImports": [
     "@storybook/react-vite"
-  ]
+  ],
+  "catalog": {
+    "category": "forms",
+    "slot": "input"
+  }
 }

@@ -260,7 +260,7 @@ function FullScreen({ e, onClose }) {
 }
 
 /* saved: [{ source, folder, meta, Preview }] from the library/ folder; systems: [{ id, ...system.json }] */
-export function LibraryView({ actions, saved = [], systems = [] }) {
+export function LibraryView({ actions, saved = [], systems = [], packs = [] }) {
   const [q, setQ] = React.useState('');
   const [tab, setTab] = React.useState('built-in');
   const [group, setGroup] = React.useState('All');
@@ -280,7 +280,9 @@ export function LibraryView({ actions, saved = [], systems = [] }) {
   const tagCounts = savedEntries.flatMap((e) => e.tagList).reduce((m, t) => ({ ...m, [t]: (m[t] || 0) + 1 }), {});
   const allTags = Object.keys(tagCounts).filter((t) => tagCounts[t] >= 2).sort((a, b) => tagCounts[b] - tagCounts[a] || a.localeCompare(b));
   const savedList = savedEntries.filter((e) => (src === 'All' || e.source === src) && (tag === 'All' || e.tagList.includes(tag)) && (!q || has(e, e.tags)));
-  const tabs = [['built-in', `TFRS parts (${ENTRIES.length})`], ...(saved.length || systems.length ? [['saved', `Saved library (${saved.length})`], ['systems', `Design systems (${systems.length})`]] : [])];
+  const tabs = [['built-in', `TFRS parts (${ENTRIES.length})`], ...(saved.length || systems.length ? [['saved', `Saved library (${saved.length})`], ...(packs.length ? [['packs', `Packs (${packs.length})`]] : []), ['systems', `Design systems (${systems.length})`]] : [])];
+  const savedById = Object.fromEntries(savedEntries.map((e) => [`${e.source}/${e.path.split('/')[2]}`, e]));
+  const packList = packs.filter((pk) => !q || `${pk.name} ${pk.for} ${(pk.slots || []).map((sl) => `${sl.role} ${sl.pick || ''}`).join(' ')}`.toLowerCase().includes(q.toLowerCase()));
   return (
     <div className="min-h-screen bg-background">
       <header className="sticky top-0 z-30 border-b bg-background/95 backdrop-blur">
@@ -310,6 +312,31 @@ export function LibraryView({ actions, saved = [], systems = [] }) {
             </div>
             <div role="group" aria-label="Filter by kind" className="flex flex-wrap gap-1.5">{['All', ...allTags].map((t) => <Button key={t} size="sm" variant={tag === t ? 'default' : 'outline'} aria-pressed={tag === t} onClick={() => setTag(t)}>{t}{t !== 'All' && <span className="ml-1 text-muted-foreground">{tagCounts[t]}</span>}</Button>)}</div>
             {savedList.length === 0 ? <EmptyState icon={<Boxes />} title="Nothing matches" description="Try another kind or clear the search." /> : <div className="grid gap-4 md:grid-cols-2">{savedList.map((e) => <SavedCard key={e.id} e={e} layout={layout} onOpen={setOpen} />)}</div>}
+            {open && <FullScreen e={open} onClose={() => setOpen(null)} />}
+          </>
+        )}
+        {tab === 'packs' && (
+          <>
+            <p className="text-sm text-muted-foreground">Each pack is a set of parts picked to work together for one kind of job. Use the Colors switch at the top to see a pack in its design system's colors. Rules and alternates: <code className="font-mono text-xs">design-system/packs/&lt;pack&gt;/README.md</code>.</p>
+            {packList.length === 0 ? <EmptyState icon={<Boxes />} title="No pack matches" description="Clear the search." /> : packList.map((pk) => (
+              <section key={pk.id} aria-labelledby={`pk-${pk.id}`} className="grid gap-4">
+                <div className="grid gap-1">
+                  <div className="flex flex-wrap items-center gap-2"><h2 id={`pk-${pk.id}`} className="type-h1">{pk.name}</h2><Badge variant="neutral">{`System: ${pk.system}`}</Badge><Badge variant="neutral">{`${(pk.slots || []).length} slots`}</Badge></div>
+                  <p className="text-sm text-muted-foreground">{pk.for}</p>
+                </div>
+                <div className="grid gap-4 md:grid-cols-2">
+                  {(pk.slots || []).map((sl) => {
+                    const e = sl.pick && savedById[sl.pick];
+                    return (
+                      <div key={sl.role} className={cn('grid content-start gap-1.5', e?.wide && 'md:col-span-2')}>
+                        <p className="text-sm font-medium">{sl.role}{sl.alternates?.length ? <span className="font-normal text-muted-foreground">{` · ${sl.alternates.length} alternate${sl.alternates.length > 1 ? 's' : ''}`}</span> : null}</p>
+                        {e ? <SavedCard e={e} layout="stacked" onOpen={setOpen} /> : <Card><CardHeader><CardTitle as="h3" className="text-base">Nothing saved for this yet</CardTitle><CardDescription>{sl.gap || 'No pick.'}</CardDescription></CardHeader></Card>}
+                      </div>
+                    );
+                  })}
+                </div>
+              </section>
+            ))}
             {open && <FullScreen e={open} onClose={() => setOpen(null)} />}
           </>
         )}

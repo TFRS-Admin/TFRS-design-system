@@ -8,5 +8,9 @@
     "create-new"
   ],
   "notes": "Component.tsx exactly as in the repo (components/easyui/create-new.tsx); it is its own demo.",
-  "url": "https://github.com/DarkInventor/easy-ui"
+  "url": "https://github.com/DarkInventor/easy-ui",
+  "catalog": {
+    "category": "navigation",
+    "slot": "menu"
+  }
 }

@@ -8,5 +8,9 @@
     "sliding"
   ],
   "notes": "Component.tsx exactly as in the repo. Demo.tsx is the repo's own basic example with its import pointed at ./Component.",
-  "url": "https://github.com/ibelick/motion-primitives"
+  "url": "https://github.com/ibelick/motion-primitives",
+  "catalog": {
+    "category": "text-effects",
+    "slot": "text-effect"
+  }
 }

@@ -8,5 +8,9 @@
     "reel"
   ],
   "notes": "Component.tsx exactly as in the repo (packages/reel/index.tsx). Demo.tsx is the repo's own example with its import pointed at ./Component.",
-  "url": "https://github.com/haydenbleasel/kibo"
+  "url": "https://github.com/haydenbleasel/kibo",
+  "catalog": {
+    "category": "media",
+    "slot": "video"
+  }
 }

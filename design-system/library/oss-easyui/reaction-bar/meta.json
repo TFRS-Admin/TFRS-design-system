@@ -11,5 +11,9 @@
   "url": "https://github.com/DarkInventor/easy-ui",
   "standInImports": [
     "next"
-  ]
+  ],
+  "catalog": {
+    "category": "buttons",
+    "slot": "button"
+  }
 }

@@ -1,0 +1,58 @@
+name: Update library catalog
+
+# Rebuilds design-system/library/catalog/ on every PR that touches the library and saves the result to that PR,
+# so the catalog never falls behind and nobody has to remember to run `npm run catalog`. It never blocks a PR:
+# parts it cannot place are listed under "Not yet placed" (library/catalog/other.md) for an agent to sort later.
+
+on:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - 'design-system/library/**'
+      - 'design-system/scripts/build-catalog.mjs'
+      - 'design-system/packs/**'
+      - 'design-system/kits/**'
+      - 'design-system/scripts/packs.mjs'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-catalog-${{ github.head_ref }}
+  cancel-in-progress: true
+
+jobs:
+  update:
+    # Only for branches in this repo (a fork's branch cannot be written to).
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the PR branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref }}
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Rebuild the catalog
+        run: node design-system/scripts/build-catalog.mjs
+
+      - name: Rebuild the pack and kit summaries
+        # A pack problem (say, a part it names was removed) is printed here but does not block the PR.
+        run: node design-system/scripts/packs.mjs || echo "::warning::A pack or kit needs attention, see the log above."
+
+      - name: Save it to the PR if it changed
+        run: |
+          git add design-system/library/catalog design-system/library/TAXONOMY.md design-system/packs design-system/kits
+          if git diff --cached --quiet; then
+            echo "Catalog already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update library catalog (automatic)"
+          git push

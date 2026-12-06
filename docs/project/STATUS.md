@@ -1,6 +1,6 @@
 # Status
 
-**Last updated:** 2026-12-06 by claude session (component library page)
+**Last updated:** 2026-12-06 by claude session (library catalog built)
 **Project:** TFRS design system
 **Active plan:** P-002 (Stage 0: design system V2; P-001 still has T-003 open)
 **Phase:** Building (import merged)
@@ -19,6 +19,7 @@ The design system (colors, type, 55 component files, a showcase) is imported und
 - **Preview link:** https://claude.ai/artifact/QmwGoEk5wrEtCghcLtdN4x (showcase, version 6)
 
 ## In progress
+- P-003 library catalog: catalog built (T-023 to T-025), agent guide done (T-027), picker skill merged in tfrs-ai-os (#7), color switch done (T-029). The catalog rebuilds itself on every library PR (update-catalog workflow). Packs and kits done (T-030 to T-032): design-system/packs/README.md and kits/README.md. Plan P-003 is complete except republishing the viewer artifact.
 - T-022 Open-source list: source copies done; parts in the viewer so far: Magic UI 7, Kokonut UI 121, Motion Primitives 33, Cult UI 141, Kibo UI 40. Next: load parts lazily (file is 22 MB), then fancy, uilayouts, tablecn, the rest.
 - Resume here: T-022 part 2 (next kits: HyperUI, Flowbite, HeroUI and the rest of the list; tablecn needs its own newer table package). Done so far: Magic UI, Cult UI, Motion Primitives, Kokonut UI, Kibo, UI Layouts, Fancy, Eldora UI, Easy UI, Smooth UI, Shadcn UI Blocks, Tailark, Launch UI, Shadcn UI Expansions, Prompt Kit, Syntax UI, Intent UI, Tremor, Dice UI, HyperUI, TailGrids, Meraki UI, daisyUI, Flowbite React, HeroUI (3298 parts).
 

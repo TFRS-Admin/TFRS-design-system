@@ -13,5 +13,9 @@
     "@/registry",
     "@/components/logos",
     "@/components/magicui"
-  ]
+  ],
+  "catalog": {
+    "category": "pages",
+    "slot": "onboarding"
+  }
 }

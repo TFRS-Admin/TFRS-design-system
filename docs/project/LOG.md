@@ -16,6 +16,83 @@
 **Session notes:** [did it run long or get compacted? anything tried that failed twice?]
 ```
 
+
+
+
+
+
+## 2026-12-06 — Packs, kits and the Packs tab (T-030 to T-032)
+**By:** claude session   **Tasks:** T-030, T-031, T-032   **PR:** this branch   **Tier:** 1 (catalog data, viewer, docs; the workflow edit only adds the pack rebuild to the step Travis approved in #29)
+**Skills used:** agent-skills:incremental-implementation, tfrs-core:tfrs-design-system
+**What happened (plain English):** Five packs of parts that work together (one pick and alternates per slot, one family rule each: color system, Base44 fit, headless library) and two kits (TFRS ops hub, restaurant client) that tie a design system, packs, templates and steps to one app. npm run packs checks them against the catalog and writes a readable summary per pack and kit. The viewer has a Packs tab. The auto-update workflow now also refreshes pack and kit summaries. Fixed the catalog missing imports written over several lines (motion parts were showing no packages); Base44 ratings now: ready 666, swap 379, packages 325, adapt 376, convert 1,479.
+**Verification:** check:packs passes on the real packs and failed as expected on a pack naming a part that does not exist; the first run also caught 6 real rule breaks (fixed). check:catalog and check:library pass. Viewer build and Packs tab: see the next entry or PR.
+**Rollback target:** not applicable
+**Decisions:** Packs list "import swaps" (motion to framer-motion) separately from packages to install.
+**Follow-ups / needs owner:** gaps logged in ds-gap-list.md (food menu, map, shadcn stat card). check-library.mjs has the same one-line import pattern; it may miss packages imported over several lines.
+**Session notes:** none
+
+---
+
+## 2026-12-06 — Color switch: theme files and viewer switch (T-029)
+**By:** claude session   **Tasks:** T-029   **PR:** this branch   **Tier:** 1 (viewer and docs)
+**Skills used:** design-how-token-mapping, tfrs-core:tfrs-design-system
+**What happened (plain English):** Each design system now has a theme.css with the shared color names (systems/tfrs from the approved tokens, systems/neutral from shadcn's default for client work). An app pastes it into its index.css. The private viewer has a Colors switch that re-colors every theme-ready part (and the viewer itself) in the chosen system, in light and dark.
+**Verification:** Built the multi-file viewer (2 min 44 s) and drove it with Playwright: switch found, --primary goes from TFRS navy (213.6 42.4% 11.6%) to neutral (0 0% 9%), 0 page errors; screenshots of Pricing 04 in both systems looked right. NOT checked: every part; daisyUI and HTML parts use their own frames and themes, so the switch does not change them.
+**Rollback target:** not applicable
+**Decisions:** theme.css files are plain :root/.dark (app-ready); the viewer scopes them itself.
+**Follow-ups / needs owner:** republish the viewer artifact after the packs land (one republish).
+**Session notes:** none
+
+---
+
+## 2026-12-06 — Catalog check in CI (T-026)
+**By:** claude session   **Tasks:** T-026   **PR:** this branch   **Tier:** 2 (CI change)
+**Skills used:** agent-skills:ci-cd-and-automation
+**What happened (plain English):** Travis turned down a blocking check (and leaving it manual), and approved an automatic update instead: a new workflow (update-catalog.yml) rebuilds the catalog on every PR that touches the library and saves it to that PR. It never blocks; parts it cannot place show under "Not yet placed" for an agent to sort. `--check` no longer fails on unplaced parts.
+**Verification:** Ran the same command locally on main: passes; with a test part that has no category it fails with a plain message (logged under T-024).
+**Rollback target:** not applicable
+**Decisions:** none
+**Follow-ups / needs owner:** none (Travis approved the auto-update on the decision card, 2026-12-06 10:23 CT).
+**Session notes:** Library import PRs from other threads must run npm run catalog once this merges.
+
+---
+
+## 2026-12-06 — Agent picking guide and part finder (T-027)
+**By:** claude session   **Tasks:** T-027   **PR:** #28   **Tier:** 1
+**Skills used:** agent-skills:documentation-and-adrs, agent-skills:context-engineering
+**What happened (plain English):** Wrote design-system/library/AGENT-GUIDE.md (find, choose, copy in, packages, gaps, keep the catalog right) and `npm run find` (filters the catalog by slot, app, colors, motion, text; best fit first). A fresh agent with only the guide picked a part and an alternate for 5 briefs (restaurant hero, ops data table, agency pricing, AI chat input, TFRS stat cards); all picks were licence-cleared and rated ready for Base44.
+**Verification:** Test agent run once; it reported 7 gaps, all fixed: --limit and a "more" line, --long shows notes, fixed colors and folder, prompt-kit parts now land in chat (kit name was stripped from part names), marketing stats sections from section kits moved out of the dashboard stat slot, "cn" no longer counted as a package, tie-break and stand-ins explained. check:catalog passes after the rebuild. NOT checked: a second test run after the fixes.
+**Rollback target:** not applicable
+**Decisions:** none
+**Follow-ups / needs owner:** none
+**Session notes:** none
+
+---
+
+## 2026-12-06 — Library catalog built (T-023 to T-025, T-026 script)
+**By:** claude session   **Tasks:** T-023, T-024, T-025, T-026   **PR:** this branch   **Tier:** 1
+**Skills used:** agent-skills:incremental-implementation, tfrs-core:tfrs-component-intake
+**What happened (plain English):** Every part in the library now has a category, a slot and fit facts in one generated catalog (design-system/library/catalog/: catalog.json plus one table per category). Categories and slots live in library/taxonomy.json; TAXONOMY.md is generated from it. Each part also gets a Base44 rating (ready, one-line swap, needs packages, needs adapting, plain HTML to convert) from library/targets/base44.json, built from Base44's own list of installed packages. No part code was changed; 123 meta.json files gained a "catalog" block where the name did not say what the part is.
+**Verification:** npm run catalog (3,225 parts, 0 unplaced); npm run check:catalog passes, and fails as expected with a test part that has no category (also reports stale files); npm run check:library passes. Hand spot-check of 20 parts' fit facts against their code: color names and fixed colors right in all 20 after one fix (daisyUI parts follow the daisyUI theme even without color classes). NOT checked: Base44 ratings inside a real Base44 app; CI does not run check:catalog yet (separate Tier 2 PR).
+**Rollback target:** not applicable
+**Decisions:** Catalog files live in library/catalog/ (one file per category so agents read only what they need), not a single CATALOG.md.
+**Follow-ups / needs owner:** approve the small CI PR that adds the catalog check.
+**Session notes:** Another thread imports kits in parallel; new parts need npm run catalog before merge.
+
+---
+
+## 2026-12-06 — Spec for the library catalog, picking guide, packs and kits (P-003)
+**By:** claude session   **Tasks:** T-023 to T-032 (planned)   **PR:** draft, this branch   **Tier:** 1 (docs only)
+**Skills used:** agent-skills:spec-driven-development (Phase 0 capability map, then the spec), planning-and-task-breakdown
+**What happened (plain English):** Travis asked for the library to be indexed and catalogued so coding agents know how to pick and use parts, plus packs and kits of parts that fit together. Wrote SPEC-library-catalog.md (taxonomy, catalog, agent guide, theme bridge, packs, kits; registry later), plan P-003 and tasks T-023 to T-032. No code yet.
+**Verification:** Profiled the library first: 1,557 parts, 52 sources; 849 use the shared shadcn color names (theme-ready), 522 import a motion library; most common tags are source names, not part types. NOT checked: anything built, since nothing is built yet.
+**Rollback target:** not applicable
+**Decisions:** none until Travis answers the spec's open questions
+**Follow-ups / needs owner:** Travis's yes on the spec and plan
+**Session notes:** none
+
+---
+
 ## 2026-12-03 — Board, quote lines, sign-in and configurator kit (T-008, T-009)
 **By:** claude session   **Tasks:** T-008, T-009   **PR:** #4   **Tier:** 2 (shared design system)
 **Skills used:** tfrs-core:tfrs-design-workflow, tfrs-core:tfrs-component-intake, agent-skills:frontend-ui-engineering
