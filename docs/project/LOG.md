@@ -20,6 +20,18 @@
 
 
 
+## 2026-12-06 — Color switch: theme files and viewer switch (T-029)
+**By:** claude session   **Tasks:** T-029   **PR:** this branch   **Tier:** 1 (viewer and docs)
+**Skills used:** design-how-token-mapping, tfrs-core:tfrs-design-system
+**What happened (plain English):** Each design system now has a theme.css with the shared color names (systems/tfrs from the approved tokens, systems/neutral from shadcn's default for client work). An app pastes it into its index.css. The private viewer has a Colors switch that re-colors every theme-ready part (and the viewer itself) in the chosen system, in light and dark.
+**Verification:** Built the multi-file viewer (2 min 44 s) and drove it with Playwright: switch found, --primary goes from TFRS navy (213.6 42.4% 11.6%) to neutral (0 0% 9%), 0 page errors; screenshots of Pricing 04 in both systems looked right. NOT checked: every part; daisyUI and HTML parts use their own frames and themes, so the switch does not change them.
+**Rollback target:** not applicable
+**Decisions:** theme.css files are plain :root/.dark (app-ready); the viewer scopes them itself.
+**Follow-ups / needs owner:** republish the viewer artifact after the packs land (one republish).
+**Session notes:** none
+
+---
+
 ## 2026-12-06 — Catalog check in CI (T-026)
 **By:** claude session   **Tasks:** T-026   **PR:** this branch   **Tier:** 2 (CI change)
 **Skills used:** agent-skills:ci-cd-and-automation
