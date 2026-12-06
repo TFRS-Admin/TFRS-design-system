@@ -438,3 +438,9 @@ Added 60 TailGrids components with all their documentation examples, and 228 Mer
 
 ## 2026-12-06: HeroUI imported
 73 HeroUI v3 components (709 of the repo's own demo files, untouched). HeroUI needs React 19 and Tailwind 4, so a separate sandbox build (design-system/sandbox) shows them in isolated frames; check-library accepts the sandbox's packages. All 73 render in a headless-browser scan.
+
+## 2026-12-06: Stock photo note
+Added library/_media/STOCK-PHOTOS.md: where the 107 private stock photos live and how an app should map them to slots. Photos stay out of this repo. The artifact viewer is being replaced by a new app, so no viewer wiring was done.
+
+## 2026-12-06: Stock photo note
+Added library/_media/STOCK-PHOTOS.md. Photos stay in the private sources repo.
