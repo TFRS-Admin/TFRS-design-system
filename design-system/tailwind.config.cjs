@@ -33,6 +33,7 @@ module.exports = {
         serif: ['Vollkorn', 'Georgia', 'serif'],
         mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
       },
+      spacing: { ...compat.spacing },
       fontSize: { '2xs': ['0.75rem', '1rem'], cell: ['0.8125rem', '1.25rem'] },
       boxShadow: {
         ...compat.boxShadow,

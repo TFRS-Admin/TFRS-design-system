@@ -218,3 +218,8 @@
 **By:** claude session   **Tasks:** T-021   **PR:** #7   **Tier:** 1 (library folder only)
 **What happened (plain English):** Downloaded Coverflow Carousel (drag-able 3D photo rack) and Filesystem Item (folder tree, plain and animated, uses the newly installed framer-motion). Reading Morph Card is long and measurement-heavy, so it is queued for its own pass.
 **Verification:** `npm run check:library` passes (9 parts); viewer builds. Not looked at in a browser this round; not checked: photo loading, dark mode.
+
+## 2026-12-06 Fourth round of downloaded components
+**By:** claude session   **Tasks:** T-021   **PR:** #7   **Tier:** 1 (library folder, names-only additions to the compat file)
+**What happened (plain English):** Added Badge, Input, Empty State, Tags Input, Combobox and Dock (15 saved parts). Extended the compat names (ink, panel, border-input, spacing names) so parts from other kits render in TFRS colors.
+**Verification:** `npm run check:library` passes; viewer builds. Not looked at in a browser this round.
