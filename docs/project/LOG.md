@@ -294,3 +294,8 @@
 - Parts with unclear licences are labelled "parked" in library/THIRD-PARTY.md for a later recreate workflow.
 - Checked the 11 bookmarked templates: 7 MIT, 3 no licence shown (parked), listed in library/TEMPLATES.md.
 - Saved the 6 MIT templates with public repos as full copies in design-system/library-templates/ (LICENSE kept). The link checker skips that folder. Settle needs the paid download.
+
+## 2026-12-06: Open-source list, source copies
+- Read every LICENSE file for the 88 repos on Travis's list: 86 MIT, Apache-2.0 or ISC; 2 parked (tauri-ui, gluestack-ui have no LICENSE file). Trimmed GPL and CC BY-NC sub-folders from two kits.
+- Untouched copies pushed to private repo TFRS-Admin/dsg-library-sources (branch claude/project-thread-izsd56). Index and licence record: design-system/library/OSS-SOURCES.md.
+- Next: curated first batch of parts from the major kits into the viewer.

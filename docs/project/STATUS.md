@@ -19,7 +19,8 @@ The design system (colors, type, 55 component files, a showcase) is imported und
 - **Preview link:** https://claude.ai/artifact/QmwGoEk5wrEtCghcLtdN4x (showcase, version 6)
 
 ## In progress
-- T-020 Component library page and T-021 private viewer (PR #7 open, waiting for Travis to look)
+- T-022 Open-source source copies: 86 repos saved in private repo TFRS-Admin/dsg-library-sources, index in design-system/library/OSS-SOURCES.md. Next: curated first batch of parts into the viewer.
+- Resume here: T-022 part 2 (pick and import parts from magicui, cult-ui, motion-primitives, kokonutui, fancy, uilayouts, tablecn, kibo).
 
 ## Blocked or waiting
 - T-003 waits on the owner approving the design-system spec
