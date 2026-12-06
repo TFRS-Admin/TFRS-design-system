@@ -46,7 +46,7 @@ Never skip a part for being unusual or "gimmicky". Every part was saved on purpo
   - import paths to the app's own (`@/lib/utils`, `@/components/ui/...`)
   - `motion/react` to `framer-motion` (same API; Base44 has framer-motion)
   - `next/link` to the app's router link, `next/image` to `img`
-  - fixed colors to the app's token classes (`bg-blue-500` to `bg-primary`), so the design system decides the colors
+  - fixed colors to the app's token classes (`bg-blue-500` to `bg-primary`), so the design system decides the colors. The app gets its colors from a system's `design-system/systems/<name>/theme.css` (TFRS, or neutral until a client has a brand); paste it into the app's `index.css`.
   - HTML parts: turn the markup into JSX (`class` to `className`, `for` to `htmlFor`, close every tag) and keep the classes
 - Not allowed: changing what the part does, its layout or its animation. If it needs that, it is a new part (see step 5).
 
