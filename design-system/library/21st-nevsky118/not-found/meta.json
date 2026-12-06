@@ -1,0 +1,15 @@
+{
+  "name": "Not Found Page",
+  "source": "21st.dev \u00b7 @nevsky118",
+  "license": "Free on 21st.dev; author's terms apply, check before client use",
+  "tags": [
+    "404",
+    "error",
+    "page",
+    "empty-state",
+    "search"
+  ],
+  "notes": "Full 404 page with a faint giant 404 behind it.",
+  "url": "https://21st.dev/community/components/nevsky118/not-found",
+  "wide": true
+}

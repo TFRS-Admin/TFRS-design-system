@@ -1,0 +1,13 @@
+{
+  "name": "Pagination",
+  "source": "21st.dev \u00b7 @preetsuthar17",
+  "license": "Free on 21st.dev; author's terms apply, check before client use",
+  "tags": [
+    "pagination",
+    "navigation",
+    "table",
+    "controls"
+  ],
+  "notes": "Page numbers with previous and next. Click a number to move. The rounded-ele corner class is the author's own and has no effect here.",
+  "url": "https://21st.dev/community/components/preetsuthar17/pagination"
+}

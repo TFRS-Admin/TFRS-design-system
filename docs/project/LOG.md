@@ -278,3 +278,6 @@
 
 ## 2026-12-06 — Library round 22: Warp Carousel, Pendulum Wipe Hero, Product Rail Gallery, Frosted Folder Lookbook (as downloaded)
 - Added four self-contained parts unchanged: `21st-louisstudios/warp-carousel`, `21st-kedhareswer/pendulum-wipe-hero`, `21st-dhxwhy/product-rail-gallery`, `21st-kedhareswer/frosted-folder-lookbook` (pictures need internet). 42 saved parts, no page errors on load.
+
+## 2026-12-06 — Library round 23: six more parts (as downloaded)
+- Added unchanged: Dropdown Navigation, What's New Changelog Timeline, File Card Collections, Not Found Page, Dual Column FAQ, Rounded Top Footer (MIT), Pagination. Dual Column FAQ's download left out three helper files; plain stand-ins sit beside it with sample question text. 49 saved parts, no page errors on load.
