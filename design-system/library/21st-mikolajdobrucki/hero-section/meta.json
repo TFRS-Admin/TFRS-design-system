@@ -1,0 +1,18 @@
+{
+  "name": "Hero Section (with app mockup)",
+  "source": "21st.dev \u00b7 @mikolajdobrucki",
+  "license": "Free on 21st.dev; author's terms apply, check before client use",
+  "tags": [
+    "hero",
+    "landing",
+    "section",
+    "mockup",
+    "glow"
+  ],
+  "notes": "Headline, badge, two buttons and a framed app screenshot with a glow. The download left out the glow part and uses next/image, so small stand-ins sit in hero-section-utils/ (mockup and icons are the author's own files). The screenshot comes from cdn.21st.dev and needs internet. The button's glow style is not in this library's Button, so it shows as the default.",
+  "url": "https://21st.dev/community/components/mikolajdobrucki/hero-section",
+  "wide": true,
+  "standInImports": [
+    "next"
+  ]
+}

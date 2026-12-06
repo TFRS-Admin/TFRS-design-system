@@ -11,7 +11,7 @@ for (const src of fs.existsSync(lib) ? fs.readdirSync(lib, { withFileTypes: true
     if (!fs.existsSync(path.join(dir, 'preview.jsx'))) problems.push(`${rel}: no preview.jsx (the file that shows the component)`);
     if (!fs.existsSync(path.join(dir, 'meta.json'))) problems.push(`${rel}: no meta.json (name, where it came from, license)`);
     else { try { const m = JSON.parse(fs.readFileSync(path.join(dir, 'meta.json'), 'utf8')); if (!m.license) problems.push(`${rel}: meta.json has no "license" (write "paid, internal use" or the open-source license)`); } catch { problems.push(`${rel}: meta.json is not valid JSON`); } }
-    let sampleOnly = []; try { sampleOnly = JSON.parse(fs.readFileSync(path.join(dir, 'meta.json'), 'utf8')).sampleTextImports || []; } catch {}
+    let sampleOnly = []; try { { const mm = JSON.parse(fs.readFileSync(path.join(dir, 'meta.json'), 'utf8')); sampleOnly = [...(mm.sampleTextImports || []), ...(mm.standInImports || [])]; } } catch {}
     for (const f of walk(dir).filter((f) => /\.(jsx?|tsx?)$/.test(f))) {
       for (const m of fs.readFileSync(f, 'utf8').matchAll(/(?:^\s*(?:import|export)\b[^'"\n;]*?\bfrom\s*|^\s*import\s*|\bimport\s*\(\s*)['"]([^'"]+)['"]/gm)) {
         const spec = m[1]; if (spec.startsWith('.') || spec.startsWith('@/')) continue;

@@ -1,0 +1,5 @@
+/* The download ships these as global utilities; scoped here so they don't change other parts. */
+.hero-section-scope .delay-100 { animation-delay: 100ms; }
+.hero-section-scope .delay-300 { animation-delay: 300ms; }
+.hero-section-scope .delay-700 { animation-delay: 700ms; }
+.hero-section-scope .delay-1000 { animation-delay: 1000ms; }

@@ -281,3 +281,6 @@
 
 ## 2026-12-06 — Library round 23: six more parts (as downloaded)
 - Added unchanged: Dropdown Navigation, What's New Changelog Timeline, File Card Collections, Not Found Page, Dual Column FAQ, Rounded Top Footer (MIT), Pagination. Dual Column FAQ's download left out three helper files; plain stand-ins sit beside it with sample question text. 49 saved parts, no page errors on load.
+
+## 2026-12-06 — Library round 24: last bookmarks (as downloaded)
+- Added unchanged: Liquid Glass Expandable Sidebar (MIT; installed `@gsap/react` and `@fontsource-variable/manrope`), Animated Bento Features, Feature Section with Hover Effects (Aceternity, check terms before client use), Hero Section. Hero Section's download left out its Glow part and uses `next/image`: small stand-ins sit in `hero-section-utils/` with aliases in the viewer config; the author's mockup and icons files are used as they came. The viewer's Tailwind gained the `appear` animations and `max-w-container` name. 53 saved parts, no page errors on load. Every bookmarked part that is a single component is now in; the full-app templates are not component parts.

@@ -10,5 +10,7 @@ module.exports = {
   fontFamily: { 'bjork-display': ['"Archivo Narrow"', 'Archivo', 'ui-sans-serif', 'sans-serif'] },
   spacing: { 'space-xs': '0.5rem', 'space-lg': '1.5rem', 'space-xl': '2rem' },
   boxShadow: { key: '0 1px 1px hsl(var(--tfrs-navy-950) / 0.08)', ink: '0 4px 10px -4px hsl(var(--tfrs-navy-950) / 0.35)' },
-  keyframes: { 'dash-march': { to: { strokeDashoffset: '-22' } }, 'rise-in': { from: { opacity: '0', transform: 'translateY(6px)' } }, 'pop-in': { from: { opacity: '0', transform: 'scale(0.6)' } } },
+  maxWidth: { container: '80rem' },
+  animation: { appear: 'appear 0.5s ease-out forwards', 'appear-zoom': 'appear-zoom 0.5s ease-out forwards' },
+  keyframes: { appear: { '0%': { opacity: '0', transform: 'translateY(10px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } }, 'appear-zoom': { '0%': { opacity: '0', transform: 'scale(0.95)' }, '100%': { opacity: '1', transform: 'scale(1)' } }, 'dash-march': { to: { strokeDashoffset: '-22' } }, 'rise-in': { from: { opacity: '0', transform: 'translateY(6px)' } }, 'pop-in': { from: { opacity: '0', transform: 'scale(0.6)' } } },
 };

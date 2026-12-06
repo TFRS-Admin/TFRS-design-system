@@ -35,6 +35,7 @@ module.exports = {
         mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
       },
       spacing: { ...compat.spacing },
+      maxWidth: { ...compat.maxWidth },
       fontSize: { '2xs': ['0.75rem', '1rem'], cell: ['0.8125rem', '1.25rem'] },
       boxShadow: {
         ...compat.boxShadow,
@@ -47,7 +48,7 @@ module.exports = {
         'accordion-up': { from: { height: 'var(--radix-accordion-content-height)' }, to: { height: '0' } },
         marquee: { from: { transform: 'translateX(0)' }, to: { transform: 'translateX(-50%)' } },
       },
-      animation: { 'accordion-down': 'accordion-down 0.2s ease-out', 'accordion-up': 'accordion-up 0.2s ease-out', marquee: 'marquee var(--marquee-duration, 40s) linear infinite' },
+      animation: { ...compat.animation, 'accordion-down': 'accordion-down 0.2s ease-out', 'accordion-up': 'accordion-up 0.2s ease-out', marquee: 'marquee var(--marquee-duration, 40s) linear infinite' },
     },
   },
   plugins: [require('tailwindcss-animate'), require('@tailwindcss/container-queries')],

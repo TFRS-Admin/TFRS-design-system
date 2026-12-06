@@ -20,6 +20,11 @@ export default defineConfig({
     { find: '@/components/ui/approval-queue-utils', replacement: path.resolve(__dirname, 'library/21st-my/approval-queue/approval-queue-utils') },
     { find: '@/components/ui/resizable', replacement: path.resolve(__dirname, 'library/21st-bankkroll/file-viewer/resizable-stand-in/resizable') },
     { find: '@/components/ui/app-dashboard-shell-utils', replacement: path.resolve(__dirname, 'library/21st-isaiahbjork/app-dashboard-shell/app-dashboard-shell-utils') },
+    { find: '@/components/ui/mockup', replacement: path.resolve(__dirname, 'library/21st-mikolajdobrucki/hero-section/hero-section-utils/mockup') },
+    { find: '@/components/ui/glow', replacement: path.resolve(__dirname, 'library/21st-mikolajdobrucki/hero-section/hero-section-utils/glow') },
+    { find: '@/components/ui/icons', replacement: path.resolve(__dirname, 'library/21st-mikolajdobrucki/hero-section/hero-section-utils/icons') },
+    // This viewer is not a Next.js app; give next/image a plain img.
+    { find: 'next/image', replacement: path.resolve(__dirname, 'library/21st-mikolajdobrucki/hero-section/hero-section-utils/next-image-stand-in') },
     { find: '@', replacement: path.resolve(__dirname, 'src') },
   ] },
   build: { outDir: 'dist-viewer', emptyOutDir: true, rollupOptions: { input: path.resolve(__dirname, 'viewer.html') } },
