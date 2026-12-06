@@ -8,5 +8,9 @@
     "choicebox"
   ],
   "notes": "Component.tsx exactly as in the repo (packages/choicebox/index.tsx). Demo.tsx is the repo's own example with its import pointed at ./Component. Author's own helper files kept in stand-ins/: @repo/shadcn-ui/components/ui/radio-group. Its field helper is the author's own components/ui/field.tsx from the repo, kept in stand-ins/.",
-  "url": "https://github.com/haydenbleasel/kibo"
+  "url": "https://github.com/haydenbleasel/kibo",
+  "catalog": {
+    "category": "forms",
+    "slot": "radio"
+  }
 }

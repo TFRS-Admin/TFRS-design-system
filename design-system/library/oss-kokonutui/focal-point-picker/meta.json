@@ -11,5 +11,9 @@
   "url": "https://github.com/kokonut-labs/kokonutui",
   "standInImports": [
     "next"
-  ]
+  ],
+  "catalog": {
+    "category": "media",
+    "slot": "gallery"
+  }
 }

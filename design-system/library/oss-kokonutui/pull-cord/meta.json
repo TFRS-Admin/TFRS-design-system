@@ -8,5 +8,9 @@
     "pull"
   ],
   "notes": "Component.tsx exactly as in the repo; it is its own demo.",
-  "url": "https://github.com/kokonut-labs/kokonutui"
+  "url": "https://github.com/kokonut-labs/kokonutui",
+  "catalog": {
+    "category": "layout",
+    "slot": "theme-toggle"
+  }
 }

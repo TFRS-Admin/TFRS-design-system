@@ -12,5 +12,9 @@
   "notes": "Filter chips made of field, operator and value, each editable in a small popup, with arrow-key navigation and async option loading. framer-motion only. Preview swaps the photo avatars for initials.",
   "url": "https://21st.dev/r/laziekiki/filter-token-bar",
   "bg": "light",
-  "licenseChecked": "2026-12-06"
+  "licenseChecked": "2026-12-06",
+  "catalog": {
+    "category": "forms",
+    "slot": "select"
+  }
 }

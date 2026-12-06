@@ -14,5 +14,9 @@
     "@/hooks",
     "@/registry",
     "next"
-  ]
+  ],
+  "catalog": {
+    "category": "data",
+    "slot": "card"
+  }
 }

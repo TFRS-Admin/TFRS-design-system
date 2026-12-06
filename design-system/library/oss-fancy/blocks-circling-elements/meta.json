@@ -11,5 +11,9 @@
   "url": "https://github.com/danielpetho/fancy",
   "standInImports": [
     "next"
-  ]
+  ],
+  "catalog": {
+    "category": "motion",
+    "slot": "transition"
+  }
 }

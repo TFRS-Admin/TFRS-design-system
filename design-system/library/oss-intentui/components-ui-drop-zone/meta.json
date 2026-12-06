@@ -8,5 +8,9 @@
     "src"
   ],
   "notes": "Component.tsx is the repo's own file exactly (src/components/ui/drop-zone.tsx).",
-  "url": "https://github.com/intentui/intentui"
+  "url": "https://github.com/intentui/intentui",
+  "catalog": {
+    "category": "forms",
+    "slot": "file-upload"
+  }
 }

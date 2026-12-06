@@ -16,5 +16,9 @@
     "@docs/examples",
     "@docs/hooks",
     "next"
-  ]
+  ],
+  "catalog": {
+    "category": "buttons",
+    "slot": "button"
+  }
 }

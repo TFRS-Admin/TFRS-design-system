@@ -8,5 +8,9 @@
     "fluted"
   ],
   "notes": "Component.tsx exactly as in the repo. Demo.tsx is the repo's own basic example with its import pointed at ./Component. Author's own helper files kept in stand-ins/: @/components/ui/slider.",
-  "url": "https://github.com/nolly-studio/cult-ui"
+  "url": "https://github.com/nolly-studio/cult-ui",
+  "catalog": {
+    "category": "backgrounds",
+    "slot": "background"
+  }
 }

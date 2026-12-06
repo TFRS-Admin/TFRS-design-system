@@ -11,5 +11,9 @@
   "url": "https://github.com/nolly-studio/cult-ui",
   "standInImports": [
     "next"
-  ]
+  ],
+  "catalog": {
+    "category": "pages",
+    "slot": "onboarding"
+  }
 }

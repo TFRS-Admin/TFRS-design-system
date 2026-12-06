@@ -8,5 +8,9 @@
     "poll"
   ],
   "notes": "Component.tsx exactly as in the repo. Demo.tsx is the repo's own basic example with its import pointed at ./Component. Its popover helper is the author's own components/ui/popover.tsx from the repo, kept in stand-ins/.",
-  "url": "https://github.com/nolly-studio/cult-ui"
+  "url": "https://github.com/nolly-studio/cult-ui",
+  "catalog": {
+    "category": "forms",
+    "slot": "radio"
+  }
 }
