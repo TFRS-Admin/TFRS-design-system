@@ -21,6 +21,16 @@
 
 
 
+## 2026-12-07 — Project design folder template and viewer (T-033 to T-035)
+**By:** claude project thread   **Tasks:** T-033, T-034, T-035   **PR:** this branch   **Tier:** 1
+**Skills used:** agent-skills:incremental-implementation, planning-and-task-breakdown; tfrs-core:tfrs-design-system
+**What happened (plain English):** Travis asked to turn the big component library page into a template for projects. Each project now gets a `design/` folder (made from `project-template/design`) that holds its own design systems and the parts it picked, grouped by where they are used, with similar parts kept as "Also kept". A script checks the folder (every part exists and is licensed for client work) and builds one small page showing only those parts. The TFRS ops hub example is built from the existing ops dashboard pack and published as a private artifact. The cards used by the big viewer moved into their own file so both pages share them.
+**Verification:** Ran `project:check` on the example (14 slots, 26 parts, 2 systems, OK); built the page and opened it in headless Chromium: 26 parts rendered, 13 "Also kept" labels, colors switch worked. Re-ran the full viewer build, check:packs, check:library and check:catalog after moving the shared cards: all passed. NOT checked: opening the published artifact inside claude.ai; the page loads 5 remote pictures that the artifact blocks (those images show blank); a check with an unknown part id correctly failed; the uncleared-licence path was not run.
+**Rollback target:** not applicable
+**Decisions:** Folder lives in each project's own repo; viewer is a private artifact (Travis, 2026-12-07).
+**Follow-ups / needs owner:** Open the pilot artifact and say what to change. T-036: copy the folder into tfrs-ops-hub and the restaurant client repo (not in this session's access).
+**Session notes:** none
+
 ## 2026-12-06 — Packs, kits and the Packs tab (T-030 to T-032)
 **By:** claude session   **Tasks:** T-030, T-031, T-032   **PR:** this branch   **Tier:** 1 (catalog data, viewer, docs; the workflow edit only adds the pack rebuild to the step Travis approved in #29)
 **Skills used:** agent-skills:incremental-implementation, tfrs-core:tfrs-design-system

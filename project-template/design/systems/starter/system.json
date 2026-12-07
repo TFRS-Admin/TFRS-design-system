@@ -1,0 +1,14 @@
+{
+  "name": "Starter (neutral)",
+  "status": "starter",
+  "description": "shadcn/ui's plain black, white and gray. Use it until the project has its own colors and logo, then change the numbers in theme.css (or add a second system folder next to this one).",
+  "path": "design/systems/starter/theme.css",
+  "colors": [
+    { "name": "Primary", "value": "#171717" },
+    { "name": "Muted", "value": "#f5f5f5" },
+    { "name": "Border", "value": "#e5e5e5" },
+    { "name": "Destructive", "value": "#ef4444" }
+  ],
+  "fonts": ["The app's own font"],
+  "uses": ["Replace with where this system is used"]
+}
