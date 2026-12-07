@@ -1,0 +1,12 @@
+{
+  "name": "Ark UI: dialog",
+  "source": "chakra-ui/ark (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of chakra-ui/ark (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "ark-ui",
+    "dialog"
+  ],
+  "notes": "examples/ holds the repo's own example files exactly (packages/react/src/components/dialog/examples), 18 of them, run with the installed @ark-ui/react 5.40.1 package. Their style files (from the repo's .storybook/modules) are kept in stand-ins/styles/.",
+  "url": "https://github.com/chakra-ui/ark/tree/main/packages/react/src/components/dialog/examples"
+}

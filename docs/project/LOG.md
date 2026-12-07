@@ -450,3 +450,6 @@ Added library/_media/STOCK-PHOTOS.md. Photos stay in the private sources repo.
 
 ## 2026-12-06: Base UI imported
 37 Base UI components: the repo's own docs demos (CSS-modules and Tailwind versions, untouched) with the installed @base-ui/react 1.9.0. password-field and the select filter demos wait for the next Base UI release (listed in OSS-SOURCES.md). react-use.js gets a useActionState stand-in. Library now 3,385 parts.
+
+## 2026-12-06: Ark UI, React Email, Uiverse, shadcn-chat
+Added Ark UI 59, React Email 62 (own email frame), Uiverse 100 pages (3,802 snippets, each in its own frame), shadcn-chat 6. Library is 3,612 parts; catalog rebuilt, check passes. All scanned in the viewer: every card renders except one Ark tree-view example that needs its own provider. Stand-in plugin gained bare-path stand-ins and a @shadcn-chat mapping.
