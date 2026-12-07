@@ -21,6 +21,37 @@
 
 
 
+
+## 2026-12-07 — Project viewer moved to tfrs-ai-os
+**By:** claude session   **Tasks:** T-033 to T-037   **PR:** #39   **Tier:** 1
+**Skills used:** agent-skills:spec-driven-development
+**What happened (plain English):** Travis wants the project viewer (now "DSG Dev Hub", with a calm project tracker) to live in the AI OS repo so every project can use it. Removed the template, build script and viewer screens from this PR. Kept the two enabling changes: the shared card file and the browser shims, so the Hub can borrow the library from here.
+**Verification:** Hub built from the tfrs-ai-os repo against this checkout; its smoke test passes (see tfrs-ai-os PR #14). Library checks not re-run after removal.
+**Rollback target:** not applicable
+**Decisions:** none
+**Follow-ups / needs owner:** Merge this PR before the Hub can pin a design-system commit.
+**Session notes:** none
+
+## 2026-12-07 — Project viewer v2 (T-037)
+**By:** claude project thread   **Tasks:** T-037   **PR:** #39 (same branch)   **Tier:** 1
+**Skills used:** agent-skills:incremental-implementation; web-artifacts-builder guidance (design rules only; kept the repo's own Vite build because it already handles the 3,650 parts); tfrs-core:tfrs-design-system
+**What happened (plain English):** Travis asked for three changes. Chosen parts is now a click-through gallery (one part at a time, arrows or keys, backdrop and device-width switches) plus a full-page view that stacks parts into a page at desktop, tablet or phone width and lets you swap in the alternates. All parts is a wireframe-style board with every part live and moving, grouped by what it does, with sizes marked. The Design system view now covers logo and wordmark (placeholder lockups until real files are added), color tokens with contrast, typography, space, radius, elevation, icons, motion, imagery and voice. The viewer's own tabs and title use library parts (Motion Primitives animated tabs and text effect).
+**Verification:** Built the ops hub example and opened it in headless Chromium: all four views rendered, arrow keys stepped through parts, zero page errors. Fixed a motion-curve bug found in that run. Screenshots reviewed for gallery, pages, board (paper and dark) and the color, type and motion sections. NOT checked: the artifact inside claude.ai; phone-width pages; the logo shown is a placeholder drawn from the TFRS type and red, not a real logo file; "Ui Command" renders empty on the board (a library part issue).
+**Rollback target:** not applicable
+**Decisions:** none
+**Follow-ups / needs owner:** Send or point me to the real TFRS logo files so they replace the placeholder.
+**Session notes:** none
+
+## 2026-12-07 — Project design folder template and viewer (T-033 to T-035)
+**By:** claude project thread   **Tasks:** T-033, T-034, T-035   **PR:** this branch   **Tier:** 1
+**Skills used:** agent-skills:incremental-implementation, planning-and-task-breakdown; tfrs-core:tfrs-design-system
+**What happened (plain English):** Travis asked to turn the big component library page into a template for projects. Each project now gets a `design/` folder (made from `project-template/design`) that holds its own design systems and the parts it picked, grouped by where they are used, with similar parts kept as "Also kept". A script checks the folder (every part exists and is licensed for client work) and builds one small page showing only those parts. The TFRS ops hub example is built from the existing ops dashboard pack and published as a private artifact. The cards used by the big viewer moved into their own file so both pages share them.
+**Verification:** Ran `project:check` on the example (14 slots, 26 parts, 2 systems, OK); built the page and opened it in headless Chromium: 26 parts rendered, 13 "Also kept" labels, colors switch worked. Re-ran the full viewer build, check:packs, check:library and check:catalog after moving the shared cards: all passed. NOT checked: opening the published artifact inside claude.ai; the page loads 5 remote pictures that the artifact blocks (those images show blank); a check with an unknown part id correctly failed; the uncleared-licence path was not run.
+**Rollback target:** not applicable
+**Decisions:** Folder lives in each project's own repo; viewer is a private artifact (Travis, 2026-12-07).
+**Follow-ups / needs owner:** Open the pilot artifact and say what to change. T-036: copy the folder into tfrs-ops-hub and the restaurant client repo (not in this session's access).
+**Session notes:** none
+
 ## 2026-12-06 — Packs, kits and the Packs tab (T-030 to T-032)
 **By:** claude session   **Tasks:** T-030, T-031, T-032   **PR:** this branch   **Tier:** 1 (catalog data, viewer, docs; the workflow edit only adds the pack rebuild to the step Travis approved in #29)
 **Skills used:** agent-skills:incremental-implementation, tfrs-core:tfrs-design-system

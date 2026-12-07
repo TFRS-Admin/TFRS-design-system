@@ -119,3 +119,42 @@ agent-skills:spec-driven-development, planning-and-task-breakdown; tfrs-core:tfr
 
 ## Questions for the owner
 See the end of `SPEC-library-catalog.md`. Defaults apply unless Travis answers.
+
+
+---
+
+# Plan
+
+**Plan ID:** P-004
+**Status:** Approved by Travis 2026-12-07 (plan sent in the project thread; he answered: folder lives in the project repo, viewer is a private Claude artifact, picks are recorded by agents)
+**Risk tier:** Tier 1: a template folder, one script, one small viewer page and docs. No new packages, nothing live.
+
+## Goal
+Every project keeps its own design folder (`design/`) with its own design systems and the parts it chose, and Travis can open a small page that shows exactly that.
+
+## Done looks like
+- [ ] `project-template/design/` exists with project.json, picks.json, a starter system and agent rules.
+- [ ] `npm run project:new`, `project:check` and `project:viewer` work; check fails on an unknown part or an uncleared licence.
+- [ ] The TFRS ops hub example builds into one page and is published as a private artifact.
+- [ ] The full library viewer still builds.
+
+## Out of scope
+Copying the template into other repos (tfrs-ops-hub and the restaurant client repo are outside this session's access); a save button in the Railway browser (still waits on the A/B/C answer).
+
+## Approach
+Packs already describe "role, slot, pick, alternates", so `picks.json` uses the same shape. The viewer is a new small entry that loads only the chosen parts.
+
+## Tasks
+T-033 to T-036 in `TASKS.md`.
+
+## Risks
+| Risk | Impact | What we do about it |
+|---|---|---|
+| A project with heavy parts makes a big page (the ops hub example is 7.5 MB) | Med | Page is a single file; if an artifact will not open, view it on the Railway site instead |
+| Remote pictures do not load inside an artifact | Low | Parts that need photos show blank images in the artifact; the Railway browser swaps in stock photos |
+
+## Skills used
+agent-skills:planning-and-task-breakdown, incremental-implementation; tfrs-core:tfrs-design-system.
+
+## Questions for the owner
+None open.

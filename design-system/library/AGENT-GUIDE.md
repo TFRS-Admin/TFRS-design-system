@@ -66,6 +66,10 @@ Do not build a look-alike inside the app. Write a gap note in the design system 
 - A part in the wrong slot: add `"catalog": {"category": "...", "slot": "..."}` to its `meta.json` (ids in `library/TAXONOMY.md`) and rebuild. A new kind of part: add a slot to `library/taxonomy.json`.
 - A new kind of app: add `library/targets/<app>.json` (what it already has installed) and rebuild; every part gets a rating for it.
 
+## 7. Project design folders
+
+Each project keeps its own choices in a `design/` folder in its own repo and a private "DSG Dev Hub" page built from it. The tool, template and rules live in the `tfrs-ai-os` repo (`tools/dsg-dev-hub/AGENTS.md`, skill `dsg-dev-hub`). This repo only supplies the library, the catalog and the build setup the tool borrows. When you pick a part for a project, add it to that project's `picks.json` (several parts for one job are fine) and rebuild the Hub.
+
 ## Never
 
 - Edit the library's own copy of a part from an app repo.
