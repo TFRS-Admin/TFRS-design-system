@@ -171,6 +171,7 @@ How a part is placed: the builder matches the slot keywords against the part's f
 | `carousel` | Carousel and slider | carousel, carousels, slider, sliders, slideshow, swiper, slides |
 | `gallery` | Image gallery and image grid | gallery, image, images, photo, photos, image grid, masonry, image compare, zoom, comparison slider |
 | `video` | Video and audio player | video, videos, player, audio, music, media |
+| `icon-set` | Icon sets |  |
 
 ## Text effects (`text-effects`)
 

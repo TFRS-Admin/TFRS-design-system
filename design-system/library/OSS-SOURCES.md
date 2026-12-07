@@ -102,3 +102,7 @@ Parked (no LICENSE file): agmmnn/tauri-ui, gluestack/gluestack-ui.
 
 - Base UI `password-field`: its demos import `@base-ui/react/password-field`, which exists in the repo's master branch but not in the released 1.9.0 package. The untouched demos are in the private `dsg-library-sources` copy. Add the part when the next Base UI release includes it.
 - Base UI `select` filter demos: they use Select.Clear, Select.Empty, Select.FilterProvider and Select.Input, which are not in the released 1.9.0 package. Untouched copies are in `dsg-library-sources`. Add them back with the next Base UI release.
+- vaul and sonner: the repos contain only their own test pages (open drawers and toasts built for automated tests), no design examples. Both packages are installed and used by other parts. Untouched copies are in `dsg-library-sources`.
+- Lenis: the repo has playgrounds for scroll behaviour, no visual components. Package installed; used by other parts.
+- drei (pmndrs): its examples live in the docs as live-code text, and the library pins react-three-fiber 8. Parked until a docs-to-part step is built.
+- big-calendar: a whole app (its own contexts, zod 3, date-fns 3). To be added as an app kit, not a single part.

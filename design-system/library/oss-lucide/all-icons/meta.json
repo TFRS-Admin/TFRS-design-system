@@ -1,0 +1,16 @@
+{
+  "name": "Lucide: all icons",
+  "source": "lucide-icons/lucide (open source, untouched copy in dsg-library-sources)",
+  "license": "ISC, from the LICENSE file of lucide-icons/lucide (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "lucide",
+    "icons"
+  ],
+  "notes": "icons/ holds the repo's own .svg files exactly; the preview lists them with a search box (shows the first 240 matches).",
+  "url": "https://github.com/lucide-icons/lucide/tree/main/icons",
+  "catalog": {
+    "category": "media",
+    "slot": "icon-set"
+  }
+}
