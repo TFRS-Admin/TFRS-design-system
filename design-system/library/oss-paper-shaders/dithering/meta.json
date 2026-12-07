@@ -1,0 +1,17 @@
+{
+  "name": "Paper Shaders: Dithering",
+  "source": "paper-design/shaders (open source, untouched copy in dsg-library-sources)",
+  "license": "Apache-2.0, from the LICENSE file of paper-design/shaders (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "paper-shaders",
+    "shader",
+    "background"
+  ],
+  "notes": "Component.tsx is the repo's own docs example exactly (docs/registry/dithering-example.tsx); preview.jsx passes the first preset from the package and sizes it to the card.",
+  "url": "https://github.com/paper-design/shaders/blob/main/docs/registry/dithering-example.tsx",
+  "catalog": {
+    "category": "backgrounds",
+    "slot": "background"
+  }
+}

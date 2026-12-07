@@ -453,3 +453,6 @@ Added library/_media/STOCK-PHOTOS.md. Photos stay in the private sources repo.
 
 ## 2026-12-06: Ark UI, React Email, Uiverse, shadcn-chat
 Added Ark UI 59, React Email 62 (own email frame), Uiverse 100 pages (3,802 snippets, each in its own frame), shadcn-chat 6. Library is 3,612 parts; catalog rebuilt, check passes. All scanned in the viewer: every card renders except one Ark tree-view example that needs its own provider. Stand-in plugin gained bare-path stand-ins and a @shadcn-chat mapping.
+
+## 2026-12-06: cmdk, icon sets, Paper Shaders
+Added cmdk 4 command menus (needs sass package), Lucide, Tabler (outline, filled) and Phosphor icon sets with search, Paper Shaders 30 (Apache-2.0). New Icon sets slot in the taxonomy. Library is 3,650 parts, catalog rebuilt, check passes, every new card renders in the viewer scan. Set aside with reasons in OSS-SOURCES.md: vaul and sonner (test pages only), Lenis (playgrounds only), drei (docs-only examples), big-calendar (whole app). Viewer build needs a bigger memory limit now (NODE_OPTIONS=--max-old-space-size=11000).

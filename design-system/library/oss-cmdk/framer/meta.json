@@ -1,0 +1,16 @@
+{
+  "name": "cmdk: framer command menu",
+  "source": "pacocoursey/cmdk (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE.md file of pacocoursey/cmdk (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "cmdk",
+    "command-menu"
+  ],
+  "notes": "Component.tsx and framer.scss are the repo's own website files exactly (website/components/cmdk/framer.tsx, website/styles/cmdk/framer.scss). vars.scss is the colour variables copied from the repo's website/styles/globals.scss (light set), scoped to the preview wrapper so they do not touch the rest of the page. Needs the sass package.",
+  "url": "https://github.com/pacocoursey/cmdk/blob/main/website/components/cmdk/framer.tsx",
+  "catalog": {
+    "category": "navigation",
+    "slot": "command-menu"
+  }
+}

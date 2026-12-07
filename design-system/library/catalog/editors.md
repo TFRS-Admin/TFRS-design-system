@@ -6,5 +6,5 @@
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-kibo/editor` | Editor | react | shadcn | 42 |  |  |  |  | MIT |
+| `oss-kibo/editor` | Editor | react | shadcn | 42 |  |  |  | stand-ins | MIT |
 | `oss-prompt-kit/prompt-kit-markdown` | Prompt Kit Markdown | react | shadcn | 0 | yes |  |  | stand-ins | MIT |

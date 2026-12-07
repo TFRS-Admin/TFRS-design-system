@@ -1,0 +1,16 @@
+{
+  "name": "Phosphor Icons: all icons",
+  "source": "phosphor-icons/react (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of phosphor-icons/react (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "phosphor",
+    "icons"
+  ],
+  "notes": "Shown with the installed @phosphor-icons/react package (the repo's own source); preview lists the icons with a search box.",
+  "url": "https://github.com/phosphor-icons/react/tree/main/src",
+  "catalog": {
+    "category": "media",
+    "slot": "icon-set"
+  }
+}

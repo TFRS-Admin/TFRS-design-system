@@ -1100,6 +1100,11 @@
             "music",
             "media"
           ]
+        },
+        {
+          "id": "icon-set",
+          "name": "Icon sets",
+          "keywords": []
         }
       ]
     },
