@@ -10609,9 +10609,7 @@
    "icons": [
     "Lucide"
    ],
-   "needs": [
-    "stand-ins"
-   ],
+   "needs": [],
    "targets": {
     "base44": {
      "fit": "ready",
@@ -85205,9 +85203,7 @@
    "icons": [
     "Lucide"
    ],
-   "needs": [
-    "stand-ins"
-   ],
+   "needs": [],
    "targets": {
     "base44": {
      "fit": "ready",
@@ -85804,9 +85800,7 @@
    "icons": [
     "Lucide"
    ],
-   "needs": [
-    "stand-ins"
-   ],
+   "needs": [],
    "targets": {
     "base44": {
      "fit": "packages",
@@ -86315,9 +86309,7 @@
    "icons": [
     "Lucide"
    ],
-   "needs": [
-    "stand-ins"
-   ],
+   "needs": [],
    "targets": {
     "base44": {
      "fit": "ready",
@@ -88052,9 +88044,7 @@
    "icons": [
     "Lucide"
    ],
-   "needs": [
-    "stand-ins"
-   ],
+   "needs": [],
    "targets": {
     "base44": {
      "fit": "swap",
@@ -89081,9 +89071,7 @@
    "icons": [
     "Lucide"
    ],
-   "needs": [
-    "stand-ins"
-   ],
+   "needs": [],
    "targets": {
     "base44": {
      "fit": "swap",
@@ -89951,9 +89939,7 @@
    "icons": [
     "Lucide"
    ],
-   "needs": [
-    "stand-ins"
-   ],
+   "needs": [],
    "targets": {
     "base44": {
      "fit": "swap",
@@ -90420,9 +90406,7 @@
    "icons": [
     "Lucide"
    ],
-   "needs": [
-    "stand-ins"
-   ],
+   "needs": [],
    "targets": {
     "base44": {
      "fit": "swap",
@@ -91880,9 +91864,7 @@
    "icons": [
     "Lucide"
    ],
-   "needs": [
-    "stand-ins"
-   ],
+   "needs": [],
    "targets": {
     "base44": {
      "fit": "ready",
@@ -92345,9 +92327,7 @@
    "icons": [
     "Lucide"
    ],
-   "needs": [
-    "stand-ins"
-   ],
+   "needs": [],
    "targets": {
     "base44": {
      "fit": "swap",
@@ -92483,9 +92463,7 @@
    "icons": [
     "Lucide"
    ],
-   "needs": [
-    "stand-ins"
-   ],
+   "needs": [],
    "targets": {
     "base44": {
      "fit": "swap",
