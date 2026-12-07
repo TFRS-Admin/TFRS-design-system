@@ -1,0 +1,17 @@
+{
+  "name": "React Email: 04-Arcane / order-shipping",
+  "source": "resend/react-email (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE.md file of resend/react-email and the apps/demo license.md (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "react-email",
+    "email",
+    "04-arcane"
+  ],
+  "notes": "Email.tsx is the repo's own demo email exactly (apps/demo/emails/04-Arcane/order-shipping.tsx). It is turned into HTML with the installed react-email package and shown in an isolated frame. Its pictures are web or repo-relative links, so they only show online. Helper files kept in stand-ins/: order-confirmation.tsx, skin-fonts.tsx, theme.ts.",
+  "url": "https://github.com/resend/react-email/blob/canary/apps/demo/emails/04-Arcane/order-shipping.tsx",
+  "catalog": {
+    "category": "marketing",
+    "slot": "email-template"
+  }
+}

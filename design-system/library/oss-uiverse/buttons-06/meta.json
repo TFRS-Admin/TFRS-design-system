@@ -1,0 +1,17 @@
+{
+  "name": "Uiverse Buttons 6",
+  "source": "uiverse-io/galaxy (open source, untouched copy in dsg-library-sources)",
+  "license": "MIT, from the LICENSE file of uiverse-io/galaxy (checked 2026-12-06)",
+  "licenseChecked": "2026-12-06",
+  "tags": [
+    "uiverse",
+    "html-css",
+    "buttons"
+  ],
+  "notes": "snippets/ holds 40 of the repo's own files exactly (Buttons/), each plain HTML with its own CSS (some use scripts), shown one per isolated frame. Uiverse lists the author in each file's first CSS comment.",
+  "url": "https://github.com/uiverse-io/galaxy/tree/main/Buttons",
+  "catalog": {
+    "category": "buttons",
+    "slot": "button"
+  }
+}
