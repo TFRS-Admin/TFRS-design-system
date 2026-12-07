@@ -34,5 +34,235 @@
     "Ops hub",
     "tx1rs.com website",
     "Vehicle configurator"
-  ]
+  ],
+  "principles": [
+    {
+      "name": "Quiet, then exact",
+      "text": "Warm off-white canvas, white cards, navy actions. Gold is a fill, a rule or a focus ring, never text on white."
+    },
+    {
+      "name": "Red means emergency",
+      "text": "Delete, reject, failed sync, out of stock and the logo. Status uses tinted badges, never solid red."
+    },
+    {
+      "name": "Real data, no decoration",
+      "text": "Real part numbers, vendors and prices. No glows, marquees or icon tiles without a job."
+    }
+  ],
+  "brand": {
+    "wordmark": "TFRS",
+    "mark": "T",
+    "markShape": "square",
+    "markColor": "#c00a14",
+    "markForeground": "#ffffff",
+    "markColorOnDark": "#c00a14",
+    "font": "'Archivo Narrow', 'Arial Narrow', sans-serif",
+    "case": "upper",
+    "weight": 700,
+    "tracking": "0.08em",
+    "tagline": "Texas First Response Supply"
+  },
+  "typography": {
+    "note": "Archivo for everything you read, Archivo Narrow for the logo and one brand headline per page, JetBrains Mono for part numbers and prices.",
+    "families": [
+      {
+        "role": "Interface",
+        "name": "Archivo",
+        "stack": "'Archivo', system-ui, sans-serif",
+        "use": "Body, labels, buttons, tables",
+        "weight": 600
+      },
+      {
+        "role": "Display",
+        "name": "Archivo Narrow",
+        "stack": "'Archivo Narrow', 'Arial Narrow', sans-serif",
+        "use": "Logo, marketing headline, page titles in uppercase",
+        "weight": 700
+      },
+      {
+        "role": "Numbers",
+        "name": "JetBrains Mono",
+        "stack": "'JetBrains Mono', ui-monospace, monospace",
+        "use": "SKUs, part numbers, prices",
+        "weight": 500
+      }
+    ],
+    "scale": [
+      {
+        "name": "Display",
+        "family": "display",
+        "size": "56px",
+        "weight": 700,
+        "line": 1.02,
+        "caseStyle": "uppercase",
+        "tracking": "0.01em",
+        "sample": "Built for the long haul"
+      },
+      {
+        "name": "Page title (h1)",
+        "family": "display",
+        "size": "30px",
+        "weight": 700,
+        "line": 1.1,
+        "caseStyle": "uppercase",
+        "sample": "Price review"
+      },
+      {
+        "name": "Section heading (h2)",
+        "size": "20px",
+        "weight": 600,
+        "line": 1.3,
+        "sample": "Pending price changes"
+      },
+      {
+        "name": "Card heading (h3)",
+        "size": "16px",
+        "weight": 600,
+        "line": 1.35,
+        "sample": "Whelen Engineering"
+      },
+      {
+        "name": "Body, internal apps",
+        "size": "14px",
+        "weight": 400,
+        "line": 1.5,
+        "sample": "Approve the file to update 214 SKUs. Nothing goes live until it is published."
+      },
+      {
+        "name": "Body, brand layer",
+        "size": "16px",
+        "weight": 400,
+        "line": 1.55,
+        "sample": "Lightbars, controllers and installation for Texas public safety fleets."
+      },
+      {
+        "name": "Eyebrow",
+        "size": "12px",
+        "weight": 600,
+        "line": 1.2,
+        "tracking": "0.1em",
+        "caseStyle": "uppercase",
+        "sample": "Catalog / Vendors"
+      },
+      {
+        "name": "SKU and price",
+        "family": "mono",
+        "size": "13px",
+        "weight": 500,
+        "line": 1.4,
+        "sample": "WHL-TIR3-RB  $184.50"
+      }
+    ]
+  },
+  "spacing": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64
+  ],
+  "radius": [
+    {
+      "name": "Controls and cards",
+      "value": "6px"
+    },
+    {
+      "name": "Badges",
+      "value": "9999px"
+    },
+    {
+      "name": "Square tags",
+      "value": "2px"
+    }
+  ],
+  "elevation": [
+    {
+      "name": "Flat",
+      "css": "none"
+    },
+    {
+      "name": "Raised card",
+      "css": "0 1px 2px rgb(17 28 42 / .08), 0 1px 3px rgb(17 28 42 / .1)"
+    },
+    {
+      "name": "Overlay",
+      "css": "0 12px 32px rgb(17 28 42 / .22)"
+    }
+  ],
+  "grid": {
+    "note": "4px grid. Internal apps: 14px body, 36px controls, 40px table rows. Brand layer: 16px body.",
+    "breakpoints": [
+      [
+        "Phone",
+        "0 to 639px"
+      ],
+      [
+        "Tablet",
+        "640 to 1023px"
+      ],
+      [
+        "Desktop",
+        "1024px and up"
+      ]
+    ]
+  },
+  "controls": [
+    [
+      "Control height",
+      "36px"
+    ],
+    [
+      "Compact control",
+      "32px"
+    ],
+    [
+      "Table row",
+      "40px"
+    ],
+    [
+      "Sidebar",
+      "240px, 56px collapsed"
+    ]
+  ],
+  "iconography": {
+    "set": "Lucide",
+    "stroke": 1.75,
+    "note": "Lucide line icons at 1.75 stroke on a 24px grid. Icons never sit on primary buttons."
+  },
+  "motion": {
+    "note": "Short and functional: nothing moves without a job. Reduced-motion visitors get no movement.",
+    "durations": [
+      {
+        "name": "Fast",
+        "ms": 120,
+        "use": "Hover, press"
+      },
+      {
+        "name": "Base",
+        "ms": 180,
+        "use": "Menus, tabs, toasts"
+      },
+      {
+        "name": "Slow",
+        "ms": 300,
+        "use": "Dialogs, sheets"
+      }
+    ]
+  },
+  "imagery": "Real product photos and renders only (lightbars on real vehicles, controllers, install work). No stock people, no AI-generated people, no decorative gradients.",
+  "voice": {
+    "do": [
+      "Say what changes: \u201cArchive 12 SKUs from Whelen?\u201d",
+      "Past tense and specific in toasts: \u201cApproved 14 price changes\u201d",
+      "Sentence case everywhere except the logo and one brand headline"
+    ],
+    "dont": [
+      "No slogans inside software",
+      "No exclamation marks or filler (\u201cOops!\u201d)",
+      "No invented customers or placeholder agency names on public pages"
+    ]
+  }
 }

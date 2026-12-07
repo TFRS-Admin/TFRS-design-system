@@ -4,11 +4,78 @@
   "description": "shadcn/ui's plain black, white and gray. Use it until the project has its own colors and logo, then change the numbers in theme.css (or add a second system folder next to this one).",
   "path": "design/systems/starter/theme.css",
   "colors": [
-    { "name": "Primary", "value": "#171717" },
-    { "name": "Muted", "value": "#f5f5f5" },
-    { "name": "Border", "value": "#e5e5e5" },
-    { "name": "Destructive", "value": "#ef4444" }
+    {
+      "name": "Primary",
+      "value": "#171717"
+    },
+    {
+      "name": "Muted",
+      "value": "#f5f5f5"
+    },
+    {
+      "name": "Border",
+      "value": "#e5e5e5"
+    },
+    {
+      "name": "Destructive",
+      "value": "#ef4444"
+    }
   ],
-  "fonts": ["The app's own font"],
-  "uses": ["Replace with where this system is used"]
+  "fonts": [
+    "The app's own font"
+  ],
+  "uses": [
+    "Replace with where this system is used"
+  ],
+  "principles": [
+    {
+      "name": "Principle one",
+      "text": "Say in a sentence what this system always does."
+    },
+    {
+      "name": "Principle two",
+      "text": "Say what it never does."
+    },
+    {
+      "name": "Principle three",
+      "text": "Say how it feels to use."
+    }
+  ],
+  "brand": {
+    "wordmark": "Project",
+    "mark": "P",
+    "markShape": "square",
+    "markColor": "#171717",
+    "markForeground": "#fafafa",
+    "font": "system-ui, sans-serif",
+    "case": "none",
+    "weight": 700,
+    "tracking": "0",
+    "tagline": ""
+  },
+  "typography": {
+    "note": "Replace with this project's typefaces. List each one so the page can show it.",
+    "families": [
+      {
+        "role": "Interface",
+        "name": "System font",
+        "stack": "system-ui, sans-serif",
+        "use": "Everything",
+        "weight": 600
+      }
+    ]
+  },
+  "iconography": {
+    "set": "Lucide",
+    "stroke": 1.75
+  },
+  "imagery": "Describe the photo and illustration style: subjects, color treatment, what to avoid.",
+  "voice": {
+    "do": [
+      "Write how a person would say it"
+    ],
+    "dont": [
+      "Do not use filler or hype"
+    ]
+  }
 }

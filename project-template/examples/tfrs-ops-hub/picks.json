@@ -110,5 +110,41 @@
         "oss-smoothui/command"
       ]
     }
+  ],
+  "pages": [
+    {
+      "id": "dashboard",
+      "name": "Dashboard screen",
+      "for": "The ops hub home: vendors, price changes and what needs attention today.",
+      "sections": [
+        "Dashboard frame",
+        "Stat cards",
+        "Charts",
+        "Data table",
+        "Activity feed"
+      ]
+    },
+    {
+      "id": "approvals",
+      "name": "Approvals screen",
+      "for": "Reviewing and approving price changes.",
+      "sections": [
+        "Approvals list",
+        "Status pills",
+        "Dialog",
+        "Empty state"
+      ]
+    },
+    {
+      "id": "boards",
+      "name": "Boards and schedule",
+      "for": "Job boards and the install schedule.",
+      "sections": [
+        "Kanban board",
+        "Gantt",
+        "Toasts",
+        "Command menu"
+      ]
+    }
   ]
 }

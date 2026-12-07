@@ -21,6 +21,16 @@
 
 
 
+## 2026-12-07 — Project viewer v2 (T-037)
+**By:** claude project thread   **Tasks:** T-037   **PR:** #39 (same branch)   **Tier:** 1
+**Skills used:** agent-skills:incremental-implementation; web-artifacts-builder guidance (design rules only; kept the repo's own Vite build because it already handles the 3,650 parts); tfrs-core:tfrs-design-system
+**What happened (plain English):** Travis asked for three changes. Chosen parts is now a click-through gallery (one part at a time, arrows or keys, backdrop and device-width switches) plus a full-page view that stacks parts into a page at desktop, tablet or phone width and lets you swap in the alternates. All parts is a wireframe-style board with every part live and moving, grouped by what it does, with sizes marked. The Design system view now covers logo and wordmark (placeholder lockups until real files are added), color tokens with contrast, typography, space, radius, elevation, icons, motion, imagery and voice. The viewer's own tabs and title use library parts (Motion Primitives animated tabs and text effect).
+**Verification:** Built the ops hub example and opened it in headless Chromium: all four views rendered, arrow keys stepped through parts, zero page errors. Fixed a motion-curve bug found in that run. Screenshots reviewed for gallery, pages, board (paper and dark) and the color, type and motion sections. NOT checked: the artifact inside claude.ai; phone-width pages; the logo shown is a placeholder drawn from the TFRS type and red, not a real logo file; "Ui Command" renders empty on the board (a library part issue).
+**Rollback target:** not applicable
+**Decisions:** none
+**Follow-ups / needs owner:** Send or point me to the real TFRS logo files so they replace the placeholder.
+**Session notes:** none
+
 ## 2026-12-07 — Project design folder template and viewer (T-033 to T-035)
 **By:** claude project thread   **Tasks:** T-033, T-034, T-035   **PR:** this branch   **Tier:** 1
 **Skills used:** agent-skills:incremental-implementation, planning-and-task-breakdown; tfrs-core:tfrs-design-system

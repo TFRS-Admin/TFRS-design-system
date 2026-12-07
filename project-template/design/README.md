@@ -8,7 +8,7 @@ This folder is where one project keeps its own look and the parts it chose. Copy
 | `systems/<name>/` | One folder per design system for this project (colors, fonts, style). Start with `starter`; add a folder per brand, such as a client's colors next to a neutral draft |
 | `picks.json` | The chosen parts, grouped by where each is used |
 | `AGENTS-DESIGN.md` | The rules coding agents follow when building this project's screens |
-| `viewer.html` | The picture of all this: built from the three items above, shown as a Claude artifact. Never edit by hand |
+| `viewer.html` | The picture of all this, shown as a Claude artifact: Chosen parts (click-through gallery and full pages), All parts (live wireframe board) and the Design system. Never edit by hand |
 
 ## How a pick is written
 
@@ -27,6 +27,20 @@ Each entry in `picks.json` has a `slots` list. One slot is one job on the page:
 - `pick` is the default part. `alternates` are other parts kept for the same job. Keeping several is normal, so nothing is dropped for looking like another part.
 - Part ids come from the library catalog (`npm run find -- <word>` in the design-system repo).
 - Nothing suitable yet? Write the slot with no `pick` and a `gap` note saying what is missing.
+
+## Pages (full-size templates)
+
+`picks.json` can also hold a `pages` list. Each page is a name and the roles it is made of, top to bottom:
+
+```json
+"pages": [{ "id": "home", "name": "Home page", "for": "Marketing home", "sections": ["Top bar", "Hero", "Pricing", "Footer"] }]
+```
+
+The viewer shows each page at desktop, tablet or phone width; hover a section to swap in the alternates. With no `pages`, one page of every role is built.
+
+## The design system folder
+
+Each `systems/<name>/` holds `theme.css` (the color tokens every part reads) and `system.json`, which fills the Design system view: name and principles, `brand` (wordmark, mark letter, colors, font: draws the logo placeholders), `typography` (typefaces and scale), `spacing`, `radius`, `elevation`, `grid`, `iconography`, `motion`, `imagery` and `voice`. Anything left out is skipped or given a neutral default. Real logo files go in `systems/<name>/brand/` as `logo.svg`, `wordmark.svg` and `mark.svg` and replace the placeholders.
 
 ## Seeing it
 

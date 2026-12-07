@@ -49,6 +49,11 @@ function load(dir) {
       if (p.licenceNote) warnings.push(`${tag}: marked "${p.licenceNote}" (check before client use)`);
     }
   }
+  const roles = new Set((picks.slots || []).map((s) => s.role));
+  for (const pg of picks.pages || []) {
+    if (!pg.id || !pg.name || !Array.isArray(pg.sections)) problems.push('every page in picks.json needs "id", "name" and a "sections" list of roles');
+    for (const r of pg.sections || []) if (!roles.has(r)) problems.push(`page "${pg.name}": section "${r}" is not a role in slots`);
+  }
   return { d, project, picks, systems, problems, warnings };
 }
 
@@ -85,11 +90,12 @@ if (cmd === 'new') {
     `import { mountProject } from '../src/project-viewer-main.jsx';`,
     `import project from ${q(path.join(r.d, 'project.json'))};`,
     `import picks from ${q(path.join(r.d, 'picks.json'))};`,
-    ...r.systems.flatMap((s, i) => [`import sys${i} from ${q(path.join(r.d, 'systems', s, 'system.json'))};`, `import css${i} from ${q(path.join(r.d, 'systems', s, 'theme.css') + '?raw')};`]),
+    ...r.systems.flatMap((s, i) => [`import sys${i} from ${q(path.join(r.d, 'systems', s, 'system.json'))};`, `import css${i} from ${q(path.join(r.d, 'systems', s, 'theme.css') + '?raw')};`,
+      ...['logo', 'wordmark', 'mark'].filter((f) => fs.existsSync(path.join(r.d, 'systems', s, 'brand', f + '.svg'))).map((f) => `import brand${i}_${f} from ${q(path.join(r.d, 'systems', s, 'brand', f + '.svg') + '?raw')};`)]),
     ...ids.map((id, i) => `import meta${i} from ${q(path.join(lib(id), 'meta.json'))};`),
     `const previews = {${ids.map((id) => `${q(id)}: () => import(${q(path.join(lib(id), 'preview.jsx'))})`).join(', ')}};`,
     `const metas = {${ids.map((id, i) => `${q(id)}: meta${i}`).join(', ')}};`,
-    `const systems = [${r.systems.map((s, i) => `{ id: ${q(s)}, system: sys${i}, css: css${i} }`).join(', ')}];`,
+    `const systems = [${r.systems.map((s, i) => `{ id: ${q(s)}, system: sys${i}, css: css${i}, brand: {${['logo', 'wordmark', 'mark'].filter((f) => fs.existsSync(path.join(r.d, 'systems', s, 'brand', f + '.svg'))).map((f) => `${f}: brand${i}_${f}`).join(', ')}} }`).join(', ')}];`,
     `mountProject({ project, picks, systems, previews, metas });`,
   ].join('\n');
   fs.writeFileSync(path.join(build, 'entry.jsx'), entry);
