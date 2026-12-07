@@ -63,7 +63,7 @@
 | `oss-cult-ui/feature-poll` | Feature Poll | react | shadcn | 0 | yes |  | Radix |  | MIT |
 | `oss-cult-ui/feature-sticky-section` | Feature Sticky Section | react | shadcn | 13 |  |  | Radix | nextjs, stand-ins | MIT |
 | `oss-cult-ui/feature-voting` | Feature Voting | react | none | 0 |  |  | Radix |  | MIT |
-| `oss-cult-ui/marketing-feature-code` | Marketing Feature Code | react | shadcn | 7 |  |  |  | stand-ins | MIT |
+| `oss-cult-ui/marketing-feature-code` | Marketing Feature Code | react | shadcn | 7 |  |  |  |  | MIT |
 | `oss-easyui/feature-card` | Feature Card | react | none | 32 |  |  |  |  | MIT |
 | `oss-hyperui/marketing-feature-grids-1` | Marketing Feature Grids 1 | html | none | 17 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/marketing-feature-grids-1-dark` | Marketing Feature Grids 1 Dark | html | none | 31 |  |  |  | tailwind-4 | MIT |
@@ -530,7 +530,7 @@
 | `oss-hyperui/marketing-banners-3` | Marketing Banners 3 | html | none | 12 |  |  |  | tailwind-4 | MIT |
 | `oss-hyperui/marketing-banners-3-dark` | Marketing Banners 3 Dark | html | none | 18 |  |  |  | tailwind-4 | MIT |
 | `oss-kibo/announcement` | Announcement | react | shadcn | 0 | yes |  |  |  | MIT |
-| `oss-kibo/banner` | Banner | react | shadcn | 0 | yes |  | Radix | stand-ins | MIT |
+| `oss-kibo/banner` | Banner | react | shadcn | 0 | yes |  | Radix |  | MIT |
 | `oss-meraki/cookies-banner` | Cookies Banner | html | none | 11 |  |  |  |  | MIT |
 | `oss-meraki/cookies-bannerwithactionbuttons` | Cookies Bannerwithactionbuttons | html | none | 14 |  |  |  |  | MIT |
 | `oss-meraki/cookies-card` | Cookies Card | html | none | 12 |  |  |  |  | MIT |

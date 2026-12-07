@@ -91,10 +91,10 @@
 
 | Part id | Name | Format | Colors | Fixed colors | Theme-ready | Motion | Primitives | Needs | Licence |
 |---|---|---|---|---|---|---|---|---|---|
-| `oss-cmdk/framer` | cmdk: framer command menu | react | none | 0 |  |  | cmdk | stand-ins | MIT |
-| `oss-cmdk/linear` | cmdk: linear command menu | react | none | 0 |  |  | cmdk | stand-ins | MIT |
+| `oss-cmdk/framer` | cmdk: framer command menu | react | none | 0 |  |  | cmdk |  | MIT |
+| `oss-cmdk/linear` | cmdk: linear command menu | react | none | 0 |  |  | cmdk |  | MIT |
 | `oss-cmdk/raycast` | cmdk: raycast command menu | react | none | 2 |  |  | Radix, cmdk | stand-ins | MIT |
-| `oss-cmdk/vercel` | cmdk: vercel command menu | react | none | 0 |  |  | cmdk | stand-ins | MIT |
+| `oss-cmdk/vercel` | cmdk: vercel command menu | react | none | 0 |  |  | cmdk |  | MIT |
 | `oss-diceui/command` | Command | react | none | 0 |  |  | cmdk | stand-ins | MIT |
 | `oss-diceui/command-stack` | Command Stack | react | none | 0 |  |  | cmdk | stand-ins | MIT |
 | `oss-easyui/search-command` | Search Command | react | none | 31 |  | yes |  |  | MIT |
@@ -260,7 +260,7 @@
 | `oss-daisyui/dock-dock-with-custom-colors` | Dock: Dock with custom colors | html | daisyui | 0 | yes |  |  | tailwind-4 | MIT |
 | `oss-easyui/launchpad` | Launchpad | react | shadcn | 8 |  | yes |  |  | MIT |
 | `oss-eldoraui/dock-text` | Dock Text | react | none | 1 |  | yes |  |  | MIT |
-| `oss-kokonutui/toolbar` | Tool Dock | react | none | 50 |  | yes |  | stand-ins | MIT |
+| `oss-kokonutui/toolbar` | Tool Dock | react | none | 50 |  | yes |  |  | MIT |
 | `oss-motion-primitives/dock` | Dock | react | none | 7 |  | yes |  |  | MIT |
 | `oss-smoothui/dock` | Dock | react | shadcn | 0 | yes | yes |  | stand-ins | MIT |
 
@@ -355,7 +355,7 @@
 | `oss-intentui/components-ui-dropdown` | Components Ui Dropdown | react | shadcn | 0 | yes |  | React Aria | stand-ins, tailwind-4 | MIT |
 | `oss-intentui/components-ui-menu` | Components Ui Menu | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
 | `oss-intentui/components-ui-toolbar` | Components Ui Toolbar | react | shadcn | 0 | yes |  | React Aria | stand-ins | MIT |
-| `oss-kokonutui/marking-menu` | Marking Menu | react | none | 44 |  | yes |  | stand-ins | MIT |
+| `oss-kokonutui/marking-menu` | Marking Menu | react | none | 44 |  | yes |  |  | MIT |
 | `oss-kokonutui/profile-dropdown` | Account Menu | react | none | 94 |  | yes |  |  | MIT |
 | `oss-launch-ui/ui-dropdown-menu` | Ui Dropdown Menu | react | shadcn | 0 | yes |  | Radix | tailwind-4 | MIT |
 | `oss-meraki/buttons-menu` | Buttons Menu | html | none | 27 |  |  |  |  | MIT |
