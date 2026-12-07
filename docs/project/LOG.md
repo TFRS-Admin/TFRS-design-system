@@ -456,3 +456,9 @@ Added Ark UI 59, React Email 62 (own email frame), Uiverse 100 pages (3,802 snip
 
 ## 2026-12-06: cmdk, icon sets, Paper Shaders
 Added cmdk 4 command menus (needs sass package), Lucide, Tabler (outline, filled) and Phosphor icon sets with search, Paper Shaders 30 (Apache-2.0). New Icon sets slot in the taxonomy. Library is 3,650 parts, catalog rebuilt, check passes, every new card renders in the viewer scan. Set aside with reasons in OSS-SOURCES.md: vaul and sonner (test pages only), Lenis (playgrounds only), drei (docs-only examples), big-calendar (whole app). Viewer build needs a bigger memory limit now (NODE_OPTIONS=--max-old-space-size=11000).
+
+## 2026-12-06: App kits kept as source copies
+Travis chose to keep Novel, Plate, Puck, assistant-ui, fumadocs, tablecn and the templates and app kits as full untouched source copies in the private sources repo (they need keys, databases or servers). Noted in OSS-SOURCES.md. Library import complete at 3,650 parts.
+
+## 2026-12-06: App kits kept as source copies
+Travis chose to keep Novel, Plate, Puck, assistant-ui, fumadocs, tablecn and the templates and app kits as full untouched source copies in the private sources repo (they need keys, databases or servers). Noted in OSS-SOURCES.md. Library import complete at 3,650 parts.

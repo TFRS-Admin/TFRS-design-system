@@ -106,3 +106,4 @@ Parked (no LICENSE file): agmmnn/tauri-ui, gluestack/gluestack-ui.
 - Lenis: the repo has playgrounds for scroll behaviour, no visual components. Package installed; used by other parts.
 - drei (pmndrs): its examples live in the docs as live-code text, and the library pins react-three-fiber 8. Parked until a docs-to-part step is built.
 - big-calendar: a whole app (its own contexts, zod 3, date-fns 3). To be added as an app kit, not a single part.
+- Kept as full source copies only (Travis's choice, 2026-12-07): the app-style repos (Novel, Plate, Puck, assistant-ui, fumadocs, tablecn, the website templates and app kits). They need AI keys, databases or their own servers, so a live card would mostly fail. Every file stays untouched and searchable in `dsg-library-sources`.
