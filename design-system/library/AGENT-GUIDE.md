@@ -68,7 +68,7 @@ Do not build a look-alike inside the app. Write a gap note in the design system 
 
 ## 7. Project design folders
 
-Each project keeps its own choices in a `design/` folder in its own repo (template: `project-template/design/`, read its README). It holds `project.json`, one or more `systems/<name>/`, `picks.json` (same slot shape as a pack) and `AGENTS-DESIGN.md`. When you pick a part for a project, add it to that project's `picks.json` (several parts for one job are fine), then from `design-system/` run `npm run project:check -- <design folder>` and `npm run project:viewer -- <design folder> --out <file>`, and republish the page as the project's private artifact.
+Each project keeps its own choices in a `design/` folder in its own repo and a private "DSG Dev Hub" page built from it. The tool, template and rules live in the `tfrs-ai-os` repo (`tools/dsg-dev-hub/AGENTS.md`, skill `dsg-dev-hub`). This repo only supplies the library, the catalog and the build setup the tool borrows. When you pick a part for a project, add it to that project's `picks.json` (several parts for one job are fine) and rebuild the Hub.
 
 ## Never
 

@@ -21,6 +21,17 @@
 
 
 
+
+## 2026-12-07 — Project viewer moved to tfrs-ai-os
+**By:** claude session   **Tasks:** T-033 to T-037   **PR:** #39   **Tier:** 1
+**Skills used:** agent-skills:spec-driven-development
+**What happened (plain English):** Travis wants the project viewer (now "DSG Dev Hub", with a calm project tracker) to live in the AI OS repo so every project can use it. Removed the template, build script and viewer screens from this PR. Kept the two enabling changes: the shared card file and the browser shims, so the Hub can borrow the library from here.
+**Verification:** Hub built from the tfrs-ai-os repo against this checkout; its smoke test passes (see tfrs-ai-os PR #14). Library checks not re-run after removal.
+**Rollback target:** not applicable
+**Decisions:** none
+**Follow-ups / needs owner:** Merge this PR before the Hub can pin a design-system commit.
+**Session notes:** none
+
 ## 2026-12-07 — Project viewer v2 (T-037)
 **By:** claude project thread   **Tasks:** T-037   **PR:** #39 (same branch)   **Tier:** 1
 **Skills used:** agent-skills:incremental-implementation; web-artifacts-builder guidance (design rules only; kept the repo's own Vite build because it already handles the 3,650 parts); tfrs-core:tfrs-design-system

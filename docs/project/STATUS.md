@@ -1,6 +1,6 @@
 # Status
 
-**Last updated:** 2026-12-07 by claude project thread (project design folder template)
+**Last updated:** 2026-12-07 by claude project thread (project viewer moved to tfrs-ai-os DSG Dev Hub; this PR now holds only the shared card file and shims)
 **Project:** TFRS design system
 **Active plan:** P-002 (Stage 0: design system V2; P-001 still has T-003 open)
 **Phase:** Building (import merged)

@@ -1,7 +1,0 @@
-{
-  "id": "tfrs-ops-hub",
-  "name": "TFRS ops hub",
-  "for": "The TFRS ops hub (vendors, catalog, orders, approvals), built in Base44. Example filled in from the TFRS ops dashboard pack; copy to TFRS-Admin/tfrs-ops-hub as design/.",
-  "defaultSystem": "tfrs",
-  "app": "base44"
-}
